@@ -44,3 +44,22 @@ $$
 For the last inequality, the logarithm of the reciprocal factor is at most sw, its excess over one is at most 2sw, and 1−b^s≤−s log b≤4sw. The empty E case is immediate.
 
 In the tilted sequence n→∞, y^(−1),A,s^(−1)=n^o(1) (the explicit choice s=c+η gives s^(−1)=O((log n)^(1/4))), so D=n^(1−o(1)) for fixed r0. For a polynomial-in-y tuple event under independent bank draws of polynomial-in-y widths, condition on all but one root and apply the exceptional bound with the other roots, then take a union bound. There is a tuple in the event whose every root has >D private neighbours. For a single specified root one may replace its single pendant vertex by any fixed graph F with EH: the private neighbourhood contains F, since its size is n^(1−o(1)) while total P(G)=n^o(1). For several roots simultaneously these large private regions need not be anticomplete to one another; the one-stable-set argument in §1 does give independence across private leaves without that extra requirement.
+
+
+## Private edges rather than private vertices
+
+Let μ(U) be the maximum size of an induced matching in G[U]. The private-leaf proof can use this rank instead of α. In a hypothetical failure sequence, put
+$$
+F(U)=P(U)(1+\mu(U))(1+\mu_{\overline G}(U)).
+$$
+Both extra factors are monotone and are at most 1+P(U), because one can take a stable transversal of an induced matching in either orientation. Thus F(V)=n^o(1). In the two-sign tilt of Astra §2 replace P by F, using p=log_n F(V), c=√p, η=√c. Because F≥P≥1/min(Y,Y complement), the ambient order lower bound and inverse sparsity control still hold. Rödl still makes y tend to zero: on restriction to the large sparse/dense set the factor F cannot increase, so the drop in the sparsity term dominates the vertex-width loss. Restricting to any subset of the minimizing graph and bounding min Y there by yz/|U| yields F(U)/F(Z)≥(|U|/z)^(c+η). By monotonicity of the other factors this lower bound holds for each of the two induced-matching rank factors individually. The choice of orientation is made after minimization. The two-sign lower bound for proper-core virality also continues to hold.
+
+In the resulting sparse orientation let M=μ(G). A maximal induced matching leaves a stable set outside the closed neighbourhood of its endpoints; therefore M≥(n−α(G))/(2yn)≥1/(4y) eventually. Let a be the minimum μ(U) over |U|≥(1−r)n for r=√y, so M−a≤r(M+1). Pack families of a induced matched edges on disjoint vertex supports until at least rn vertices are covered, then choose one family S uniformly. Each vertex is sampled with probability at most 2a/(rn). Interpret the trace of v on S as the carrier *indices* on which v has at least one neighbour. Its expected size is at most 2ra. For a fixed tuple of k actual distinct core vertices, except probability ≤1/4 they all avoid the carrier vertices and each trace has size at most 16kr(M+1), by the same union bound once 2kA/(rn)≤1/8 (A=α(G)).
+
+Now keep all other roots fixed with small traces whose union is T. Sample a uniform subcollection C from S\T of size min(|S\T|,ceil(2r(M+1))). Any ≤j−1 extra carriers are all captured with probability at least r^(j−1) provided r(M+1)≥j. For U_C outside all carrier vertices with traces contained in T∪C, an induced matching on U_C can be appended to the carriers outside T∪C (all cross contacts absent). Hence
+$$
+1+\mu(U_C)\le 1+M-a+|T|+|C|\le (5+16k(k-1))r(M+1).
+$$
+The rank inheritance bounds its vertex width by the 1/s power of the latter relative factor, s=c+η. Average over C and sum over all k coordinate choices as in the leaf proof. Since r(M+1)≥Ω(1/√y), s→0 and inverse sparsity is subpolynomial, every polynomial-in-y event of true core tuples in polynomial-width banks admits a member with j private *actual edges* per root, jointly forming one induced matching and avoiding every other root. This works for each fixed j, and for j slowly growing, e.g. floor(min(r(M+1)/2,1/(4s))) eventually.
+
+Each private edge sees its assigned root at exactly one endpoint or at both. Thus with 2j such edges at each root one can select j of a common type for that root; the overall result is a simultaneous collection of private length-two arms or private triangles, with the type possibly changing by root. This is a genuine multiple-endpoint construction. It does **not** make an edge attach to two different prescribed roots, or allow the caller to choose which of the two nonempty types is realized.
