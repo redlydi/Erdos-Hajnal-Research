@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+$ lean formal/EHSpectralConflict.lean
+'EHSpectralConflict.private_anchor_of_minimal_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHSpectralConflict.integer_gauge_cancellation' depends on axioms: [propext, Quot.sound]
+'EHSpectralConflict.grid_local_degrees' does not depend on any axioms
+'EHSpectralConflict.grid_no_alternating_rectangle' does not depend on any axioms
+Lean exit: 0
+87794cfde174fbb4c3754cde3363dfae62a63b54c71132415b4576f5f6c5151a  formal/EHSpectralConflict.lean
