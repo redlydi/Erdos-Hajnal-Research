@@ -1,0 +1,49 @@
+# Dot-2 round 2: clean biclique frames in the prism-free complement
+
+**Scope.** Only the dense orientation of induced-C₆-free graphs, namely a sparse induced subgraph of their prism-free complement. No proof of the required density-squaring step is claimed.
+
+Let J be an n-vertex graph with no induced triangular prism. It is product-c-critical if α(J)ω(J)<n^c and every proper nonempty induced subgraph satisfies the reverse inequality at its own order. Write Z for an induced vertex set of size z≥y^ρn with Δ(J[Z])≤yz, ρ≥36 fixed, yz≥1, and assume that there is no y²-sparse induced subset of Z of order at least y^36 z. Throughout, c is sufficiently small depending on ρ and y is sufficiently small depending on those choices. Being y-sparse means maximum degree at most y times the order.
+
+## 1. Dense-pair arrays with adjustable cross-sparsity
+
+Write w=ceil((y²/16)^36 z), and let k=floor(y^(-1/24)). We can find disjoint pairs of w-sets (A_i,B_i), i=1,…,k, with at most (y²/2)w² missing edges within each pair, and with every block β-sparse to every block of a different pair for β=256k²y.
+
+Here is the parameter change in the [revised Nguyen–Scott–Seymour proof of Lemma 6.1](https://web.math.princeton.edu/~pds/papers/density3/paper.pdf#page=12). Construct raw pairs of equal width L=ceil((3/2)(y²/16)^36 z), using the same two outcomes of Lemma 5.6 on the remaining ≥3z/4 vertices. A low-density outcome produces the prohibited y²-sparse subset exactly as in their proof. The dense pair it supplies may be restricted by averaging to the raw width with missing fraction ≤y²/8. At step i require every future vertex to send ≤ηL neighbors into each earlier raw side, where η=16ky. Each earlier side excludes at most yz/η vertices by the degree bound. Earlier used sides cost at most 2kyz because L≤yz; their forbidden neighborhoods cost at most 2kyz/η=z/8. For small y this leaves ≥3z/4. For a fixed old side its average total degree into the later raw sides is ≤2kηL. Retain the vertices whose total into them is ≤6kηL, losing at most one third; choose w vertices from those remaining. Since L≤2w, both the resulting forward and reverse cross-degrees are ≤βw. The missing edge count increases as a fraction by at most four, proving the assertion.
+
+## 2. Deterministic trace concentration and covering
+
+A **frame** is a genuine induced complete bipartite graph with two stable sides. For adjacent exterior u,v it is impossible to have opposite differences in both traces: pick an anchor from each of the four differences. With u and v these exhibit the two triangles and the three cross-matching edges of a prism. Hence in a fixed pair of trace cardinalities, edges can occur only in a common exact row or column of the trace matrix.
+
+The following improves the random-colouring estimate in the first round. In a nonempty bucket of mass b, let M be the largest row or column mass. Whenever M≤b/(8s), there are s pairwise row-disjoint and column-disjoint rectangles each of mass ≥b/(64s²). At each step the remaining matrix has mass ≥b/2. Choose rows of combined remaining mass in [b/(8s),b/(4s)] by greedy addition. Order remaining nonempty columns by the fraction of their mass lying in those rows. The shortest initial segment reaching mass b/(8s) has mass ≤b/(4s), and weighted ratio at least the global ratio ≥1/(8s). Thus this rectangle has mass ≥b/(64s²). Delete its rows and columns; the total deletion per step is ≤b/(2s), so all s steps are valid. The rectangle vertex sets are mutually anticomplete. With ν=c/(1−2c), c≤1/4, set s=ceil(16(n/b)^ν). Criticality would be contradicted by α(J)ω(J) ≥ s(b/(64s²))^c ≥ n^c. Thus some row or column has mass greater than b(b/n)^ν/136.
+
+In a bucket of mass b, for any 0<δ<1, rows and columns whose mass is ≥δ b(δ b/n)^ν/136 cover all but <δ b vertices. Otherwise apply the concentration bound to their uncovered residual. Since each vertex is in one row and one column, there are at most 272 δ^(-1−ν)(n/b)^ν such rows and columns. This covering statement retains many vertices without replacing the bucket by only one fiber.
+
+## 3. Simultaneous one-way purity on polynomially many frames
+
+Under the assumptions above we can select k frames with each stable side of order Ω_ρ,c(y^(-1+(72+ρ)c)), and with this exact property:
+
+> For i<j, every vertex on either side of frame j is anticomplete to at least one of the two full retained sides of frame i.
+
+**Construction.** The sparse seed gives α(J)≥1/(2y), and criticality gives α(J[S])≥(|S|/n)^c α(J) for all proper S. Process the pairs from §1 in order. Let p=16kβ and δ=1/(128k). We maintain each unprocessed reservoir at width ≥3w/4. For pair i, at most w/4 original B_i vertices miss more than 2y²w vertices of A_i, so there are ≥w/2 good surviving B_i vertices. Choose a stable subset of order t=floor(((w/2)/n)^c/(2y)) there; t≤1/(2y). Their common A_i-neighborhood loses at most yw of the surviving A_i vertices, leaving ≥w/2, in which again choose a stable t-set. This produces the preliminary frame.
+
+For each of the at most 2k later reservoirs delete vertices with more than p t neighbors into either of the two t-sets, at cost ≤2βw/p≤w/(8k) per reservoir, by the original cross-degree bound. In the remaining reservoir X of size x comparable to w, bucket the two trace cardinalities. There are at most B=(floor(pt)+1)²=O(k^6) possible buckets. Discard buckets of size <δx/B, losing <δx vertices in total. Apply the covering result of §2 to all remaining buckets, losing another ≤δx vertices. Over the whole reservoir the number of used rows and columns is at most O(B^(1+ν) δ^(-1−2ν)(n/x)^ν). Remove the union of the corresponding trace supports from each side of the preliminary frame, doing so for every later reservoir. Each such support has size ≤p t; hence the fraction removed on either side is at most
+     
+    O(y k^(11+8ν) (n/w)^ν).
+     
+Since w≥2^(-144)y^(72+ρ)n and k≤y^(-1/24), the exponent 1−(11+8ν)/24−(72+ρ)ν is positive for small c. Thus less than half the frame is removed on each side. Every surviving future vertex belonged to a covered row or column, so is now anticomplete to its retained side. Across at most k prior frames, any reservoir loses at most w/8+2kδw< w/4. This verifies the induction. Trim all retained stable sides to floor(t/2) if equal lengths are desired. With c(72+ρ)<1/4 and y small, these are in particular at least y^(-1/2).
+
+**Consequences of purity.** For two indices i<j, at least one side of frame i consists entirely of vertices that meet at most one side of frame j. Otherwise choose a and b on opposite earlier sides, each with neighbors on both later sides. Pick their four respective neighbors. These neighbors are distinct within each later side and miss the other roof by purity. The two triangles through a,b have cross edges exactly ab and the two opposite-side edges in the later frame, a prism. Also for any triple i<j<l no triangle in one transversal side assignment can coexist with a triangle in the complementary assignment: all three own-frame pairs are edges, while purity kills the unwanted crossing edges.
+
+These restrictions do not yet supply a y²-sparse subset of polynomial relative order. In particular a separate side choice per pair need not immediately give one simultaneous side choice on a large index family.
+
+## 4. Stopping rules and scope
+
+With z≥y^ρn and ρ≥36, a y²-sparse subset of width ≥y^36z would maintain the invariant at y². Fix η first in the corrected source and obtain a Rödl seed of mass ζn; choose ρ so η^ρ≤ζ before choosing c. Starting from the complement seed, stop when the density parameter first crosses below (2n^c)^(-1). At this crossing it is above (4n^(2c))^(-1); if c≤1/[4(ρ+1)] and n is sufficiently large, the product of its mass and current y is at least 1, so a greedy stable set has size ≥n^c. Finite n can be excluded by shrinking c. No use of a y²-contraction in the prism-free orientation is hidden in the frame result: it is conditional on failure of that very step, and does not derive a contradiction yet.
+
+The first-pass sparse result for the original graph is not re-proved in this round. Dot‑1's [independent notes and verified Lean work](https://github.com/redlydi/Erdos-Hajnal-Research/commit/858870374397019d492b93e414f5e4da3e2d31d9) are a read-only reference, in particular the unrooted cross-crown criterion; no crown has been extracted here.
+
+## 5. The pairwise clean-side labels alone are genuinely arbitrary
+
+Given any binary labels f(i,j) for i<j, start with pairwise disjoint stable biclique frames of width T. In each frame reserve different r-sets for each incident pair of indices. For i<j join a reserved r-set from earlier side f(i,j) completely to a reserved r-set on each later side of j, and insert no other cross-frame edges. Take T≥(k−1)r. All cross fractions are at most 2r/T, purity is automatic, and exactly the prescribed earlier side has a vertex adjacent to both later sides.
+
+Every triangle is in one of these complete tripartite gadgets. Triangles in the same gadget cannot form a prism (a complete multipartite graph has no induced prism). For triangles in gadgets belonging to different index pairs, one triangle has a vertex in an unshared frame, with no neighbors in the other triangle: its cross-gadget incidences are confined to its own gadget, and its own frame is absent from the other triangle. Thus the host is prism-free. Labels can therefore be fully arbitrary even with many witnesses in each pair. With independent fair labels, a fixed s-index set and fixed chosen sides are simultaneously clean with probability 2^(-binom(s,2)); the union bound over at most (2k)^s possibilities rules out all consistent choices of size s=ceil(4 log₂ k) for large k. This only rules out consistency based on choosing each whole safe side; it does not rule out choosing subdivisions of the sides, or using product-criticality. Indeed the gadget supports were chosen disjointly.
