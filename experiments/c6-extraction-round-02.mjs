@@ -83,3 +83,20 @@ assert(W[full]===2&&Iw[full]===10&&properModules===0,"Mycielski weight or prime 
 for(const [x,y] of [[3,109],[2,68],[4,152]])
   assert(BigInt(x)**7n*1000n**6n>20n**7n*BigInt(y)**6n,"weighted rational bound failed");
 console.log("Mycielski complement:",JSON.stringify({checked:full,minProduct:worst.slice(1),cliqueOfMycielskiBase:W[full],weightedStableOfBase:Iw[full],properModules,weightedSumLower:1.037}));
+
+const core=matrix(7);
+for(const [i,j] of [[0,3],[1,3],[2,3],[0,4],[1,4],[1,5],[2,5],[2,6],[0,6],[4,5]])link(core,i,j);
+const d4=choices(set(7),4).filter(S=>choices(S,2).reduce((s,[x,y])=>s+core[x][y],0)===5).length;
+const c6core=choices(set(7),6).filter(S=>isCycle(core,S)).length;
+assert(!d4&&!c6core,"diamond VC lower example mismatch");
+const match2=[0,1,2,4,8,6,9];
+let noCrossTriangles=0;
+for(const A of match2)for(const B of match2)for(const C of match2){
+  let triangle=false,stable=false;
+  for(let i=0;i<2;i++)for(let j=0;j<2;j++)for(let k=0;k<2;k++){
+    const bits=[(A>>(2*i+j))&1,(B>>(2*i+k))&1,(C>>(2*j+k))&1];
+    triangle||=bits.every(Boolean);stable||=bits.every(x=>!x);
+  }
+  if(!triangle){noCrossTriangles++;assert(stable,"no stable transversal");}
+}
+console.log("Diamond test:",JSON.stringify({d4,c6core,triples:Number(match2.length)**3,noCrossTriangles}));
