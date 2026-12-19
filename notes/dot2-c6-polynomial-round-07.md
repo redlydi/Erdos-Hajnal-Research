@@ -80,6 +80,28 @@ sign pair proved in round 5. The viral input follows from
 [Bucić–Fox–Pham, Theorem 4](https://arxiv.org/html/2403.08303v2).
 The local reduction itself applies equally to both orientations.
 
+
+**Pointwise boundary, without a peel.** Put \(t=|A|/z\) for any
+nonempty proper \(A\subset Z\), and \(b_A=|N_L(A)\setminus A|/z\).
+The set outside \(A\) and its boundary is anticomplete to \(A\).
+Adding the two local independence ratios yields
+\(t^s+(1-t-b_A)^s\le1\), also when the outside is empty.
+Consequently \(b_A\ge t^s-t\) since
+\((1-t^s)^{1/s}\le1-t^s\). In particular a module of width at most
+\(yz\) (its outside boundary is at most \(yz\) because all boundary
+vertices see each member) has width at most \((2y)^{1/s}z\).
+This is stronger than the round 6 macro peel and works even on
+thresholds where a fixed-factor expansion assumption has no content.
+It still concerns union of neighbors, not overlap of triangle links.
+
+For a constant-size loss with a constant relative density gain, the
+stopping test can be even weaker: \(|U|\ge \sigma z\) and
+\(u(U)\le \xi y\) imply \(\Phi(U)/\Phi(Z)\le\sigma^{-c}\xi^\eta<1\)
+if \(0<\xi,\sigma<1\) are fixed and \(c\) is small enough relative to
+\(\eta,\sigma,\xi\). The extra \(1/|U|\) must be paid if a density
+bound was stated without it. This is a separate open target, not a
+claim that such a constant-mass drop exists.
+
 ## 2. All-scale disjoint actual forest witnesses
 
 Fix any forest \(F\) of \(f\ge2\) vertices, and an exact raw bank of
