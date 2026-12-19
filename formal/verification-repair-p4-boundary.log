@@ -1,0 +1,16 @@
+Lean 4.19.0 (6caaee842e94), using only bundled Lean libraries
+Command: lean formal/RepairP4Boundary.lean
+Exit code: 0
+
+'EH.Round22.cutBudget' depends on axioms: [propext, Quot.sound]
+'EH.Round22.oppositeRectangles' does not depend on any axioms
+'EH.Round22.eightLabelNoTwoRegularFive' does not depend on any axioms
+'EH.Round22.exactStarCube' does not depend on any axioms
+'EH.Round22.tableHasNoWiredP4' does not depend on any axioms
+
+Lean source SHA256: db0718098d1f42c812005c51f815a89ad35d01d247db1540d7de1b1071ecfce8
+JS source SHA256: f202a07995a8f8bcfdae0a0f64b7491ab3b18b119b3175afbc84609f0bcdb33b
+JS exit code: 0; labelled C5/J0/J1 counts [0,18,12] on 8 labels and
+[0,324,2376] on 18 labels; certifiedScopes=262372; grayChargeChecks=12288.
+Scope: finite local theorem logic and scripts only. Not a formalization of normalization,
+graphon compactness or general Erdős–Hajnal.
