@@ -33,3 +33,7 @@ ProductDeletionNat and ProductDeletionPower verify integer and real-power deleti
 ## Round 7
 
 `RobustTrianglePacking` proves that two robust arm tuples must share a coordinate, using a finite disjoint-packing avoidance lemma. [Replayed exact source](verification-round-07.log). Rooted-house counts, the one-sided peel and global density claims are not Lean conclusions.
+
+## Round 8
+
+`C6HouseOppositeSigns`, `NestedSignRectangles` and `HouseCliqueBankRectangles` certify the local induced prism witness and simultaneous pure rectangles for exact nested banks (including the clique-bank case). The shared row retention is exponential in the bank count, not a global density theorem. [Lean replays and regression outputs](verification-round-08.log).

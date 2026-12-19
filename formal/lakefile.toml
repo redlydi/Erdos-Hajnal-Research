@@ -1,6 +1,6 @@
 name = "ErdosHajnalC6"
 version = "0.1.0"
-defaultTargets = ["C6Nesting", "CutWitnesses", "C6RootedMatching", "C6PrismNearFrame", "PrismFinitePattern", "ProductDeletionNat", "JoinedCographCells", "ProductDeletionPower", "SingletonContactPrism", "CriticalCellBudget", "JoinedHaloPalette", "RobustTrianglePacking"]
+defaultTargets = ["C6Nesting", "CutWitnesses", "C6RootedMatching", "C6PrismNearFrame", "PrismFinitePattern", "ProductDeletionNat", "JoinedCographCells", "ProductDeletionPower", "SingletonContactPrism", "CriticalCellBudget", "JoinedHaloPalette", "RobustTrianglePacking", "C6HouseOppositeSigns", "NestedSignRectangles", "HouseCliqueBankRectangles"]
 
 [[require]]
 name = "mathlib"
@@ -42,3 +42,12 @@ name = "JoinedHaloPalette"
 
 [[lean_lib]]
 name = "RobustTrianglePacking"
+
+[[lean_lib]]
+name = "C6HouseOppositeSigns"
+
+[[lean_lib]]
+name = "NestedSignRectangles"
+
+[[lean_lib]]
+name = "HouseCliqueBankRectangles"
