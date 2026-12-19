@@ -89,3 +89,23 @@ for(const n of [7,8]){
 }
 assert(catalog[0].primeC6free===50&&catalog[1].primeC6free===6288,"prime catalog mismatch");
 console.log("Fixed labelled prism extension catalog:",JSON.stringify(catalog));
+
+let sync=0;
+const six9=choose(seq(9),6);
+for(let i=0;i<6;i++)for(let m=0;m<64;m++){
+  const S=prism(matrix(9));let same=true;
+  for(let j=0;j<6;j++)if(j!==i&&((m>>j)&1)!==S[i][j])same=false;
+  if(same)continue;
+  for(let f=0;f<2;f++){
+    const A=prism(matrix(9));
+    for(let j=0;j<6;j++){
+      edge(A,6,j,Number(j===i||A[i][j]));edge(A,7,j,Number(j!==i&&A[i][j]));
+      edge(A,8,j,(m>>j)&1);
+    }
+    edge(A,6,7,f);edge(A,6,8,1-((m>>i)&1));edge(A,7,8,1-((m>>i)&1));
+    assert(prime(A)&&!six9.some(X=>isC6(A,X)),"invalid synchronized template");
+    sync++;
+  }
+}
+assert(sync===744,"wrong synchronized catalog count");
+console.log("Nine-vertex simultaneous true/false splitter attachments:",sync);
