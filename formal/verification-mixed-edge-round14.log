@@ -1,0 +1,17 @@
+Lean 4.19.0 (6caaee842e94), Node v24.24.0
+$ node scripts/check-mixed-edge-round14.js
+C5 host: all 11628 five-sets; no induced C5; 14 proper parity sums zero.
+C6 host: 2187 candidate opposite nonedges; no induced C6; 62 proper parity sums zero.
+C7 selected masks: 254 proper parity sums zero.
+C5 substitution: all 177100 six-sets; no induced P6; fixed-core candidate banks 7,8 and 19.
+Explicit two-row port cycle adjacency verified for all lengths 6..100.
+exit 0
+$ lean formal/MixedEdgeRound14.lean
+'MixedEdgeRound14.proper_walsh_zero' depends on axioms: [propext]
+'MixedEdgeRound14.even_target_not_realized' depends on axioms: [propext, Quot.sound]
+'MixedEdgeRound14.p6_positive_bank' does not depend on any axioms
+'MixedEdgeRound14.p6_negative_bank' does not depend on any axioms
+'MixedEdgeRound14.p6_mixed_cut' does not depend on any axioms
+exit 0
+Lean SHA256 3a1110e968e76e9fff9a448cb07ac08661cf00ac832008fac5931b7137e3c237
+JS SHA256 4284880943936f693756062bc135b4b63603d0478cf58fa1c89b6075f19ddd33
