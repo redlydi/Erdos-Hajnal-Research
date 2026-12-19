@@ -238,3 +238,79 @@ in the balanced, covered-label regime. It does not derive
 Eulerian balance, joint coverage, or the required anchors from
 tilted criticality. Removing conflicted labels alone gives a
 near-max clique, not a true maximum in the full reservoir.
+
+## 6. Simultaneous exact cuts of either color from dual marked centers
+
+In §1 one can also require the marked actual \(J\)-edge \(av\) to
+have many common \(J\)-neighbors within its own block: every vertex
+\(a\) has fewer than \(M_1\) neighbors \(v\) whose own-block
+\(J\)-codegree with \(a\) is at most \(\delta M_1\). Otherwise the
+set of these neighbors has maximum degree \(\le\delta M_1\)
+and is a forbidden \(J\)-sparse set, provided \(M_1\ge M\).
+Thus the high sets still have a positive fixed multiple of
+\(\delta\epsilon^3\) marked degree if
+\(M_1\ll\delta\epsilon^3\) times the raw width.
+
+Take \(k\) raw blocks of common width \(w\) whose pairwise contacts
+can each be declared near-complete or near-anticomplete, with
+symmetric relative maximum degree \(\xi\) in the corresponding
+defect graph; the declared color need not be the same across
+pairs. Pick one high center per block and retain its dual marked
+neighbor pool. Trim each pool against all foreign centers in
+the corresponding defect orientation (loss at most \(k\xi w\)).
+If \(k\xi\ll\delta\epsilon^3\), \(\xi w\ll\delta M_1\), every
+pair whose centers form an actual defect edge becomes an exact
+pair of its declared color on the simultaneous residual pools.
+The near-complete case is §1. For the near-anticomplete case,
+the center edge and a hypothetical residual defect edge give
+the two cross rungs of an induced square with two within-block
+\(J\)-edges. Each inside edge has \(>\delta M_1\) common
+\(J\)-neighbors; choose one roof on each side excluding the
+neighbors of both opposite endpoints and then the other roof,
+at cost at most \(3\xi w\) per choice. This yields an induced
+prism. The roofs are outside witnesses and need not survive
+the simultaneous trimming. A pair with no defect anywhere
+already stays pure. There is still no guarantee of witnessing
+enough of the intermediate pairs by one choice of actual centers.
+
+## 7. Two other conditions that distinguish real contacts from label tables
+
+**Spectral variant of §5.** Suppose \(H\) is \(d\)-regular on
+the equal marked sides and its centered adjacency operator
+has norm \(\Lambda\). For \( \bar u=k^{-1}\sum u_i \),
+\(\bar v=k^{-1}\sum v_i\), mixing gives
+\[
+  dk\bar u\bar v-\Lambda k\sqrt{\bar u\bar v}
+  \le \sum_{i\to j} v_i u_j .
+\]
+This follows from the centered norm bound and
+\(\sum u_i^2\le k\bar u,\ \sum v_i^2\le k\bar v\).
+Combining with §5 yields
+\(\min(\bar u,\bar v)\le \Lambda/d+\sqrt{d/k+3\xi}\)
+without any covered-label condition. If \(H\) is also \(C_4\)-free,
+a Ferrers rectangle has at most \(2d-1\) edges (at most one
+row of degree at least 2, all nonempty rows share a neighbor);
+the term \(d/k\) can be replaced by \(2/k\).
+If \(C,R\) are themselves true local maxima, a sufficiently
+small right-hand side gives a real high bank for one of them
+by Markov. No spectral bound for arbitrary \(H\) is used.
+
+**Complete-join zones cannot carry arbitrary light connectors.**
+Suppose two raw zones are each complete joins of modules of size
+at most \(S\) (module interiors arbitrary), and their cross
+max degree is at most \(d\) in both directions. Greedily choose
+a cross edge, then remove its two endpoint modules and the
+neighbors of each endpoint in the opposite zone. If a third
+edge survives two such steps, the two triples of endpoints
+are triangles (different join modules), with an induced
+matching as their cross edges: a prism. Hence deleting at most
+\(2(S+d)\) vertices per side makes the zones anticomplete.
+For \(k\) equal-width \(w\) such zones intersect these cuts
+on the original zones: when \(k(S+d)\le w/4\), \(k\) exactly
+anticomplete residual zones of width \(\ge w/2\) remain.
+Tilted heredity contradicts this if \(k(w/(2z))^s>1\).
+This explains an obstruction to repairing complete-join
+padding examples by adding sparse interzone matchings: whenever
+the contact degrees and module widths are small enough in this
+test, added connectivity does not repair actual inherited
+criticality.
