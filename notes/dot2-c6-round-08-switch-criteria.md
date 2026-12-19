@@ -314,3 +314,40 @@ padding examples by adding sparse interzone matchings: whenever
 the contact degrees and module widths are small enough in this
 test, added connectivity does not repair actual inherited
 criticality.
+
+**A one-client inverse for actual missing profiles.** In the same
+two-clique missing graph \(H\), fix an outside client \(x\), let
+\(S=C\setminus N_J(x)\), and let \(U=N_H(S)\cap N_J(x)\subseteq R\).
+For a vertex \(c_0\in C\setminus S\), the nonempty traces
+\(N_H(r)\cap S\), for \(r\in N_H(c_0)\cap U\), are nested.
+Otherwise take \(r,r'\) and opposite differences \(a,a'\) in the
+two traces. In \(J\), \(\{c_0,a,a'\}\) and \(\{x,r,r'\}\) are
+triangles and their only cross edges are \(c_0x,ar',a'r\),
+a forbidden prism. Thus the traced \(r\)'s share one actual member
+of \(S\) if their family is nonempty, and
+\[
+ e_H(U,C\setminus S)
+ \le\sum_{c\in C\setminus S}\max_{a\in S}\operatorname{codeg}_H(c,a).
+\]
+In a \(C_4\)-free \(d\)-regular \(H\) the right-hand side is at
+most \(|C\setminus S|\). If \(x\) sees all but \(\xi k\) of
+\(R\) in \(J\), regularity then bounds
+\[
+ |N_H(S)|/k\le q+(1-q)/d+\xi,\qquad q=|S|/k.
+\]
+With centered norm \(\Lambda\) the matching lower bound from
+Cauchy–Schwarz is \(|N_H(S)|/k\ge
+q/[q+(\Lambda/d)^2(1-q)]\). For \(d\ge6\),
+\((\Lambda/d)^2\le p/2\), and \(q\ge p\), comparison gives
+\(1-q\le 6\xi\): each such client is either \(p\)-high on its own
+anchor clique or sees at most \(6\xi\) of it. If two almost
+complete raw banks each had many of the latter clients, select
+an actual cross edge between them. The corresponding Ferrers
+rectangle from §5 then has side densities \(\ge1-7\xi\),
+so contains \(\ge dk(1-14\xi)\) missing edges by regularity;
+for large \(k\) this exceeds the double-star bound \(2d-1\).
+Thus the dispersive case gives a high bank when the two cliques
+are actual maxima and sufficiently many clients see their
+opposite cliques (as by Markov from a bidirectional raw cross
+cap). The nested-trace conclusion itself requires neither
+regularity nor the spectral assumption.
