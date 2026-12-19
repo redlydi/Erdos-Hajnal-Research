@@ -123,6 +123,24 @@ $$
 $$
 at $r=1/4$. The last test of §2 then gives $1>2^{-c} k^{\rho-Dc}$, impossible for $c\le\rho/(D+1)$. For instance it would suffice if the geometric mean of the k penalty products were at most $k^{1-\rho}$, by AM–GM on their reciprocals. The penalty budget here may grow polynomially. Merely repeating the same small pool is not free because coincidences count in both error matrices.
 
+### PROVEN — reduction of the local test to a single sign
+
+For the alternative step put $x_i=1/(1+L'_i)$ and $y_i=1/(1+R'_i)$. In fact, allow any template with the weight property at q. Put $B=(\sum_i(x_i y_i)^q)^{1/q}$. There is either a stable index set S with $\sum_S x_i\ge\sqrt B$ or a clique K with $\sum_K y_i\ge\sqrt B$. Otherwise normalization by the two actual maxima contradicts the weight property.
+
+In the stable case set $e_{ij}=A d^0_{ij}/r^2$ for distinct indices in S, so $\sum_{j\ne i} e_{ij}\le L'_i$. For any $0<\theta\le1$ one can retain a subset J with
+$
+ |J|\ge\theta\sqrt B/4,\qquad
+ \max_{i\in J}\sum_{j\in J\setminus\{i\}} e_{ij}\le\theta.
+$
+Indeed include i independently with probability $p_i=\theta x_i/2$. For the sampled set Q the expected sum of its internal row sums is
+$
+ 2\sum_{i<j}e_{ij}p_i p_j\le\sum_i p_i^2 L'_i
+ \le(\theta/2)\sum_i p_i .
+$
+Delete every row exceeding $\theta$. The expected number deleted is at most half the expected sample size, proving the claim. In the clique case use $W d^1_{ij}/r^2$ instead. This argument uses symmetry, so it does not assume one common vertex for all witnesses.
+
+In particular for the perfect-template test with $B\ge k^\rho$ and $\theta=1$, the surviving family has size $l\ge k^{\rho/2}/4$. For $k\ge4^{4/\rho}$ this is at least $k^{\rho/4}$, and widths are at least $n/l^{4D/\rho}$. Conversely l blocks of one sign with these row sums at most one give local reciprocal sum at least $l/2$ by taking the empty or complete template. For l ≥ 4 this is at least $\sqrt l$. Thus for unbounded lengths the large-error formulation and a one-sign bounded-row formulation convert into each other with polynomial losses. For small k the direct inequality above avoids losing all but one block. The unresolved step is producing enough such roles in the first place.
+
 **Tilted version.** Read [Dot-2 round 7](https://github.com/redlydi/Erdos-Hajnal-Research/blob/57fcfe5401f9438b00156af9d4fa0c3a87ec4b8a/notes/dot2-c6-polynomial-round-07.md). For a minimizer Z of $P(U)|U|^{-c}y(U)^\eta$, where $y(U)=(1+\min(\Delta(G[U]),\Delta(\overline G[U])))/|U|$, put $z=|Z|, y=y(Z)$. Restriction gives $y(U)\le yz/|U|$ and hence $P(U)/P(Z)\ge (|U|/z)^{c+\eta}$. Thus (4) holds with ≤, n replaced by z, and exponent $c+\eta$. If $k\ge y^{-b}$ and widths are at least $y^D z$ for fixed b,D>0, the left side is at least
 $$
  (1-u)(1-v)2^{-(c+\eta)} y^{D(c+\eta)-b/q}.
