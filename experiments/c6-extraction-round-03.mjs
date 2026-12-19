@@ -69,3 +69,23 @@ for(const v of V)for(let bit=0;bit<=1;bit++){
 console.log("True-clone twists checked:",twist);
 console.log("Prism-rung profiles by number of legal inter-witness graphs:",JSON.stringify(h));
 console.log("Prime 25-vertex pivot counterexample:",JSON.stringify({visits,c6,orderedNeighborhoodSides:50}));
+
+const catalog=[];
+for(const n of [7,8]){
+  const slots=choose(seq(n),2).filter(([x,y])=>y>=6),six=choose(seq(n),6),four=choose(seq(n),4);
+  const stats={primeC6free:0,primeC6freeDiamond:0,primeC6:0,decomposableC6free:0,decomposableC6:0};
+  for(let mask=0;mask<(1<<slots.length);mask++){
+    const A=prism(matrix(n));
+    slots.forEach(([x,y],j)=>edge(A,x,y,(mask>>j)&1));
+    const isPrime=prime(A),hasC6=six.some(S=>isC6(A,S));
+    if(isPrime&&!hasC6){
+      stats.primeC6free++;
+      if(four.some(S=>choose(S,2).reduce((a,[x,y])=>a+A[x][y],0)===5))stats.primeC6freeDiamond++;
+    } else if(isPrime) stats.primeC6++;
+    else if(!hasC6) stats.decomposableC6free++;
+    else stats.decomposableC6++;
+  }
+  catalog.push(stats);
+}
+assert(catalog[0].primeC6free===50&&catalog[1].primeC6free===6288,"prime catalog mismatch");
+console.log("Fixed labelled prism extension catalog:",JSON.stringify(catalog));
