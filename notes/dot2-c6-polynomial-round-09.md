@@ -266,3 +266,66 @@ cannot have an edge between its two actual private-neighbor
 sets. The lemma requires a large union of actual roofs; two
 large neighbor frontiers alone can contain no such actual
 A–B edge, so it is not an unconditional cut.
+
+## 7. Eliminate shared-root reuse by keeping a third exact tail
+
+There is a stronger version of §4 if each frame has three
+exact mutually joined shores \(A_i,R_i,T_i\), of equal width.
+Freeze the entire thick tail \(T_i\). For pair \(i,j\), suppose
+there are witnesses \(a\in A_i,x\in R_i\), \(b\in A_j,z'\in R_j\)
+whose actual cross graph is an induced \(2K_2\), and each of the
+two witnesses on either side has degree at most \(\theta w\)
+into the opposite \(T\)-shore. The choices of \(x,z'\) can now
+depend on the pair, with no reuse requirement. Delete neighbors
+of \(b,z'\) in \(T_i\) and of \(a,x\) in \(T_j\), at cost
+\(\le 2\theta w\) per tail. The four witnesses form a square
+(their own edges are exact). Any remaining tail edge forms a
+prism as the third rung with that induced cross matching.
+Thus every successful pair has an exact anticomplete cut on
+the **same** original fixed tails. The average-loss inequality
+of §6 applies, with \(e_{ij}\le 2\theta\) at successful pairs,
+and gives a long forbidden anti array as soon as the average
+failed fraction plus trims is \(< (w/z)^s/16\) with
+\(k(w/z)^s\ge2\). This removes the need to recover the same root
+for every pair, and does not lose an internal-neighborhood
+factor in the tail width.
+
+For example, after filtering actual rows with excessive degree
+into the relevant foreign tails, two disjoint strong cells
+in the real two-by-two \((A_i,R_i)\)-to-\((A_j,R_j)\) contact
+matrix supply such a \(2K_2\): insist on actual matchings of
+size \(\tau w\) in the two cells, and cross max caps
+\(\eta w\) in the two off-cells with \(2\eta<\tau\).
+Independent sampling from the matchings avoids the two chords.
+For one fixed tail high-to-tail rows number at most \(yz/\theta\)
+by averaging. This quantifies filtering but does not ensure the
+two disjoint strong cells often enough.
+
+**Why mere heavy contact on every pair is insufficient.**
+For \(k\) exact three-rail frames, choose one ordered rail contact
+independently uniformly among the nine possibilities on each
+unordered frame pair. In the chosen cell put an actual perfect
+matching of structural vertices, and no other contact. Choose
+these matchings as cyclic shifts, with distinct powers of two
+\(2^{e_{ij}}\) on oriented low-to-high frame pairs and modulus
+greater than three times the largest shift. A rainbow triangle
+would give a signed sum of three distinct powers of two equal
+to zero, impossible even modulo the chosen modulus. Within two
+frames a triangle cannot use the unique contact cell twice
+while having an internal edge (each original rail is stable).
+All triangles therefore live within single frames. The graph
+is prism-free: two triangles in one frame have extra crossings,
+and two triangles from different frames have at most one rung.
+Equal clique substitution preserves this and gives each
+contact cell an actual full-width matching; its cross
+relative degree can be arbitrarily small. For a fixed choice
+of \(l\) frames and one rail per frame the probability of exact
+anti is \((8/9)^{\binom l2}\), and a matching cannot disappear
+under trimming less than half of both sides. A union bound over
+\(\binom{k}{l}3^l\) choices excludes \(l\gg\log k\)
+such anticomplete selections for some instance. This is
+noncritical: in particular there are no ordinary rainbow
+triangle witnesses at all, so the round-7 large-array tests
+already exclude it at the relevant retained widths. It refutes
+only the shortcut from large pair matching mass to two-cell
+synchronization, not the use of inherited witness abundance.
