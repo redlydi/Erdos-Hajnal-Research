@@ -27,7 +27,7 @@ function isPrime(A){
 }
 const link=(A,x,y,v=1)=>{A[x][y]=A[y][x]=v;};
 const prism=(i,j)=>i!==j&&(Math.floor(i/3)===Math.floor(j/3)||i%3===j%3);
-const six10=choose(seq(10),6),four10=choose(seq(10),4);let all10=0,p410=0,start;
+const six10=choose(seq(10),6),four10=choose(seq(10),4);let all10=0,p410=0,start,uniqueRoots=0;
 for(let i=0;i<6;i++)for(let m=0;m<64;m++){
   const bit=j=>(m>>j)&1;
   if(seq(6).every(j=>j===i||bit(j)===+prism(i,j)))continue;
@@ -44,6 +44,16 @@ for(let i=0;i<6;i++)for(let m=0;m<64;m++){
     all10++;
     if(isPath(A,[i,6,7,8])){
       p410++;
+      let reps=0;
+      for(const y of seq(10)) for(const B of four10){
+        if(B.includes(y)||!isPath(A,B)||degree(A,B,y)%2===0)continue;
+        const T=seq(10).filter(x=>x!==y&&!B.includes(x));
+        if(T.some(x=>{const d=degree(A,B,x);return d!==0&&d!==4;}))continue;
+        const C=matrix(6);
+        for(const [x,z] of choose(seq(6),2))link(C,x,z,1-(z===5?A[T[x]][B[0]]:A[T[x]][T[z]]));
+        if(isC(C,seq(6)))reps++;
+      }
+      assert(reps===1,"nonunique P4-cell and splitter");uniqueRoots++;
       if(i===0&&m===54&&repeated===0&&tail===0)start=A;
     }
   }
@@ -64,7 +74,7 @@ for(let k=1;k<=10;k++)for(const S of choose(V,k)){
   const e=edges(start,S);if(e===0)alpha=Math.max(alpha,k);if(e===k*(k-1)/2)omega=Math.max(omega,k);
 }
 assert(!P5&&alpha===3&&omega===5,"T10 stress template mismatch");
-console.log("Role-labelled T10 catalog:",JSON.stringify({all10,p410}));
+console.log("Role-labelled T10 catalog:",JSON.stringify({all10,p410,uniqueRoots}));
 console.log("Stress template:",JSON.stringify({P5,alpha,omega,fourAnchorMaximumDistribution:hist,traceClassesWithFourJointBits:quad}));
 const primeOdd={};
 for(const n of [4,5,6]){
