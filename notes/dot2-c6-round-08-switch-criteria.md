@@ -166,3 +166,75 @@ different labels. Opposite banks may have disjoint active
 coordinate sets, on which the common-activity hypothesis
 fails. Hence the displayed bound is a conditional orientation
 rather than a solution of the high-bank case.
+
+## 5. A new exact high-bank route for balanced missing incidence
+
+Let the disjoint anchor cliques \(C=(a_i)_{i=1}^k,R=(b_i)_{i=1}^k\)
+sit in opposite wide raw shores \(A,B\). The client sets
+\(X\subseteq A\setminus C,\ Y\subseteq B\setminus R\) and anchors
+are pairwise disjoint as needed. Suppose the actual missing
+bipartite \(C\)–\(R\) graph \(H\) has max degree \(d\) and its
+edges \(a_i b_i\) form a matching covering both sides. Put an arc
+\(i\to j\) for each missing edge \(b_i a_j\). Assume this
+directed graph is Eulerian (indegree equals outdegree vertexwise;
+loops allowed), as happens for regular \(H\). Also assume that
+\(X,Y\) have missing cross fraction at most \(\xi\), and every
+anchor misses at most \(\xi\) of the *opposite* client bank.
+Write \(u_i\) for the \(X\)-fraction missing \(a_i\), and \(v_i\)
+for the \(Y\)-fraction missing \(b_i\). Assume every slot has
+\(\max(u_i,v_i)\ge\theta\).
+
+For each actual client edge \(xy\), set \(S=N_C(y)\setminus N_C(x)\),
+\(T=N_R(x)\setminus N_R(y)\). The graph \(H[S,T]\) cannot contain
+an induced \(2K_2\): its two disjoint missing rungs with opposite
+client signs give \(C_6\) in the complement. A bipartite graph
+without induced \(2K_2\) has nested row neighborhoods (and nested
+column neighborhoods), so if its maximum degree is \(d\), at
+most \(d\) rows and \(d\) columns are nonempty. Therefore
+\(e(H[S,T])\le d^2\), and at most \(d\) of the original diagonal
+matching edges lie there. Averaging over uniform \(x,y\), and
+charging each excluded event \(xy\notin E(J)\), \(y\not\sim a_j\),
+\(x\not\sim b_i\) by at most \(\xi\) per arc, gives
+\[
+  \sum_{i\to j}v_i u_j\le d^2+3\xi dk,\qquad
+  \sum_i v_i u_i\le d+3\xi k .
+\]
+
+Prefer endpoint \(b_i\) if \(u_i\ge v_i\), and \(a_i\) otherwise.
+The mean singleton defects for the two banks on this preferred
+orientation combined are at most
+\(\sum_i\min(u_i,v_i)\le\sqrt{k(d+3\xi k)}\); add at most
+\(\xi k\) opposite-anchor defects in each bank. A forbidden
+orientation cross arc goes from a \(b\)-preferred vertex to an
+\(a\)-preferred vertex. Every reverse arc has weight
+\(v_i u_j\ge\theta^2\). Balance gives exactly as many forbidden
+as reverse arcs:
+\[
+    \#\text{forbidden}\le F=(d^2+3\xi dk)/\theta^2 .
+\]
+Deleting at most \(F\) endpoint labels leaves an actual
+near-maximum orientation clique (known deficit), regardless
+of expansion.
+
+For an exact maximum, suppose additionally a fixed base clique
+\(C_0\) is complete to all anchors, \(|C_0|+k=\omega(W_0)\) in
+the reservoir \(W_0\) containing anchors and clients, and each
+strong component of the Eulerian digraph satisfies
+\(|E(S,\mathrm{component}\setminus S)|\ge
+g\min(|S|,|\mathrm{component}\setminus S|)\) for all subsets.
+Eulerian balance implies no arcs between components: any source
+of the condensation has no outbound arcs by summing balance.
+Round each component to whichever preferred sign is in the
+majority, changing at most \(F/g\) labels by the expansion
+hypothesis. This chooses a true maximum after adjoining \(C_0\).
+If all clients miss at most \(d_0\) base vertices, each bank's
+mean defect is at most
+\[
+ d_0+\sqrt{k(d+3\xi k)}+\xi k+F/g .
+\]
+An allowance of twice that gives at least half the actual bank
+by Markov. This covers expanding strongly connected obstructions
+in the balanced, covered-label regime. It does not derive
+Eulerian balance, joint coverage, or the required anchors from
+tilted criticality. Removing conflicted labels alone gives a
+near-max clique, not a true maximum in the full reservoir.
