@@ -23,3 +23,18 @@ Use matching laws exactly from stable t-sampling in the designated native pairs:
 The graph fails inherited stability for any fixed s<1/2 already on singletons: α(G)≥n/D0=Ω(√n). The native portions also have tiny external boundaries, which would violate product criticality. Therefore the example separates the actual finite bank/marginal hypotheses from the stronger criticality still available in a hypothetical EH counterexample.
 
 **Checks.** Team member eh_examples enumerated the native constructions with bank sizes 6 and 16 and a dummy bridged C7 padding, obtaining zero common marked cores in both. The asymptotic padding argument above is a paper existence proof, not a result of that enumeration or a Lean certificate.
+
+
+## Uniform true cores: stronger variant
+
+The obstruction persists for a canonical uniform law on *all* labelled occurrences of the core, rather than a mixture supported on two root copies. Keep the same asymptotic padding, now set k=ceil(N^(1/20)) and ℓ=k, and take Q=K4 with labelled vertices p,q,r,s. Let H have this core, one matching edge whose endpoints each see precisely p,r,s, and a second matching edge with singleton traces p and q. No inter-job edges are allowed. This H is bridgeless, contains a K5 and an induced square, and is fixed as N grows.
+
+In native A keep the triangle-free base of two banks and their private roots and add an ℓ-vertex clique of universal markers (no other markers). The graph remains induced-square-free. The exact number of unlabelled K4 copies is
+$$
+Q_A=\binom{\ell}{4}+(2M+2)\binom{\ell}{3}+3M\binom{\ell}{2}.
+$$
+The second term dominates since ℓ→∞ and ℓ=o(M). For all but o(1) of these copies, three vertices are universal markers and one is an actual bank vertex. If that bank vertex gets role q (probability 1/4 under uniform ordering), the A job passes on all native matching labels except at most the core bank label itself.
+
+In native B keep the two-bank base and add a complete four-partite marker graph with parts P,Q_0,R,S each of size L=floor(Q_A^(1/4)). Only P sees the first bank and only Q_0 the second; the private roots see no markers. There is no K5, and all K4s are the L⁴ choices of one marker per part: a bank vertex can see only one marker part, and adjacent bank vertices on opposite banks have no common marker. Ordering p in P and q in Q_0 has probability 1/12; all its designated second-job edges pass. Connect natives and padding by single bridges at markers, without using private roots. The original C4/K5/bridge argument preserves H-freeness, and no K4 contains any bridge. Padding is K4-free and contributes no core. The uniform labelled K4 law gives respective mean marks at least 1/8−o(1) and 1/24−o(1), with every vertex's inclusion probability O(1/ℓ). No actual core passes both designated jobs because the four banks have no inter-job edges.
+
+Here L=Θ((Mℓ³)^(1/4))=o(d). To check the true global t, discard all o(d) added markers first from a set of size ceil(D0/32), and use uniform sparse-set bound on the remainder; t still lies between Ω(√N/ln N) and ceil(D0/32)<M. Degrees still satisfy D0≤1.2d eventually, α(G)=O(√N ln N), and k^6x→0. The ℓ shared native markers are excised from the private-root neighbourhoods; they contribute O(ℓd+ℓ²)=o(k²d) to the raw crossing budget. The other marking vertices never meet a root. The remaining padding-root choice and sample-law proof carry over, since k²= o(d), k≥8α/t, and k²d_max=o(1). Thus neither the use of unweighted genuine cores nor diffuseness of each core coordinate repairs marginal synchronization. The hereditary rank hypothesis is still absent.
