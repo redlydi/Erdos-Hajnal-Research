@@ -1,0 +1,13 @@
+Lean 4.19.0 (6caaee842e94), Node v24.24.0
+$ node scripts/check-scoped-blocker-round15.js
+{"scopedSystems":26244,"leakageTests":26244,"nontrivialLeakage":11588,"sharpCases":8}
+{"spliceMatrices":4096,"spliceTests":54784,"spliceLosses":21504}
+exit 0
+$ lean formal/ScopedBlockerRound15.lean
+'ScopedBlockerRound15.cut_payment' depends on axioms: [propext, Quot.sound]
+'ScopedBlockerRound15.packed_at_least_half' depends on axioms: [propext, Quot.sound]
+'ScopedBlockerRound15.reactive_reservation' depends on axioms: [propext, Quot.sound]
+'ScopedBlockerRound15.sharp_donor_capacity' depends on axioms: [propext, Quot.sound]
+3967624bf6a406235fa570d0abe6f43c1c1c5dc7b7863aea2c17204b2ceaea28  ScopedBlockerRound15.lean
+bd283920cb81348064a337c3f323e0991153e378bb018146b330eb039604d741  check-scoped-blocker-round15.js
+exit 0
