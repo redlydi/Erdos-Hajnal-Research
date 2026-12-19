@@ -1,0 +1,149 @@
+# Dot-2 round 7 — local criticality and forest witnesses
+
+Start: 8408888427f2d86f5c517e83819a245b04a0e43d. Six Astra 6.2
+Ultra agents. Focus: dense orientation (prism-free complement).
+No complete square step and no Lean run.
+
+## 1. A two-orientation hereditary reduction without ambient mass loss
+
+Let \(J\) be a graph on \(n\) vertices with \(P(J)=\alpha(J)\omega(J)<n^c\).
+Write
+\[
+ u(U)=\frac{1+\min\{\Delta(J[U]),\Delta(\overline{J}[U])\}}{|U|},
+ \qquad
+ \Phi(U)=P(J[U])|U|^{-c}u(U)^\eta
+\]
+for nonempty \(U\), with \(0<\eta<1-c\). Let \(Z\) minimize \(\Phi\),
+let \(z=|Z|\), \(y=u(Z)\), and let \(L\) be the sparser orientation on
+\(Z\). Then \(\Phi(Z)<1\), \(z>1\), and for every nonempty \(U\subseteq Z\),
+\[
+ \frac{P(J[U])}{P(J[Z])}\ge (|U|/z)^{s},\quad
+ \frac{\alpha(L[U])}{\alpha(L)}\ge (|U|/z)^{s},\quad
+ \frac{\omega(L[U])}{\omega(L)}\ge (|U|/z)^{s},
+ \qquad s=c+\eta .
+\]
+Indeed \(u(U)\le yz/|U|\) because the maximum degree in the chosen
+orientation cannot increase on restriction. Plug this in \(\Phi(U)\ge
+\Phi(Z)\); monotonicity of the opposite invariant gives each individual
+bound. Also \(P(J[Z])<z^c y^{-\eta}\) and \(P(J[Z])\ge 1/y\) by greedy
+in the sparser orientation, so \(y>z^{-c/(1-\eta)}\).
+
+**Starting scale.** Suppose \(J\) is prism-free (or \(C_6\)-free).
+Fix a target constant \(y_*>0\) before choosing \(c\). Apply two-sided
+Rödl to the minimizer \(Z\) at \(\varepsilon=y_*/4\), obtaining width
+\(\delta z\) for a fixed \(\delta>0\). There is no circular dependence:
+for \(|Z|>1\), \(P(J[Z])\ge2\) and
+\(\Phi(Z)\ge P(J[Z])^{1-\eta}z^{-c}\) by greedy. Thus \(z>
+2^{(1-\eta)/c}\) pays the additive 1 at this fixed seed scale for small
+enough \(c\). The seed satisfies \(u(U)\le y_*/2\);
+\(P(J[U])\le P(J[Z])\) gives
+\(\Phi(U)/\Phi(Z)\le\delta^{-c}(y_*/(2y))^\eta\).
+If \(y>y_*\) this is below 1 for \(c\log(1/\delta)<\eta\log2\).
+A source for the constant two-sided seed is
+[Nguyen–Scott–Seymour, §8.6](https://web.math.princeton.edu/~pds/papers/density3/paper.pdf).
+
+**Stopping rule.** For fixed \(D>0,p>1\), no set \(U\subset Z\) of
+width at least \(y^D z\) is \(y^p\)-sparse in *either* orientation if
+\(c(D+p)<1-\eta\), \(\eta(p-1)>Dc\), and \(y\) is sufficiently small
+in these constants. Indeed \(1/|U|\le y^p\), so
+\[
+ \Phi(U)/\Phi(Z)\le 2^\eta y^{\eta(p-1)-Dc}<1 .
+\]
+The lower-bound on \(y\) takes care of rounding; no condition of the
+form \(z\ge y^\rho n\) is needed. A further exact degree test: for any
+\(U\subseteq Z\) with \(|U|\ge(1-t)z\),
+\((\Delta(L[U])+1)/(\Delta(L)+1)\ge (1-t)^{1+c/\eta}\).
+This comes from \(\Phi(U)\ge\Phi(Z)\) using \(P(U)\le P(Z)\).
+In particular, for \(0<a<1\), at least
+\(1-(1-a)^{\eta/(c+\eta)}\) of the vertices of \(L\) have
+\(\deg_L(v)+1>(1-a)(\Delta(L)+1)\), up to rounding.
+
+**Forest blockade transfer.** In \(L\), \(k\) pairwise anticomplete
+\(m\)-sets force \(k(m/z)^s\le1\) by the local \(\alpha\) ratio;
+the same holds for pairwise complete sets by the \(\omega\) ratio.
+The proof of revised NSS §8.5 therefore transfers verbatim using
+§8.4, with \(s\) in place of \(c\) and \(z\) in place of \(n\).
+Choose \(\eta\) small for the fixed forest and blockade exponents,
+then \(c\) small relative to \(\eta\) and the desired stopping exponent.
+This potential reduction does not prove a prism-side contraction.
+
+In the prism-free orientation the stopping rule (with adequate fixed
+\(D\) and \(p=2\)) and the virality of \(\overline{P_6}\) give exact
+raw pairs covering at least three quarters of \(Z\), as in round 5,
+omitting any ambient mass exponent. For completeness, on any remaining
+reservoir of order at least \(z/4\), the viral restricted alternative
+contradicts the stopping rule after standard degree trimming; otherwise
+there are polynomially many induced \(\overline{P_6}\)'s. Pigeonhole
+on the four vertices of its \(P_4\) core, and use the exact complete
+sign pair proved in round 5. The viral input follows from
+[Nguyen, the path theorem](https://arxiv.org/abs/2610.24887) and
+[Bucić–Fox–Pham, Theorem 4](https://arxiv.org/html/2403.08303v2).
+The local reduction itself applies equally to both orientations.
+
+## 2. All-scale disjoint actual forest witnesses
+
+Fix any forest \(F\) of \(f\ge2\) vertices, and an exact raw bank of
+width \(w\asymp y^B z\) covering \(\ge3z/4\). Start either with a local
+minimizer as above or with the ambient product-\(c\)-critical setting of
+round 6 and \(z\ge y^\rho n\). A good \(F\)-copy has distinct original
+frames for all \(f\) vertices, and each witness has at most \(y^b w\)
+neighbors in every other original frame occupied by the copy. A link
+of \(A\) in one original shore is the \((f-1)\)-uniform hypergraph of
+exterior tuples completing some member of \(A\) to a good **induced**
+copy, in any role.
+
+Take \(0<\delta<\min(\lambda,b)\), \(0<\tau\), \(0<\kappa\) with
+\[
+  \lambda+\tau+b+\kappa<1,\qquad B>\lambda+\tau+\kappa .
+\]
+There is a residual within the covered bank after deleting fewer than
+\(y^\tau z\) vertices where every \(A\) of order at least \(y^\delta w\)
+has link vertex-cover number \(>y^{-\lambda}|A|\); consequently it has
+more than \(y^{-\lambda}|A|/(f-1)\) pairwise disjoint exterior witnesses.
+For this claim the critical exponent must be sufficiently small in
+the fixed exponents and \(F\); there is **no** depth or
+\(\theta\alpha(L)\) restriction.
+
+Proof: if a small cover exists, delete it and the entire source frame
+and record \(A\). Cost is at most \(3y^{-\lambda}w\). If a loss of
+\(y^\tau z\) is reached then there are \(h\ge y^{\lambda+\tau}z/(3w)\)
+recorded pieces in distinct frames. Any good rainbow \(F\) on their
+union would meet its first recorded piece at one vertex; the other
+vertices avoid the deleted cover, which is impossible. Sample
+\(l=\lfloor y^{-\kappa}\rfloor\) pieces, equalizing to
+\(\lceil y^\delta w\rceil\). Given that a vertex's piece is sampled,
+the probability that it is high to any other sampled original frame
+is \(O(y^{1-\lambda-\tau-b-\kappa})\), since a vertex is high to at most
+\(yz/(y^b w)\) frames and \(l/h=O(ly^{-\lambda-\tau}w/z)\).
+Some sample loses at most one quarter of its mass after this deletion.
+Retain at least \(l/2\) pieces, each of at least half the equalized
+width, and equalize again. The cross degree fraction is
+\(O(y^{b-\delta})\), hence every rainbow \(F\) would be good.
+Set \(a=\min(\kappa,b-\delta)/2\); the retained array has length
+at least \(y^{-a}\), symmetric cross sparsity at most \(y^a\), and
+width at least \(y^{B+\delta+1}z\). Apply
+[revised NSS §§8.4–8.5](https://web.math.princeton.edu/~pds/papers/density3/paper.pdf):
+the absence of a rainbow copy would give an anticomplete array of
+length at least \(y^{-a/(5\log_2 d)}\) and width at least
+\(y^{B+\delta+1+a}z\) for a fixed \(d=d(F)\ge8\). The local version
+contradicts §1 if \(s(B+\delta+1+a)<a/(5\log_2 d)\). The ambient version
+has the corresponding condition
+\(c(B+\delta+1+a+\rho)<a/(5\log_2 d)\).
+Finally the vertices of a maximal link matching cover its hyperedges.
+Roles may be split after the proof (one role has at least \(1/f\) of
+the cover bound); fixing one role from the start would invalidate the
+earliest-piece argument.
+
+For \(F=P_4\) this supplies disjoint induced paths on all allowed
+scales. It does not fix a shared ordered support, or promise any given
+root is an endpoint. Neither this result nor round 6's triangle-link
+condition alone gives the opposite-sided switch.
+
+## 3. What to force next
+
+The companion exact-width construction shows that real triangle
+witnesses are compatible with completely disjoint color tables at the
+actual width \(w\asymp y^Bz\). It fails a hereditary test on much larger
+coarse modules. The new local reduction and forest-link exports offer
+two ways to impose an additional genuine condition, but a common
+switch, or a replacement for it yielding the square step, is open.
