@@ -1,0 +1,14 @@
+Lean 4.19.0 (6caaee842e94), Node v24.24.0
+$ node scripts/check-trace-covariance-round17.js
+{"momentInstances":57344,"sensorPairTerms":516096,"emptySupports":70}
+{"demo":[12,16,10]}
+{"primeRepairSets":53130,"counts":[0,3125,5],"pairSupports":[250,50],"commonPins":0}
+exit 0
+$ lean formal/TraceCovarianceRound17.lean
+'TraceCovarianceRound17.finite_moments' depends on axioms: [propext]
+'TraceCovarianceRound17.finite_support_bound' depends on axioms: [propext]
+'TraceCovarianceRound17.rank_price_rearrangement' depends on axioms: [propext, Quot.sound]
+'TraceCovarianceRound17.trapped_odd_deficit' depends on axioms: [propext, Quot.sound]
+e621edc40e3eceb8376bbda3e9e8f4950f893346e25afdf20b486cab3a0282d6  TraceCovarianceRound17.lean
+5303ddba22461d4c7b1bada06ac99d7d721a8c44902f0492b0d7b944262b6ac9  check-trace-covariance-round17.js
+exit 0

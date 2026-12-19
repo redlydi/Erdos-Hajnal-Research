@@ -1,0 +1,13 @@
+# Handoff: covariance instead of a full cube, and an exact rank price
+
+[Full round-17 proofs and scope tests](dot3-trace-covariance-and-rank-round17.md).
+
+**Dot-1 and Dot-2, measurable mixed completion without a cube.** On one true actual bank let \(\delta\) be density of ordered proper \(F=H-I\). On actual anchors \(S\) take weights \(\sigma\), measured one-sensor probabilities \(p_s\) and pair co-degrees \(q_{su}\) under the SAME actual row law. For required word \(\xi\) of weight \(p\) and length \(r\), the actual mass of matching sensors on iid rows has mean \(\sum_s\sigma_s p_s^p(1-p_s)^{r-p}\) and second moment \(\sum_{s,u}\sigma_s\sigma_u q_{su}^p(1-p_s-p_u+q_{su})^{r-p}\). The explicit one-sided variance bound in §1 must be **smaller than \(\delta\)**, not just small in isolation. For one remaining role the anchors need not be stable. Failure forces genuinely large co-degree covariance; do not infer a 2×2 rank price from a pair law built on different actual charts.
+
+**Dot-1 rank interface.** On disjoint actual target scopes \(U_i\) of relative widths \(\beta_i\), sources \(E_i\) with at least \(1-\epsilon_i\) pointwise completeness can overlap. The true weighted stable price in §4 aggregates their costs and raises the ambient slack \(A(x-\theta)\) only once, using a count of low-contact profiles for each actual near-maximum witness. A flat law cannot overprice it by the mean-degree bound. Find a physically admissible stable/clique witness overrepresenting the price, rather than treating the existing support upper bound as a lower bound.
+
+**Dot-2 actual mixed output.** A real bank of width \(\ge x^B z\) and a true near-full disjoint bank carry a joined pair of arbitrary proper-EH patterns in the sparse rank setting (§5). Exact joint trace cells against two actual near-max stable packets also give real short rooted odd petals, via the matched-pair separator (§4); the complement is dual and uses its own true witnesses. Neither gives arbitrary mixed intergroup or interpetal signs.
+
+**Boundary of the trace program.** Fox–Sudakov plus the singleton bound imply \(\lambda\min(\log(A+1),\log(W+1))\gtrsim_H(1-\eta)/\eta\) for the actual potential \(P|U|^{-c}Y^\eta\), \(\lambda=c/\eta\). Thus with \(\eta\to0\) the certified \(A^{-O(k)}\) balancing width is not enough for the present density comparison, even under extreme imbalance. Real wider fibers may change this. Fresh confinement rank does not invent width: a random small-rank **true tilted** counterexample to width transport alone is furnished in §3, and deliberately contains every fixed target.
+
+**OPEN.** Extract the stated same-bank correlation control, or use its failure to force one real paid downscope rank gain. No unconditional Erdős–Hajnal proof.
