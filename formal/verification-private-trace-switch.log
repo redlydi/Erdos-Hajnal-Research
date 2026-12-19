@@ -1,0 +1,12 @@
+Lean 4.19.0 (6caaee842e94), using only bundled Lean libraries
+Command: lean formal/PrivateTraceSwitch.lean
+Exit code: 0
+
+'EH.Round19.stableUnderCanonicalMaskHit' does not depend on any axioms
+'EH.Round19.privatePairCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EH.Round19.privateEndpointsExcludePath' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean source SHA256: 794a07954bbdd2124447a37c42a9cff5b4791b99578299adad9c56f8c64b8390
+JS source SHA256: 3e1a76ef56ff449de18d909f5f5b71def377b1ad870371b3570f524800cab094
+JS exit code: 0; checked=4165, free=580, bothSigns=2, prismFixtures=9, cycleCases=184, packed=1496, hit=1196.
+Scope: finite local theorem logic and scripts only. Not a formalization of Ramsey canonicalization, of the full trace theorem, or of general Erdős–Hajnal.
