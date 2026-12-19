@@ -1,0 +1,22 @@
+Lean 4.19.0 (6caaee842e94), Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Exact sources SHA256:
+145df8d871ba621ab6c60c55e0527de0e29421465c641c488855def362c7b3b7  ProductDeletionNat.lean
+e1cda376c38000f1f63c880c764cf496ca6c2ada4262fff636a0eaf8bab35060  JoinedCographCells.lean
+4fa934894a0dc0c45c524c4e3da3e9cc4487481cd910e61211a183bacf9c7809  ProductDeletionPower.lean
+Independent direct olean replay, then both Node experiments: exit 0.
+
+'ErdosHajnal.Critical.inducedP4_monochromatic_of_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.Critical.p4Free_of_joined_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.Critical.first_preserved_of_real_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.Critical.second_preserved_of_real_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.Critical.preserve_alpha_of_small_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.Critical.preserve_omega_of_small_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Integer-exact singleton probability checks: 1593
+Private-root prism adjacency check: passed
+{"n":7,"edges":8,"subsets":127,"properFailures":1,"excludedFromFailure":[1,2],"prismFree":true,"pairClosures":21,"nonprime":0}
+{"n":9,"edges":10,"subsets":511,"properFailures":1,"excludedFromFailure":[1,2],"prismFree":true,"pairClosures":36,"nonprime":0}
+{"n":11,"edges":12,"subsets":2047,"properFailures":1,"excludedFromFailure":[1,2],"prismFree":true,"pairClosures":55,"nonprime":0}
+{"n":13,"edges":14,"subsets":8191,"properFailures":1,"excludedFromFailure":[1,2],"prismFree":true,"pairClosures":78,"nonprime":0}
+{"n":15,"edges":16,"subsets":32767,"properFailures":1,"excludedFromFailure":[1,2],"prismFree":true,"pairClosures":105,"nonprime":0}
+{"n":17,"edges":18,"subsets":131071,"properFailures":1,"excludedFromFailure":[1,2],"prismFree":true,"pairClosures":136,"nonprime":0}
+{"n":19,"edges":20,"subsets":524287,"properFailures":1,"excludedFromFailure":[1,2],"prismFree":true,"pairClosures":171,"nonprime":0}

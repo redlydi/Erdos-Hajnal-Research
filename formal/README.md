@@ -13,3 +13,11 @@ All three print only `[propext, Classical.choice, Quot.sound]`. Source SHA256: `
 ## Round 2
 
 `lake build` includes `CutWitnesses` and `C6RootedMatching`. Replay of the exact source files against Lean 4.19.0 and the pinned Mathlib import closure is in [verification-round-02.log](verification-round-02.log). The new checks cover private witnesses for a minimum union subcover and induced-P4-freeness of both rooted matching shores, not the numerical cograph bound or the global conjecture.
+
+## Round 3
+
+`C6PrismNearFrame` checks the local prism witness and opposite-trace implication in Mathlib; `PrismFinitePattern` checks the same relational shape independently in Std. See [verification-round-03.log](verification-round-03.log). The quantitative exact-frame factory, density argument and global conjecture are not Lean conclusions.
+
+## Round 4
+
+ProductDeletionNat and ProductDeletionPower verify integer and real-power deletion thresholds for product criticality. JoinedCographCells verifies cograph preservation under exact joins. See [verification-round-04.log](verification-round-04.log) for the exact-source Lean replay. No global proof is claimed.

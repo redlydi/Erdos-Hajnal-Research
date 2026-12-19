@@ -1,0 +1,16 @@
+Lean 4.19.0 (6caaee842e94), Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Exact sources SHA256:
+efb7f9b9a9889df6e1ce48b3a1fca629bb2ccc59ae4244b4fd8509de8ce9af2d  C6PrismNearFrame.lean
+e8ff596aa50125c9e59b0ea6eec56ecefdf69cf561415a45247d491b907e963e  PrismFinitePattern.lean
+Direct olean replay, matching tests exit 0:
+'ErdosHajnal.C6.nearFrame_prismEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.C6.nearFrame_missingCrossEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.C6.completeFrame_oneTraceCutComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.PrismFinitePattern.pattern_eq_complementCycle' does not depend on any axioms
+'ErdosHajnal.PrismFinitePattern.distinct_rows' does not depend on any axioms
+'ErdosHajnal.PrismFinitePattern.six_slot_embedding' does not depend on any axioms
+'ErdosHajnal.PrismFinitePattern.nearFrame_relational_certificate' depends on axioms: [propext, Quot.sound]
+'ErdosHajnal.PrismFinitePattern.one_opposite_cut_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+{ exterior: 2, cases: 64, prisms: 0 }
+{ exterior: 3, cases: 1024, prisms: 0 }
+{ exterior: 4, cases: 32768, prisms: 0 }
