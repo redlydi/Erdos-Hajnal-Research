@@ -1,0 +1,105 @@
+# Final rank closure: one payment for line errors, then nested actual rank
+
+**PARTIAL; general Erdős--Hajnal remains OPEN.** A composition theorem below accumulates local rank gains when their pure parts are really nested in the cells and carry enough of the selected witness mass. It does not place the off-cell wings of Dot-3 inside the forced Dot-2 cells. In fact the literal direct identification is false.
+
+Read-only baselines: Dot-1 92e99b0c; [Dot-2 c6d6651](https://github.com/redlydi/Erdos-Hajnal-Research/blob/c6d66510e285b93f49f79f37ce4023fad3476021/notes/dot2-spectral-grid-handoff-to-dot1-dot3.md), its round 08 and obstruction file; [Dot-3 f6bb96a](https://github.com/redlydi/Erdos-Hajnal-Research/blob/f6bb96a32a9f54bfc42c36ad14df6049a979aa43/notes/general-eh-round-12.md), its handoff and Lean log; Astra 5ef1c8c. Throughout, \(P=\alpha\omega\), \(A=\alpha(G)\), \(W=\omega(G)\), \(n=|G|\), \(0<c\le1\). Relative inheritance means \(P(U)/P(G)\ge (|U|/n)^c\) on actual induced subsets. A smallest absolute violation at exponent \(c\) satisfies \(P(G)<n^c\) and this relative inequality for all subsets, and \(P(U)\ge|U|^c\) for each nonempty proper subset.
+
+## 1. Main theorem: one wrong-line payment, then true local rank composition
+
+Use physically disjoint coarse cells \(B_{ij}\), testing zeros across distinct cells in each row and ones across distinct cells in each column. Untested interfaces are never filled in. Inside each actual coarse cell choose a finite full or partial tree of disjoint induced physical pieces. At an internal node the children are either:
+- mutually anticomplete, or mutually complete; or
+- arranged in an exact stable-row/clique-column grid, with all off-line incidences unrestricted.
+Children need not cover the parent. Choices at different nodes can have different signs and shapes.
+
+Let \(L\) denote a leaf, \(m_L=|L|>0\). Choose any law of actual stable packets inside each leaf and any law of actual clique packets; law sizes may vary. Within each sign take draws independent across coarse cells, arbitrary joint draws *inside* one coarse cell. Write \(\pi^-(v),\pi^+(v)\) for the actual inclusion probabilities of a vertex in its designated packet, and \(k_L=\sum_{v\in L}\pi^-(v),\,\ell_L=\sum_{v\in L}\pi^+(v)\). Remove cross-incidences by random priorities only on the wrong graph between *different coarse cells of the same line*, separately for the two signs. Across leaves of a single coarse cell use the certified tree ranks; its internal wrong pairs need not enter this priority graph. For every leaf define the actual expected loads
+\[
+ D_L^-=\frac{1}{k_L}\sum_{v\in L}\pi^-(v)
+   \sum_{\substack{w\text{ in another coarse cell of same row}\\vw\in E(G)}}\pi^-(w),
+\quad
+ D_L^+=\frac{1}{\ell_L}\sum_{v\in L}\pi^+(v)
+   \sum_{\substack{w\text{ in another coarse cell of same column}\\vw\notin E(G)}}\pi^+(w).
+\]
+Ignore zero-packet terms and set their rank contribution zero. Put
+\[
+ a_L=k_L/(1+D_L^-),\qquad b_L=\ell_L/(1+D_L^+).
+\]
+The following numerical recursion is physical: use \((a_L,b_L)\) at leaves; a pure node takes a sum for its joining homogeneous rank and a maximum for the other; an exact grid node takes max of row sums for the stable rank and max of column sums for the clique rank. Denote the two resulting numbers in coarse cell \(B_{ij}\) by \(a_{ij},b_{ij}\). Then
+\[
+ \left\|\left[\sqrt{a_{ij}b_{ij}}\right]\right\|_{2\to2}\le\sqrt{P(G)}. \tag{I}
+\]
+In particular if every local node is pure (sign arbitrary per node), then
+\[
+ \left\|\left[\sqrt{\sum_{L\subseteq B_{ij}}
+             \frac{k_L\ell_L}{(1+D_L^-)(1+D_L^+)}}\right]\right\|_{2\to2}
+ \le\sqrt{P(G)}. \tag{II}
+\]
+
+**Proof.** Conditional on a label \(v\) being sampled, all its wrong-line candidate neighbors are in other coarse cells, so no independence inside its own packet is required. Its expected priority survival is at least \(1/(1+\sum_{w\text{ wrong}}\pi(w))\) by Jensen from \(1/(1+\text{actual sampled wrong degree})\). Another Jensen within the leaf with weights \(\pi(v)/k_L\) (or the clique dual) yields the guaranteed expected leaf count \(a_L,b_L\). Priority survivors in different coarse cells have the correct line signs, but the two sign masks need not agree. For one realized sign evaluate the tree on real packet survivors: sums are legitimate where the sign is correct, and maxima choose an actual permitted alternative. On an exact grid the operative rank is the maximum of the appropriate line sums, not the sum over all cells. Each recursion is monotone and convex separately on its own leaf-count vector (nonnegative sums and maxima), so full expectations dominate the deterministic recursion on \(a_L,b_L\), even under dependence. Hence \(\sum_j a_{ij}\le A\) and \(\sum_i b_{ij}\le W\) from real outer rank witnesses. Cauchy--Schwarz yields (I). At a pure node \((\sum a)\max b\ge\sum ab\), or its dual. Induction gives (II). At an exact local grid one may use the stronger appropriate recursive norm bound on its partial products by the same Cauchy--Schwarz. This proof pays only for actual sampled wrong edges or nonedges on the respective lines, not for unused vertices, edits on off-line pairs, or a common two-sign event.
+
+**Fixed-parameter use.** Pick \(r\in(0,1/2)\). In each leaf choose robust stable/clique minimum ranks over sets after at most \(\lfloor r m_L\rfloor\) deletions. Their minimizing sets intersect in at least \((1-2r)m_L\) vertices. By criticality \(k_L\ell_L\ge [(1-2r)m_L]^c\). Pack disjoint witnesses of each rank until more than the trim budget is covered; the uniform packet law has atom caps \(k_L/(r m_L)\) and \(\ell_L/(r m_L)\). Thus \(D_L^-\le r^{-2}\sum_{L'}\delta_{LL'}^- k_{L'}\) for its tested physical cross-leaf pairs; dual for \(+\). The actual marginal formula can be much smaller than the density bound. If a pure local tree has \(g\asymp n^\kappa\) leaves per coarse cell, each width \(\asymp n^\alpha\), total grid size \(RC\asymp n^\beta\), and every product \((1+D_L^-)(1+D_L^+)\ll n^d\), (II) contradicts smallest-violation inheritance whenever
+\[
+ \beta+\kappa+\alpha\le1,\qquad
+ \beta+\kappa>c(1-\alpha)+d. \tag{III}
+\]
+The first constraint is physical volume (for fixed positive constants); the second is a strict lower spectral exponent. For random trimming, it is still actual packet degrees, not the product of purported independent cleanings. Constants incurred once per leaf through \(r\) are not exponentiated separately at each tree level. At \(c\) fixed, a uniform proof of such input across smallest violations would give homogeneous exponent \(c/2\), but this round does not prove that input.
+
+**A related common-mask version.** If the row and column local-minimum priority masks are taken on all original labels, in each realization their true intersection keeps the inherited external signs and all internal certified tree signs. For a leaf write \(Z_L\) for its actual retained width; relative inheritance and pure tree additivity give a cell entry at least \([\sum_{L\subseteq B_{ij}}(Z_L/n)^c]^{1/2}\). The expected matrix of these entries has norm at most one by the averaged physical rank budgets. Minkowski (or convexity of the Euclidean norm) bounds this cell entry below by
+\[
+ \left[\sum_L \big(\mathbb E (Z_L/n)^{c/2}\big)^2\right]^{1/2}.
+\]
+Thus the preceding round's shared-priority moments can be read on each actual leaf and accumulated without an assumed one-draw joint survival. In particular it is invalid to multiply the premium obtained for a raw untrimmed wing by the retained width of an unrelated mask; the effective leaf means must be evaluated on the same induced scopes. The witness version (II) is often stronger since it uses separate signs and their actual small packets instead of requiring a common label.
+
+## 2. A literal spectral layout with a quantitative cost for mixed split signs
+
+This is a distinct, geometric claim (the scalar product law (II) need not incur this layout cost). If an actual \(B_{ij}\) is split into two anticomplete children, place them in fine slots \(((i,0),(j,0))\) and \(((i,0),(j,1))\). For complete children use \(((i,0),(j,0))\) and \(((i,1),(j,0))\); unsplit cells use slot \(00\). Every intercell fine-line comparison is either a valid inside-parent comparison of this advertised sign, or an already tested old same-sign line pair. Thus any surviving wrong comparison is a restriction of an already counted wrong pair. This remains true under all further nested refinements of this type. In particular only incomparable labels at their first divergent scope can create new tested comparisons if one later uses approximate instead of exact internal steps. This is not a permission to reassign off-cell wings to any convenient parent.
+
+Let the first and second children on each local split have effective entries at least \(\gamma_{0,ij}\) and \(\gamma_{1,ij}\) times their parent entry. Effective means measured under the fixed applicable inherited masks, or raw entries when no masks are needed. Unsplit means \((1,0)\). For nonnegative unit test vectors \(x,y\) on the parent grid, probability weights \(p_{ij}\) are proportional to \(x_i y_j\) times the actual parent entry. Form
+\[
+ B=\mathbb E_p\gamma_{0,ij},\quad
+ J_-=\mathbb E_p[\gamma_{1,ij}\mathbf1_{\rm empty\ split}],\quad
+ J_+=\mathbb E_p[\gamma_{1,ij}\mathbf1_{\rm complete\ split}].
+\]
+Multiplying \(x,y\) by additional nonnegative unit vectors on fine coordinates shows the fine score is at least the old score times
+\[
+ \left\|\begin{pmatrix} B&J_-\\J_+&0\end{pmatrix}\right\|_{2\to2}.
+\]
+In particular the common auxiliary vector gives the explicit factor
+\[
+ \Lambda=\frac{B+\sqrt{B^2+(J_-+J_+)^2}}2. \tag{IV}
+\]
+For \(0\le B\le1\) this exceeds one exactly when \((J_-+J_+)^2>4(1-B)\). To see the bound, expand the score using the two fine weights \(s,t\ge0\), \(s^2+t^2=1\): it contributes \(B s^2+(J_-+J_+)st\). The maximal eigenvector can be nonnegative and gives (IV). Thus a small paid sibling can buy improvement even if it is far smaller than the larger child: it suffices to beat the squared off-diagonal test, not to assume equal widths. For split mass \(\phi\) and a uniform bound \(\gamma\) on both child ratios, \(B\ge1-\phi+\phi\gamma,\ J_-+J_+\ge\phi\gamma\). Strict improvement follows if \(\phi>4(1-\gamma)/\gamma^2\). For full balanced halves \(\gamma=2^{-c/2}\), this sufficient symmetric bound works for \(c<2\log_2((1+\sqrt2)/2)\). A single common sign admits separate fine vectors and gives the full factor \(2^{(1-c)/2}\) in the score at full mass (square root of the product premium). These are witnessed gain factors, not assertions about arbitrary rank-critical graphs. Any repeated use must either preserve the masks or remeasure the ratios; it cannot re-use the old local lower scale of a discarded branch.
+
+## 3. What combines on the actual Dot-2 grid
+
+At the audited exact-column-surplus output: \(R\ge2\) is fixed, \(C\asymp_R x^{-b_0}\), \(m\asymp x^{K_R}z\), \(0<b_0<1\). Each column is completely joined **across its different original cells**. Every intercolumn pair of cells has actual edge density at most \(\epsilon=x^{1-b_0}\); relative inherited exponent \(t\to0\). The raw score grows like \(x^{-(b_0-K_Rt)/2}\). But \(A\ge1/x\), so the supplied upper bound on density alone cannot certify \(\epsilon A\ll1\). On the same grid the Dot-3 local wings require a row neighbor **and a column nonneighbor in another cell**. The second wing is literally empty on these exact columns. Switching both axis names changes the label of the empty wrong direction, not the conclusion. In the alternate true exact two-sign binary tree all wrong-line spokes are absent; introducing a different auxiliary grid inside a leaf is a new construction, not a relabeling.
+
+A legal route would be to construct and measure fresh pure splits nested in a paying fraction of the actual Dot-2 masks (as in (I)--(IV)), or to establish sufficient per-witness load bounds without those splits. Even with both correct anchor arms present on some auxiliary grid, a desired chord failing on two **off-cell** wings gives the exact local product \(2^{1-c}\) only relative to the width of their own union; it supplies neither transport of that union into a coarse cell nor signs between several such unions. The counterexamples in the companion note separate these claims.
+
+### Actual gain without fictional mixed spokes: induced trees of cliques
+
+There is nevertheless a stronger physical output on the exact-column grid than disjoint one-bridge gadgets. Write \(w=(m/z)^t\), \(\delta=w/16\) and \(k=\lceil4/w\rceil\). For each row \(i\) put an edge on its actual column indices when the wrong-edge bipartite graph in those row banks has a matching of size at least \(\delta m\). This graph has stable rank \(<k\). Otherwise on \(k\) weak columns take actual pairwise König covers, each less than \(\delta m\); each bank loses less than \((k-1)\delta m<m/4\). The surviving row banks are anticomplete and by relative heredity each has stable rank at least \(Aw/2\) (use its clique upper bound \(W\) and \(t\le1\)). Summing contradicts \(\alpha(Z)=A\). Peel an index if its degree in some row's strong graph on survivors is \(<d=\lfloor C/(2Rk)\rfloor\), charge that row. The sequence charged to one row induces a \((d-1)\)-degenerate graph there, hence has fewer than \(dk\) vertices. At least \(C/2\) actual columns survive with all strong row degrees \(\ge d\).
+
+Take any fixed or growing tree of maximum degree at most \(R\), properly edge-colored by the rows, with \(L\le d\) nodes. Greedily embed its indices in the common column core. Each tree edge independently chooses one uniform actual matching edge in its certified row; every incidence at a shared column uses a distinct row. Fill unused ports by independent uniform labels. Each chosen column is a true \(K_R\) on these labels. Each undesired intercolumn pair uses two different sampling variables and has wrong probability at most \(p=\epsilon/\delta^2\), since each atom has cap \(1/(\delta m)\). A variable controls at most two labels, so each bad event depends on at most \(4RL\) other events. The symmetric local lemma \(ep(4RL+1)\le1\) yields an induced tree of \(K_R\)'s with exactly its assigned bridges, not just a non-induced tree. For \(b_0=1/2\) this allows \(L=\Omega_R(w^2 x^{-1/2})=x^{-1/2+o(1)}\); \(R=2\) gives induced paths of length \(2L\) in vertices. This actually excludes a \(P_6\)-free sparse orientation in that precise tilted program (not its complementary orientation, and not arbitrary \(H\)). For a fixed finite forest use fresh indices for each component. The earlier, pre-thinning complete-column pack gives \(L=x^{-1+o(1)}\) for one connected prescribed bounded-degree tree. There are \(B\asymp_R z/m\) original columns; total sum of intercolumn normalized densities over all pairs and ports is \(O_R(xB^2)\) because the column banks are disjoint and \(\Delta(Z)\le xz\). Sample \(q\asymp_R \delta^2/x\) columns, with a sufficiently small fixed leading constant. Some set has total density \(O_R(xq^2)\); discard columns with per-column sum of all intercolumn port densities \(>\delta^2/100\), losing at most half by that choice of constant. Here \(q\to\infty\), \(q\ll B\) and \(\delta=x^{o(1)}\). The strong-index pruning on the retained exact columns gives \(d\gg_R q w\). In the preceding sample for \(L\le d\), the sum of probabilities of unwanted pair events involving **one sampling variable** is at most \(2/100\), charging at most two physical columns to it and using the measured density sum divided by \(\delta^2\). Thus each event's neighboring bad events have total probability at most \(4/100\). The asymmetric local lemma with weights \(2p_e\) is valid since \(\prod(1-2p_{e'})\ge1-\sum 2p_{e'}\ge1/2\). This proves \(L=\Omega_R(w^3/x)=x^{-1+o(1)}\) without demanding every worst pair meet that threshold. It is still subpolynomial in \(z\). The port rule makes the chord union bound/LLL correct because undesired bits never compare the two jointly sampled bridge endpoints. It does not close even a prescribed cyclic port pattern without verifying the strong index arrangement. No fixed positive ambient exponent follows from this power of \(1/x\).
+
+**Fixed cyclic branch data, with a known-literature boundary.** The same actual strong-index graph of one row has \(\alpha<k=x^{-o(1)}\), so every fixed-size clique of column indices exists for large enough host by ordinary Ramsey. Choose such a clique and independently choose one actual matching edge in that row for each of its index pairs. Fixed-size accidents of repeated port labels have probability \(O(1/(\delta m))\); all undesired intercolumn incidences are negligible by the same real endpoint cap. In each column add a hub in a second row, joined to every port by the true column relation. Thus for every fixed \(F\) one can realize \(F\) by connected star-with-optional-edges branch sets, exactly one actual bridge on each edge of \(F\), none across its nonedges. This is an induced minor, not an induced \(F\). A further useful finite check: color ordered triples of a larger such column clique by the three actual internal port-pair bits at the three positions. Finite Ramsey gives a homogeneous ordered index subset. Split it into an earlier and a later group and retain ports of an arbitrary fixed bipartite frame. On the earlier side all their internal bits share one value \(a\), and on the later side another \(b\). For a cycle frame of length \(2s\), use the two ports directly in a branch when adjacent, else use their two-step path through its hub. This gives an induced cycle on \(s(6-a-b)\) labels, and no off-frame bridge is retained. A fixed sufficiently large homogeneous subset lets one choose \(s\) after \(a,b\) are measured. In particular every fixed multiple of \(60\) occurs as an induced cycle in this sparse orientation, since it is divisible by \(4,5,6\). The joint exclusion of a cycle and its complement already has EH by [Nguyen--Scott--Seymour, Cycles and subdivisions](https://arxiv.org/abs/2307.06379); no such published case is claimed here as new. This is another genuine cyclic output of the physical mechanism, still not an arbitrary induced target.
+
+## 4. One-time terminal tilt charge is better than serial normalization
+
+Let the actual Astra tilt minimize \(P(U)|U|^{-u}Y_\pm(U)^\eta\) and \(Z\) be a minimizer, \(z=|Z|\), \(x=Y_\pm(Z)\), with \(Y_\pm\) the smaller closed-degree scale of the two orientations. Every actual terminal \(T\subseteq Z\) satisfies
+\[
+ \log[P(T)/P(Z)]\ge u\log(|T|/z)+\eta\log(x/Y_\pm(T))
+ \ge u\log(|T|/z)-\eta\log(1/x). \tag{V}
+\]
+For an exact pure binary tree with equal-depth leaves \(\ell\), sum rank logarithms along a uniform descent. At a cut, let \(k_1,k_2\) be the ranks that add (stable for empty cut, clique for complete) and \(h_1,h_2\) the other ranks. The exact guaranteed internal surplus over the mean child log products is
+\[
+ \log2+\tfrac12|\log(h_1/h_2)|+\log\cosh(\tfrac12\log(k_1/k_2)).
+\]
+Use the additive and max choices on the actual parent. Thus the original Dot-2 product-width guarantee \(\mathbb E\log(z/|T|)\le (K/2)\ell\log(1/x)\) yields by (V)
+\[
+ \ell\log2+\mathbb E\sum_{\rm path}\big[\tfrac12|\log(h_1/h_2)|+
+                \log\cosh(\tfrac12\log(k_1/k_2))\big]
+ \ \le\ (Ku/2)\ell\log(1/x)+\eta\log(1/x). \tag{VI}
+\]
+A further true terminal premium in \(P(T)\) relative to (V) can be subtracted once on the right, but not applied on arbitrary unrelated scopes. For a hypothetical failure with \(p=\log_n P(G)\to0\), choose \(u=2p,\eta=\sqrt p\). Then \(z\ge\sqrt n,\ \log(1/x)\le p\log n\); the exact Dot-2 depth conditions hold at \(\ell=\lfloor \eta/(2K u)-B_0/K\rfloor\) for the fixed family constants (in particular the size cost is \(O(\eta\log n)=o(\log z)\)). Therefore a hypothetical failure in this program must have \(\liminf p\log(1/x)\ge \log2/(5K)\). This shaves the inherited \(u+\eta\) scale to \(u\) at the price of one terminal charge; it is not a fixed lower bound on \(p\). A clamped surrogate for \(Y_\pm\) does not itself give a genuine degree lower bound on smaller scopes.
+
+**First missing lemma.** On the same physically extractable surplus array, produce enough nested paid leaf witnesses so that the left side in (II), with \((1-2r)m_L\) inheritance and actual line loads, exceeds \(n^{c/2}\) at fixed \(c(H)>0\); or force the full prescribed mixed guard matrix instead. Dot-2 gives widths and raw surplus; Dot-3's opposite-sign guard gives a benefit only *conditional on a different physical geometry and real chord restriction*. The present transfer closes the numerical/compositional implication under its measured inputs; deriving those inputs or an independent arbitrary-\(H\) contradiction remains open. Under minimal forbidden order one may use proper patterns; the standard [Alon–Pach–Solymosi substitution theorem](https://math.nyu.edu/~pach/publications/alon.pdf) reduces disconnected targets and disconnected complements to smaller ones. This does not resolve the prime target.
