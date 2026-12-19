@@ -141,3 +141,72 @@ a bounded-outdegree orientation on the switch graph of
 root-disjoint exporter families, but without a further root
 reuse constraint it recovers only the round-8 density upper
 bound, not an overlap lower bound.
+
+## 4. A simultaneous bank cut from common wrong contacts
+
+Take exact raw frames \((C_i,Y_i)\), each shore width \(w\)
+(\(C_i\) need not be a clique). Choose roots \(x_i\in Y_i\)
+which are pairwise nonadjacent and each have at least \(d w\)
+neighbors within its own \(Y_i\). For each pair \(i,j\), suppose
+there are nonadjacent actual anchors \(a_{ij}\in C_i\),
+\(b_{ij}\in C_j\), both seen by **both** chosen roots.
+Assume opposite root-to-bank degrees and the degrees of the
+specified opposite anchors to each bank are at most \(\theta w\).
+Keep the actual internal neighborhood of each \(x_i\) in
+its own bank, deleting every other root's neighbors and the
+neighbors of each selected opposite anchor. Cost per bank is
+at most \(2(k-1)\theta w\). If a surviving crossing \(uv\)
+between banks \(i,j\) exists, the triangles
+\((x_i,a_{ij},u)\), \((x_j,b_{ij},v)\) have exactly the rungs
+\(x_i b_{ij},x_j a_{ij},uv\), a prism. Hence the residual is
+an actual anticomplete array with width at least
+\((d-2(k-1)\theta)w\).
+
+In the tilted setup this directly gives a contradiction when,
+for example, \(k\asymp y^{-A}\), \(w\gtrsim y^Bz\),
+\(d\gtrsim y^D\), \(\theta\ll y^{D+A}\), and
+\(A>(B+D)s\), by summing \(s\)-powers of the retained
+widths. This is a genuine all-scale closure of the conditional
+case: the cuts are made on the original neighborhoods, with
+no sequential loss of \(d\) at each pair. The assumption is
+on **the same** pairwise nonadjacent roots, not merely large
+total spill in a table. A simple noncritical separation:
+take mutually anticomplete anchor cliques, and a bipartite
+root graph. Let each anchor clique have neighbors on only
+one of its two root sides (own bank on that side); arbitrary
+spill within that side and arbitrary other-side root contacts
+do not force the shared-root condition. This graph is prism-free:
+each triangle contains at least two anchors from one clique,
+two triangles on the same anchor clique have at least four
+cross edges, while for different cliques cross edges are
+incident to the at most two root vertices and cannot give
+three disjoint rungs. Inherited \(\alpha\) rejects broad
+same-side anticomplete banks in a long tilted array.
+
+## 5. Verified limits and corrected bookkeeping
+
+- Exact three-shore joins in §2 do not need a new viral graph:
+  get one exact pair by the known localized \(\overline{P_6}\)
+  argument and get a second exact pair inside one side,
+  retaining the opposite first side. There are only two
+  fixed polynomial width losses; absence of two-sided
+  contraction must cover that larger fixed exponent.
+- In the round-8 two-bank path proof, if an initial exterior taboo
+  already occupies the allowed \(zt^s/16\), use total budget
+  \(zt^s/8\) in the breadth-first recurrence to leave room for
+  greedy disjoint interiors. The recurrence
+  \(x\mapsto x^s-2t-t^s/8\ge(3/4)x^s\) still holds for small
+  \(t\) and \(x\ge t\). No fixed path length is obtained.
+- A variable connection between two wide opposite banks does not
+  produce a required \(P_4/P_5\): in the independent blowup
+  of \(P_6\), the end banks have many endpoint-\(P_4\) exports
+  yet their mutual distance is exactly five. This is not a
+  two-sided stopping counterexample (it is bipartite).
+  Also, an induced \(P_5\) in \(J\) cannot be completed by
+  one vertex into a prism: deleting any prism vertex gives
+  the six-edge house, not a five-vertex path. The orientation
+  and exact traces of a useful short connection are essential.
+- Neither exposed-pair exactness nor the matched-defect test
+  proves that a long sufficiently clean signed array exists
+  in an arbitrary tilted host. The simultaneous correction
+  condition in §4 is not supplied by current export bounds.
