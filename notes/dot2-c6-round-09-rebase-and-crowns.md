@@ -234,3 +234,38 @@ can reduce activation coordinates rather than just relabeling them.
 One unresolved rate issue is that guaranteeing many such splits
 at a fixed polynomial width would require control on how many
 coordinates are neutralized **per loss of raw mass**.
+
+## 5. Bridging opposition to an actual pure pair via full-row distance
+
+In the two-sided tilted stopping range, suppose neither orientation has
+a \(y^p\)-sparse set of size at least \(M\), and all neighborhoods below
+are restricted to one client reservoir \(U\). For any reference vertex
+\(v\in U\) the Hamming ball
+\(\{u\in U:|N_U(u)\triangle N_U(v)|\le \delta z\}\)
+has order less than \(2\max(M,\delta z/y^p)+O(1)\).
+Otherwise take the larger of its part in \(N_U(v)\) or its
+part outside \(N_U(v)\). In the first part every row has
+complement degree at most \(\delta z\), in the second every
+row has graph degree at most \(\delta z\), giving the stopping
+contradiction. The possible diagonal is not counted as an edge.
+
+Fix \(x\) and a pool \(Y\) of actual neighbors with an opposition
+at their respective slots \(i=i(x,y)\). Suppose more than
+\(2\max(M,\delta z/y^p)+O(1)\) of these clients satisfy both:
+their degree differs from \(d_U(x)\) by at most \(D_0\); and
+both \(x,y\) have at most \(T_0\) neighbors into
+\(U\setminus{\rm BOTH}_i\) at that corresponding slot.
+Then some such actual \(xy\) has full-row Hamming distance
+\(>\delta z\). Its two exclusive BOTH-neighbor sets each
+have order at least \((\delta z-D_0)/2-T_0-1\).
+By the four-client identity they are **exactly complete**.
+For \(D_0,T_0\ll \delta z\) this gives an actual pure pair of
+polynomial widths when \(\delta\) is a power of \(y\).
+If the grade of the pool fails because many opposite edges
+have high \(T_0\), there is real concentration into non-BOTH
+slots, not merely a large abstract mask family. The test
+does not force the low-contact branch without an additional
+argument. Exact module padding often evades it because its
+opposite clients have very small full-row distance; the
+two-sided stopping input was essential to eliminate a
+large such pool.
