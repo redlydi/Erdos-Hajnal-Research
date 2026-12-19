@@ -72,4 +72,45 @@ theorem prime_cut_side_stable
 
 #print axioms component_module
 #print axioms prime_cut_side_stable
+
+/-- Repeated use of a period. -/
+private theorem repeatedPeriod {f : Nat → Nat} {d : Nat} (pd : ∀ i, f (i + d) = f i)
+    (i k : Nat) : f (i + k * d) = f i := by
+  induction k with
+  | zero => simp
+  | succ k ih =>
+    rw [Nat.succ_mul, ← Nat.add_assoc, pd, ih]
+
+/-- Every length-four window of binary labels on the periodic lift of an
+odd cycle has even sum. Then the labels are constant. The same calculation
+applies to an antihole, because the four consecutive vertices induce a
+complementary P4, itself a P4. -/
+theorem odd_cycle_even_windows_constant (b : Nat → Nat) (k : Nat)
+    (bits : ∀ i, b i ≤ 1) (per : ∀ i, b (i + (2 * k + 1)) = b i)
+    (even : ∀ i, (b i + b (i+1) + b (i+2) + b (i+3)) % 2 = 0) :
+    ∀ i, b i = b 0 := by
+  have p4 (i : Nat) : b (i + 4) = b i := by
+    have e0 := even i
+    have e1 : (b (i+1) + b (i+2) + b (i+3) + b (i+4)) % 2 = 0 := even (i+1)
+    have h0 := bits i
+    have h4 := bits (i+4)
+    omega
+  have p2 (i : Nat) : b (i + 2) = b i := by
+    calc
+      b (i + 2) = b ((i + 2) + k * 4) := (repeatedPeriod p4 (i + 2) k).symm
+      _ = b ((i + (2 * k + 1)) + (2 * k + 1)) := by congr 1 <;> omega
+      _ = b (i + (2 * k + 1)) := per (i + (2 * k + 1))
+      _ = b i := per i
+  have p1 (i : Nat) : b (i + 1) = b i := by
+    calc
+      b (i + 1) = b ((i + 1) + k * 2) := (repeatedPeriod p2 (i + 1) k).symm
+      _ = b (i + (2 * k + 1)) := by congr 1 <;> omega
+      _ = b i := per i
+  intro i
+  induction i with
+  | zero => rfl
+  | succ i ih => exact (p1 i).trans ih
+
+#print axioms odd_cycle_even_windows_constant
+
 end RoleCutComponent
