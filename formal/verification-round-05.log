@@ -1,0 +1,12 @@
+Lean 4.19.0 (6caaee842e94), Std.
+Exact sources SHA256:
+e8ff596aa50125c9e59b0ea6eec56ecefdf69cf561415a45247d491b907e963e  PrismFinitePattern.lean
+321601d01fdd8819f026da5cb234215021b31de1ed4718a24b6a4326f6a546d5  SingletonContactPrism.lean
+75de28e2382dee9591aed9dc60776569ee5c7b1c2eed9c2742fd08fbb607034f  CriticalCellBudget.lean
+Independent direct olean replay, followed by node experiment, exit 0:
+'ErdosHajnal.PrismFinitePattern.distinct_singletonContactCells_anticomplete' depends on axioms: [propext, Quot.sound]
+'ErdosHajnal.PrismFinitePattern.distinct_singletonGridCells_anticomplete' depends on axioms: [propext, Quot.sound]
+Shared singleton triangle: all 64 internal halo patterns produce prism
+One-sided halo with test triangle and an X edge: induced prism
+'ErdosHajnal.Critical.sum_cell_thresholds_le_alpha_sum_mul_omega' depends on axioms: [propext]
+'ErdosHajnal.Critical.critical_anticomplete_cells_threshold_budget' depends on axioms: [propext]

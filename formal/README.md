@@ -21,3 +21,7 @@ All three print only `[propext, Classical.choice, Quot.sound]`. Source SHA256: `
 ## Round 4
 
 ProductDeletionNat and ProductDeletionPower verify integer and real-power deletion thresholds for product criticality. JoinedCographCells verifies cograph preservation under exact joins. See [verification-round-04.log](verification-round-04.log) for the exact-source Lean replay. No global proof is claimed.
+
+## Round 5
+
+`SingletonContactPrism` proves exact anticompleteness between different selected contact cells and between different rows AND columns of the singleton grid. `CriticalCellBudget` checks the arithmetic threshold budget once the graph-theoretic independence-sum inequality is given. [Verified replay](verification-round-05.log). Cut-norm and spectral estimates are not Lean conclusions.

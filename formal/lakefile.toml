@@ -1,6 +1,6 @@
 name = "ErdosHajnalC6"
 version = "0.1.0"
-defaultTargets = ["C6Nesting", "CutWitnesses", "C6RootedMatching", "C6PrismNearFrame", "PrismFinitePattern", "ProductDeletionNat", "JoinedCographCells", "ProductDeletionPower"]
+defaultTargets = ["C6Nesting", "CutWitnesses", "C6RootedMatching", "C6PrismNearFrame", "PrismFinitePattern", "ProductDeletionNat", "JoinedCographCells", "ProductDeletionPower", "SingletonContactPrism", "CriticalCellBudget"]
 
 [[require]]
 name = "mathlib"
@@ -30,3 +30,9 @@ name = "JoinedCographCells"
 
 [[lean_lib]]
 name = "ProductDeletionPower"
+
+[[lean_lib]]
+name = "SingletonContactPrism"
+
+[[lean_lib]]
+name = "CriticalCellBudget"
