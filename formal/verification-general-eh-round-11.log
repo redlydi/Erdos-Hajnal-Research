@@ -1,0 +1,9 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+$ lean formal/EHGlobalCompatibility.lean
+'EHGlobalCompatibility.threshold_covers_edge' depends on axioms: [propext, Quot.sound]
+'EHGlobalCompatibility.threshold_bank_budget' depends on axioms: [propext, Quot.sound]
+'EHGlobalCompatibility.threshold_bank_integer_budget' depends on axioms: [propext, Quot.sound]
+'EHGlobalCompatibility.every_two_checks_have_a_witness' does not depend on any axioms
+'EHGlobalCompatibility.no_joint_witness' does not depend on any axioms
+Lean exit: 0
+a0249dd597eb820b4a1d245c5f27de18325ab82bd0ff8b436369b80d60a2549c  formal/EHGlobalCompatibility.lean
