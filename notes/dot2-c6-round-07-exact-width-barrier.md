@@ -136,3 +136,61 @@ groups of width \(\ge w/2\) with no cross edges, contradicting
 This applies to any refinement into true vertex groups, not a
 selected-side label graph. The countermodel's coarse quotient
 violates the criterion by a power at small \(s\).
+
+**Direct pointwise rejection.** Let \(A\) be an entire inflated base
+copy of the fixed cubic bipartite graph (all of its coarse frames
+and labels). It has mass \(\Theta(yz)\) and its outside boundary
+has mass \(O(N^d S)=O(y^{1-d}z)\) by the connector max-degree bound.
+The tilted pointwise inequality
+\(b_A\ge (|A|/z)^\sigma-|A|/z\), with local exponent \(\sigma\),
+would require \(\Omega(y^\sigma)\) boundary fraction. Thus the
+actual copy already violates it for every \(\sigma<1-d\); the
+argument does not depend on recognizing individual twin modules.
+
+### Optional: full band-parameter refinement
+
+The assumption \(a>2\lambda\) in the simple equal-label proof can be
+replaced by any \(a>\lambda\). Take
+\(W=\lceil 2N^{b'}\rceil\) with \(\max(b,\lambda)<b'<1\) and choose
+\(\lambda<d<b'\). On each connector use an independent uniform
+bijection of the \(W\) labels, instead of matching equal labels.
+Each vertex still has at most one quotient neighbor in a connected
+copy. Thus the prism, good-link, no-switch and degree proofs remain
+valid; the no-contraction argument uses \(b'<1\).
+
+Here are the additional probability estimates. In the coarse graph
+with high probability all shores have degree at least \(c_0 N^d\)
+for a fixed \(c_0>0\). Simultaneously, between every source side set
+of \(h\) shores and every target side set of at most \(C N^\lambda h\)
+shores, for \(h\le 1+C' N^{1-a}\), there are fewer than
+\(c_0 N^d h/2\) contacts. For fixed sets the mean is
+\(O(N^{d-1}h\cdot N^\lambda h)=o(N^d h)\); independent copy-pair
+trials give tail at most \(\exp(-\Omega(N^d h))\) at the indicated
+threshold. The logarithm of the number of tests is
+\(O(N^\lambda h\log N)\), so the assertion follows by a union bound;
+the minimum-degree assertion uses an ordinary Chernoff bound.
+Fix such a coarse instance. For a test set of \(u\) quotient vertices
+in one copy side, \(1\le u\le C'' N^{1-a}W\), test a possible
+opposite neighbor set of size at most \(10N^\lambda u\). At most
+\(20N^\lambda u/W\) target shores contain more than half their labels
+in that set. Take \(h=\max(1,\lfloor u/(4W)\rfloor)\) in the coarse
+estimate. Fewer than \(h\) source shores can have at least half the
+minimum degree into these bad target shores; these source shores
+carry fewer than \(u/4\) active labels (none if \(h=1\)).
+On every remaining source shore each of at least \(c_0N^d/2\)
+connectors goes into a target with at most \(W/2\) allowed labels.
+A permutation maps \(r\) distinct specified labels into that target
+with probability at most \(2^{-r}\). Independence of the connectors
+makes the probability of passing the whole test at most
+\(\exp(-\Omega(N^d u))\). Union-bound over tests, whose log count
+is \(O(N^\lambda u\log(NW))\). Thus the quotient expands by
+\(10N^\lambda\) on either copy side up to that size.
+
+For a real set \(U\) of width at most \(y^a z\), use the side of
+copies having at least half its mass. It occupies at least
+\(\lceil |U|/(2s)\rceil\) distinct quotient vertices there; choose
+exactly that many, still within the allowed size with a fixed
+constant. The expansion test supplies whole neighbor cliques
+on the other copy side. Subtracting \(|U|\) from their combined
+mass still gives a boundary larger than \(y^{-\lambda}|U|\).
+The concrete pointwise failure on a whole copy is unchanged.
