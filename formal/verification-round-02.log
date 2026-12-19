@@ -1,0 +1,22 @@
+Lean 4.19.0 (6caaee842e94), Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Exact sources SHA256:
+e1efa1e5ace697a347a1607aa50c9eebfd12ce9444c35bea6285343862a29558  C6Nesting.lean
+dfca0f228191472f6813d73a2528ee7c2a103347e6c95ba63fd85f103dd591f4  CutWitnesses.lean
+cbbe45e292407ecfedd47f6bb876bcc2861198618b30214978c9430643cd4cc8  C6RootedMatching.lean
+Direct olean replay, followed by node experiment, exit 0:
+'ErdosHajnal.C6.inducedC6Free_iff_localNesting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.C6.nestedRectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.C6.inducedC6Free_crossPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.Cut.exists_minimum_union_subcover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.Cut.private_column_of_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.Cut.minimum_union_subcover_exact_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.Cut.exists_minimum_union_subcover_exact_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ErdosHajnal.C6.rooted_diagonals_force_right_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.C6.rootedMatching_no_inducedP4_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosHajnal.C6.rootedMatching_no_inducedP4' depends on axioms: [propext, Classical.choice, Quot.sound]
+{ shore: 2, checked: 4, prismFree: 4 }
+{ shore: 3, checked: 64, prismFree: 63 }
+{ shore: 4, checked: 4096, prismFree: 3861 }
+{ sandwich_before: [ 5, 0 ], sandwich_after: [ 0, 1 ] }

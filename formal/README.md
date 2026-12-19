@@ -9,3 +9,7 @@ From this directory, with elan installed: `lake update`, `lake exe cache get`, t
 - `ErdosHajnal.C6.inducedC6Free_crossPair`: complete or anticomplete cross-pair with ceilings of half the original size on both sides.
 
 All three print only `[propext, Classical.choice, Quot.sound]`. Source SHA256: `e1efa1e5ace697a347a1607aa50c9eebfd12ce9444c35bea6285343862a29558`. The global polynomial bound is not formalized or proved here.
+
+## Round 2
+
+`lake build` includes `CutWitnesses` and `C6RootedMatching`. Replay of the exact source files against Lean 4.19.0 and the pinned Mathlib import closure is in [verification-round-02.log](verification-round-02.log). The new checks cover private witnesses for a minimum union subcover and induced-P4-freeness of both rooted matching shores, not the numerical cograph bound or the global conjecture.
