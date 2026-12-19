@@ -1,0 +1,15 @@
+Lean 4.19.0 (6caaee842e94), using only bundled Lean libraries
+Command: lean formal/SignedRepairWiring.lean
+Exit code: 0
+
+'EH.Round20.repairBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EH.Round20.signedWiringContradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EH.Round20.prismCliqueSlots' does not depend on any axioms
+'EH.Round20.prismResidualP4' depends on axioms: [propext]
+
+Lean source SHA256: 3501f4d4f9294ed52216e7a75500d39e176c1e91ba0501b09066cbf661582605
+JS source SHA256: 708d541450a8c609b6470f2d8da819574c806868f676b884fa040c4e51d7d014
+JS exit code: 0; wired=1090, flips=10610, oneSign=2180, prism=480,
+frames=497856, corner masks {3:497664, 8:192}, forbidden=0.
+Scope: finite local theorem logic and scripts only. Not a formalization of normalization,
+canonical templates, probabilistic rank estimates, or general Erdős–Hajnal.
