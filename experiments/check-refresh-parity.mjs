@@ -50,3 +50,38 @@ for(let I=0;I<64;I++)for(let J=0;J<64;J++){
 }
 assert(counts.every((v,i)=>v===(parity(i)?0:16)));
 console.log(JSON.stringify({matrices,rectangles,armPairs,slotBounds,evenParityWords:counts.filter(Boolean).length}));
+
+// Independent exact integration checks for the shared-supplier sampling
+// and the weighted packet-mass identity, beyond the refresh module.
+let supplierFamilies=0,supplierMomentChecks=0,energyChecks=0,energyEqual=0;
+const pop=x=>{let k=0;for(;x;x&=x-1)k++;return k;};
+const subsets=[...Array(16).keys()];
+for(let X=0;X<4096;X++){
+ const banks=[X&15,(X>>4)&15,(X>>8)&15];
+ const counts=Array(8).fill(0);
+ for(let a=0;a<4;a++)for(let b=0;b<4;b++)for(let c=0;c<4;c++){
+   const L=(1<<a)|(1<<b)|(1<<c); let chosen=0;
+   for(let j=0;j<3;j++)if((banks[j]&L)===L)chosen|=1<<j;
+   for(let r=1;r<8;r++)if((chosen&r)===r)counts[r]++;
+ }
+ for(let r=1;r<8;r++){
+   let M=15;for(let j=0;j<3;j++)if(bit(r,j))M&=banks[j];
+   assert.equal(counts[r],pop(M)**3);supplierMomentChecks++;
+ }
+ supplierFamilies++;
+}
+for(let graph=0;graph<64;graph++){
+ const N=[1,2,4,8];let slot=0;
+ for(let i=0;i<4;i++)for(let j=i+1;j<4;j++) if(bit(graph,slot++)){N[i]|=1<<j;N[j]|=1<<i;}
+ const feasible=subsets.filter(s=>N.every((n,i)=>!(bit(s,i)&&(n&s)!==(1<<i))));
+ for(let wc=0;wc<81;wc++){
+   let a=wc,w=[];for(let i=0;i<4;i++){w.push(1+a%3);a=Math.floor(a/3);}
+   const W=Math.max(...feasible.map(s=>w.reduce((acc,v,i)=>acc+v*bit(s,i),0)));
+   for(let k0=0;k0<=6;k0++)for(let k1=0;k1<=6-k0;k1++)for(let k2=0;k2<=6-k0-k1;k2++){
+     const k=[k0,k1,k2,6-k0-k1-k2];
+     const lhs=W*k.reduce((a,v,i)=>a+(6/w[i])*v*k.reduce((b,u,j)=>b+u*bit(N[i],j),0),0);
+     assert(lhs>=216);energyChecks++;if(lhs===216)energyEqual++;
+   }
+ }
+}
+console.log(JSON.stringify({supplierFamilies,supplierMomentChecks,energyChecks,energyEqual}));
