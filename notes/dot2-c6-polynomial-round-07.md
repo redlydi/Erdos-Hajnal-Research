@@ -161,7 +161,44 @@ scales. It does not fix a shared ordered support, or promise any given
 root is an endpoint. Neither this result nor round 6's triangle-link
 condition alone gives the opposite-sided switch.
 
-## 3. What to force next
+
+## 3. Large-band ordinary triangle links also work at all scales
+
+This separate argument preserves disjoint actual pairs but does not
+preserve the degree quality of good witnesses from §2. Use a tilted
+minimizer and take fixed \(p>1,\ q>p,\ \lambda>0,\ B>a>
+p+\lambda+s(q+B+1)\), with \(s=c+\eta\) small. For rounding and loss
+constants assume the stopping rule with width exponent \(D=B+1\)
+(and \(p\)), and choose \(y\) sufficiently small.
+
+Peel any set \(A\) in the current residual of size between \(y^Bz\)
+and \(y^a z\) whose ordinary triangle-link graph has a cover of size
+at most \(y^{-\lambda}|A|\); delete \(A\) and its cover. If half of
+\(Z\) is lost, the number of peeled pieces is
+\(h=\Omega(y^{\lambda-a})\), and their union has no rainbow triangle
+by the earliest piece. Equalize to \(m=\lceil y^B z\rceil\).
+Write \(\theta=y^q\). If a vertex has more than \(\theta m\)
+neighbors in each of \(H\) other blocks, the \(H\) actual neighbor
+slices are pairwise anticomplete, since an edge between them would
+give a rainbow triangle. Hence \(H\le (z/(\theta m))^s\) by local
+inheritance. If \(\theta m<1\) the same bound holds because a selected
+slice is nonempty and still has size \(>\theta m\).
+Sample \(\ell=\lfloor h/[8\lceil(z/(\theta m))^s\rceil]\rfloor\)
+blocks. Delete a vertex if it is heavy toward another sampled block.
+The expected lost mass is at most \(\ell m/8\); some sample leaves
+at least \(\ell/2\) blocks of at least half-width. Equalize the
+survivors (or retain their actual widths); the union has relative
+maximum degree at most \(4/\ell+4\theta\), as within-block degree is
+at most \(m\) and every directed cross degree is \(\le\theta m\).
+The parameter inequality gives \(\ell\gg y^{-p}\).
+This union is \(y^p\)-sparse, of width at least \(y^{B+1}z\),
+contradicting the stopping rule. Thus a residual of size at least
+\(z/2\) has every triangle link on the entire indicated width band
+of cover number \(>y^{-\lambda}|A|\) and matching number more than
+half that. Selecting many blocks is essential: this proof does not
+give the stronger “good” cap for those triangle witnesses.
+
+## 4. What to force next
 
 The companion exact-width construction shows that real triangle
 witnesses are compatible with completely disjoint color tables at the
