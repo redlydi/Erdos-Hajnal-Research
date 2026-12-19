@@ -49,3 +49,17 @@ A separate single-contact improvement: for any adjacent roots a,b, set U=N(a)∖
 **All-scale exact cut from very sparse raw cross edges.** Suppose a proposed contraction fails even at order M=y^D z. In any set S of order ≥8M, fewer than ceil(|S|/4) vertices have internal degree ≤y²|S|/8, since taking ceil(|S|/4) of them would be an eligible y²-sparse set. Take raw blocks A,B of equal width w with max cross degree ≤θw in both directions, θ≤y⁴/1024, and M≪y⁴w. In each of two rounds choose a cross edge between internally high-degree vertices of the current sets. If there is no such edge, those high-degree sets already give an anticomplete pair. Otherwise keep in each set the neighbors of its own chosen endpoint minus neighbors of the opposite endpoint. This leaves widths at least y²w/16 after the first round and y⁴w/512 after the second. A third cross edge would make both sides triangles with just a cross matching, a prism. Thus the remaining sets are anticomplete, giving width Ω(y⁴w) at every scale. The statement is pairwise only. Repeated y⁴ trimming to synchronize polynomially many pairs can lose a superpolynomial fraction; this is not yet a full density step.
 
 The reuse estimate and its deep-scale implication, the contact cut, and the elementary component preprocessor were checked directly. No new proof of the original sparse orientation or a result from Dot‑1 is claimed. Next: use inherited criticality to force interactions of opposite-shore contacts that actually reuse many third index groups, or establish a polynomial-width refinement over many approximate cuts at once.
+
+## 5. Two ways to quantify the mass of real witnesses
+
+**Triangle-book count.** Use h heavy neighbor slices of a fixed v, of size at least θw each, and let T_v count the edges between different slices (actual rainbow triangles through v). Pack disjoint stable s-sets in each slice until they cover at least half of it, where s=ceil[α(J)(θw/(2n))^c]. Inherited criticality permits each selection while at least half of the slice remains. Sample one packet independently per slice. The expected number of cross conflicts is at most 4T_v s²/(θw)², since each vertex has inclusion probability ≤2s/(θw); deleting one endpoint per conflict leaves a stable set. Thus if hs≥2α(J), then
+     
+    T_v ≥ h(θw)²/(8s) ≥ h(θw)^(2−c)/16
+     
+when θw≥1. In a deep critical array large enough for the final stitching step of §2, h cannot be uniformly bounded by ceil[2(2n/(θw))^c]. Hence there must be a vertex with a large true triangle book at this scale. This is stronger than asking every triple to have a large packing; disjoint matchings per triple can have small book counts at each vertex.
+
+**Weighted private contact inequality.** In the clique Q and private bank Z′ of §3, put Δ_a=|N(a)∩Z′| for each tip a∈Q with Δ_a>0. Sample tips using independent probabilities p_a. Different unique-tip classes are anticomplete, and each has size at most Δ_a, so inherited criticality gives
+     
+    Σ_{v∈Z′} Σ_{a∈N_Q(v)} Δ_a^(c−1) p_a Π_{b∈N_Q(v)∖{a}}(1−p_b) ≤ n^c.
+     
+If for each v the sum of p_a over N_Q(v) is ≤1/2, each product is ≥1/2 by the union bound. Summing by a yields Σ_a Δ_a^c p_a≤2n^c. By nonnegative linear-programming duality, there are weights λ_v≥0 of total ≤4n^c with Σ_{v∈N(a)∩Z′} λ_v≥Δ_a^c for every tip a: the primal is to maximize Σ_a Δ_a^c q_a subject to Σ_{a∈N_Q(v)}q_a≤1, and use p=q/2. This weighted consequence is independent of dyadic degree buckets; it constrains the actual common witnesses but does not yet force the required dispersion.
