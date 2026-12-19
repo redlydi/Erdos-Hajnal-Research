@@ -164,39 +164,39 @@ condition alone gives the opposite-sided switch.
 
 ## 3. Large-band ordinary triangle links also work at all scales
 
-This separate argument preserves disjoint actual pairs but does not
-preserve the degree quality of good witnesses from §2. Use a tilted
-minimizer and take fixed \(p>1,\ q>p,\ \lambda>0,\ B>a>
-p+\lambda+s(q+B+1)\), with \(s=c+\eta\) small. For rounding and loss
-constants assume the stopping rule with width exponent \(D=B+1\)
-(and \(p\)), and choose \(y\) sufficiently small.
+**Unequal-width rainbow-free contraction.** Suppose a family of
+disjoint pieces of maximal size \(W\) has total width \(T\) and its union
+has no triangle meeting three pieces. Work in a tilted minimizer.
+For each vertex \(v\), declare another piece \(A_j\) heavy if
+\(d_{A_j}(v)>\theta |A_j|\). The actual heavy neighbor slices are
+pairwise anticomplete: an edge joining two slices makes a rainbow
+triangle. Thus \(\sum_{\rm heavy}(\theta |A_j|/z)^s\le1\) by local
+inheritance and their total *piece mass*, not just their number, is
+at most \(\theta^{-s}z^s W^{1-s}\). There are at most \(W\)
+neighbors in the own piece, and at most \(\theta T\) neighbors
+in the nonheavy pieces. Consequently the whole union has
+\[
+  \Delta/T\le W/T+\theta+\theta^{-s}z^s W^{1-s}/T .
+\]
+This needs no equalization, random sampling, or \(\theta\alpha\) bound.
 
-Peel any set \(A\) in the current residual of size between \(y^Bz\)
-and \(y^a z\) whose ordinary triangle-link graph has a cover of size
-at most \(y^{-\lambda}|A|\); delete \(A\) and its cover. If half of
-\(Z\) is lost, the number of peeled pieces is
-\(h=\Omega(y^{\lambda-a})\), and their union has no rainbow triangle
-by the earliest piece. Equalize to \(m=\lceil y^B z\rceil\).
-Write \(\theta=y^q\). If a vertex has more than \(\theta m\)
-neighbors in each of \(H\) other blocks, the \(H\) actual neighbor
-slices are pairwise anticomplete, since an edge between them would
-give a rainbow triangle. Hence \(H\le (z/(\theta m))^s\) by local
-inheritance. If \(\theta m<1\) the same bound holds because a selected
-slice is nonempty and still has size \(>\theta m\).
-Sample \(\ell=\lfloor h/[8\lceil(z/(\theta m))^s\rceil]\rfloor\)
-blocks. Delete a vertex if it is heavy toward another sampled block.
-The expected lost mass is at most \(\ell m/8\); some sample leaves
-at least \(\ell/2\) blocks of at least half-width. Equalize the
-survivors (or retain their actual widths); the union has relative
-maximum degree at most \(4/\ell+4\theta\), as within-block degree is
-at most \(m\) and every directed cross degree is \(\le\theta m\).
-The parameter inequality gives \(\ell\gg y^{-p}\).
-This union is \(y^p\)-sparse, of width at least \(y^{B+1}z\),
-contradicting the stopping rule. Thus a residual of size at least
-\(z/2\) has every triangle link on the entire indicated width band
-of cover number \(>y^{-\lambda}|A|\) and matching number more than
-half that. Selecting many blocks is essential: this proof does not
-give the stronger “good” cap for those triangle witnesses.
+**Ordinary links.** Take fixed \(p>1,\ q>p,\lambda>0,\ B>a\) with
+\(a(1-s)>p+\lambda+q s\). Choose \(c\) small relative to \(\eta\)
+so that the stopping rule applies with width exponent \(D=\lambda+1\)
+and \(p\). Peel any \(A\) in the current residual of size between
+\(y^Bz\) and \(y^a z\) whose ordinary triangle-link graph has a cover of
+size at most \(y^{-\lambda}|A|\); delete \(A\) and its cover and record
+\(A\). If at least half the mass is lost, the recorded pieces have
+total width \(T\ge y^\lambda z/4\). Their union has no rainbow triangle
+by the earliest piece. With \(W\le y^a z\) and \(\theta=y^q\), the
+displayed bound is
+\(O(y^{a-\lambda}+y^q+y^{a(1-s)-\lambda-q s})=o(y^p)\).
+This contradicts the stopping rule. Thus a residual of size at least
+\(z/2\) has every triangle link on the entire indicated width band of
+cover number \(>y^{-\lambda}|A|\) and matching number more than
+half that. The proof does not give the degree caps of good witnesses.
+It avoids the earlier bound on the smallest block: only the upper
+cutoff and total mass were used in the contraction.
 
 ## 4. What to force next
 
