@@ -1,0 +1,16 @@
+Lean 4.19.0 (6caaee842e94), Node v24.24.0
+$ node scripts/check-stable-trace-round16.js
+{"n":4,"strictBoth":58,"deferredBoth":64,"nonsplitPrimeDeferredBoth":0,"witness":null}
+{"n":5,"strictBoth":632,"deferredBoth":1012,"nonsplitPrimeDeferredBoth":120,"witness":[20,12,3,2,1]}
+{"n":6,"strictBoth":9654,"deferredBoth":28374,"nonsplitPrimeDeferredBoth":6480,"witness":[38,17,9,4,2,1]}
+{"explicitCoverOrderedPairs":12,"repeated":4}
+{"trueSubstitutionPairs":28}
+exit 0
+$ lean formal/StableTraceRound16.lean
+'StableTraceRound16.pairCover' depends on axioms: [propext]
+'StableTraceRound16.confinement_rank' depends on axioms: [propext, Quot.sound]
+'StableTraceRound16.optional_zero_difference' depends on axioms: [propext, Quot.sound]
+'StableTraceRound16.packet_matching_surplus' depends on axioms: [propext, Quot.sound]
+8d4b477314a1a3a458926eb22078d87119632fb4b51bef1c26facf065af5c035  StableTraceRound16.lean
+42a38507dc69f06203ff6dc99d12ceda93182931477aa4071f24da785cfa5430  check-stable-trace-round16.js
+exit 0
