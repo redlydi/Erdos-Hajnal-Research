@@ -237,6 +237,25 @@ degree-good versions of the exported cliques or synchronize their roots
 across a full pair.
 
 
+
+**Per-root corollary (without degree caps).** The pointwise boundary
+inequality at a singleton gives \(d_L(v)\ge z^{1-s}-1\) for *every*
+vertex \(v\). In particular the triangle-link cover at that root
+has size at least \(d_L(v)-\alpha(L)\); by
+\(\alpha(L)\le P(L)<z^{c/(1-\eta)}\) this is
+\(\Omega(z^{1-s})\) when the fixed exponents are small.
+Moreover, partition the host into blocks of maximal size
+\(W\le z^{1-\gamma}\), where \(\gamma>s/(1-s)\). The neighborhood
+outside the root block has size at least \(z^{1-s}-1-W\).
+Any cover of its cross-block edges leaves pairwise anticomplete
+slices with total width at most \(z^s W^{1-s}\).
+As \(W+z^s W^{1-s}=o(z^{1-s})\), the cross-block link of each
+individual root contains \(\Omega(z^{1-s})\) disjoint actual
+outside pairs in distinct blocks. Arbitrary frame partitions may
+be refined to this scale, but that gives no per-original-frame
+degree cap, and refined width need not be polynomial in \(y\)
+at shallow scales.
+
 ## 4. An independent actual-switch criterion using pinned blocks
 
 In an induced reservoir \(W_0\), let \(C\) be a true maximum clique,
