@@ -5,6 +5,7 @@ on:
     paths:
       - formal/PrismRungOnly.lean
       - formal/RoleCutComponent.lean
+      - formal/PrismP3Partners.lean
       - .github/workflows/prism-rung-only.yml
 permissions:
   contents: read
@@ -35,3 +36,7 @@ jobs:
           "$lean" -DwarningAsError=true formal/RoleCutComponent.lean | tee "$RUNNER_TEMP/cut-axioms"
           if grep -F 'sorryAx' "$RUNNER_TEMP/cut-axioms"; then exit 1; fi
           echo ROLE_CUT_COMPONENT_VERIFIED
+          sha256sum formal/PrismP3Partners.lean
+          "$lean" -DwarningAsError=true formal/PrismP3Partners.lean | tee "$RUNNER_TEMP/partner-axioms"
+          if grep -F 'sorryAx' "$RUNNER_TEMP/partner-axioms"; then exit 1; fi
+          echo PRISM_P3_PARTNERS_VERIFIED
