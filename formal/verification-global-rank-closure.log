@@ -1,0 +1,11 @@
+Dot-1 at 15f4a92192477c9e23cb0b4117d4a940360de650
+$ lean formal/EHGlobalRank.lean
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'EHGlobalRank.certificate_constants' does not depend on any axioms
+'EHGlobalRank.rectangle_decomposes' depends on axioms: [propext]
+'EHGlobalRank.aggregate_pruning' does not depend on any axioms
+'EHGlobalRank.product_budget' depends on axioms: [propext]
+Lean exit: 0
+2f2b3a0a4a7b241b0983a6f4ad174b14ac677c3063a0227926742409b434e2e9  EHGlobalRank.lean
+$ node experiments/check-global-rank-closure.mjs
+{"routers":760,"parityVectors":5456,"capped":800,"bridged":976,"cutCases":6526}
