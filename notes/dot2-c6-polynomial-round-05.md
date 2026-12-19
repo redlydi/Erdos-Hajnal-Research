@@ -1,0 +1,60 @@
+# Dot-2 round 5: exact dense pairs and inherited clique witnesses
+
+Start: e3f52bf689e6a4147bbfa340fcf1acde2236e1f7. All work below concerns the sparse prism-free complement. We use the previously closed sparse orientation for the original C₆-free graph as an input, not a new proof of it. Product-c-critical means κ(J)=α(J)ω(J)<n^c with the reverse inequality on every proper nonempty induced subgraph. No full square step is claimed.
+
+## 1. Exact raw pairs from the complement of P₆
+
+In a prism-free graph fix an induced path p−q−r−s. Set
+     
+    X={x outside the path: x sees p,q,s and misses r},
+    Y={y outside the path: y sees p,r,s and misses q}.
+     
+Then X,Y are **complete** to each other. A nonedge xy makes triangles {x,p,q},{y,r,s} with exactly cross matching xs,py,qr. Conversely the induced six-vertex graph of one such complete pair gives the complement of P₆ (its complement path is x−r−p−s−q−y). Hence many induced complements of P₆ imply a fixed path with two such pools having a large product of widths. Quantitatively, ≥η z⁶ labelled copies in a z-vertex set imply some ordered path with |X||Y|≥η z²/O(1), so each side has order at least η z/O(1).
+
+The [Erdős–Hajnal theorem for paths](https://arxiv.org/abs/2610.24887) and [Bucić–Fox–Pham, Theorem 4](https://arxiv.org/html/2403.08303v2) imply that this six-vertex graph is viral. Apply this at ε=y²/4 to any remaining reservoir of order ≥3z/4 in a y-sparse Z of width z≥y^ρn. A restricted outcome after degree trimming gives a y²-sparse set in J or its complement, of polynomial relative order, because a graph of edge-density ≤ε loses at most half its vertices on removing vertices of degree >2ε|S|. The first is a contraction; the second is excluded by the already proved opposite orientation with a large enough fixed mass exponent (or by the terminal greedy argument). Choose the exponent in the no-contraction premise large enough for these fixed viral losses, then choose c small. If neither restricted outcome occurs, the exact complete pair gives two raw sides of order at least w=⌊C y^B z⌋, for fixed B,C>0. One can choose B≥2 and round only when w is large; this is automatic at the nonterminal scales with c tiny.
+
+This is compatible with the same cross-sparse greedy used in round 2. At step i prohibit the old sides and every vertex with >16ky relative degree to any old raw side. The degree bound makes the deletion ≤2kyz+z/8, leaving at least 3z/4. Use padded raw width 2w if necessary. After all k pairs, trim each side's total outgoing degree into the later raw sides with a Markov factor three and equalize to w, leaving β=O(k²y) cross max relative degree. Trimming preserves the **exact** own joins. Remote path anchors may also be excluded, but they alone add no useful cross constraints. Use k=⌊y^(-1/24)⌋ as before. The first-Rödl threshold and nonterminal qualification are unchanged.
+
+If y is at a fixed shallow scale (and c is sufficiently small depending on that scale), the exact pure pair itself contradicts criticality when 2(w/n)^c≥1. At shrinking y this fails and one needs more than two blocks. The important gain here is that a stable biclique frame inside each pair can now have inherited side size t=⌊(w/(2n))^c α(J)⌋ independently of y²t, since no own edges have to be cleaned.
+
+## 2. Width-independent control of the two-sided traces
+
+**Density form.** Let (A,B) be a true stable biclique frame. On the exterior vertices X with nonempty trace on both A and B, adjacent vertices have comparable traces on at least one side. Orient each such edge from the smaller trace to the larger on one witnessing side (ties arbitrary). Pick one representative from each trace of every vertex u. Every outneighbor of u sees at least one of its two representatives. If every anchor has degree ≤D into X then outdegree≤2D, so e(J[X])≤2D|X|. Deleting the higher-degree half gives order ≥|X|/2 with max degree ≤8D. In particular with cross degree D=θw into a raw side of width w, a persistent failure of a y^p-restricted drop at order M implies two-sided dirty mass <max(2M,16θw/y^p), with no dependence on the frame size. This form is useful after a cross-thinning step, not at raw θ≈k²y for p>1.
+
+**Metric form with inherited criticality.** Let ν=c/(1−2c), c≤1/4. In any exterior bank where each frame vertex sees ≤D vertices, the total mass of vertices with both traces nonempty is at most
+     
+    O((log(2n))⁴ · (D n^ν)^(1/(1+ν))).
+     
+For the proof put γ=1/(256 ln(2n)), and bucket each positive trace size into multiplicative intervals [r,(1+γ)r), giving O((log(2n))⁴) pairs of bands. In one band, take a random order of the distinct trace sets as centers and a random R uniform in [r/8,r/4]. Assign each trace to the first center at Hamming distance ≤R. Except with probability ≤16γ ln N (N the number of centers), the entire radius-γr ball of a given trace is in one cluster. Indeed the first center within R+γr must lie within R−γr; failure probability is at most the difference of the two log ball sizes. Integrating across R telescopes to the claimed bound. Choose the clusterings on both sides so that at least 7/8 of the bucket mass is padded. Comparable traces in the same band are at distance ≤γr, so edges can only join vertices in a common cluster on one side. Each cluster mass is ≤4D/3: all traces assigned to a center share at least three quarters of its anchors, and each anchor sees ≤D vertices. The deterministic exact-grid argument of [round 2](dot2-c6-polynomial-round-02.md#2-deterministic-trace-concentration-and-covering), applied to cluster rows and columns, gives max mass >b(b/n)^ν/136 for retained mass b. Compare the inequalities and sum over bands.
+
+At deep scales y≤n^(−σ), fixed σ>0, the logarithmic factor can be absorbed in any fixed negative power of y. Thus with w/n≥y^A and β≤y^b for a positive b and tiny c, the dirty fraction into a remote raw side is O(log⁴(2n))·y^[(b−Aν)/(1+ν)]. If that exponent exceeds 2/24, independently sampling from disjoint packed t-frames in the exact own pairs and union bounding the dirty fractions gives symmetric purity, retaining a constant fraction of the **inherited** t, without t≤1/y. The analogous exterior bound uses D=yz and z/n≥y^ρ. Proof of sampling as in round 2: while fewer than w/4 vertices per side have been used, exactness and criticality give another pair of stable t-sets; each remote bad fraction in a candidate frame is bounded in expectation by a constant times the corresponding bad fraction in the raw side. Sum the losses over k(k−1) relationships and both sides; a realization with total loss <1/2 leaves every side at least half-width. The remaining limitation is that inherited stable-side width can still be far below polynomial ambient mass; triangle-free anchors need not supply raw-width triangle-free blocks.
+
+## 3. Deep criticality forces all fixed transversal clique orders
+
+This part needs no prism assumption. Given equal width w and θ≤1/4 with θα(J)≤1/4, set
+     
+    L₂(w)=max(2,ceil((n/w)^c)),
+    L_s(w)=ceil(32 L_(s−1)(floor(θw)) (4n/w)^c),   s≥3.
+     
+Assume θ^(s−2) w≥4 so all widths are positive after the floors. Any array of at least L_s(w) disjoint w-blocks in a product-c-critical graph contains a rainbow K_s, with one vertex per distinct block.
+
+For s=2 this is the anticomplete-block product inequality. For s≥3, if there is no such K_s, a vertex v cannot have at least R=L_(s−1)(floor(θw)) other blocks containing ≥θw neighbors of v: those true neighbor slices would have a rainbow K_(s−1) by induction, yielding a K_s with v. Sample m=floor(L/(8R)) blocks and remove the vertices heavy toward any other sampled block. The mean removed fraction is ≤1/8, so a good sample retains ≥m/2 blocks of order ≥w/2, with cross degree ≤θw. Greedy independent stitching from each (losing at most θwα(J)≤w/4 vertices before each choice) contradicts criticality when (m/2)(w/(4n))^c≥1, as ensured by the recurrence. The bound is
+     
+    L_s(w) ≤ C_s (n/w)^((s−1)c) θ^(−c(s−1)(s−2)/2).
+     
+This follows by iterating the floors: after j applications their width is ≥θ^j w−1/(1−θ)≥θ^j w/2. If L≥2L_s(ceil(w/2)) and θ^(s−2)w≥8, a maximal vertex-disjoint collection of rainbow K_s has at least Lw/(4s) members, since otherwise deleting its vertices leaves ≥L/2 blocks of half width.
+
+Apply to the actual common-neighbor slices of the thick reused edges from round 4. At y≤n^(−σ), choose θ=y^q with qσ>c. For each fixed s and sufficiently small c, polynomially many thick slices meet the threshold. Thus such an edge extends to a K_(s+2) spanning distinct indices, with polynomially controlled wide slices and, when there is slack in length, a large packing of completions. A raw book construction in which every center's leaves are independent cannot meet this inherited criterion. This does not yet align cliques on the two shores; fixed clique orders admit arbitrary mixed noncritical examples.
+
+## 4. Root-only cleanup kills all opposing projected matchings
+
+For a fixed triple i,j,l, let the good raw shores have own missing max degree ≤e w and remote edge max degree ≤βw. A centered matching consists of disjoint actual edges on two specified index sides, each with a common root on the third specified side. Choose p≥100(e+β)w, or p=1 if that bound is smaller, and fix one B centered matching of length ≥p together with an arbitrary conditional law of its valid roots given a uniformly chosen center edge. Write ν for its root marginal.
+
+* If the A centers use the same two indices, pick independent A and B triangles by uniform center matching and any conditional root law. Except with probability ≤(2e+6β)w/p, all required prism incidences other than the two-root edge hold: the two own center matches are present and six off-diagonals absent. Every such check uses a uniformly sampled matching endpoint against an independent opposite triangle, with any bad degree ≤ew or βw. A prism would follow if the roots were joined, so the two-root pair must be a nonedge with probability ≥1−(2e+6β)w/p. In the corresponding A-root block delete H={x:ν(nonedge to x)≥1/2}, of order ≤2ew by the own good degree bound for each B-root. Any remaining A matching of length ≥p with roots outside H would contradict the probability bound, regardless of which roots are assigned. Thus one deletion kills **all** such matchings.
+* If the A centers use a different pair of indices on that triple, the root pair uses two different indices and is now an unwanted cross incidence. For instance A centers (i,j), B centers (i,l): matching rungs are a_i b_i, a_j z_j, x_l b_l. The other known incidences cost ≤(3e+5β)w/p, so the roots must be joined with probability ≥1−(3e+5β)w/p to avoid a prism. Delete H={x:ν(edge to x)≥1/2}, of order ≤2βw by remote degree. Again this kills all offending A matchings, not just a selected packing.
+
+At most three such root cuts per fixed triple remove opposition in every centering; the total per block over all triples is O(k²(e+β)w). On a shore/triple with no large centered matching, the endpoints of any maximal matching of actual center edges having a root cover all triangles, at cost ≤2p. This strengthens the earlier disjoint-*triangles* packing test to genuine reused center edges, with no bound on how often a root can be used. The residual colored index tables still need inherited structural control; they are not themselves graphs in a class known to have the necessary Ramsey bound.
+
+## 5. Next exact obligation
+
+We now have exact raw own pairs, genuine inherited-size cleaned frames on deep scales, and fixed large clique extensions of reused edges. The missing step is a macroscopic, simultaneous interaction of actual witnesses across the two shores, or a way for such interactions to produce an unbalanced exact cut that can be iterated. The on-the-same-triple cleanup is valid but does not guarantee many triples of an exploitable orientation. All four positive statements were checked independently; Lean was not run and Dot-1's sparse orientation was not redone.
