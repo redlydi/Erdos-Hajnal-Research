@@ -1,0 +1,15 @@
+Lean 4.19.0 (6caaee842e94), Node v24.24.0
+$ node scripts/check-nongrid-mechanisms-round18.js
+{"legalRootPairs":255952,"legalSwitches":1049940,"nestedMomentChecks":127667}
+{"fourCellLabeledCutConfigs":426,"primeConfigs":374,"byOrder":{"4":6,"5":48,"6":128,"7":128,"8":64}}
+{"primePrismChecks":770}
+exit 0
+$ lean formal/NongridRound18.lean
+'NongridRound18.opposite_pair_blocks' depends on axioms: [propext]
+'NongridRound18.two_clauses_leave_only_equal' does not depend on any axioms
+'NongridRound18.opposite_cell_width' depends on axioms: [propext, Quot.sound]
+'NongridRound18.four_cells_width' depends on axioms: [propext, Quot.sound]
+'NongridRound18.paid_separator' depends on axioms: [propext, Quot.sound]
+9523e81f296b2f7502826dd391ba16a7a5a63a7a112425c405b177503aae4901  NongridRound18.lean
+6d553aaba2c87c598036fdea911c762100dc0ca093cced7f1fda512172dc8d9e  check-nongrid-mechanisms-round18.js
+exit 0
