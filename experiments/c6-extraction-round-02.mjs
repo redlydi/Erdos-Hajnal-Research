@@ -64,3 +64,22 @@ for(let s=0;s<=4;s++)shatters[s]=choices(set(18),s)
 const cycles=choices(set(18),6).filter(s=>isCycle(a,s)).length;
 assert(prisms===177&&grids===0&&cycles===0&&shatters[3]>0&&shatters[4]===0,"benchmark mismatch");
 console.log("Co-bipartite example:",JSON.stringify({prisms,grids,cycles,pairclosures,shatters}));
+
+const m=[594,165,330,660,297,1042,1029,1034,1044,1033,992],full=(1<<m.length)-1;
+const wt=[3,3,3,3,3,2,2,2,2,2,4];
+const I=new Uint8Array(full+1), W=I.slice(), Iw=I.slice(), worst=Array(12).fill(Infinity);
+let properModules=0;
+for(let mask=1;mask<=full;mask++){
+  const bit=mask&-mask,i=Math.log2(bit),rest=mask^bit;
+  I[mask]=Math.max(I[rest],1+I[rest&~m[i]]);
+  W[mask]=Math.max(W[rest],1+W[rest&m[i]]);
+  Iw[mask]=Math.max(Iw[rest],wt[i]+Iw[rest&~m[i]]);
+  const s=mask.toString(2).replaceAll("0","").length,product=I[mask]*W[mask];
+  worst[s]=Math.min(worst[s],product);
+  assert(BigInt(product)**7n>=BigInt(s)**6n,"unweighted product failed");
+  if(s>1&&mask<full&&m.every((r,j)=>(mask>>j)&1||!(r&mask)||(r&mask)===mask))properModules++;
+}
+assert(W[full]===2&&Iw[full]===10&&properModules===0,"Mycielski weight or prime check failed");
+for(const [x,y] of [[3,109],[2,68],[4,152]])
+  assert(BigInt(x)**7n*1000n**6n>20n**7n*BigInt(y)**6n,"weighted rational bound failed");
+console.log("Mycielski complement:",JSON.stringify({checked:full,minProduct:worst.slice(1),cliqueOfMycielskiBase:W[full],weightedStableOfBase:Iw[full],properModules,weightedSumLower:1.037}));
