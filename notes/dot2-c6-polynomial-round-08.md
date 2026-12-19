@@ -190,3 +190,85 @@ large clique modules (take their size arbitrarily larger than
 \(w'\)); contacts between modules are pure. Every triangle across
 distinct new frames then fails the degree-good cap. Thus that
 countermodel does not refute using the rebase quantifier itself.
+
+## 4. One common exterior frame suffices for an actual low-density cut
+
+Take exact original frames \(i,j\), and two root-disjoint collections
+of good triangles. The roots \(a_r\) of the first collection lie
+on one shore of \(i\), with a first endpoint \(u_r\) on one shore
+of \(j\) and a second endpoint \(v_r\) in any other frame. The
+roots \(b_t\) of the second collection lie on the opposite shore
+of \(i\), with a first endpoint \(p_t\) on the opposite shore of
+\(j\) and a second endpoint \(q_t\) in any other frame. Within each
+collection all used vertices are distinct, and goodness includes
+the degree into every other occupied full original frame.
+Write \(m_A,m_B\) for the two collection sizes.
+
+Both \(a_r b_t\) and \(u_r p_t\) are guaranteed rungs of a prism.
+If \(v_r q_t\) is an edge, its pair must have at least one of the
+other six cross incidences, or else it already is an induced prism.
+The four wrong root-to-exterior incidences cost at most
+\(2y^b w(m_A+m_B)\) pairs: fix the exterior endpoint and use
+its good degree into the whole source frame and distinct roots.
+The remaining two wrong incidences \(u_r q_t,v_r p_t\) cost
+at most \(y^b w(m_A+m_B)\), by the good degree of the second
+endpoint into the full common target frame and distinct first
+endpoints. Thus the number of ordered actual tail edges satisfies
+\[
+  |\{(r,t):v_r q_t\in E(J)\}|
+     \le 3y^b w(m_A+m_B).
+\]
+The only possible cross-collection vertex coincidence is between
+the two tails, and such a coincidence cannot give a counted edge.
+There is no requirement that the second targets coincide, nor a
+degree cap into any unused frame. For comparable family sizes
+\(\gtrsim y^d w\), \(d<b\), this gives a genuine
+\(O(y^{b-d})\) cross-density cut, and a symmetric max-degree
+bound of the same order after constant-proportion trimming
+(when necessary first remove a large overlap or view the two
+sets as a cross-pair with possible shared vertices). It is not
+a \(y^2\) contraction in general. The remaining support question
+can now target **one** common frame with opposite used shores
+and \(\Omega(y^d w)\) distinct roots on both sides, rather than a
+common prescribed triple. The fixed-bank obstruction still has
+disjoint such supports.
+
+## 5. Conditional source-good exports inside the low-independence branch
+
+For fixed \(r\ge3\), let \(R\) cover all exterior \(K_{r-1}\)'s
+extending at least one root in \(A\). In \(U=Z\setminus(A\cup R)\),
+each root has a \(K_{r-1}\)-free neighborhood, hence at most
+\(Q\le C_r\alpha(L)^{r-2}\) neighbors there by the elementary
+Ramsey recursion. Put \(t=|A|/z\) and
+\(t_0=\min(t,(4Q)^{-1/(1-s)})\).
+Take \(A'\subseteq A\) with relative order \(t'\) between \(t_0/2\)
+and \(t_0\) (where rounding permits). Its outside boundary lies in
+\(R\), in \(A\setminus A'\), or in the at most \(Q|A'|\)
+exterior neighbors. Pointwise inheritance yields
+\[
+  |R|/z\ge (t')^s-Q t'-t .
+\]
+When \(t\le (t_0/2)^s/4\), this is \(\Omega(t_0^s)\).
+In particular, suppose \(\alpha(L)\le y^{-K}\) and
+\(|A|\asymp y^E z\), with \(E\) larger than
+\(r_0=\max(Es,K(r-2)s/(1-s))\). Then for small \(y\) the link
+cover is \(\Omega(y^{r_0}z)\); the tilted lower bound on \(z\)
+absorbs rounding by choosing \(c\) small. No deep-scale condition
+on \(y\) is needed in this branch.
+
+For a fixed source frame of shore width \(w\asymp y^Bz\), take
+unused root sets of size at least \(y^\delta w\). In the triangle
+case \(r=3\), if
+\(\max((B+\delta)s,Ks/(1-s))<\min(1-b,B)\), the bound allows
+forbidding every exterior endpoint of degree \(>y^b w\) into the
+full source frame (at most \(2y^{1-b}z\) vertices by averaging),
+and all previously used exterior endpoints (only \(O(w)\)).
+The cover estimate for larger unused root sets follows by testing
+a subset at the minimum width. Greedily gives distinct actual
+root-disjoint exterior pairs until fewer than \(y^\delta w\)
+unused roots remain. These have the required degree cap **into
+the source** on all scales in this branch, not necessarily
+between exterior frames. Thus the ordinary switch upper bound on
+such a source is available even when general all-frame goodness
+is not. It does not force any lower bound on opposite contacts.
+
