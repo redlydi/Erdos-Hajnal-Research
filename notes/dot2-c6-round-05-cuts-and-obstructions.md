@@ -33,3 +33,21 @@ Nevertheless inherited criticality fails already on an old outer fiber T of orde
     κ(T)/|T|^c ≤ (1+o(1)) r^c/κ(R) = O(y^(1−4c/3)),
      
 well below the required 1. This is a genuine macroscopic failure of heredity. It is not a counterexample to the critical C₆ question and cannot establish the needed behavior under arbitrary near-module refinements.
+
+## 4. A genuinely inherited high/low bank exclusion
+
+Let C be a maximum clique of a local induced domain W, and Y⊂W∖C a bank whose vertices miss at most p|C| anchors. A vertex b outside C∪Y is low if it sees at most u|C| of C. For any a∈N_Y(b), use Q=N_C(a)∖N_C(b), a clique of size at least (1−p−u)|C| in the private neighborhood of a. Vertices of N_Y(b)∖N[a] lie in the private neighborhood of b. Their traces on Q are comparable along each adjacent pair, by the private-clique prism test of round 4. Thus any clique there has a smallest trace, of size at least (1−u−2p)|C|, to which the clique is complete. Maximality inside W implies that this private set has clique number ≤(u+2p)|C|. By criticality its order is at most
+     
+    D=n[(u+2p)|C|/ω(J)]^(1/c).
+     
+This holds for every a∈N_Y(b), so the complement of J[N_Y(b)] has maximum degree ≤D. In that induced set a greedy clique in J has size ≥|N_Y(b)|/(D+1), giving |N_Y(b)|≤|C|(D+1). This is an actual edge bound, not a comparison of frame labels.
+
+As a quantitative consequence at deep scales, let Z be y-sparse of order z≥y^ρn and suppose every residual F⊆Z of order ≥z/2 contains a local domain W⊆F and such a high bank Y⊆W of order ≥w=y^B z, taking u=p=y^A for 0<A<1. Then we can peel many Y banks: remove C and all non-low vertices of F. The degree-sum into C is ≤|C|yz, so this costs ≤3y^(1−A)z at each peel for small y (the high bank is removed too). After t=floor(y^(A−1)/12) peels the residual remains ≥z/2. Every later vertex is low to each earlier clique. Process the banks in reverse chronological order, adding stable sets greedily. While at most α(J) vertices have been selected, the deletion from each earlier bank is at most n^c[n(3y^A)^(1/c)+1] by the low-to-high inequality and κ(J)<n^c. If this cost is ≤w/2, each bank contributes at least (w/(2n))^c α(J). This contradicts criticality when (B+ρ)c<1−A.
+
+For example, the cost condition holds for sufficiently small y in the nonterminal deep range (2n^c)^(-1)<y≤n^(−σ), provided
+     
+    A/c − (B+ρ) − c/σ > 0,     c(B+ρ+1)<1.
+     
+Thus some large residual **lacks** such a high bank for every local maximum clique in it. In particular very imbalanced exact complete pairs are unavailable there at the specified widths: a local maximum clique in A∪B has |C∩A|=ω(A), |C∩B|=ω(B), so vertices of the small-clique shore are high if ω(A)/ω(B)≤p and the shore stays large after removing C. This does not exclude balanced pairs. The argument does not claim that a near-complete (rather than exact) join makes its small-clique shore high.
+
+This is a distinct inherited-criticality reduction; it is not a square step for the remaining no-high-bank case.
