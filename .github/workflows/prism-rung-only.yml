@@ -1,0 +1,32 @@
+name: Induced prism rung obstruction (Lean 4.34.1)
+on:
+  push:
+    branches: [research/c6-vc-removal]
+    paths:
+      - formal/PrismRungOnly.lean
+      - .github/workflows/prism-rung-only.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Fetch fixed Lean 4 release and check the local theorem
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --retry 3 -fsSL "https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.tar.zst" -o lean.tar.zst
+          tar --zstd -xf lean.tar.zst && rm lean.tar.zst
+          cd "$GITHUB_WORKSPACE"
+          lean="$RUNNER_TEMP/lean-4.34.1-linux/bin/lean"
+          "$lean" --version | tee "$RUNNER_TEMP/version"
+          grep -F 'version 4.34.1' "$RUNNER_TEMP/version"
+          sha256sum formal/PrismRungOnly.lean
+          "$lean" -DwarningAsError=true formal/PrismRungOnly.lean | tee "$RUNNER_TEMP/axioms"
+          if grep -F 'sorryAx' "$RUNNER_TEMP/axioms"; then exit 1; fi
+          echo PRISM_RUNG_ONLY_VERIFIED
