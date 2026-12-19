@@ -1,0 +1,21 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+7156b3360db5c4d8026a7d68f5f631592dd823ad5a08b89a535bb982f97eb002  RobustTrianglePacking.lean
+'ErdosHajnal.PrismFinitePattern.triangle_armTuples_agree_of_offDiagonal_nonadjacent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ErdosHajnal.PrismFinitePattern.vertexDisjointPacking_avoids_shortList' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ErdosHajnal.PrismFinitePattern.robustTriangleTuples_share_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+{"n":21,"alphaJ":2,"subsets":54264,"prismsJ":0,"markedPairCoP6":[1,1,1],"tripleWidth":9,"tripleCoP6":0}
+{"n":30,"alphaJ":2,"subsets":593775,"prismsJ":0,"markedPairCoP6":[8,8,8],"tripleWidth":9,"tripleCoP6":0}
+{"n":39,"alphaJ":2,"subsets":3262623,"prismsJ":0,"markedPairCoP6":[27,27,27],"tripleWidth":9,"tripleCoP6":0}
+{"n":21,"alphaJ":3,"subsets":54264,"prismsJ":0,"markedPairCoP6":[1,1,1],"tripleWidth":0,"tripleCoP6":0}
+{"n":30,"alphaJ":3,"subsets":593775,"prismsJ":0,"markedPairCoP6":[8,8,8],"tripleWidth":0,"tripleCoP6":0}
+{"n":39,"alphaJ":3,"subsets":3262623,"prismsJ":0,"markedPairCoP6":[27,27,27],"tripleWidth":0,"tripleCoP6":0}
+
+{"p":5,"k":4,"vertices":100,"frames":25,"mixedRoots":100,"incomingHeavyEach":2,"outgoingHeavyEach":2,"sourceEdges":100,"rootedPairs":3600,"switches":0,"triangles":300,"trianglePairs":42000,"prisms":0}
+{"p":7,"k":4,"vertices":196,"frames":49,"mixedRoots":196,"incomingHeavyEach":3,"outgoingHeavyEach":3,"sourceEdges":196,"rootedPairs":44100,"switches":0,"triangles":1176,"trianglePairs":667086,"prisms":0}
+Lean replay and both Node programs: exit 0.

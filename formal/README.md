@@ -29,3 +29,7 @@ ProductDeletionNat and ProductDeletionPower verify integer and real-power deleti
 ## Round 6
 
 `JoinedHaloPalette` verifies the induced embedding of two exact matching-linked triangles and its joined-halo triangle-free/stable consequences (four public theorems). See [independent verification](verification-round-06.log). The quantitative splitter and criticality argument are paper proofs, not Lean conclusions.
+
+## Round 7
+
+`RobustTrianglePacking` proves that two robust arm tuples must share a coordinate, using a finite disjoint-packing avoidance lemma. [Replayed exact source](verification-round-07.log). Rooted-house counts, the one-sided peel and global density claims are not Lean conclusions.
