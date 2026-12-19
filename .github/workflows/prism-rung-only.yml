@@ -1,9 +1,10 @@
-name: Induced prism rung obstruction (Lean 4.34.1)
+name: Induced prism obstructions (Lean 4.34.1)
 on:
   push:
     branches: [research/c6-vc-removal]
     paths:
       - formal/PrismRungOnly.lean
+      - formal/RoleCutComponent.lean
       - .github/workflows/prism-rung-only.yml
 permissions:
   contents: read
@@ -30,3 +31,7 @@ jobs:
           "$lean" -DwarningAsError=true formal/PrismRungOnly.lean | tee "$RUNNER_TEMP/axioms"
           if grep -F 'sorryAx' "$RUNNER_TEMP/axioms"; then exit 1; fi
           echo PRISM_RUNG_ONLY_VERIFIED
+          sha256sum formal/RoleCutComponent.lean
+          "$lean" -DwarningAsError=true formal/RoleCutComponent.lean | tee "$RUNNER_TEMP/cut-axioms"
+          if grep -F 'sorryAx' "$RUNNER_TEMP/cut-axioms"; then exit 1; fi
+          echo ROLE_CUT_COMPONENT_VERIFIED
