@@ -1,0 +1,16 @@
+Lean 4.19.0 (6caaee842e94), using only bundled Lean libraries
+Command: lean formal/CyclicRepairWiring.lean
+Exit code: 0
+
+'EH.Round21.joinChecks' does not depend on any axioms
+'EH.Round21.finiteBadBudget' does not depend on any axioms
+'EH.Round21.cycleFourEverySigningHasCutCompletion' does not depend on any axioms
+'EH.Round21.pathFourFullPatternHasNoUniformCut' does not depend on any axioms
+
+Lean source SHA256: 59a107ac6e175e8adb66cb3e95c219662de46bf71bc746e9ac3885ac4970ceda
+JS source SHA256: 3a76e0ba14b91e639507630c0d31d35ba2289818e72c155b3c000e7de32096e4
+JS exit code: 0; ternary=59808; cographCounts=[2,8,52,472];
+universalSupports=[2,8,63,943]; real repair copies plus=154, minus=22,
+target=0; prime field fixtures=9.
+Scope: finite local theorem logic and scripts only. Not a formalization of normalization,
+three-color constructions, cyclic spectral estimates, or general Erdős–Hajnal.
