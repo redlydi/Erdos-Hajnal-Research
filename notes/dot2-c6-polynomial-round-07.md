@@ -236,7 +236,58 @@ scales and needs no raw bank or equal widths. It does not supply
 degree-good versions of the exported cliques or synchronize their roots
 across a full pair.
 
-## 4. What to force next
+
+## 4. An independent actual-switch criterion using pinned blocks
+
+In an induced reservoir \(W_0\), let \(C\) be a true maximum clique,
+\(R\) a disjoint clique. The bipartite graph of missing \(C\)–\(R\)
+edges has a matching covering \(R\): if some \(S\subseteq R\) has fewer
+than \(|S|\) missed anchors, replace those anchors by \(S\) to enlarge
+\(C\). In a fixed such matching write \(r_i\) for the row and \(c_i\)
+for its paired nonneighbor. On matched indices draw \(i\to j\) when
+\(r_i\) misses \(c_j\); mark a row if it also misses an unmatched
+anchor. An index set can be flipped (replace its matched anchors by
+its rows in \(C\)) precisely when it is closed under outgoing arcs
+and contains no marked row. In particular every unmarked sink strong
+component is an independently swappable block, and all choices across
+different such blocks give maximum cliques. Both sides of any block
+are complete to both sides of any other such block and to the
+remaining clique \(C_0\); this follows directly from no outgoing arcs.
+
+Let \(t=|C|\), let \(\ell_i\) be the number of anchors of block \(i\),
+and let a client set \(Z_0\subset W_0\) be disjoint from the block sides
+and \(C_0\). Suppose every client misses at most \(d_0\) vertices in
+\(C_0\), and is an \(\varepsilon\)-singleton on all but total block
+weight \(\delta t\): it sees at least \(1-\varepsilon\) of one block
+side and at most \(\varepsilon\) of the other, \(\varepsilon<1/4\).
+Two adjacent clients cannot give opposite signs on two common-good
+blocks. Each block contains a matched nonedge realizing the two
+reciprocal signs: at most \(4\varepsilon\ell_i\) labels are excluded.
+In the complement these two matched edges and the two clients form
+two induced length-three paths with the same ends and no chords:
+an induced \(C_6\), equivalently a prism in \(J\).
+For a fixed client orient every block where it is good by its sign.
+Every client adjacent to it then misses at most
+\[
+  d_0+(\varepsilon+2\delta)t+\max_i\ell_i
+\]
+on the resulting **true** maximum clique of \(W_0\).
+Thus if this is at most \(pt\) and \(W_0\) contains no width-\(h\)
+\(p\)-high bank relative to any maximum clique, then
+\(\Delta(J[Z_0])<h\). This is an actual raw-width sparse conclusion
+when the assumed client set has polynomial mass and \(h/|Z_0|\)
+beats the stopping exponent.
+
+This criterion is conditional: even one miss in addition to the
+prescribed matching can give a directed cycle on all the matched
+rows (one giant switch block), or a directed path into a marked row
+(no independently swappable block). The associated missing graphs
+can be a single even cycle of length at least eight or a path, so
+induced \(C_6\)-freeness of the two-clique missing graph does not rule
+these out. Hall's theorem cannot substitute for finding many
+independently swappable blocks with well-spread client traces.
+
+## 5. What to force next
 
 The companion exact-width construction shows that real triangle
 witnesses are compatible with completely disjoint color tables at the
