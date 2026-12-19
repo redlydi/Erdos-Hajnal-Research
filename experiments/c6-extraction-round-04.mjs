@@ -95,3 +95,13 @@ for(const n of [4,5,6]){
   primeOdd[n]={prime:p,nonperfect:odd,fullParityRank:full};
 }
 console.log("Prime P4 parity (finite sanity check):",JSON.stringify(primeOdd));
+
+const path4=seq(4),partnerFree=[];
+for(let z=0;z<16;z++){
+  const A=matrix(5);
+  for(let j=0;j<3;j++)link(A,j,j+1);
+  for(let j=0;j<4;j++)link(A,j,4,(z>>j)&1);
+  if(!path4.some(u=>isPath(A,seq(5).filter(i=>i!==u))))partnerFree.push(z);
+}
+assert(partnerFree.join()==="0,6,15","P4 partner table mismatch");
+console.log("Profiles allowing no P4 replacement (LSB = first endpoint):",JSON.stringify(partnerFree));
