@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+$ lean formal/EHRootedMixedConflict.lean
+'EHRootedMixedConflict.finite_path_obstruction' depends on axioms: [propext]
+'EHRootedMixedConflict.positive_arm' depends on axioms: [propext]
+'EHRootedMixedConflict.negative_arms' depends on axioms: [propext]
+'EHRootedMixedConflict.exactly_all_single_errors' depends on axioms: [propext]
+Lean exit: 0
+a848022e909578a68f335b5bb97a810b8bd05bf56aa55a1dd30a5a3d45997066  formal/EHRootedMixedConflict.lean
