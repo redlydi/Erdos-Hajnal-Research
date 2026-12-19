@@ -74,6 +74,36 @@ from the continuation core, and use the boundary inequality to
 choose light first neighbors reaching its giant. Without that
 condition the private source pools may be cross-dense.
 
+
+**Two prescribed endpoint banks (variable length).** Two disjoint
+banks \(A,B\), each of width between \(tz\) and \(2tz\) for small
+\(t>0\), can also be connected through an arbitrary exterior
+taboo set \(R\) of width at most \(zt^s/16\). More precisely,
+there is an \(A\)-to-\(B\) path with all internal vertices in
+\(Z\setminus(A\cup B\cup R)\), of length \(O_s(1+\log\log(1/t))\);
+it is induced except for the possible edge between the endpoints.
+In particular for anticomplete banks it is induced, and for
+complete banks it closes an induced cycle (possibly a triangle).
+
+Indeed, run a breadth-first search from all of \(A\), avoiding
+\(B\cup R\). For any reached fraction \(x\ge t\), pointwise
+boundary gives the next reached fraction at least
+\(x^s-(|B|+|R|)/z\ge(3/4)x^s\) for small \(t\), independently
+of the distribution of sizes of components. The same holds
+starting from \(B\). After \(O_s(1+\log\log(1/t))\) layers
+each reach exceeds half of \(Z\), by the logarithmic recurrence
+\(L_{j+1}\le sL_j+\log(4/3)\) with \(s<1/2\).
+They meet in the allowed common exterior; choosing a shortest
+such connection eliminates all chords other than the endpoint
+edge, which is not an allowed path step in this minimization.
+Thus even after forbidding exterior vertices of total order
+\(zt^s/16\) there is such an actual connection. Greedy deletion
+of previous internal vertices gives
+\(\Omega_s(zt^s/(1+\log\log(1/t)))\) such paths with mutually
+disjoint interiors. This result pins both endpoint banks but
+does not guarantee a prescribed constant length or cross-free
+paths—the absence of extra chords is within each path only.
+
 ## 2. Degree-good endpoint paths in a fixed raw bank
 
 Here retain the complete raw frame setup of rounds 6–7, each
@@ -225,8 +255,8 @@ degree cap into any unused frame. For comparable family sizes
 \(\gtrsim y^d w\), \(d<b\), this gives a genuine
 \(O(y^{b-d})\) cross-density cut, and a symmetric max-degree
 bound of the same order after constant-proportion trimming
-(when necessary first remove a large overlap or view the two
-sets as a cross-pair with possible shared vertices). It is not
+(if the tails overlap, first take disjoint subfamilies of at least
+one third of the smaller size and apply the same bound). It is not
 a \(y^2\) contraction in general. The remaining support question
 can now target **one** common frame with opposite used shores
 and \(\Omega(y^d w)\) distinct roots on both sides, rather than a
