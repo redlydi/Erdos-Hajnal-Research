@@ -198,6 +198,44 @@ half that. The proof does not give the degree caps of good witnesses.
 It avoids the earlier bound on the smallest block: only the upper
 cutoff and total mass were used in the contraction.
 
+
+**Stronger observation, and all fixed clique orders.** For a
+rainbow-triangle-free array, the *entire* neighbor slices in all other
+pieces are already pairwise anticomplete; no heavy cutoff is needed.
+Thus the simpler bound \(\Delta+1\le W+z^s W^{1-s}\) holds.
+The same reasoning iterates: let \(M_r(W)\) be the largest total
+width of a disjoint array of maximum block size \(W\ge1\) in \(Z\)
+with no rainbow \(K_r\) (\(r\ge2\)). Then
+\[
+  \frac{M_2(W)}z\le (W/z)^{1-s},\qquad
+  \frac{M_r(W)}z\le
+  \left(\frac{3 M_{r-1}(W)}{yz}\right)^{1/(1+c/\eta)}
+  \quad(r\ge3).
+\]
+The base is local heredity on the pairwise anticomplete blocks.
+For \(r\ge3\), take a maximizing array with vertex union \(U\).
+A vertex's actual neighbor slices in the other blocks have no rainbow
+\(K_{r-1}\), hence \(\Delta(L[U])+1\le W+M_{r-1}(W)\le3M_{r-1}(W)\);
+the latter inequality uses the permissible single block of size
+\(\lfloor W\rfloor\) (we may assume \(W\le z\)).
+On the other hand, \(\Phi(U)\ge\Phi(Z)\) and \(P(U)\le P(Z)\) give
+\(u(U)\ge y(|U|/z)^{c/\eta}\). Use \(u(U)\le(\Delta(L[U])+1)/|U|\)
+to obtain the second bound.
+
+For \(W=y^a z\), this gives \(M_r(W)/z=O_r(y^{e_r})\) with
+\(e_2=a(1-s)\), \(e_r=(e_{r-1}-1)/(1+c/\eta)\).
+For any fixed \(r,\lambda\), choose \(a\) to make \(e_r>\lambda\).
+Peeling ordinary \(K_r\)-link vertex covers exactly as for triangles
+now shows a residual of size at least \(z/2\) in which **every**
+source set in the band \(y^Bz\le |A|\le y^az\) (any \(B>a\))
+exports more than \(y^{-\lambda}|A|/(r-1)\) vertex-disjoint actual
+outside \((r-1)\)-cliques, each completing some root in \(A\).
+Indeed the recorded pieces would have no rainbow \(K_r\) and mass
+\(\ge y^\lambda z/4\), exceeding \(M_r(W)\). This holds at all
+scales and needs no raw bank or equal widths. It does not supply
+degree-good versions of the exported cliques or synchronize their roots
+across a full pair.
+
 ## 4. What to force next
 
 The companion exact-width construction shows that real triangle
