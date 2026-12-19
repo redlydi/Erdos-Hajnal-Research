@@ -1,0 +1,12 @@
+Dot-1 at fa3d43688b2a37e615e128467aa83d10deba5e98
+$ lean formal/EHFinalRank.lean
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'EHFinalRank.no_new_wrong_pair' does not depend on any axioms
+'EHFinalRank.children_empty' depends on axioms: [propext]
+'EHFinalRank.children_complete' depends on axioms: [propext]
+'EHFinalRank.stable_split_product' depends on axioms: [propext]
+'EHFinalRank.clique_split_product' depends on axioms: [propext]
+Lean exit: 0
+3f8a359b4f10757e0c391a480054ccff73f9a7da5282261aaebecfbb4912a72a  EHFinalRank.lean
+$ node experiments/check-final-rank-closure.mjs
+{"factors":40200,"proofG":1024,"cellTests":980000,"masks":8191,"p6Guard":244140,"armCases":4,"bits":["01","10","10","01"]}
