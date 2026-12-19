@@ -1,0 +1,23 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+705387d14c81166d8ef07ee177e0534fe5cbc374aafd547fd12a2b9810f09ae6  JoinedHaloPalette.lean
+Exact source compiled against PrismFinitePattern and SingletonContactPrism: exit 0.
+Both Node scripts: exit 0.
+
+'ErdosHajnal.PrismFinitePattern.triangle_matching_induced_embedding' depends on axioms: [propext, Quot.sound]
+'ErdosHajnal.PrismFinitePattern.halo_tester_edge_forces_shore_edge' depends on axioms: [propext, Quot.sound]
+'ErdosHajnal.PrismFinitePattern.joinedHaloPalette_triangleFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ErdosHajnal.PrismFinitePattern.joinedHaloPalette_stable' depends on axioms: [propext, Quot.sound]
+{"p":2,"overlap":false,"n":18,"subsets":18564,"prisms":0,"gramEntries":32}
+{"p":2,"overlap":true,"n":18,"subsets":18564,"prisms":1,"gramEntries":32}
+{"p":3,"overlap":false,"n":38,"subsets":2760681,"prisms":0,"gramEntries":162}
+{"p":3,"overlap":true,"n":38,"subsets":2760681,"prisms":1,"gramEntries":162}
+{"k":1,"anchor":false,"anchorSeedMask":0,"n":8,"subsets":28,"prisms":0,"first":null}
+{"k":1,"anchor":true,"anchorSeedMask":0,"n":12,"subsets":924,"prisms":0,"first":null}
+{"k":2,"anchor":false,"anchorSeedMask":0,"n":11,"subsets":462,"prisms":0,"first":null}
+{"k":2,"anchor":true,"anchorSeedMask":0,"n":15,"subsets":5005,"prisms":0,"first":null}
+{"k":4,"anchor":false,"anchorSeedMask":0,"n":17,"subsets":12376,"prisms":0,"first":null}
+{"k":4,"anchor":true,"anchorSeedMask":0,"n":21,"subsets":54264,"prisms":0,"first":null}
+{"k":8,"anchor":false,"anchorSeedMask":0,"n":29,"subsets":475020,"prisms":0,"first":null}
+{"k":8,"anchor":true,"anchorSeedMask":0,"n":33,"subsets":1107568,"prisms":0,"first":null}

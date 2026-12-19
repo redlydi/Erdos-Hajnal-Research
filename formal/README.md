@@ -25,3 +25,7 @@ ProductDeletionNat and ProductDeletionPower verify integer and real-power deleti
 ## Round 5
 
 `SingletonContactPrism` proves exact anticompleteness between different selected contact cells and between different rows AND columns of the singleton grid. `CriticalCellBudget` checks the arithmetic threshold budget once the graph-theoretic independence-sum inequality is given. [Verified replay](verification-round-05.log). Cut-norm and spectral estimates are not Lean conclusions.
+
+## Round 6
+
+`JoinedHaloPalette` verifies the induced embedding of two exact matching-linked triangles and its joined-halo triangle-free/stable consequences (four public theorems). See [independent verification](verification-round-06.log). The quantitative splitter and criticality argument are paper proofs, not Lean conclusions.
