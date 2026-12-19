@@ -210,3 +210,59 @@ same-side anticomplete banks in a long tilted array.
   proves that a long sufficiently clean signed array exists
   in an arbitrary tilted host. The simultaneous correction
   condition in §4 is not supplied by current export bounds.
+
+## 6. Averaged width transfer, and a union cut from actual houses
+
+The synchronized-root test of §4 has a version that only controls
+average pair losses. Fix actual roots \(x_i\) and actual protected
+neighborhoods \(T_i\subseteq N_{Y_i}(x_i)\). For pair \(ij\) mark
+failure if the roots are adjacent or the required two nonadjacent
+anchors cannot be found. On each successful pair fix such anchors
+and let \(L_{ij}\subseteq T_i\) be exactly the vertices to remove
+for the prism test (neighbors of the foreign root or anchor;
+in a near-complete own join also own-anchor nonneighbors).
+Set \(b_i=(|T_i|/z)^s\), and set \(e_{ij}=1\) on failure,
+\(e_{ij}=|L_{ij}|/|T_i|\) on success. Then for arbitrary
+selection probabilities \(p_i\), tilted criticality forces
+\[
+  \sum_i p_i b_i\ \le\
+   1+\sum_{i\ne j}p_i p_j b_i e_{ij}.
+\]
+Indeed sample indices independently, discard the endpoints of
+every failed selected pair, and remove the union of the retained
+pairwise losses. The remaining sets are exactly anticomplete
+by §4. Fractional losses bound the loss of \(s\)-power since
+\(u^s\ge u\) for \(0\le u\le1\); take expectations and use the
+same inequality even where its lower bound is negative. The
+same bound can then be averaged over any distribution of chosen
+roots, keeping the root-dependent losses and widths inside the
+expectation. In particular with equalized width \(t z\),
+\(k\ge2/t^s\), and average failure/trim rate smaller than
+\(t^s/16\), sample at \(p=2/(k t^s)\). The left hand side is
+2 and the right hand side is at most \(1+1/4\), a contradiction.
+This repairs the loss budget to an **average** \(y^{(B+D)s}\)
+scale rather than requiring every pair succeed. It does not show
+that many pairs have simultaneous mutual exposure at this rate.
+
+A separate union lemma uses actual short cross triangles instead
+of synchronized matching choices. Fix adjacent \(x,y\) in \(J\).
+Take \(A\subset N(x)\setminus N[y]\), \(B\subset N(y)\setminus N[x]\),
+\(C\subset N(x)\cap N(y)\), and a region \(W\) anticomplete to
+\(\{x,y\}\), all disjoint from the anchors. Let \(W'\) consist
+of vertices \(w\in W\) with an **actual** edge \(ab\) between
+\(N_A(w)\) and \(N_B(w)\). Then for any such witnessing edge
+\[
+     N_C(w)\subseteq N_C(a)\cup N_C(b).
+\]
+Otherwise a vertex \(c\in C\) seeing \(w\) but not \(a,b\)
+would give prism triangles \((w,a,b)\), \((c,x,y)\), with
+rungs \(wc,ax,by\). In particular if each potential \(a,b\)
+has at most \(\eta|C|\) neighbors in \(C\), **every** vertex
+of the union \(W'\) has degree at most \(2\eta|C|\) into \(C\).
+A reverse Markov trim of half of \(C\) yields symmetric
+\(O(\eta)\) relative cross caps without any common choice
+of \(ab\). Equivalently a high-\(C\) vertex in \(W\)
+cannot have an edge between its two actual private-neighbor
+sets. The lemma requires a large union of actual roofs; two
+large neighbor frontiers alone can contain no such actual
+A–B edge, so it is not an unconditional cut.
