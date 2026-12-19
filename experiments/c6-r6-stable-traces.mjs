@@ -113,3 +113,20 @@ for(let d=1;d<=3;++d) {
     assert(H[i][j]===Number(j===i+1),`flip orbit ${d} has no designated P5`);
 }
 console.log("All 3 one-toggle C6 orbits are prime and contain P5");
+
+// Same-root positive control: induced D and P6 and independent donor fills coexist.
+const K=Array.from({length:9},()=>new Uint8Array(9));
+for (const pair of ["01","03","12","15","24","26","34","35","45","67","58"]){
+  const [u,v]=Array.from(pair,Number); K[u][v]=K[v][u]=1;
+}
+assert(auditSix(K).cycles===0,"guarded fixture has an induced C6");
+for(const [a,edges,want] of [
+  [[3,0,1,2,6,7],["01","12","23","34","45"],1],
+  [[3,0,1,2,6,8],["01","12","23","34"],1],
+  [[3,1,4,0,2,5],["01","12","23","34","04","35","45"],0]
+]){
+  for(let i=0;i<6;++i) for(let j=i+1;j<6;++j)
+    assert(K[a[i]][a[j]]===(edges.includes(`${i}${j}`)?want:1-want),
+      "wrong actual shared-root motif");
+}
+console.log("Nine-role common-root fixture: 84 six-sets, exact motifs");
