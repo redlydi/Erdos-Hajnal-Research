@@ -178,3 +178,59 @@ join. Approximate separation does not make the crowns in
 the children true maxima without further control of
 correlated cross holes. Neither criterion derives low activity
 entropy from tilted criticality on its own.
+
+## 4. A positive mask-mobility case and a three-client transfer
+
+Let a client bank of relative width \(t\) be partitioned into its
+**actual** activation-mask classes \(Z_M\). Put an edge in the
+mask quotient only when a real client edge joins the classes.
+If this quotient has chromatic number \(K\), each color gives
+an anticomplete family of real classes, hence
+\(\sum_M (|Z_M|/z)^s\le K\) across all classes. Therefore
+\[
+  \max_M |Z_M|/z\ \ge\ (t/K)^{1/(1-s)} .
+\]
+This holds equally for any designated clustering, using the
+chromatic number of its actual cross-contact graph.
+In particular if every edge between different masks changes
+at most \(r\) of the \(k\) slots, the quotient embeds into a
+subgraph of the radius-\(r\) binary Hamming graph, and one can
+take \(K\le\sum_{j=0}^r\binom{k}{j}\) by greedy coloring.
+This condition concerns **true** changes on edges, not just
+the unique opposition coordinate.
+
+For any adjacent clients \(u,v\) in one mask class, orient the
+pinned crown by \(u\) on its active coordinates, freely on
+the others. Client \(v\) then misses at most \(d_0(v)+1\),
+where \(d_0\) counts NONE slots and base defects. By the
+local no-high-bank condition (for every true maximum orientation),
+if this is within tolerance, the degree of \(u\) inside the
+class is below the high-bank width \(h_{\rm high}\). The
+same argument works for a Hamming ball of radius \(r'\):
+add \(2r'\) to the miss allowance. Thus the large class
+above is a genuine stopping set whenever its width exceeds
+the required polynomial threshold and
+\(h_{\rm high}\le y^p|Z_M|\). This closes the low-mobility case
+with \(K\) polynomial in \(1/y\), for example fixed \(r\)
+and polynomially many slots (or a suitable deep-scale
+bound on \(k\)). It does not derive low mobility from the
+prism condition.
+
+A further actual trace restriction: let \(u,v\) oppose at slot
+\(i\), and \(x\in N(u)\setminus N[v]\) be BOTH there.
+Let \(M(x)\) denote the anchors missed by \(x\).
+Then \(M(x)\cap M(u)\subseteq M(v)\).
+Indeed a witness anchor \(a\) to its failure cannot be in
+slot \(i\); the triangles \(\{x,u,\text{tip seen by }u\}\)
+and \(\{v,\text{tip seen by }v,a\}\) would have a matching
+as their cross edges, giving the prism. If there are no NONE
+slots, on any position active at \(u\) but not at \(v\),
+the client \(x\) must see the tip missed by \(u\). It sees
+both tips except on at most one such slot (since \(x,u\) are
+adjacent). The symmetric exclusive wing obeys the reverse
+neutralization, and the two BOTH wings are exactly completely
+joined by the four-client guard in §3. Hence these real cuts
+can reduce activation coordinates rather than just relabeling them.
+One unresolved rate issue is that guaranteeing many such splits
+at a fixed polynomial width would require control on how many
+coordinates are neutralized **per loss of raw mass**.
