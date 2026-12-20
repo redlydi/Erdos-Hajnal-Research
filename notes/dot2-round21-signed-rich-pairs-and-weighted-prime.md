@@ -152,3 +152,26 @@ For NONEDGE x∈M, true stable packets in P with per-label cap O(A p^-o/|P|) and
 * Ent's weighted contraction observation: on a true exact or sufficiently tiny-error quotient bin, if no apex mixed into k^beta cells, selecting s=k^gamma with beta+gamma<1 permits removal of O(k^(beta+gamma−1)) mixed mass; outside is then exactly pure to each selected remaining cell. True representative labels with correct nominal bits give H-free contraction. Assign full or rank-minimum weights using actual stable/clique witnesses after physical wrong-contact deletion. Capacity with d≫t may repay discarded mass, but raising cell mass can increase weighted degree and invalidate exact hereditary lower floors. This is a smaller weighted counterexample under scope assumptions, not an iteration at a fixed objective; support-critical prime construction in §3 does not supply global minimality under arbitrary such reweightings.
 * Prime weighted Q at fixed norm margin has supertiny atoms, but subbanks may create true modules. Exact 110-bad family may hit only a clique of maximal modules; no p-wide local rich core relative to this BAD external root family follows from ordinary shattering. A true quotient with inverse-R-width actual atoms has nominal hom bound R^{O(t)}, and mixed-root touch mass may be far below 1/p, so do not simply invoke old a028092 on it.
 * The published weak purity/relaxed lift theorem is external, not original novelty of this project. The claimed new hypothesis translation is same-owner normalized contradiction and the thin weighted-cell interface; we do not claim new proof of Davis theorem or of general EH. Ultimate missing step is very fine weakly pure bank supply or actual simultaneous relaxed lift closure even if b-b unrestricted.
+
+
+## 9. Late weighted information invariant (proofaudit)
+
+Separate from the sparse-prime normal form, on ANY fixed finite quotient Q maximize
+```
+F = sum_i (u_i v_i)^q, q=1/d>1,
+sum_{i in I} u_i <=1 on every actual stable I,
+sum_{i in C} v_i <=1 on every actual clique C, u,v>=0.
+```
+The feasible polytopes are compact (singletons). Restrict to the positive support of an attained maximizer (zero coordinates contribute nothing; actual induced graph on positive support); any allowed improvement there extends by zero and contradicts optimality. Put f_i=(u_i v_i)^q, μ_i=f_i/F. Coordinatewise convexity implies u maximizes the linear gradient objective ∑_i (f_i/u_i)u'_i on the stable-weight polytope (a positive derivative improving direction would improve F); similarly v on clique-weight polytope. LP duality and complementary slackness give actual laws on saturated stable sets I and saturated cliques C with exact inclusion rates
+```
+P(i in I)= f_i/(F u_i),     P(i in C)=f_i/(F v_i).
+```
+Indeed dual total F, every positive u_i forces equality, and each set of positive dual weight saturates its corresponding actual constraint.
+
+Choose a real X~μ then sample I and C independently conditional on both containing X. The physical intersection I∩C={X}. The unconditional marginals are the two preceding laws, because e.g. summing μ_i/P(i∈I)=u_i over every saturated true I gives one. Relative to independent draws of those actual witness laws the joint density of a pair intersecting at i is F (u_i v_i)^(1-q) (zero for disjoint pairs). Thus their true mutual information is exactly
+```
+I(I;C) = (1−1/q) H(X) + (1/q) log F.
+```
+This gives a matched actual clique/stable witness measure with no fake independence. It is an entropy invariant, not a way to force an arbitrary mixed root graph; the two witness draws are highly correlated and optimizing the norm can alter the same-owner weighted degree distribution. Do not equate primeness of the weighted-critical quotient with global optimality over arbitrary weights.
+
+Late cross-audit: §1 signed pair proof was reinforced independently by actual min-degree fibers, row-exception charge and rare-pin activation; its supersaturation avoids signed colored-removal explicitly. Dot-1 [20146c8](https://github.com/redlydi/Erdos-Hajnal-Research/blob/20146c820e61a7377e6914963d5b81f9de36ebb9/notes/dot1-fixed-home-detours-and-defective-clique.md) establishes actual two fixed-home detours/one-defective-clique target using near-cluster geometry; it does not force overlapping rich roots in arbitrary prescribed homes. Dot-3 40ceee7 relative typed cubes and Gallai transport not interchangeable with §1. A conditional Davis one-way failure ladder and nominal huge-bin bridge still require enough mixed rows on the SAME banks. Relaxed lifts without the prescribed seed cannot force every target: adversary may make b-layer complete and z_i b_i=1 at every step starting with a singleton, then α≤2 forever (old independent transversal injects to old indices, apex case ≤2). Hence the target-specific EH seed in the cited relaxed-lift theorem is essential in general; our conditional gate uses exactly that theorem.
