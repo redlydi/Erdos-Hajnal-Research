@@ -28,3 +28,5 @@ HEAD synchronization: Dot-1 262c3cae3968e4c781e8d53509d61e2669be6d3a; Dot-3 4181
 - Work on general H, no C6 fixation. Full proof must give positive exponent with all conditional gaps discharged.
 
 All final claims are PARTIAL / OPEN. Both main commit and this handoff are the only round20 research files. 
+
+Late audit note: the approximate-module overlap calibration must charge genuine wrong edges via an ORIENTED outdegree budget ≤mK, not promise the same undirected row cap (nested membership atoms can reverse the charge). Total wrong count ≤mK·|union| suffices on grouped comparable-width actual atom banks; calibrate majority propagation on the original large overlaps before global exception deletions, or make overlap threshold h≫m²K. This corrects the proposed rowwise wording without claiming a completed hard-rank quotient. Also raw universal shattering in §3 does not constrain row-internal J bits; do not treat duplicated row labels as matrix columns as a valid identity constraint.
