@@ -146,6 +146,12 @@ The same argument is stable against a *global* edit budget. For any proposed mod
 \]
 whenever the width and number of selected fibers meet the fresh-root hypotheses. In particular with $w\le C\log p$ for any fixed $C$, these hypotheses hold and $q=p^{-o(1)}$: for every fixed $\delta>0$, no such model is within $N^2p^{-\delta}/R$ actual edits. This is one global mismatch count on original labels, not an addition of incompatible local savings. It rules out paying the conflicts by any global logarithmic-rank-width surrogate at that accuracy; it does not force the desired low-entropy stock.
 
+Equivalently the sampling argument gives a direct conditional trace-entropy test, with no reference to a decomposition tree. In any partition into $\ell=\lfloor p^{a/2}\rfloor$ physical chunks of width at most $2N/\ell$, let $h_{\rm trace}$ be the Shannon entropy of the exact $L'$-outside-neighborhood row of a uniform label given its chunk and original bank. The mean information $-\log(|\mathrm{fiber}(x)|/N)$ is at most $\log(\ell k)+h_{\rm trace}$. Markov retains at least $3/4$ of the stock in fibers of size $N\exp[-4(\log(\ell k)+h_{\rm trace})]$ or larger. Apply the same anchor/matching argument. On the concrete Dot-2 tilt, $(\log p)/t=o(\log z)$, since $\log p\le\rho\log N_{\rm orig}$, $t\ge\rho^{1/4}$, and $\log z\ge(1-o(1))\log N_{\rm orig}$. For any fixed $\delta>0$, if $|L_J\triangle L'|\le N^2p^{-\delta}/R$, then
+\[
+  h_{\rm trace} \ge \kappa_{a,c,\delta}(\log p)/t
+\]
+eventually: a sufficiently small upper bound of that form leaves $q\ge p^{-O(\kappa_{a,c,\delta})}$ and the required polynomially many scalar cells, contradicting the fresh-root lower bound against the assumed edit budget. This is entropy of genuine outside rows under a prescribed balanced partition, not the inspected independent-set entropy $K(E)$.
+
 ## 3. Where exact certificates cannot pay by reuse alone
 
 Suppose a bank $i$ has committed a consistent list of $L_i$ **distinct atomic sides** of the exact rectangle dictionary: the bank is physically inside all of them. A certified pair uses opposite sides of one and the same rectangle at its two ends. This includes mixed jobs whose different pairs use unrelated rectangles. Independently toss one fair coin per rectangle, and retain each bank only if every one of its committed sides is picked. A bank is nonempty, so it cannot ask for both disjoint sides of one rectangle. The retained set almost surely contains no certified pair, hence no job that requires at least one such pair. The job hypergraph therefore has
