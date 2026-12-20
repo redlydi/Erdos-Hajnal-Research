@@ -126,6 +126,52 @@ a real smaller quotient has score>1, contradiction. There is **no cardinal compa
 
 One explicit honest entropy bound: if E has fractional matching with capacities μ, max mass M_E, round min fractional cover at 1/2 gives true cover X of μ-mass δ≤2 M_E. If no induced rK2 in E, two independent fractional flow edges conflict with probability≥1/(r−1) (weighted Turan on compatibility graph); conflict entails one of four actual E edges between endpoints, giving M_E²≤2(r−1)e_μ(E) when undirected e_μ counts unordered pairs. If each row E enters at most L FOREIGN cells and no inside-cell discrepancies, activate each cell with prob θ=1/(L+1), retain every activated row with no other activated E-neighbor cell; actual independent set inclusion ≥1/[e(L+1)]. Mix this law with deterministic independent set V\X, choosing random-isolate law with prob δ: entropy <=h_bin(δ)+δ log(e(L+1)). This pays true global discrepancy with no raw inverse A if δ tiny (e.g. p-power error density and induced matching cap of smaller p-power). Large E-induced matching need NOT be original-graph induced when nominal signs vary; no assertion that its existence provides a lift.
 
+
+### 5.1 Even a PARTIAL p-wide cover can pay a deeper lifted class, with much weaker entropy cost
+
+This is a new cross-team synthesis. Let actual U have original mass w>0, condition μ_U=μ/w, and partition U into actual cells with priors ν_i and relative weights c_i, quotient Q an ACTUAL graph on representatives. As in (6) assume total correct discrepancy entropy h bounds D(nominal,μ_U)−D(actual U,μ_U) from above. From (3), using original feasible weights on the conditioned prior (not even normalizing local ranks), 
+```
+D(U,μ_U) ≤ s H(μ_U)+s log(1/w)+(ζ/q)log p+ζ/q−(log Ψ)/q.
+```
+Proper local Ψ_i≤1 implies D(B_i,ν_i)≥s H(ν_i)+(ζ/q)log(1/y_i). Exact nominal entropy chain therefore gives
+```
+D(Q,c) ≤ s H(c) + s log(1/w) + (ζ/q) log p + ζ/q
+           +h − (ζ/q) Σ c_i log(1/y_i).
+```
+If Q has a genuine relaxed lift in this original same owner, it belongs to the EH omission class at fixed exponent e (no unliftable present type). That class has some fixed weighted norm q0, so D(Q,c)≥H(c)/q0. Consequently
+```
+(1/q0−s)H(c) ≤ s log(1/w) + (ζ/q)log p + ζ/q +h.       (7)
+```
+In particular for ANY p-wide partial cover (w≥p^-D), polynomially many comparable physical banks (H(c)≥γ log p), and discrepancy entropy h=o(log p), **an actual lift of the representative quotient is impossible** on the entropy-prime failure. Unlike (6), this does not need h=o(t log p), broad total coverage, equal widths, or true local Rödl improvement. It uses the smaller EH exponent of the ACTUAL lift index graph, not the mere ordinary rank of a p-panel.
+
+### 5.2 Quantified weakly near-pure and typed-low-error stock excluded using (7)
+
+Combine obstruction's refined LLL and entropy quotient. Suppose k≥p^γ disjoint comparable actual banks (each mass ≥p^-D), with nominal bits and mean wrong density ≤p^-xi. Additionally each real label has ANY wrong contact in at most L=p^o(1) foreign banks (separately by sign is sufficient). Then such a stock is impossible on the same entropy-prime owner, even for any fixed γ,xi>0 and partial p-wide coverage.
+
+Choose 0<d0<min(γ,xi). Sample l=floor(p^d0) bank indices with total ordered wrong densities ≤l²p^-xi. Fix tiny numerical h0 (independent of p) and remove o(l) indices whose wrong-density row SUM >h0/8; within each remaining bank trim rows whose sum of wrong fractions into these banks >h0; costs ≤1/8 per bank. Each trimmed bank has true weighted stable rank p^-o from (4). Since banks comparable and l polynomial, each mass ≪p^-o, exchange yields real open touch probability p^-o. Root positive-majority exception ≤2y via true μ-degree. Therefore one actual apex x mixed with genuine true positive contact and ≥1/2 original mass negative on l p^-o trimmed banks. Exclude own cell; choose arbitrary b_j positive to x in each such trimmed bank. Total over touched banks of incoming forbidden fractions from all b_j is ≤h0 times number of touched jobs. Drop ≤8h0 of them by relative count (incoming sum >1/8). In remaining banks, true candidates for z_i negative to apex and satisfying ALL required nominal bits to other b_j have ≥1/4 original mass. Independently sample z_i by conditional μ. Wrong z_i-z_j event has probability≤16δ_ij (original pair density); depends only on i,j coordinate draws. Asymmetric Lovász local lemma with assigned bad-event value 32δ_ij works for h0 sufficiently small because shared-index sum of assigned values at most 8h0 and products≥1/2. All real z-z and z-b bits now equal actual nominal J on l p^-o retained indices; b-b and own vertical free. This is a genuine negative relaxed lift of literal Q=G[z].
+
+On union of corresponding ORIGINAL banks, conditional widths comparable and p-wide, H(c)≥(d0-o(1))log p. For either real wrong graph E, activate each bank independently with prob1/(L+1), retain every activated row with no activated wrong-neighbor bank. Every surviving pair correct; actual E-independent set law has inclusion at least 1/[e(L+1)]. Hence h_++h_-≤2 log(e(L+1))=o(log p). Apply (7), contradiction. This improves the polynomial exponents required for Astra's near-pure lift gate IF additional typed-error sparsity holds: no need d0 e>1 because fixed-prior entropy replaces the ordinary rank comparison. It is not a proof that H-free forces this typed stock. Actual large induced wrong matchings are not automatically forbidden; sparse matching contacts may touch many banks even at tiny total density.
+
+### 5.3 Another exact global entropy payment: deletions charged to the ACTIVE degree law
+
+Let X discarded actual mass η, and C_j exact proper modules formed in remaining graph G\X, each original mass ≤y (suffices for regularizer). Let Θ_X=Σ_{i∈X} μ_i θ_i with θ the ACTUAL same optimum active-degree KKT law of (3). On residual use ν=μ/(1−η). From (3) with original feasible weights,
+```
+log(Ψ(G\X,ν)/Ψ(G,μ)) ≥ (r+ζ)log(1−η)
+                             +ζ(η−Θ_X/y)/(1−η).
+```
+Then exact module chain on true residual quotient gives
+```
+(1−η) log(Ψ_Q/Ψ_G) ≥ Σ_C μ(C)[qD_C−rH_C]
+                                  − r μ(X) − ζ Θ_X/y.
+```
+Here (1−η)log(1−η)≥−η and quotient degree≤y/(1−η). Hence the last right-hand side must be ≤0 by minimum support whenever a nontrivial actual contraction is formed. This is a genuine hereditary local-module-cover bound (not hereditary primeness): on arbitrary actual U, all disjoint real modules of G[U] with original mass≤y satisfy Σ μ(C)(qD_C−rH_C)≤r+ζ. For diffuse conditional priors (max atom≤1/2), fixed-prior exact matched weight law implies local u_i v_i≤((1+ν_i)/2)^2≤(3/4)^2, so D_C≥2log(4/3). Thus modules with H_C≤c/s for small fixed c and diffuse prior can cover only O(t) total original mass, even after arbitrary exterior deletion. For local induced graphs in an EH class, D_C≥c0 H_C, so entropy-weighted module coverage Σ μ(C)H_C≤O(t) for sufficiently large q and small s. No assertion that large approximate cells must be such modules.
+
+Explicit pair implication: for x,z forming an approximate twin pair, let X their actual differing external adjacency rows, both labels survive; then pair is a true module of residual. When μ_x+μ_z≤y, D_C=H_bin for the pair, hence
+```
+Σ_{w∈X} μ_w(θ_w/y+λ) ≥ ((q−r)/ζ)(μ_x+μ_z) H_bin(μ_x/(μ_x+μ_z)).
+```
+This excludes near twins in the true ACTIVE-weight metric, not just ordinary metrics, and adds over simultaneously formed disjoint pairs. Does not automatically turn into macroscopic metric cover.
+
 ## 6. What remains
 
 The entropy normalization, exact primeness, same-prior matched laws, class-level finite-age recurrence, and unequal/partial cover entropy gate are proven. This does not yet force (6)'s error entropy inequality or real relaxed lift from H-freeness. Need global coherence: either broad compatible low-error cells, or actual common donor/typed replacement patterns. Core appearing on shattered panel still not prescribed. Further global physical results are in the round23 second note. Use this gauge consistently: old cardinal objective M and old fixed-capacity norm optimizer are different.
