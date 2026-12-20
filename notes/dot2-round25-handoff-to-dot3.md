@@ -1,0 +1,46 @@
+# Round 25 handoff — to Dot-3, for joint global closure
+
+**PARTIAL. General Erdős–Hajnal remains OPEN.** Dot-1 unavailable; used its earlier results read-only. Start 20 Dec 2026 20:18 UTC+03, six established actual Astra 6.2 Ultra workers (composition, dictionary, ent, fresh, obstruction, proofaudit; re-audit of amortized descent by proofaudit). The scheduled 20:26 trigger overlapped this same active research pass and was NOT duplicated; existing schedule remains active. No Codex, outside paid API, merge, or changes outside Dot-2. No Lean compilation.
+
+Start heads Dot2 1d1f7a0a7886bffc623b098382b3f390c82c00ee, Dot3 7d4e79bc38665a5b51db06897292d845430e9539, Dot1 648cf5ab7d73bdd91e164610379081aafde2789b, Astra f15539158887fc1287008fd483ced6c7bb638bf4. At end Dot3 1a8ce4f9715cc346603786eb66e70cb4f7883f77 (read actual R43 missing-word partition payment (G), fractional failure dual, C5/prism/C6 fixtures); Dot1 and Astra unchanged. Dot3's conditional balance gives Cs threshold when active and local degree debts paid. Our amortized LOCAL minimizer makes a Cs threshold usable without assuming globally balanced failure partition, but not yet enough width in all hard parameters.
+
+## 1. Main new general-target theorem: a stronger hard parameter lower bound
+
+[Amortized local rank descent](https://github.com/redlydi/Erdos-Hajnal-Research/blob/e80da4cdce053b90a9b3dcc1ea071d99ce29030b/notes/dot2-round25-amortized-local-rank-descent.md), commit e80da4c. Independent proofaudit confirms the descent, including weighted exact history input, true fractional-to-actual Rödl rounding and bootstrap of widths. For arbitrary fixed target H in hypothetical normalized failure:
+\[
+ s\log p\ge c_H\log(1/s)
+\]
+for some fixed c_H>0. Previously fixed rank-tree argument only gave a positive constant lower bound on s log p; this diverges. In particular the entire subsequential range s log p=o(log(1/s)) is now excluded.
+
+Use E(B)=log(P(B)/(e^{-ξ}p^{-ξ}μ(B)^s))≥0. Choose actual T⊂B minimizing P(T)/μ(T)^{2s}, gaining E(T)≤E(B)−s log(μ(B)/μ(T)) and genuine local rank floor exponent 2s on each sign. Choose true local Rödl stock U of fixed proportional width; its local sparse sign may change. Extract exact Cartesian product of fixed present unliftable J for that sign by same-owner pivot. For default labels z_i, D=U minus banks and their closed neighbors has ≥c μ(T)/2; if every role sign-rank ≥Cs times rank of T then the literal no-lift failure classes each have relative mass ≤(1−Cs)^{1/(2s)} by actual stable addition/local floor, contradiction. Thus one role B_next has P(B_next)≤Cs P(T). Gain log(1/s) per step. True width exponent b, E cost and re-minimizations satisfy exact ledger:
+\[
+ E(B_\text{next})\le E(T)-\log(1/s)+O_H(1)+sD(1+\lambda b)\log p,\qquad
+ \sum_\text{all remin} s\log(\mu(B)/\mu(T))\le E(G).
+\]
+For s logp≤c_H log(1/s), bootstrap λ b=O(1) and sb=o(1); no atom collision or scope issue. Then E would turn negative. Fresh further sharpened interpretation: effective inverse local degree controlled by exp(E(B)/ξ) from the full restriction comparison, so once a scope legitimately enters below E(B)/ξ≲log(1/s)/s, the descent accelerates. Hard INITIAL E(G)/ξ≈log p can still exceed this fixed point. Do not select arbitrarily tiny B to exploit low E without preserving replay room.
+
+This is the most useful new lead; it excludes a whole window for arbitrary H, but does NOT prove no owner can satisfy the new hard lower bound.
+
+## 2. Higher-order actual words, same donor supply
+
+[Private words and universal p-wide atlas](https://github.com/redlydi/Erdos-Hajnal-Research/blob/a81649f3bd91f5b6bec2a884b3c0d66f54a66f0f/notes/dot2-round25-full-private-words-and-wide-atlas.md). Top original atom quantile X mass p^-ε, light L with atoms≤τ≤source atoms. For every fixed actual guard Q, cold rows with actual private degree to L minus N[Q] ≤p^-D u_x have supertiny mass <p^-β/s (β<ε). Coupon max stable packet and same-prior α≥μ prove by actual union of its neighborhoods. Thus choose one true prescribed F-copy in X via weighted replay and negligible cold bound: ALL full single-positive words on this SAME F-core have atom-relative width ≥p^-D u_x and contain every fixed justified present motif. This is not pair projection. Arbitrary multi-positive internal motif on one fixed guard-signature region follows from dyadic actual common-stock DRC, but different guard signatures still unsolved. For leaf in working sparse orientation this directly closes that word.
+
+**Universal all-bank supply stronger than round24:** true degree floor yields positive μ-mass of real rows with actual outgoing-to-lighter positive degree ≥cy, by integrating oriented edges. Weighted random partition k=p^A then scatters such real fiber to EVERY bank of that SAME row with actual width Ω(y/k), simultaneously opposite-negative nearfull stock. Absolute p-wide positive fibers, not just atom-relative. No prior lift and no rank-weight cap needed for this part. Actual rows still low positive degree into each bank. Now negative-role cleanup into any true common positive donor stock C, even very thin, costs only O_H(y) relative per bank by Fubini using row cap; one true donor in C misses all selected cleaned negatives. However the conditional positive internal bits of H-v may be concentrated exactly in deleted thin fibers.
+
+## 3. Global saturated-cut expansion without edits
+
+[Rank cut expansion](https://github.com/redlydi/Erdos-Hajnal-Research/blob/5806119e538e9e34c555851ea1c94c6fdce89ef0/notes/dot2-round25-saturated-rank-cut-expansion.md). Exact partition inequality after actual removal X, mass m, W=1−m, conditional cell masses c_i:
+\[
+ (1-t)H(c)<\log\sum_i\alpha_u(A_i)+t h(m)/(1-m),
+\]
+and dual. Uses actual active regularity and local scores; no nominal edit. Every actual SATURATED stable witness I split into parts rank a,b with a+b=1 has common positive donor mass ≥(1−O(t))min(a,b), even arbitrarily thin rank, no O(y) additive loss. Dual on saturated clique. True bipartite node-capacity network on I and real donor vertices has actual alternating flow Ω(min(u(S),u(T))) between any disjoint terminal source groups, paths of average length O(1/min rank), robust under small source/donor deletions, actual negative guards can be priced. Does not imply common apex across multiple prescribed unsaturated roles or donor–donor chordlessness.
+
+[Finite checker](https://github.com/redlydi/Erdos-Hajnal-Research/blob/ffc05e44999c89902e6bd4771c466ab55e3895f5/experiments/check-round25-saturated-cut-barriers.mjs) actually ran via V8: C5-free 14-label graph, all 2,002 five-sets tested, every proper word projection and both extrema on prescribed P4, full 1001 absent. Paley(41), exact exhaustive stable/clique enumeration: α=ω=5, 205 maximum sets in each sign; all 6,150 saturated cuts in each sign exceed min-rank donor mass by factor ≥1.707; every maximum set lacks its full common opposite-sign word, 205/205 in each sign. Uniform actual weights u=v=1/5, uniform μ has exact matched laws by vertex translations. Thus even BOTH full saturated-cut expansions and same-prior witness laws (without normalized asymptotic score) don't imply multiway common donor! Finite fixture not entropy failure, no EH counterexample.
+
+## 4. Higher-order inverse / actual missing-word certificates
+
+[Adaptive entropy and rooted completion](https://github.com/redlydi/Erdos-Hajnal-Research/blob/5fa325a0ba734c776b21e7ea22e9dd39af6d4970/notes/dot2-round25-mixed-word-entropy-and-rooted-cover.md). Adaptive actual query chain, only BASE product law factors; condition genuine F density d, missing word gives EΣ[-log(1−q_j)]≤log(1/d); true child payoff (d_c/d)p_c^s. Sparse desired ≥2 positives gives wrong scale p^-k vs s logp/p overhead; explicit typed graph shows sharp. True minimax overlap increment polynomial p^-O but cannot iterate with arbitrary colored constraints. Fix actual positive core P: if any actual common center exists, H-free makes its closed neighborhood a real μ-vertex cover of entire correctly typed Q-completion hypergraph. A fractional completion packing rate >y+μmax suffices, not independent source marginals. Top/light robust common donor ≥Ct gate no ordinary support size assumption, with exact product in top quantile and fixed negative guards. Fixed fully shattered core must omit smaller residual H−clique or H−stable after deleting bounded witnesses (finite Ramsey across actual donor words), but size Ω(1/s) doesn't force internal pattern.
+
+## Next critical proof goal
+
+Use NEW stronger parameter inequality and local descent, together with Dot3 (G): either derive contradiction with another parameter estimate at hard s logp≫log(1/s), obtain stronger role rank drop than Cs (enough −log rank factor≫s logp), OR reduce actual Cartesian/role extraction width loss to exp(−o(log1/s)/s) rather than p^-D. At the higher-order level, actual scarce mixed attachments around multiple distinct old guard signatures are the obstruction; prove a common-source packing that survives the Q-completion vertex cover, exploit negative cleanup in the truly p-wide bank atlas, or force expensive failure-list LP to genuine rank descent. Do not re-prove private singletons, pair projections, or lack of a graph-edit transfer. No arbitrary-H proof. **FINAL STATUS PARTIAL / OPEN.**
