@@ -39,3 +39,15 @@ PROVEN: if old physical banks are sufficiently diffuse in marker-code space, mis
 Still OPEN: for a normalized owner in the ultra-hard window, convert the *actual* deletion of a redundant positive guard (S4) into simultaneous required negative bits on one apex, OR into a uniformly strict original-rank contradiction. In the actual S4 tuple, N(Z_J) may contain virtually all of the real stock defined by the other guards, so erasure alone cannot create a negative wing. Conditional rank reset inside one such narrow cell can lose the broad sparse scope. Dot-3's atom-ordered tree result solves uniform signed tree contacts but not two heterogeneous active profiles or arbitrary cycles; reversible return positivity still requires specific arc structure and paid true chords. These are precise unresolved hypotheses, not a purported general closure.
 
 Next use: work directly with the ordinary width ratio W/W_-J and adaptive guard-dependent real conditional supports, rather than repeat marginal flow checks or enlarge probe lists. Combine (S4) with a genuine mixed conditional stock or derive a rank charge for the absence of BOTH exclusive wings; verify internal signs for non-independent missed sets. No unconditional positive δ(H) is yet obtained.
+
+## Equivalent test in the independent marker prior
+
+For fixed epsilon>0 let Bad be actual independent-prior tuples with positive W and W(z)/W_{-j}(z)<=p^-epsilon for ALL j. Then S4 implies
+
+    sum_{z in Bad} W(z) prod_j pi_j(z_j) = o(prod_j a_j).
+
+Indeed the real common-row marginal density R_Z(z)/prod_j pi_j(z_j) lies between W(z)/(2^r prod a_j) and W(z)/(prod a_j), by integrating the actual one-row conditional hit laws. Hence a fixed positive fraction of the true size-biased intersection mass on Bad would force the sought strict lift or rank contradiction, under the explicit physical interface. This is a directly checkable incidence criterion without assigning the adaptive flag in advance.
+
+## Finite sanity check
+
+[Experiment](https://github.com/redlydi/Erdos-Hajnal-Research/blob/a79718079679ec725eeeb7a4d531edc92c27c84e/experiments/check-round28-code-signs.js): verified 512 binary 3x3 supports (103 ordinary-corner-free, 230 ordered-corner-free), 37,448 three-word families up to five coordinates, and 545,688 sign comparisons, zero failures. These are checks of support and sign bookkeeping only; the general finite arguments above do not rely on enumeration.
