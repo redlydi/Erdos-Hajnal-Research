@@ -103,5 +103,37 @@ for(let g=0;g<2;++g)for(let h=0;h<2;++h)for(let m=0;m<16;++m){
     ++halfStateChecks;
   }
 }
-const result={orderChecks,priorityChecks,tournamentChecks,rainbowChecks,rootedPrism,halfStateChecks,c6PivotTables:3**9,c6Pivot};
+let unrootedChecks=0,unrootedExact=0,unrootedChord=0;
+function classify(g) {
+  function prism() {
+    return g.every(x=>pop[x]===3)&&g.some((ns,i)=>g.some((ms,j)=>(ns>>j&1)&&(ns&ms)));
+  }
+  if(prism())return 1;
+  if(g.reduce((k,ns)=>k+pop[ns],0)!==20)return 0;
+  for(let i=0;i<6;++i)for(let j=i+1;j<6;++j)if(g[i]>>j&1){
+    g[i]^=1<<j;g[j]^=1<<i;
+    const pass=prism();
+    g[i]^=1<<j;g[j]^=1<<i;
+    if(pass)return 2;
+  }
+  return 0;
+}
+for(let a=1;a<4;++a)for(let b=1;b<4;++b)for(let c=1;c<4;++c)for(let d=1;d<4;++d){
+ const g=graph(6);g.add(4,5);
+ for(let i=0;i<2;++i)for(let j=2;j<4;++j)g.add(i,j);
+ for(let i=0;i<2;++i){
+  if(a>>i&1)g.add(4,i);if(b>>i&1)g.add(5,i);
+  if(c>>i&1)g.add(4,2+i);if(d>>i&1)g.add(5,2+i);
+ }
+ const inc=(x,y)=>!sub(x,y)&&!sub(y,x);
+ const strict=(x,y)=>x!==y&&!inc(x,y);
+ const r=classify(g.edges);
+ if(inc(a,b)&&inc(c,d)){assert(r===1,"unrooted exact prism");++unrootedExact;}
+ else assert(r!==1,"no spurious unrooted exact prism");
+ if((inc(a,b)&&strict(c,d))||(strict(a,b)&&inc(c,d))){
+   assert(r===2,"unrooted one-chord repair");++unrootedChord;
+ }
+ ++unrootedChecks;
+}
+const result={orderChecks,priorityChecks,tournamentChecks,rainbowChecks,rootedPrism,halfStateChecks,unrootedChecks,unrootedExact,unrootedChord,c6PivotTables:3**9,c6Pivot};
 console.log(JSON.stringify(result));
