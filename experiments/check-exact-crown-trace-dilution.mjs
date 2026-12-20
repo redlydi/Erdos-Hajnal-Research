@@ -52,3 +52,21 @@ for(let n=1;n<=5;n++) {
 }
 if(checked!==1087) throw Error("unexpected input count: "+checked);
 console.log("C5-free hosts and density/singleton trace checks:",checked);
+
+// Tight scale: add a complete mark--mark rectangle across the P4 endpoints.
+function quadraticFixture(b, k) {
+  const {a,edge}=graph(4*b+1), root=4*b;
+  for(let i=0;i<3;i++) for(let x=0;x<b;x++) for(let y=0;y<b;y++)
+    edge(i*b+x,(i+1)*b+y);
+  for(let i=0;i<4;i++) for(let x=0;x<k;x++) edge(root,i*b+x);
+  for(let x=0;x<k;x++) for(let y=0;y<k;y++) edge(x,3*b+y);
+  let errors=0;
+  for(let x=0;x<b;x++) for(let y=0;y<b;y++) errors+=a[x][3*b+y];
+  if(errors!==k*k || inducedC5(a)) throw Error(JSON.stringify({b,k,errors}));
+}
+let quadraticChecks=0;
+for(let b=2;b<=6;b++) for(let k=1;k<b;k++) {
+  quadraticFixture(b,k); quadraticChecks++;
+}
+if(quadraticChecks!==15) throw Error("quadratic test count");
+console.log("C5-free quadratic error-scale hosts:",quadraticChecks);
