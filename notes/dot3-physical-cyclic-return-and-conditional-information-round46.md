@@ -46,6 +46,19 @@ For example, consider the centered second singular pair \(f,g\) of the condition
 \]
 If all such shore pairs have old inherited rank sum \(b_U+b_V\ge1+\Delta\), the lower transport test forces \(1-\sigma\ge c\kappa^2\Delta^2/M_0^{10}\). This would rule out exact or sufficiently near token separation in this hypothesis class. It is not a real proof of mixing for narrow exact banks: usual Hall flows only give an UPPER cap, and an actual edge can be unusable in any lossless full transport when a Hall cut is tight. Even a small positive gap pays long-time mixing, not a demanded fixed short arc.
 
+
+### Centered-mixing certificate, and a connected zero-return guardrail
+
+For lossless actual-edge kernels write \(K_i=P_i+T_i\), where \(P_i\) takes the mean to the constant function on the source space and \(T_i\) is the centered part. Exact marginals make all mixed products with a single adjoining centered factor vanish. Thus
+\[
+  Z=1+\operatorname{tr}(T_1\cdots T_\ell),\qquad
+  |Z-1|\le \sqrt{(L_i-1)(L_j-1)}
+                      \prod_{e\notin\{i,j\}}\|T_e\|_{\rm op}
+\]
+for any two differentiated edges i,j. The trace bound is cyclic Hilbert–Schmidt Cauchy with all other factors bounded in operator norm; exact marginal normalization gives \(\|T_i\|_{\rm HS}^2\le L_i-1\). These identities also work for exact full kernels obtained by adding failed residual couplings. If \(L_i'\) are the full caps, subtract \(\sum_i\epsilon_i\min_{e\ne i}L_e'\) from this lower bound to bound the all-successful return: cut the cycle at a failed edge of mass \(\epsilon_i\) and use the actual cap on its complementary arc. One can complete any residual by its true product normalized by its total mass, preserving the old marginals and giving residual density cap \(1/\epsilon_i\) when the mass is positive. Other unwanted signs still pay separately by (2).
+
+Strictly subunit centered norm, or even a fixed positive gap, does not itself meet this quantitative condition. Take 3 actual banks on \(\mathbb Z/q\), q≥5, with uniform priors. Positives along A→B and B→C have increment 0 or 1, and along C→A increment 1 or 2. Use probability 1/2 for each allowed increment. All three pair incidence graphs are connected 2-regular bipartite graphs, with **all** their real edges carrying mass; their centered norms are \(\cos(\pi/q)<1\) by the Fourier eigenvalues of two consecutive shifts. Yet the sum of the three increments is an integer in [1,4], never 0 modulo q: there is no true positive triangle and \(Z=0\). At q=5 this even has an absolute fixed gap; as q grows it is p-sparse with an inverse-polynomial gap if p=q. Making stable actual clones keeps the counterexample and can make atoms tiny. This is not a normalized-optimizer counterexample; it separates the correct trace threshold from arguments using only support connectivity or some spectral gap. In the actual normalized problem the lower-domination rank criterion above would need to earn a sufficiently strong bound AT THE FIXED requested length, not only convergence after a long substituted route.
+
 ## 4. Conditional information is exact for the first strict overlap
 
 Fix one true apex x and its actual doubly-off neighbor stock under the two ONE-hit probes. Let \(P_{ab}\) be the actual conditional code law there (when nonempty) with marginals \(r_a,s_b\). For three independent draws from THIS SAME actual neighbor stock the \((a,b'),(a,b),(a',b)\) corner probability is exactly
