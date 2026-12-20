@@ -1,0 +1,68 @@
+# Round 24 — thick same-donor stocks, persistence and active-prior restoration
+
+PARTIAL, general EH OPEN. Companion: dot2-round24-rank-relative-coupon-payment.md. Six Astra Ultra workers: composition, dictionary, ent, fresh, obstruction, proofaudit. All conclusions below are on the same entropy-normalized physical owner, with original rank weights and actual representative quotient. No claim of arbitrary cross-sign inheritance.
+
+## 1. Active law deletion can be paid by actual mass, not p times mass
+
+Let θ be the actual KKT active-degree certificate of round 23, E_mu θ=y, and ν_x=μ_x θ_x/y. For any alternate prior μ' supported on real labels, the original feasible u,v and stationarity imply
+\[
+ \log(\Psi(G[\operatorname{supp}\mu'],\mu')/\Psi(G,\mu))
+ \ge -r\,{\rm KL}(\mu'\Vert\mu)+
+ \zeta(E_{\mu'}\theta/y-1)+\zeta\log(y/y_{\mu'}).
+\]
+On a true proper X of mass η use μ'=μ|X, y_X≤min(1,y/η), score≤1. Then
+\[
+ \nu(X)\le \eta-(1+\lambda)\eta\log\eta,\qquad
+ \nu(X)\ge\eta+(1+\lambda)(1-\eta)\log(1-\eta).
+\tag{6}
+\]
+Second bound follows on complement. Empty/full by continuity. In particular ν(X)=O(η log(e/η)), with constant absolute for λ≤1. If f=θ/y, then μ{f>L}≤exp(-(L−1)/(1+λ)) for L≥1, and μ{f≤δ}≤2(λ+δ)/(1+λ) by (1−η)log(1−η)≥−η+η²/2. Uniform exponential tail also bounds fixed moments. This gives active mass restoration for arbitrary tiny actual deletion batches without uniform atom or near-uniform active prior assumptions. Integrate Bernstein degree tail of independently rounded true representatives against the active prior as well as original pushed measure, then charge ν(X) rather than η/y. No inference about unmeasured conditioned cells.
+
+## 2. Thick wrong stars upgrade by actual atom-scale DRC
+
+Hypotheses: a stock X⊂one physical source bank has μ(X)≥p^-D; every x∈X has actual wrong fiber W_j(x) in each of h nominated destination banks j, with all labels of μ_y≤μ_x and μ(W_j(x))≥p^-C μ_x^s. Each fiber has its nominated one sign (not necessarily equal between j), and h is fixed. This is obtained for some such h banks and signs from the multi-heavy-destination theorem in companion §4 by pigeonholing polynomially many bank-and-sign choices. It is not asserted for arbitrarily prescribed j.
+
+Fix a finite list of present motifs with the justified omission exponent (1) of companion. Let d be the sum of their orders; allow finite list for each destination too, and take maximum constants. Choose a dyadic bin X_a with a/2<μ_x≤a and mass≥a^{Ks} for a constant K>D+3 (including polynomial pigeonhole factor if needed); otherwise sum over bins gives O(μmax^{Ks}/s)=p^{-K+o(1)}, contradiction. Since a≤O(p^{-(1-o)/s}), there is fixed A such that all W_j(x) now have mass≥a^{As}, and all atoms≤a. From (1) any stock of capped atoms omitting one motif is of mass ≤a^{1-Bs} for a fixed sufficiently large B. These statements are uniform even when log(1/a) is arbitrarily larger than log p/s.
+
+Sample one actual label independently from original μ for each of h roles. S is set of x∈X_a with every sample in its corresponding W_j(x). Then E μ(S)≥a^{(K+hA)s} and E μ(S)^d≥a^{d(K+hA)s}. Call an ordered d-tuple from X_a bad if for at least one j its common genuine fiber has mass below a^{C_1 s}. If such a tuple survives, all sampled labels for that failing role belong to its common stock; hence expected μ^{⊗d}-weighted mass of bad tuples inside S is ≤h a^{C_1s}. This calculation uses actual intersections, not independent pair probabilities.
+
+Any subset S of comparable-atom X_a with mass≫a^{1-Bs} has density ≥a^{(Bd+O(1))s} of ordered distinct d-tuples whose union contains disjoint copies of each chosen source motif. Indeed every distinct M=ceil(4a^{-Bs})+d labels contains every motif after discarding the bounded previously used vertices; otherwise its retained mass >a^{1-Bs} violates (1). Double count d-tuples in M-subsets of S; at least one desired d-tuple per M-subset, so uniform ordered-tuple density is ≥1/M^d. Atom ratio ≤2 changes this by at most factor 2^d; possibly increase fixed B by one to absorb constants. This supplies density at the selected ATOM scale without assuming any whole-host ordinary-rank bound.
+
+Take K_1>Bd+d+5, C_1>K_1+d(K+hA)+3. Expected
+\[
+ Z=\mu(S)^d-a^{-K_1s}\operatorname{BadMass}(S)
+\]
+is ≥(1−o(1))a^{d(K+hA)s}. Some actual S has mass≥a^{(K+hA+1)s} and conditional bad d-tuple density ≤a^{K_1s}. Select a true age-full source tuple not bad. On each nominated physical destination bank its real common wrong stock has μ≥a^{C_1s}. Since C_1s<1-Bs eventually, it contains all specified present destination motifs, even after removing a fixed fraction. All cross signs from the selected source tuple to each of these stocks are literally the nominated wrong sign. Atoms on destination ≤a and in fact no larger than the minimum of source atoms. No claim that all tuples are good or that both whole sides are cross-pure.
+
+This gives a finite exact F--L signed join/union and a full-age real common stock, not just a matching. Also works inside any fixed old-core exact trace partition by subdividing source and each destination fiber and pigeonholing actual successful words. It cannot force freely chosen old words. No unconditional p-wide lower bound because a may be superpower-small in p. The bound is broad at the actual atom scale a^s.
+
+## 3. Persistent heavy-defect ranks on a broad atlas
+
+For any fixed h first choose the broad comparable locally sparse bank atlas of companion §3 with s0 sufficiently small depending on h. Degree-restored quotient J is actual, raw pushed prior degree O(y). Peel actual scope S_0 equal to atlas union: retain in S_{j+1}⊂S_j those x with some sign and some target bank for which its outgoing actual wrong-to-lighter mass within S_j exceeds δ w_min u_x or δ w_min v_x (δ=p^-large). For any level P_j=S_j\S_{j+1}, every row's outgoing wrong degree within that level has the required per-destination cap. Interlevel errors irrelevant when restricting to this one actual carrier.
+
+If μ(S_h)<1/4 and μ(S_0)≥1/2, some P_j has mass≥1/(4h). Restrict cells to P_j and discard each having retained fraction<1/(8h), so positive mass≥1/(8h) and width still p-wide. Relative local degree y_i inflated at most 8h and actual quotient raw degree cannot increase (normalization at most O(h)). Apply companion §2 and (5) with this mass bound; packet expenditure is p^-large despite per-destination factor k. Choose s0≪e^-20 h^-4 adjusted by fixed degree-restoration constant; gains ζ log(1/s0) beat 2ζ log O(h), r log O(h), and other fixed ζ terms. Thus score contradiction. Alternatively μ(S_h)≥1/4 for every fixed h with corresponding choice of initial local threshold. Every row on that surviving scope has a real age-full wrong fiber in S_{h−1} at its own atom-relative width and so on. Ties in atom orientation broken by a fixed total order, actual paths respect it. The finite h quantifier stands BEFORE local threshold/atlas choice; no growing h with fixed Rödl constant claimed. This is a persistent tree supply, not a simultaneous induced pattern between nonconsecutive levels.
+
+## 4. Fat relaxed lift on one actual apex under low per-row discrepancy
+
+Suppose a true trimmed atlas of banks B_j with nominal J is present and EVERY real label retained in a bank has discrepancy fraction ≤η into each other retained bank (measured on those true banks). Suppose one actual apex x outside the selected k target banks has for each j both:
+* a genuine b-stock W_j of labels adjacent to x (or nonadjacent in the opposite orientation), with μ(W_j)>0 and all labels belonging to the trimmed bank;
+* an opposite apex z-stock of μ≥w_j/2.
+
+This applies to a single bad row in companion §4 on a thin lifted stock when its heavy destinations are of one wrong sign relative to the nominal row; choose the corresponding opposite (right) stock. If the nominal maximum positive degree is o(L), almost all heavy destinations can be taken wrong-positive on nominal nonedges. True per-row error can be supplied before coupon argument by trimming each excessively wrong row: for k comparable banks and mean ordered cross error δ̄ with k δ̄≪η, total removed conditional mass is O(k δ̄/η); drop high-loss banks and recalculate denominator. No transfer from original big bank into tiny fibers is asserted.
+
+Select any m of these banks with m²η≤1/100. Independently sample z_j actual from its z-stock. Probability any z_i z_j wrong vs J is ≤O(m²η), since each other z law dominated by 2μ/w_j and each row controlled. For each j delete from W_j all labels whose actual adjacency to some foreign z_i differs from J_ij. For every fixed b∈W_j, probability of a deletion is ≤2(m−1)η by true discrepancy into the original broad z-banks, not into W_j. Expected sum over j of fractions deleted from W_j is ≤2m²η. By Markov and union bound, some chosen real z tuple has all z-z correct AND every W_j loses ≤half of its own actual mass. The retained W'_j are simultaneous: choose ANY b_j∈W'_j, all apex and foreign z-b signs correct. b-b and own z_i b_i signs genuinely unrestricted. If W_j had atom-relative mass lower bound of §2 or companion, W'_j retains the fixed-present motif property by (1). Thus obtain a robust actual negative/positive relaxed lift with many allowed replacements in each role on the SAME owner. It does NOT control b-b in W'_i×W'_j, nor prescribe arbitrary H-v as the index J.
+
+For an already lifted thin atlas in companion §4, choosing m as min(p^{d−γ},η^{-1/3}) gives a polynomial number of physical roles and simultaneous full-age b stocks. However repeating inside these much thinner stocks does not preserve per-row relative error or the p-wide rank floor; even if all b-b signs are free for this first relaxed lift, deriving the specific forbidden lift requires a prescribed index pattern. This is the actual remaining gap.
+
+## 5. Other verified routes, precise limitations
+
+Composition: on any real nonzero word B mass w≤y of bounded core, donors in the all-zero word D0. Suppose ≥half of B mass lies on atoms≥τ. If no strong mixer (both sign masses>D) exists, weak majority-complete donors have mass≤2y by positive-degree double-count over B. Trim heavy B labels with outside-to-D0 weak-majority-anti degree >4D/w, keep ≥w/4; real max stable packet there has weight a≥K(w/4)^s and size≤K^-1 τ^-s. Its unwanted common outside neighborhood has mass O(K^-1 τ^-s D/w). All donors touching it lie in this union, majority-complete, strong mixers M, or outside D0 of mass O_H(y). Exact matched-law gives α_u(T)≥1−μ(T^c) for any true residual T. Add true anticomplete stable witnesses to global budget 1 to force μ(M)≥a−w−O_H(y)−O(K^-1 τ^-s D/w). Thus many actual strong mixers into EACH such prescribed word if median atom not too tiny. Does not intersect mixer stocks. In max-neighborhood B=N(v), majority-complete outside rows are close twins of v (degree cap), hence excluded by prior metric gate if δ tiny and cluster of p-wide mass. This can force wrong-positive directional matching; no general common donor.
+
+Obstruction/audit: a thin lifted atlas with negligible mean error cannot have wrong graph excluding any fixed ordinary K_{R,R}. Independently sampled packet witnesses, for target dyadic atom level a, only O(k K^-1 a^-s) foreign selected roots of ≥a/2 atoms. K_{R,R}-free gives at most (R−1) binom(O(kK^-1 a^-s),R) targets adjacent to R such roots; target mass summed geometrically over levels is p^-ω. Bad targets depend only on foreign packets, so using (2) loses negligible expected normalized rank. Remaining descending-atom wrong graph has ≤R−1 earlier wrong neighbors, can use rank-color selection or bank-activation (constant R). Constant rank loss contradicts lifted norm on polynomially many indices. Stronger variant if every R distinct-bank roots have common error-neighbor mass in target level ≤a^θ, θ>sR fixed <1−s q_F: union bound on candidate tuples gives p^-ω mass, same contradiction. Thus some actual multi-bank R roots share a true age-full wrong stock among atom-capped labels, but their prescribed internal pattern has not been shown. This is another resource, not a proof of arbitrary H.
+
+Counterexample guardrails: a sparse prime graph can be constructed from large C5-free lexicographic powers of a split base with both sign-shattering gadgets, connected by bridges and given unique pendant leaves. It retains separate rich local words and globally prime structure but omits C5; a P4 core cannot have the specific endpoint-positive/middle-negative word that makes C5. It has large homogeneous ranks, violates the entropy hard floors/no-cover gates, and is NOT an EH counterexample. Pure homogeneous joins between present motifs cannot force a new absent prime graph in the stabilized substitution-closed age. A proof must deliver new mixed signs, not simply more complete wrong joins.
+
+## Status
+
+PROVEN: active-law regularity; actual atom-scale common wrong stock for finitely many simultaneous roles, when source fibers are given; persistent rank-relative defects on broad locally sparse atlas; robust fat lift of a true nominal graph with controlled per-row errors; plentiful thick destinations and conditional multi-parent resource on thin already-lifted atlas (companion and above).
+OPEN: derive from arbitrary normalized H-free owner either a broad PAYMENT-GOOD atlas or a literal lift of the SPECIFIC missing present type. In particular, conditional tiny wrong fibers have full finite age but may concentrate all mixed errors. Rank relative orientation pays light token errors, but strong defects remain, and the omission-class inequality on a quotient is available only following a true lift. No general forbidden-H embedding or polynomial EH exponent follows yet.
