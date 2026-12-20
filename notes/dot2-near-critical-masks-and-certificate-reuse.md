@@ -204,6 +204,19 @@ Nevertheless the full paired exact-product hitting-list property holds. In each 
 
 This example disproves a fixed-stock reverse from **saturation plus hitting-list availability, superpolynomial size, near-full rank floors and comparable bank ranks**. It does not have the full tilted hypotheses and there are alternative cheap stocks (e.g. disjoint old components with empty quotient). For a minimum normalized \(H\)-free failure it still makes sense to search over stocks.
 
+**Moving banks on the same adversarial host.** There is an exact diagnostic of which rebankings can help in this example. Using one common mask and the same $\theta$, with high probability simultaneously for every equal-bank partition of the whole inflated population (even chosen after the mask),
+\[
+ \min_J K(E_J)=H_{\rm Sh}(\mathrm{bank}\mid\mathrm{outer\ role})+O(1). \tag{5}
+\]
+Here outer roles are the $r=4(P+k)$ physical clique positions of the old $P_4[K_P]$ components, each now of order $s=Pd$; the conditional entropy uses an actual uniform vertex. Test completeness at scale $2d$: any two disjoint $2d$-subsets in one role have at least $2d^2$ real edges between them (at most $d$ possible missing pairs per label inside its substituted module). Two $2d$-subsets in distinct nonadjacent roles have only nonedges. Whp at least one pair of the relevant bit is tested in **every** such case, since $\theta d\gg\log z$ and there are at most $r^2 z^{4d}$ choices.
+
+Write $n_{ci}$ for the physical number of labels of role $c$ in bank $i$. For a single $E_J$-independent set $X$, call a cell active if $X$ contains $\ge2d$ labels there. A bank active in at least four roles must have $J$-bit $0$ toward every other active bank: some role of the first is outside the closed role-neighborhood of any active role of the second, because this closed neighborhood has size at most three. It therefore cannot share an active role with any other bank, since sharing would force bit $1$ by the simultaneous tests. In all there are at most $r+3k$ active cells. Give each label in cell $(c,i)$ weight $w_x=s/(n_{ci}+kd)$. Active cells contribute at most $s$ each to the weight sum on $X$; light cells contribute at most $2s/k$ each. Thus $\sum_{x\in X}w_x\le s(3r+3k)$ for every $X$. For any independent-set law with label marginals $a_x$, Jensen gives
+\[
+ K(E_J)\ge \mathbb E_x\log w_x -\log(3+3k/r)
+ \ge H_{\rm Sh}(\mathrm{bank}\mid\mathrm{role})-\log2-\log(3+3k/r).
+\]
+The last step uses $\mathbb E_x[kd/n_{ci}]\le rk\,kd/(rs)=1$ over nonempty cells. In the other direction take $J=0$; choose a random opposite stable role pair in each old component and, in each chosen role, retain the labels from one random bank chosen in proportion to its occupancy in that role. This is a true independent set of inspected errors with inclusion probability $n_{ci}/(2s)$, giving the matching upper bound in (5). In particular only rebankings that make the bank index informative about the actual role can obtain a fixed logarithmic entropy saving in this model. The inherited normalized host is not known to provide any such physical role partition.
+
 ## 6. Status and handoff
 
 - **PROVEN:** the weighted unmasked dispersion (2), a sign- and codegree-sensitive universal check at rate $R p^{-e+o(1)}/b$ and bound (3), a growing-girth option, real induced paths with joint center tuples in the high-codegree branch, a new large neutral stock with exact private pivots, and near-linear treewidth of the real disagreements on every polynomial-width substock.
