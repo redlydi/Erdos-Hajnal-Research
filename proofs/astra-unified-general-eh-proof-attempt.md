@@ -10,6 +10,8 @@ In the sparse orientation write $p=z/(1+\Delta)$ on the normalized graph of orde
 
 The main result below permits decisions about sharing a root **after** the real labels have been fixed. The number of available copies and the number of choices of a common root are both polynomial in the sparse degree parameter. As an application there is one length, 3 or 4, working for **all** bounded-degree graphs up to a polynomial order, including all their cycles simultaneously. A second application extracts one downward closed family of joint demands, with witnesses for its faces and whole-bank misses for its minimal nonfaces. The last section gives a limitation even for an operator iterated without a size bound.
 
+The [global coherence update in §7](#7-global-coherence-update) gives a separate conditional route for arbitrary targets and three estimates on actual physical supports. The general implication remains open.
+
 ## 1. Inputs and quantifiers
 
 Use the following results and no conjectural extensions of them.
@@ -137,3 +139,28 @@ The [newer Dot-1 §5](https://github.com/redlydi/Erdos-Hajnal-Research/blob/7685
 Consequently any triangle-free graph of minimum degree at least two with no matching cut can first occur only inside one input job. For instance take the crown $Q=K_{5,5}$ minus a perfect matching. In a cut with crossing degree at most one, each vertex must have at least three opposite-shore neighbors on its own side. Each nonempty side must therefore contain at least three vertices of **each** shore, impossible for two sides. Thus the abstract rule preserves exclusion of $Q$ through arbitrarily many finite rounds, even starting with all proper induced subgraphs of $Q$. This is a counterexample to a proposed inference from the rule alone. It does not construct an EH-failing graph, or show the singleton outcome can persist on normalized owners.
 
 **What remains open.** A sufficient missing step for this route is to force, for some recurrent input $J$ of bounded size, a realizable assignment of §5 containing the oriented $H$, or a family of actual compatible large subsets paying the rank inequality above. In particular it would suffice to force a face containing the entire requested neighborhood on one $H-v$ packet. The elementary exclusion argument in §2 shows how strong that demand is. No proof forces it. The polynomial order in §4 is in $p=z^{o(1)}$, so it gives no fixed power of $z$. No general exponent is claimed.
+
+## 7. Global coherence update
+
+See [Local switches, the entropy of physical rectangles and simultaneous stars](../notes/astra-global-coherence-and-clique-toggle-closure.md) for all proofs, constants and counterchecks. These arguments use the two separate rank floors on the normalized graph in §1. The array itself never supplied ranks on the sets of its representatives.
+
+**PROVEN.** On $s$ disjoint physical banks of relative width at least $p^{-D}$ condition independent uniform labels on a homogeneous transversal of one fixed bit, an event of probability $P>0$. Describe every selected pair by a monochromatic rectangle containing it, with the same rectangle name at both ends. Let $T_i$ collect the names incident with job $i$ and $X_i$ be its actual label. Then
+$$
+ \frac{\log s}{t}\le D\log p+\frac{2\log(1/P)}s+
+              \frac1s\sum_i H(T_i\mid X_i).
+$$
+The crucial fact is that both endpoints share a message. The chain rule counts its entropy twice, while the actual physical intersection of all sides named at a job is still homogeneous to the other intersections. For pair-dependent tables $g_{ij}\oplus f_{ij}(x)\oplus f_{ji}(y)$ the last term can be zero even if there is no common binary partition at any job.
+
+**PROVEN.** On $\Theta(p)$ private edge jobs one can select a common word with bank widths $zp^{-1-o(1)}$ or larger. For any fixed $q\ge3$, at least $p^{q-o(1)}$ ordered job tuples admit stars with every possible center job on the very same stable banks. Per tuple, $p^{1-o(1)}$ records of each center type can be selected simultaneously, with no cross-record contacts. Within a star the leaf signs are retained as an actual graph, not prescribed. A joint law on one record per center has all site atoms at most $p^{1+o(1)}/z$ for many tuples. In particular these are simultaneous options with one center supplying several other jobs. Identifying that center with the leaves of other stars would change the constraints. The cyclic shift example in the note shows the obstruction even for perfect individual matchings.
+
+**PROVEN, given the physical sockets.** If the two remaining roles have $d$ distinguishing palettes of sizes $s_i$ as in the note, each pin sees at most $\delta z$ candidates, and the target is absent, the fraction of the owner touching all palettes is at most
+$$
+ O_d\left(\prod_i(1+\log s_i)\right)\delta^{1-(d+1)t}
+$$
+for $d>0$ and sufficiently small $t$. Grouping singleton pins by the candidate mass they cover removes the earlier power of $\prod_i s_i$. This estimate needs the actual cross-palette signs, which the stars do not furnish.
+
+**CONDITIONAL.** A bounded test suffices in place of one global orientation. On $k\ge p^\gamma$ wide banks sample independent baseline labels. Fix a pivot job. For a uniform $h$-set containing it, where $h=|H|$, require that the graph after every Seidel switch, or alternatively every single clique toggle, be obtainable on actual labels of those jobs, with failure probability at most $p^{-\xi}$. The labels may depend on the tested set and switch. Take $0<\theta<\min(\gamma,\xi/(h-1))$. All the tests hold simultaneously on a random $p^\theta$-subfamily containing the pivot with high probability. Its larger constant-bit pivot shore omits a specific smaller graph unless $H$ lifts. Minimum order gives a homogeneous set of order at least $s=\lfloor p^{\theta c_*/2}\rfloor$, with $c_*>0$ the smaller-target exponent from the note. Some fixed set and bit therefore have $P\ge1/(4\binom{k}{s})$. On this event the inequality above requires average conditional row entropy $\omega(\log p)$ for every rectangle scheme.
+
+**OPEN.** It would suffice to force the bounded test and an $O_H(\log p)$ average row description for all homogeneous events at that probability threshold on the **same** banks. On most unrefined private subfamilies with $s=p^\beta$, $0<\beta<1/2$, the stable event already has probability $1-o(1)$ and the row cost is necessarily superlogarithmic. Applying the cheap description to those banks would be false. No argument yet forces a suitable refinement or pays that cost by another contradiction. There is no general $\delta(H)$ from this update.
+
+**Branch audit.** Initial inputs were [Dot-1](https://github.com/redlydi/Erdos-Hajnal-Research/commit/3133bec6f4f6fcd1cfeb0114d611a6b910d03471), [Dot-2](https://github.com/redlydi/Erdos-Hajnal-Research/commit/a2a771a9cb1d8ed9e68bc92666ec734a34ac896a), [Dot-3](https://github.com/redlydi/Erdos-Hajnal-Research/commit/7da4d668ed866c4b25b402d259d7b4907dbbeba4) and [the original array](https://github.com/redlydi/Erdos-Hajnal-Research/commit/60187f9748026b43ac3534ede29aa1614d8baff2). The companion note also compares the subsequent physical flows, asymmetric tables, joint minimum and round 34 socket cover at their pinned revisions. No step assumes the existence of near-factorial puncture laws, counts rare conditional positive signs as independent, or applies ordinary EH to an ordered smaller target.
