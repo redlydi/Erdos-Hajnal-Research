@@ -62,7 +62,25 @@ Take constants \(0<e<a\) and \(0<\gamma<e\). Independently inspect each unordere
 
 Hence deleting even \(o(s p^{\gamma/2})\) inspected errors inside each such \(X\) cannot leave an independent set of size \(bp^e\). In particular the original entropy obstruction remains valid after any adversarial deletion with at most \(p^{\gamma/2}\) wrong entries incident to each label, by counting edges (at most half the degree sum). This quantitatively sharpens the regime available to the global cover: the sampling exponent can approach \(e\) from below rather than being preset at \(e/2\), and the test proves local supersaturation, not just absence of independent sets. It remains a lower/rigidity result, not a way of forcing the desired entropy saving.
 
-## 3. What the two continuations do and do not combine
+## 3. An adaptive-job compression barrier with a growing test budget
+
+This concerns the **other** possible finish in Astra §4: approximate the true neighborhood of \(x\) by requiring a row to hit its job-dependent replacement banks. Use Astra Theorem 3 and fix its dictionary with exponent \(D'\) and \(B_0\) large enough for \(C>4\); every bank \(B(x,J)\) is an intersection of at most \(f-1\) dictionary sides. Let \(m'\le p^{D'}\) be its rectangle count. Fix \(0<\beta<1\), \(L_0>2\), and set
+\[
+ s=\left\lfloor \min\left\{
+ \frac{\beta}{4(f-1)(D'+1)t},\,
+ \frac{\log_p z}{4(f-1)(D'+1)}
+ \right\}\right\rfloor,\qquad
+ b_*=L_0+s(f-1)\log_p(2m'+1).
+\]
+Except on a set of order at most \(zp^{-L_0}\), each \(x\) has every intersection of at most \(s\) of its own banks of size at least \(z p^{-b_*}\). Indeed there are at most \((2m'+1)^{s(f-1)}\) intersections of their constituent sides; discard all labels in undersized intersections. This proof includes choices of jobs or \(x\) made adaptively after examining the dictionary. The threshold is of superconstant size because \(b_*\le L_0+\tfrac14\log_p z\) for large \(p\) (increase \(D'+1\) initially if necessary).
+
+For any such \(x\) and any at most \(s\) chosen jobs, let \(B\) be their common bank intersection, and trim \(B\) to \(\lfloor z p^{-b_*}\rfloor\) labels. All rows \(w\) in its **open** neighborhood hit every chosen bank. Since \(Z\setminus N[B]\) is disjoint from and anticomplete to \(B\), independence inheritance gives
+\[
+ |N(B)|/z\ \ge\ (|B|/z)^t-|B|/z .
+\]
+For \(t b_*\le\beta/2\) eventually this lower bound exceeds \(p^{-\beta}\). (For the empty chosen list all rows pass without calculations.) By Astra's unrestricted reconstruction theorem, outside a further \(zp^{-C/2}\) exceptional labels \(x\), all-job hit support has width at most \(p^{-1}+p^{-C/2}+1/z\). Thus every adaptive list of up to \(s\) tests has at least \(p^{-\beta}/2\) relative **false positives versus the all-job test**, for almost every \(x\). The test budget grows with \(p\), at the minimum of the inverse inheritance exponent and the absolute size scale. This does not control how many distinct sides are actually needed after that budget, or provide an all-job lower bound: it precisely separates the short conjunctions from the reconstructed neighborhood.
+
+## 4. What the two continuations do and do not combine
 
 The same-owner exactness from Dot-2 and Astra allows the dictionary cube to live on the original sparse inheriting owner, without asserting a relative upper degree bound on a new scope. The cube records every positive and negative **OR** pattern against a growing collection of column banks, with polynomial-to-subpolynomial physical width costs and high rank on the row cells. The marks of §1 do not by themselves yield a fixed tuple of actual representatives that serves all those pattern cells. In particular intersections of the different private witness pools, or any controlled finite pattern among the row cells, require new information. The degree floor and the original sparse orientation alone do not equate bank hits with fixed label adjacency.
 
