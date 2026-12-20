@@ -61,6 +61,24 @@ As a convenient near-full domain, remove the actual stable and clique unions and
 
 What this proves is simultaneous signed TOUCH of high-rank packets, not uniform signed incidence to them. Crucially, arbitrary positive and negative role banks with cross signs cannot be presumed to be subsets of a shared stable/clique witness. When (J) is used on packets of original rank much smaller than t, higher-order failure signatures can have negative log-partition gain; conditionally tiny width does not solve this.
 
+
+### Rare-event bound for the full physical signature, at an arbitrary number of packets
+
+For any family \(\mathcal A\) of signatures, apply (J) to the actual stock of donors whose signature belongs to \(\mathcal A\), not to an independently randomized signature. If that stock has old mass \(z>0\), Gibbs minimization and \(\nu(S)\ge0\) give the uniform tail bound
+\[
+  z\ \le\ \exp\!\left(\frac{\xi}{t}-\frac{\log\Psi}{qt}\right)
+                 \sum_{\omega\in\mathcal A} P_\omega^{1/t}.             \tag{T}
+\]
+There is no \(o(1)\) guard penalty hidden in (T); arbitrary real guards may restrict the stock further. In particular partition a saturated stable witness into k packets of original rank at most \(2/k\). Such a partition exists with k nonempty packets for \(1\ll k\ll p\): cut its cumulative weights at the k−1 equally spaced rank thresholds; the maximum individual \(u_x\le y+\mu_{\max}\) proved above guarantees the maximum packet weight. For a donor outside this witness, if it hits at most L≤k/2 packets, then \(P_\omega\le 2L/k\). Hence
+\[
+  \mu\{z:\text{hits at most }L\text{ packets}\}
+   \ \le\ e\,\left(\frac{e k}{L}\right)^L
+                     \left(\frac{2L}{k}\right)^{1/t},                  \tag{U}
+\]
+where the set on the left excludes the witness and \(L\ge1\). The binomial sum bound follows from evaluating \((1+x)^k\) at \(x=L/(k-L)\le1\) and the standard entropy bound \(e^{kh(L/k)}\le (ek/L)^L\). The exact clique/negative counterpart uses a clique partition with maximum original packet weight \(2/k\), if such a partition exists; large clique atom weights are not silently split into labels. Multiplying the two counting bounds inside (T) is valid when BOTH conditions are imposed simultaneously, since the total possible signed signatures is bounded by the product of those two counts; this is not independence.
+
+For \(k=\lfloor p^\delta\rfloor\), any fixed \(0<\delta<1\), and \(L=\lfloor c/t\rfloor\) with \(0<c<1\), (U) is at most \(p^{-(1-c-o(1))\delta/t}\) along the old regime \(1/t=p^{o(1)}\). Thus almost every actual old donor touches \(\Omega(1/t)\) different stable packets. This is stronger than only existence of a single common donor at a predetermined bounded scale, but gives no prescribed subset of the hit packets and no lower bound for the weight of an individual contact. Indeed the sparse orientation still gives \(\int u(N(x)\cap I)\,d\mu(x)\le y\) by Fubini, for this same saturated witness I. No full mixed extension is deduced from large touch count.
+
 ## 3. Exact integration gap
 
 The new wide atlas does give repeated, genuinely common-root, two-sign failure certificates on actual original labels. The entropy gate is strict and applies to joint signatures if the relevant packets use simultaneously additive ranks, or if the original near-full donor stock has the explicitly degree-balanced failure partition of the first round-43 note. Neither input has been proved for the rectangles obtained by part 1: the certified source is a thin portion, separate usable portions need not coincide, and an opposite interface can be abundant without being a module or satisfying the original small deletion budget. No such input is inferred from pairwise support, many destinations, or saturation of unrelated witnesses.
