@@ -1,0 +1,49 @@
+# Round 30 — stationary actual transport across guard-coordinate fibers
+
+PROVEN finite rank/Hall mechanism. This improves the external-apex marginal: on a true one-hit stock, the receiving old law can be made the SAME as the sending law, up to polynomially small marked failure, while excluding every source's own guard index simultaneously. The theorem does not assert that a stationary receiver hits both private wings.
+
+## 1. Random coarsening pays a rook-type forbidden-edge stock
+
+Work in the original entropy owner with stable cap alpha_u<=1, f_x>=K0 mu_x^s, K0=e^(-xi)p^(-xi), s,xi=o(1). Let C be an actual stock of old mass w>=p^-beta0 (fixed beta0<1), with r fixed actual coordinate maps on C, each coordinate fiber of absolute old mass <=y=1/p. The coordinate labels may be actual one-hit probe slots. If U subset C and EVERY true edge in U has endpoints sharing at least one of their r coordinates, then for every fixed beta<1, eventually
+
+    mu(U)<p^-beta.                                                     (SC1)
+
+Proof. If m=mu(U)>=p^-beta, assign each real coordinate value independently one of k colors, separately for each coordinate, k=floor(p^((1-beta)/(3r))). Define the r-coordinate diagonal bins U_t={x in U: all r colors equal t}, t=1,...,k. Distinct bins cannot share ANY coordinate value and so are literally anticomplete. E mu(U_t)=m/k^r. Pairs with no common coordinate contribute zero covariance to their two indicators; pairs sharing some coordinate have total original product mass <=r m y by the actual fiber cap, and joint selection probability <=k^-r. Hence Var(mu(U_t))<=r m y/k^r. Relative variance <=r y k^r/m=o(1). On some coloring at least k/2 bins have width >=m/(2k^r). Their actual stable rank sum >=k/2 K0(m/(2k^r))^s>1, a contradiction. This coarsens even astronomically many original tiny cells, without treating code labels as real vertices or requiring any lower individual cell width.
+
+More generally if r grows slowly with r s=o(1) and log r=o(log p), choose log k=c logp/r with c small relative 1-beta; require log k→infinity and log k dominating xi log p + s log p for the final rank contradiction. These are quantitative premises, not automatic for arbitrary number of probes.
+
+## 2. Nearly exact stationary guard-negative apex (Hall)
+
+On C make a bipartite graph of two copies of its actual labels, allowed edges being literal positive graph edges with ALL r code coordinates different. Under the normalized old conditional prior mu_C on both copies, a transport of mass 1-p^-Omega(1) exists with both marginals dominated by mu_C. Indeed for any left source subset S, let T be the union of actual allowed targets, and U=S\T. No allowed internal edge in U exists, so (SC1) gives mu_C(S)-mu_C(T)<=mu_C(U)<=p^-(beta-beta0) for fixed beta∈(beta0,1). All Hall deficits are thus polynomially small. By finite max flow get the claimed sublaw, and symmetrize it (allowed graph is symmetric). Complete to a full coupling with exact equal marginals by matching the failure deficits (mark these pairs as failures, do not claim their signs).
+
+For actual one-hit donor C under r probe lists, source Y's chosen markers are exactly its own hit indices. Successful receiver X has actual XY edge and misses ALL these genuine physical markers; repeated marker occurrences inside a list cannot give different occupied unique hits. Both unconditioned marginals are now exactly mu_C after marked completion, rather than a merely p^o cap on the apex. This conclusion needs no prior PT1 erasure, though it does not pin an arbitrary external guard tuple. Under the true stock eligibility conditions, it is a guard-negative common-positive physical record with stationary marginals.
+
+## 3. Capped version with marked source labels and u-relative forbidden leakage
+
+This generalizes the decoder Hall argument: no assumption that a source's forbidden marker set is chosen deterministically. Let a source type z accompany actual label y, and let rho(y,z) be any subprobability whose y marginal is <=mu_y. All source/target labels lie in a true code stock C whose coordinate fiber masses are <=1/p, as above. Define GOOD actual positive receiving edges (y,z) -> x. Every actual positive edge that is not GOOD must either share at least one real coordinate with y OR belong to a true leakage set of x whose old mu-mass is <=epsilon u_y, for EVERY type (y,z). The leakage sets may depend arbitrarily on its actual type. This is a meaningful rank-relative hypothesis, not a density assumption.
+
+For r fixed choose k=floor(p^(1/(4r))) and A0=(1-s)K0. Let D0 be a positive parameter (not the donor set) satisfying
+    D0 <= c min(A0 k^(1-rs), 1/epsilon)
+for a sufficiently small absolute c, with no second restriction when epsilon=0.
+PROVEN: there is actual GOOD-positive transport of total mass at least rho(total)-O(1/D0), source marginal <=rho, receiving marginal <=original mu restricted to C, and individual edge cap at most
+    C D0 rho(y,z) mu_x / max(u_y,u_x).                                 (SC2)
+
+Detailed all-cut proof. Consider arbitrary cut: source types S, receiver T subset C. Define sigma_y=sum_{z:(y,z) in S}rho(y,z) for y NOT in T, zero otherwise; sigma<=mu. Set sigma=sum sigma_y>=rho(S)-mu(T). Randomly coarsen the global actual C coordinates as in §1. For each t let B_t be the global diagonal bin of C with all colors equal t. E mu(B_t)<=1/k^r, variance <=r y/k^r. Reject colorings where some mu(B_t)>2/k^r. By a union bound probability of rejection <=r y k^(r+1)=o(k^(1-r)) for the chosen k. Thus for arbitrary fixed sigma the expected sigma-mass of the diagonal bins on retained colorings is >=(1-o(1)) k^(1-r) sigma. This uses only the crude bound sigma on a rejected outcome; no independence after conditioning.
+
+For each retained bin of positive sigma_i=sum_{y in B_i}sigma_y, choose a TRUE equalized stable packet in B_i cap {sigma_y>0} with weighted inclusion b_i sigma_y/sigma_i, b_i=A0 sigma_i^s. Existence follows from old rank >=K0 sigma(U)^s since sigma<=mu, by the price-integral argument. Independently activate packets at rate C0 sigma_i/b_i with C0=D0 k^(r-1). This is <=1 since sigma_i<=2/k^r and the chosen D0 bound. Expected original selected weight on retained colorings >=(1-o(1))D0 sigma. For each included y choose one of its actual source types z in S from its conditional sigma law; this choice is independent of other packets. Between distinct diagonal bins no coordinates are shared, so every true positive cross edge is either GOOD for the source type or an actual rank-relative leakage edge. Delete the cheaper old stable weight endpoint of all actual crossing conflicts (counting both directions is harmless). For two vertices whose full coordinate values are different in every coordinate, probability of being in distinct diagonal bins is <=k^(2-2r); otherwise it is zero. Conditional on the coloring, weighted inclusion of each independently selected endpoint is at most C0 sigma_y (and source typed weight C0 rho(y,z)); the other end's sigma_x<=mu_x. Thus expected deletion cost is bounded by
+
+    D0^2 [ B_cut + epsilon sigma ],
+    B_cut = sum_{(y,z) in S, x not in T, GOOD edge}
+                   rho(y,z) mu_x/max(u_y,u_x).
+
+The leakage term uses max>=u_y and the true row leakage budget. Counting every crossing edge at least once gives an upper bound; duplicate deletions only reduce the real cost. Selected within-bin packets were already stable and bins disjoint. The remaining real stable rank is <=1, hence
+    1 >= D0 sigma/2 - O(D0²) B_cut
+with small c in D0 epsilon constraint (or choose a larger absolute constant to cover ordered pairs). Rearrange: rho(S)-mu(T)<=O(1/D0)+O(D0) B_cut. These are all finite mincut inequalities for the specified source, receiver, and edge capacities, proving SC2. No lower atom scale and no individual code-cell width required.
+
+In particular for exact own-coordinate exclusion (epsilon=0) and fixed r, D0=p^c1 for small c1>0 is admissible. For old source/target prior mu_C normalize by w (the marked failed mass becomes O(1/(D0 w))); thus a useful polynomial-small failure follows when w is near-full or w>=p^-beta0 with beta0<c1. The UNCAP version §2 works for ANY fixed beta0<1 by choosing k relative to that width. If a capped version is needed for broad w=p^-beta0 with beta0 larger than c1, apply the same proof to actual conditional measure with inherited relative rank constants and fiber bound y/w; then explicitly track C's normalized old rank and cap, rather than silently promoting SC2's normalization. With p-power-small rank-relative epsilon and suitable scales, all edge and projection caps are fixed-power multiples of old mu_x mu_y/max(u_x,u_y), hence compatible with Astra's atom-usable viability pruning once the relevant signed relation already has positive successful mass.
+
+## 4. Limitation and next use
+
+SC2 is a genuine globally paid marked-type decoder mechanism: no common class of source types or common forbidden lists is required when the bad contacts are in true own-coordinate fibers plus old-rank-small leakage. It can produce broad actual pointwise-capped flow on shared physical labels. But the missing private-wing contacts are POSITIVE constraints, not just forbidden collisions. A source stock in the actual 11 wing and an apex in another code cell may have no neighbors in either particular 10/01 wing even with exact stationary marginals. Local star forests allow that. One still needs a joint transition/capacity inequality for all three required edges or a rank argument that excludes the highly correlated supported code graph. Do not equate exact marginal stationarity with conditional independence, and do not infer a 3-edge path in a local code graph from three separate transition marginals.
+
+No strict overlap closure or full EH claimed.
