@@ -45,3 +45,23 @@ If \(N_J(S)=\varnothing\), there is one group and no probes are needed. Actual i
 
 The new clause genuinely serves multiple donors at one shared positive default without ever pretending that separate positive witnesses imply intersection. It works because a class is deliberately supplied from ONE actual marker cell. If two demands overlap without being identical—for instance defaults demand \(T_1=\{1,2\}\) and \(T_2=\{2,3\}\)—this grouping can neither keep the shared demand and separate the forbidden bits, nor repair an edge internal to S. Alternately assigning one of the classes loses at least one truly required bit. Neither the global mixed scope nor a collection of separate pair flows makes these profiles equal or disjoint. Thus this closes a larger conditional missed-role family, not the general arbitrary-H gate. No Lean compilation.
 
+
+## First nonidentical overlap reduces to a true local corner, not merely two nonempty words
+
+There is a precise alternate normalization of the probes that exposes the first unresolved pattern. In each relevant coordinate, after dyadic binning with neighbor fraction in \([a_j,2a_j]\), use one marker if \(a_j\ge1/4\) and \(\max(1,\lfloor 1/(2a_j)\rfloor)\) otherwise. For any fixed actual donor the probability of EXACTLY ONE hit in that coordinate is bounded below by an absolute positive constant: in the second case the mean is bounded away from zero and is at most 1, with individual probability ≤1/2; the one-marker case is immediate. Marking is independent across watched coordinates conditional on the actual donor. Fix one actual marker system that retains a constant fraction of the binned D where every coordinate has EXACTLY ONE hit. Each retained row has an actual code whose j-th value is the occurrence index of its unique true positive marker in \(B_j\). Every single-coordinate fiber has old mass at most y. The cells may be thinned as before; no product assumption is imposed on the code law.
+
+For independent S, a sufficient true local test at an actual apex x is now the following finite colored incidence pattern. For every watched j choose a marker index \(\ell_j\ne\mathrm{code}_j(x)\). Choose distinct actual \(y_i\in N(x)\cap D\) such that
+\[
+  \mathrm{code}_j(y_i)=\ell_j
+             \quad\Longleftrightarrow\quad i\in N_J(j)\cap S .
+\]
+Then choose those SAME real markers as defaults. The missing-role weak bounds, other guards and Cartesian bits give the actual relaxed lift exactly as above. If several choices use the same code cell, genuinely distinct neighbors must be supplied in that cell; a name is not a label.
+
+For the first partial overlap, \(S=\{1,2,3\}\), with exactly two watched coordinates a,b satisfying \(N_J(a)\cap S=\{1,2\}\) and \(N_J(b)\cap S=\{2,3\}\), there is an exact target template in ONE local code graph. Take the bipartite graph of the two code coordinates of ACTUAL neighbors \(N(x)\cap D\), discarding edges whose left or right coordinate equals x's corresponding code. A three-edge path in this graph can be written
+\[
+        (A,b'),\quad(A,B),\quad(a',B),\qquad a'\ne A,\ b'\ne B .
+\]
+Its three edges are distinct realized code cells of true neighbors of the SAME x. Select one real neighbor for each replacement. Markers A and B have exactly the required overlapping presence vectors and miss x. Thus the relaxed lift occurs. Conversely for the purpose of this test, if the index is unliftable, this local code graph has no ordinary three-edge path, so every nonempty component is a star (an edge with both endpoints of degree≥2 would already yield the path). The test cannot be bypassed by claiming that two touched code coordinates are independent. Globally, arbitrarily many tiny code cells may lie on a matching, with both coordinate max atom masses as small as desired, and give no corner at any level. The missing next inference must use original rank/graph constraints to defeat such local star or matching structure; it does not follow from the number of codes or the per-marker degree cap.
+
+For more than two overlapping default coordinates the corresponding exact target is a fixed incidence pattern in the actual hypergraph of NEIGHBOR codes of one x—not in the union of separately available code words. This exposes the higher-order compatibility obligation without asserting it follows from the present entropy theorem.
+
