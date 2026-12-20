@@ -103,5 +103,30 @@ for(let mask=0;mask<512;++mask)for(let k=0;k<=3;++k){
   assert(m1===e1 && m2===e2,"literal signed word moments");
   ++momentChecks;
 }
-const result={mixedTwo,codes,factorChecks,factorShattered,tripleWords:tripleWords.sort(),stableWords:stableWords.sort(),twoSignHub,hubSingle,neutralChecks,neutralSubsets,momentChecks};
+
+let robustNeutralChecks=0,robustNeutralSubsets=0;
+function list6(n,visit){
+  const q=[];
+  function go(x){
+    if(q.length===6){visit(q);return;}
+    for(let i=x;i<=n-6+q.length;++i){q.push(i);go(i+1);q.pop();}
+  }
+  go(0);
+}
+for(let L=1;L<=4;++L){
+  const n=6+L,S=rng(L+6).map(i=>n+i),T=rng(L+6).map(i=>n+L+6+i),g=G(n+2*(L+6));
+  for(const [a,b] of [...pairs([0,1,2]),...pairs([3,4,5])])add(g,a,b);
+  add(g,2,6);add(g,5,5+L);
+  for(let i=6;i<5+L;++i)add(g,i,i+1);
+  for(const a of S)for(const b of T)add(g,a,b);
+  const pref=(a,arr,e)=>{for(let i=0;i<=e;++i)add(g,a,arr[i]);};
+  for(let i=0;i<3;++i)pref(i,S,i);
+  add(g,0,T[L+4]);add(g,1,T[L+5]);add(g,2,T[0]);
+  for(let i=1;i<=L;++i){pref(5+i,S,2+i);pref(5+i,T,i);}
+  pref(5,S,L+3);pref(5,T,L+3);
+  pref(3,T,L+1);pref(4,T,L+2);add(g,3,S[L+4]);add(g,4,S[L+5]);
+  list6(g.length,q=>{assert(!prism(g,q),"endpoint-core neutral delay guard");++robustNeutralSubsets;});
+  ++robustNeutralChecks;
+}
+const result={mixedTwo,codes,factorChecks,factorShattered,tripleWords:tripleWords.sort(),stableWords:stableWords.sort(),twoSignHub,hubSingle,neutralChecks,neutralSubsets,momentChecks,robustNeutralChecks,robustNeutralSubsets};
 console.log(JSON.stringify(result));
