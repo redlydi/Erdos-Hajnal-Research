@@ -42,3 +42,16 @@ The bracket is nonnegative by concavity of D_st and true support restriction; it
 ## 4. Overlap with FI and the upper-quantile interception
 
 The root FI lemma independently handles ordinary multi-marker incidence on any broad Z. OC handles the prefix union even when its individual markers have tiny u: no assumption that ordinary error divided by u is small. These two alternatives complement the fixed-product common pin and upper-quantile list restriction (see low-income-pinned-panels). But they still require two real broad return kernels on the SAME W, and a way to make OR or CI strict if W is not nearfull. A common receiver for the two returns is not supplied by their separate stationary marginals. Low-income full marked closure remains open.
+
+## 5. All-price entropy composition from the true star-union cut
+
+Let S,W disjoint and rho_A,rho_W any actual priors. Suppose rho_W(N(I))≤delta for EVERY genuine stable I⊂S. This is precisely OC after normalization on W. For 0<beta<1 let rho=beta rho_A+(1-beta)rho_W supported on O=S∪W. Define D=D_st+D_cl. Then
+    D(O,rho) >= beta D(S,rho_A)+(1-beta)D(W,rho_W)
+                 +H_bin(beta)-E(beta,delta),
+    E(beta,delta)=[beta+(1-beta)delta]
+          H_bin((1-beta)delta/[beta+(1-beta)delta]).       (ACone)
+Proof. Choose optimal local stable prices r_A,r_W at their actual priors, whose actual independent saturated witness packets I,J have weighted inclusions rho_A,rho_W. For ANY feasible stable price a' on O let R_i=a'_i/r_i, A=E_rhoA R, p_i=Pr(i∈N(I)), d=E_rhoW p_i≤delta, C=E_rhoW[(1-p_i)R_i], B=E_rhoW[p_i R_i]. The actual stable I∪(J\N(I)) gives A+C≤1; J gives B+C≤1. Jensen separately on the true split weighted by p_i and 1−p_i yields
+    beta E_rhoA log R+(1-beta)E_rhoW log R
+     <= beta log(1−C)+(1-beta)[(1−d)log(C/(1−d))
+                                       +d log((1−C)/d)].
+Maximizing C amounts to binary entropy, value −H_bin(beta)+E(beta,d)≤−H_bin(beta)+E(beta,delta). The identity follows by expanding the two binary entropies; E increases in d (derivative log(1+beta/((1−beta)d))*(1−beta)). Limits at zero use usual conventions. Clique optimum restricts feasibly to each actual bank, so summing proves ACone. For fixed beta the loss is O(delta log(1/delta)), giving essentially the exact anticomplete entropy toll on original weights WITHOUT claiming all individual rows are physically anticomplete. If used in a real prior partition channel, charge the original selector and row regularizer. This strengthens OR/CI but does not establish a profitable redistribution to beta=1/2 for arbitrary narrow physical banks.
