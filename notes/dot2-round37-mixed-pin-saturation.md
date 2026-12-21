@@ -5,8 +5,8 @@ PROVEN for zero joint contact on the stated pin geometry. The approximate extens
 ## 1. Mixed pin cleaning at a real common donor
 
 Adopt original Astra35 owner. Disjoint marker banks A,B outside D. Fix q in D, b in B with qb an edge; fixed probability rho on A cap p^O mu, supported on actual neighbors of q. A real U0 subset D cap N(q) has old mass >=p^-B0. Suppose every x in U0 has d<=rho(N(x))<=2d, d>=p^-D0, and every a in supp rho has mu_U0(N(a))<=p^-eta0, eta0>0 fixed. Assume for every a in supp rho there is NO true external three-wing apex negative to a,b (donor-donor bits free). Then there is a real U subset U0 of relative width p^-o(1) such that, for every fixed D1>0, eventually
-    mu_U(N(b))<p^-D1 OR mu_U(U minus N(b))<p^-eta0/4.       (MS)
-Here and below p^-eta0/4 in an exponent means p^{-(eta0/4)}.
+    mu_U(N(b))<p^-D1 OR mu_U(U minus N(b))<p^{-eta0/4}.       (MS)
+
 
 Proof. Choose theta=sqrt(t) and minimize alpha(S)/mu(S)^theta over nonempty S subset U0, giving U. From the old baseline alpha(S)>=K mu(S)^s and alpha(U0)<=1,
     mu(U)/mu(U0)>=(K mu(U0)^s)^{1/(theta-s)}=p^-o(1).
@@ -32,3 +32,11 @@ Proof. If not, dyadically bin the hit probabilities on the offending hole rows t
 For fixed pins, if one has a quantitative replacement for zero corner that makes the total rate of the literal bad events in the proof <=p^{-C} (with all tested slot/donor/packet caps charged), the same proof initially obtains a low true weighted row-to-bank error instead of exact anticompleteness. The independent audit checked rank repair: trim x until n(x,F)<=p^-Z. Then
     integral_F sum_{x~z} mu_E(x)/max(u_x,u_z) dmu(z)<=p^-Z.
 Deleting actual mu-mass <=p^-Z/2 of F enforces the reverse symmetric bill <=p^-Z/2 pointwise. Forward normalized cost <=p^-Z/mu(F retained). This allows smaller-side old packet plus larger-side old maximum in either direction, yielding 1>=(1-o_poly)m^theta+(1-theta)n^theta, still impossible at the displayed widths. It is not legal to reverse the unsymmetrized n(x,F) automatically. The conditional implication from flat original J to those pinned small errors, and the final saturated exterior 10 contact, remain unpaid. We have not proved the ordinary mixed pin can always be found under arbitrary no-apex data.
+
+## 4. Stronger exact saturation structure
+
+Under MS and its exact no-corner assumptions in the saturated branch, define F_a=U cap N(b) minus N(a). By original diffuseness mu_U(F_a)>=1-p^{-eta0/4}-p^{-eta0+o(1)} uniformly in a. Let Bad_a={x in U minus F_a: N(x) cap F_a=empty}. Exact anticompleteness and old alpha-criticality on U yield
+    mu_U(Bad_a)^theta <=1-mu_U(F_a)^theta<=1-mu_U(F_a),
+so Bad_a has superpolynomially small measure uniformly in a. Any remaining x in U minus (N(a) union N(b)) has q as a true 11 donor and a neighbor in F_a as a true 01 donor; exact no-corner forces N(x) cap P_a=empty on the whole canonical physical P_a=D cap N(a) minus N(b).
+
+Now for ANY p-wide H' subset U minus N(b), take its own real alpha-critical stock T, retaining p^-o(1) relative width as in §1. For each actual a the two a-bit cells on T become anticomplete after deleting Bad_a of superpoly tiny relative measure. If both cells have mass >=p^-D for any fixed D, their two old criticality contributions exceed 1, contradiction exactly as §1. Therefore on ONE such T **every actual a** is nearly constant to every fixed inverse-power precision, uniformly eventually. This is per-marker, not one intersection of all exceptional sets. It strengthens SH under exact absence. If b has no polynomial-width hole there is no such T. The result gives no third exterior contact in that remaining case.
