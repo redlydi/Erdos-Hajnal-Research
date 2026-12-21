@@ -25,3 +25,5 @@ All six were launched with the named model and MAX reasoning, on separate read-o
 ## Inputs checked
 
 Read the original Astra R28 narrow-role and sections on trace cubes, packet origin and full R35; Dot-2 R23/R25/R27/R39 (entropy owner, internal gate, physical replay with an existing valid law); Dot-1 R52 bulk original-price and paid bridge replay; and own R51, handoff and audit. All imported facts are used at their original hypotheses. No proof of the project-wide conjecture or other composition gates is claimed.
+
+Late independent audit produced an actual asymptotic full-optimizer construction at the hard scale, now proved in §2a. This strengthens the separation from optimizer-only arguments: the old hypotheses hold on realized graphs and fixed present-type omission moments hold there. The construction does not preserve a fixed forbidden (H).
