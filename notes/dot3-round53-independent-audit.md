@@ -13,3 +13,5 @@
 Independent larger exact inverse-price energy audit also tested 2,293,760 priors and 32,768 maximum-witness equalities, with no violations. The blow-up variant preserves the concentration ratio and can prune all final-coordinate cylinders while retaining superpolynomial multiplicity; original mass, not cardinality, still fails the test.
 
 8. The hidden-root color and blocker construction was checked independently by the audit and flow workers. The R39 slice uses the real minimum price in its original cap to cancel the root inverse; no downstream joint law is asserted. Clone cofiber pruning charges each typed assignment only once. The hard varying-age proof remains separate from the conditional fixed-age obstruction. The literal one-stage star cut factor improves to q/2 by coupled thresholds; three-wing sharpness concerns abstract true-arc capacities, not owner optimality.
+
+09. Reservoir support alone rules out an all-steps atom-usable tree by the unit atom-kernel argument, even without imposing the additional native ledgers. The constant-width optional variant is explicitly restricted to one sparse-positive role relative to the hidden witness.
