@@ -32,6 +32,24 @@ with equality with its intrinsic optimum. No maximum-degree or active-density tr
 
 Taking \(q_0=p^{-1}\) and \(z=a_H\log(1/\lambda)/\lambda\) with sufficiently small \(a_H>0\), the R46 atom calculation gives (47.1) uniformly over all actual \(\rho\le p^B\mu\) with fixed B. The debit is \(\Omega_H(\xi\log(1/\lambda)/\lambda)\). This can be used without changing \(\rho\) in the diluted same-cut comparisons R44.13 and R51.7. Do not add it to another lower bound for the same debit. In particular [Dot-2 R38 ILR](https://github.com/redlydi/Erdos-Hajnal-Research/blob/60f1b4f067d89c61d5db97b471f8be6434dab3e4/notes/dot2-round38-intrinsic-rank-and-guard-quotient.md) uses stronger stabilized hypotheses and can be better. Its upper-level proof also works at an actual test \(\rho\): use \(\rho_i\) rather than \(\mu_i\) in its intrinsic levels and recurrence, not in the old optimization. When the exact R37 LR recurrence hypotheses hold on those literal levels, the width cutoff is \(W_*=\max_i\rho_i\,\exp(C_H/(s\lambda))\), giving \(\mathcal I_F(\rho)\ge(c_H/\lambda)(1-\min(1,W_*))-s\). This second bound is conditional on that LR recurrence, not a consequence of the density theorem used in (47.1).
 
+### Atom-graded debit, without any diffuse-prior hypothesis
+
+For every actual \(\rho\) on a proper F, set \(b=\max\rho_i\). With a possibly larger \(C_H\) in \(\Delta\), the estimate holds without any a priori atom window:
+\[
+ \mathcal I_F(\rho)\ \ge\
+  \xi[z-\log 4-\mathcal B(b/(2\epsilon\Delta))]
+      -s[\log(2/\Delta)+1],
+ \qquad
+ \mathcal B(t)=(1+t)\log(1+t)-t\log t.                         \tag{47.1a}
+\]
+To remove the collision premise in the finite approximation, take a fixed prime induced supergraph K of H: add a universal vertex to make a connected core of at least two vertices and attach a distinct private leaf to each core vertex. This corona is prime. Two core vertices in a module force their two leaves into it, and connectivity then forces the whole core and all leaves. Two leaves force their parents; and a single core with its own leaf is distinguished by a neighboring core vertex (with a different leaf it forces its own leaf as well). Any actual induced K in an independent clone graph would have to use distinct physical labels: a repeated physical label in a proper fiber would be a nontrivial module, and a single whole fiber is independent. Since the original graph excludes H it excludes K, so the clone graph is K-free exactly. Apply the same BNSS approximation with K.
+
+At each fractional extraction, if its mass is d, discard the labels whose signed raw open row under \(\zeta\) exceeds \(2\epsilon d\). Their total \(\zeta\)-mass is at most \(d/2\), from twice the off-diagonal energy. The retained probability has actual open rows in that sign at most \(4\epsilon\). Scale the retained submeasure to the fixed relative mass \(\Delta/2\) and continue indefinitely. If the remaining mass before a step is \(r_j\), its selected weight is \(w_j=(\Delta/2)r_j\), the normalized largest atom in that part is \(\le b/w_j\), and hence \(y_j\le4\epsilon(1+b/(2\epsilon\Delta r_j))\) for the actual part. Fix the one trial price pair as above and use the exact proper score on each actual prior, whose intrinsic debit is at least \(\xi\log(1/y_j)\). The geometric entropy toll is \(s[\log(2/\Delta)+1]\). The average atom fee satisfies
+\[
+  \sum_j w_j\log(1+c/r_j)\ \le\ \int_0^1\log(1+c/r)\,dr=\mathcal B(c),
+\]
+since the integrand decreases with r on each interval \([r_j-w_j,r_j]\). Countable averaging is valid by truncation, since the finite physical price vectors have bounded logs and the geometric tail tends to zero. This proves (47.1a). Its advantage is a measured atom penalty, not a stronger leading power when the upper bound on the guaranteed extracted width is the only input.
+
 ## 2. Pinned no-contact forces a negative-sign discrepancy in the old banks
 
 Fix disjoint actual original marker banks A,B with old laws \(\tau_A,\tau_B\), with density \(\le p^{D_*}\mu\) for fixed \(D_*\), outside D. Let the original \(D'\subseteq D\) have width \(\ge p^{-\beta}\) and each \(z\in D'\) have \(\tau_A(N(z)),\tau_B(N(z))\ge p^{-h}\). Plant z with \(\mu_{D'}\), then the two guards independently in their actual positive fibers as in R35 (4). Write \(j=E_R J(a,b)\) for the nonnegative marker-sign-free R35 mass: this result does not force any independently prescribed sign between the two markers.
