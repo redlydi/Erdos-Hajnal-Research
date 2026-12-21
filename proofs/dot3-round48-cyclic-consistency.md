@@ -14,7 +14,7 @@ Every extra projection cap is simply another nonnegative constraint on its actua
  b_*=\min\left\{\sum_i\langle P_i,c_i\rangle:
  c_i\ge0,\ \sum_i c_i(x_{B_i})\ge1\quad\text{for all real }x\in\Omega\right\}. \tag{2}
 \]
-These are prices on actual tuples; nothing equates them with feasible old stable or clique prices.
+These are prices on actual tuples; nothing equates them with feasible old stable or clique prices. The general packing on a measurement cover is known as the noncontextual fraction (cf. [Abramsky–Barbosa–Mansfield](https://arxiv.org/abs/1705.07918)); here the state space and budgets are the original physical graph data.
 
 For probability input laws, \(b_*=1\) is equivalent to exact simultaneous feasibility. If \(b_*>0\), normalizing an optimizer gives total variation at most \(1-b_*\) from **each** \(P_i\); caps inflate by at most \(1/b_*\). Indeed \(P_i=b_*(\Lambda/|\Lambda|)_{B_i}+R_i\) with \(|R_i|=1-b_*\). Conversely if a legal probability \(L\) has errors \(e_i=d_{\rm TV}(L_{B_i},P_i)\), multiply its point masses by
 \[
@@ -104,7 +104,7 @@ In particular this applies to the actual coherent both-sign capacities in [Dot-1
 
 ### Exact endpoint optimization over all arc laws, not only the Markov choice
 
-Split one ring into two physical arcs at two real roles. Assume each open arc's local tables match on every tree separator exactly. Let \(E_L,E_R\) be the two compact convex sets of JOINT endpoint-pair laws realizable with **all** the original respective arc tables, allowing arbitrary legal open-arc joint laws (not necessarily Markov). If there are no extra cross-arc tests other than equality at those two physical roles, then
+Split one ring into two physical arcs at two real roles. Assume each open arc's local tables are probabilities that match on every tree separator exactly, and all restrictions internal to each arc are encoded in its bags or its carried state. In particular residual tables must admit a genuine tree completion, not a completion that ignores a further nonlocal predicate. Let \(E_L,E_R\) be the two compact convex sets of JOINT endpoint-pair laws realizable with **all** the original respective arc tables, allowing arbitrary legal open-arc joint laws (not necessarily Markov). If there are no extra cross-arc tests other than equality at those two physical roles, then
 \[
  b_* = \max_{e_L\in E_L,e_R\in E_R}\sum_s\min(e_L(s),e_R(s))
      = 1-\min_{e_L\in E_L,e_R\in E_R}d_{\rm TV}(e_L,e_R).              \tag{5}
@@ -175,3 +175,45 @@ A separate strengthening applies when a whole reference record first comes from 
                     f={\bf1}_{B^c}(1+u)
 \]
 is nonnegative and at most \(1/(1-\kappa)\) against the true product. Since \(\Pi f=1\) and \(E_S\Pi=E_S\), it preserves **every** protected marginal exactly, without one deletion per overlap. It is not a gluing theorem on arbitrary incomparable inputs: the reference scopes must already be projections of the same product/conditional product, and columns of the original price table do not guarantee its conditional bad-event bound.
+
+
+## 8. Exact protected-bag repair under a genuine tree reference law
+
+The product repair of §7 has a nonproduct version for exactly the Round 39 junction-tree reference. Let P be a genuine law from a running-intersection tree of bags, built by conditional independence at their actual separators. Protect every bag marginal, let F be the union of real bad foreign tests, and assume \(\|E_b{\bf1}_F\|_\infty\le\delta_b\). Write \(E_b\) and \(E_s\) for conditional expectations on a bag and on an edge separator. The operator
+\[
+             \Pi=\sum_b E_b-\sum_{s\text{ tree edge}} E_s
+\]
+is a projection with \(E_r\Pi=E_r\) for every bag r. To see it, root the bag tree at r. For each child b with parent separator s, actual conditional independence along that edge gives \(E_r(E_b-E_s)=0\), by conditioning through s. Applying this to every root also gives \(\Pi^2=\Pi\). The conditional separator error is at most \(\min(\delta_b,\delta_{b'})\), hence \(\|\Pi M_F\|_{\infty\to\infty}\le\kappa=\sum_b\delta_b+\sum_{bb'}\min(\delta_b,\delta_{b'})\). If \(\kappa<1/2\), the same convergent series as §7 on this true tree reference preserves **all** exact bag marginals while avoiding all F, with density at most \(1/(1-\kappa)\). This can close arbitrarily many cyclic foreign tests when their *joint* per-bag failure is small, not by grafting arbitrary cyclic local laws.
+
+If only the unconditional true error is \(\epsilon=P(F)\), iteratively remove a current bag value with conditional failure \(>\tau\) when present. Its full original deleted mass contains at least a \(\tau\)-fraction of actual bad mass, and these deleted records are never counted twice. Thus total original loss is at most \(\epsilon/\tau\). If positive mass remains, the normalized tilted reference is still junction-tree Markov: the indicators multiply by local bag factors; conditioned on an edge separator the factors split across its two sides, preserving their independence. Every surviving bag error is ≤\(\tau\), so use the exact repair if \((2k-1)\tau<1/2\) for k bags. This preserves the genuinely trimmed bag laws exactly. The cost is useful only when \(\epsilon/\tau<1\). The rare prescribed-positive case need not satisfy this premise.
+
+## 9. Two-sided forward-entropy interface when every single deletion is exact
+
+Use (1) with allowed injective shared tuples \(\Omega\), m given probability scope laws \(P_i\), and assume for each i an actual law on that same \(\Omega\) matching all other \(m-1\) scope laws exactly. This is automatic on a truncated simple ring only with the relevant disjointness and no unpaid foreign tests; for general scopes it is an explicit assumption. Set \(a=(m-1)/m\), \(b=b_*\), and let
+\[
+  \Gamma=\inf_{\eta\in\mathcal P(\Omega)} \frac1m\sum_i D(P_i\Vert\eta_i),
+\]
+where the proposal need not satisfy the scope tests. A uniform relative-entropy objective of this form is used in [Grudka et al.](https://arxiv.org/abs/1209.3745); the quantified delete-one threshold below is the needed physical application. Then
+\[
+ d_{\mathrm{Ber}}(b\Vert a b)\ \le\ \log(1/a)-\Gamma\
+ \le\ h_{\rm bin}(b/m)-(b/m)\log(m-1).                              \tag{12}
+\]
+The right inequality follows from (6), because a common sublaw of the lifted \(T_i\)'s is allowable in (1), and the entropy slack bound in (6) increases in its overlap mass on \([0,1]\).
+
+For the left inequality the average \(\eta_0\) of the deleted-one laws has \(\eta_{0,i}\ge a P_i\); this pays the threshold. If \(b>0\), let \(\nu\) be the normalized optimal common sublaw and \(r_i=\nu_i/P_i\) on their supports, with \(\mathbb E_{P_i}r_i=1\) and \(0\le r_i\le1/b\). For \(\eta_\theta=(1-\theta)\eta_0+\theta\nu\), apply the lower chord bound for the concave function \(\log(1-\theta+\theta r/a)\) on that interval. This gives slack at least
+\[
+ (1-b)\log(1-\theta)+b\log(1-\theta+\theta/(a b)).
+\]
+Choose \(\theta=b(1-a)/(1-a b)\); the expression is \(d_{\mathrm{Ber}}(b\Vert ab)\), with the endpoint cases following by continuity or the exact law. It is at least \(b[\log(1/a)-(1-a)]\) from \((1-b)\log((1-b)/(1-a b))\ge-b(1-a)\). Thus the strict gap in (12) is positive iff a real common submass exists, and a fixed-power gap is equivalent to fixed-power mass (fixed m). This is an objective over unconstrained proposals on actual candidates, not an assumption of compatibility. It gives the exact optimization target; it does not lower-bound the gap from the old optimizer.
+
+
+If each “deleted-one” proposal matches just a completed edge law whose real signed subflow has mass \(g_i\), use \(P_i\) for the normalized REAL successful law. Suppose the completed proposals still use actual admissible candidates \(\Omega\) (flags allowed on the reference, not on the final law). Their average dominates \(\theta P_i\) pointwise on scope i, \(\theta=a\min_i g_i\). The left-bound argument in (12) then gives \(\Gamma\le-\log\theta-d_{\rm Ber}(b\Vert\theta b)\); the right-bound argument is unchanged for the genuine \(P_i\)'s. This records the actual price of near-unit edge completion and does not invent exact signed marginal matches.
+
+
+## 10. Entire robust support is aperiodic in laps, but that is not short return
+
+Under the physical robust-subcut assumption of §5, take \(\delta<1/5\) and use only whether each allowed directed arc has positive capacity. The directed bank ring has one strongly connected component of mass \(>1-2\delta\) in **every** bank, and its period is exactly k (the number of banks). In particular there is no nontrivial winding phase on the entire giant component. This conclusion is about the support of the actual relation used for the robust subcut test, not of an arbitrary nominated subflow.
+
+Topologically order the SCCs and take an initial prefix. If its mass in bank i+1 is at least \(\delta\), then its bank i complement has mass below \(\delta\), since no later SCC has an arc into this prefix. Repeat backwards around the circle. Hence each prefix has all bank masses below \(\delta\), or all above \(1-\delta\); the jump is one SCC. A strong directed graph of period \(kd'\) has phase classes advanced by one on each arc (residue of path length modulo the period; k divides the period since banks advance each step). In a fixed giant-bank slice, if a union of phases and its complement in that slice both have mass \(\ge\delta\), robustness forces both the successor union and its complement in the next giant slice to have mass \(<\delta\), contradiction. If all phases have mass \(<\delta\), greedily form a union with mass between \(\delta\) and \(2\delta\), leaving mass \(>1-4\delta>\delta\), also impossible. Thus one phase in each bank contains all but \(<\delta\) of that giant slice. These dominant phases advance consistently by the same robust test. After k steps the phase must return to itself, hence \(kd'\mid k\) and \(d'=1\).
+
+Period k means that sufficiently long returns can have all sufficiently large lap counts; it does not produce a first-lap return at any given actual vertex. The shift and affine counterexamples in the independent audit make the distinction quantitative. For instance the cyclic shifts yield absence of a growing range of short lap lengths while still having shrinking-scale robust subcuts. The unanswered step is to force short physical return with all prescribed signs, or an original-rank contradiction specifically from its absence.
