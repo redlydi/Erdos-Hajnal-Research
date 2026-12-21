@@ -43,6 +43,24 @@ Use the finite source–\(X\)–\(Z\)–sink network with the stated capacities.
 
 For \(b_X,b_Z\ge p^{-D}\), \(d\le L\log_2 p\) and \(\delta=p^{-D'}2^{-d}\) with fixed \(D'>0\), the width used in the witness floor is at worst \(p^{-D-D'-L}\). If \(t\log p=o(1)\), \(g=1-o(1)\): the deficit from the normalized witness income is quadratic. In more general regimes (60.2) becomes vacuous when \(B\le1/2\); no hypothesis of the strict-overlap problem is known to exclude that regime for arbitrarily pinned banks.
 
+## 2a. A marked flow with the original first-receipt marginals
+
+One may impose the stronger unary capacities separately at each actual code value, not just at each physical vertex. Write \(r_x(i),s_z(j)\) for the distributions of joint code vectors. Use source nodes \((x,i)\) of cap \(\nu_x r_x(i)\), sink nodes \((z,j)\) of cap \(\rho_z s_z(j)\), and arc
+\[
+ \frac{\nu_x\rho_z}{\max(w_x,w_z)}
+ {\bf1}_{xz\ {\rm conflict}}
+ r_x(i)s_z(j){\bf1}_{\text{all coordinates of }i,j\text{ differ}} .
+\]
+An arbitrary cut deletes **code values** at a vertex. In the proof of (60.2) first restrict each code kernel to the retained values, without renormalizing it. After further independent colouring, the accepted mass at a physical vertex is still at most its old bank prior. Accordingly (60.1) applies on each good test exactly as before. The same inequalities, including the version with reduced unaries equal to the marginals of the allowed marked product, now hold on *all marked cuts*. Hence the same actual mass is available with the stronger code-wise caps. This marked proof is necessary to ensure those caps; a post-hoc marking of an arbitrary unmarked flow does not suffice.
+
+For a real old donor kernel \(K_z(a)\), let \(j=j(a,z)\) be any deterministic joint code and choose \(s_z(j)=\sum_{a:j(a,z)=j}K_z(a)\). On a marked-flow record with \(s_z(j)>0\), attach its actual tag with law \(K_z(a){\bf1}_{j(a,z)=j}/s_z(j)\). The last conditional divisor cancels both in its unary and its pair cap. In particular the true first projection is bounded by \(\rho_z K_z(a)\); the actual triplet on any marked pair of endpoints is bounded by
+\[
+ \nu_x\rho_z\,{\bf1}_{xz\ {\rm conflict}}r_x(i)K_z(a)
+ {\bf1}_{i\text{ differs from }j(a,z)\text{ in every coordinate}}/
+ \max(w_x,w_z).
+\]
+Thus old signs borne by the genuine kernel, and its original first receipt, survive an escaping transport. This does **not** separately pay the original ordinary apex–tag history or remove the inverse price on the full joint arm. To use it for strict overlap one needs actual alignment of the forbidden/expensive masks with the escaping codes, or an independent allowance on those arms. There is no assumption that a true reserved code is a physical vertex.
+
 ## 3. More than two physical banks: pay by many genuine witnesses
 
 Here there is one shared label per vertex (soft allowed) and \(k\ge2\) pairwise disjoint actual banks \(X_j\) with priors \(\nu_j=\mu_{X_j}\) and widths \(\ge b\). Each bank has label collision probability \(\sum_i a_{ji}^2\le\kappa_0\) under independent draws. Define the total off-label true inverse bill over bank pairs by
