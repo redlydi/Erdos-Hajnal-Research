@@ -117,7 +117,32 @@ Indeed \(A\log(2e/A)<N_0\) for \(A<A_0\), using \(\log u\le u\) at \(u=\log(4e/N
 \(\eta_0 A_0\le \tau(\ell_F^{-1}+\ell_B^{-1})+2\sqrt{2\eta_0\tau}\).
 At least one summand is \(\ge \eta_0 A_0/2\), which yields (47.3). This uses the original saving on each true original cut, and never requires a favorable local score to survive the destructive deletion.
 
-## 5. What still must be forced
+## 5. Exact same-owner toll for a globally near-frozen bank
+
+This tests the strongest surviving form of trace synchronization without declaring that the per-receiver decoders have already synchronized. Let M be an actual proper bank, \(w=\mu(M)\le1/p\), \(|M|>1\), and \(g\in M\) a genuine representative. Let \(O\subseteq V\setminus M\) be one actual exception, \(e=\mu(O)<1\). At each remaining outsider x define the two original symmetric discrepancy bills
+\[
+ d_+(x)=1_{x\not\sim g}\sum_{y\in M\cap N(x)}\frac{\mu_M(y)}{\max(u_x,u_y)},
+ \qquad
+ d_-(x)=1_{x\sim g}\sum_{y\in M\setminus N(x)}\frac{\mu_M(y)}{\max(v_x,v_y)} .
+\]
+They measure the actual old sign errors as seen by the *one actual* representative. Assume \(R d_\pm(x)\le1/2\) for \(R\ge1\). Let \(D_0=\max_{x\notin O\cup M,\ x\sim g}p\mu(M\setminus N(x))\), or zero if there is no such row. Then
+\[
+ \eta+w[\mathcal I_M(\mu_M)-2/(e_{\rm Euler}R)]
+      +eG_O(\mu_O)+\xi e\log(1/(p e\,y_O))
+ \ \le\
+   t h(e)+2R\!\!\sum_{x\notin O\cup M}\!\mu_x(d_+(x)+d_-(x))
+        +\xi(1-e)\log(1+D_0).                                \tag{47.4}
+\]
+Terms on O vanish when \(e=0\). The O credit is nonnegative in the original sparse sign. In particular a genuine exact module with \(w\le1/p\), \(O=\varnothing\), is impossible whenever \(\mathcal I_M(\mu_M)>0\); an approximate module must pay the explicitly displayed native and raw radius costs.
+
+**Actual certificate.** At the one specified prior \(\mu_M\), draw genuinely matched stable and clique laws under the optimal local feasible charges \(u^*,v^*\), used only to evaluate the proper-support tests. Clip labels independently using factors \(\min(1,Ru^*/u)\) or \(\min(1,Rv^*/v)\). Their actual old expected incomes a,b have
+\(\log a\ge E_{\mu_M}\log(u/u^*)-1/(e_{\rm Euler}R)\) and similarly for b: the old untruncated expected income is \(\le1\), and \(\log(X/R)_+\le X/(e_{\rm Euler}R)\), \(X=u/u^*\). For the literal quotient \(Q=G[(V\setminus(O\cup M))\cup\{g\}]\), assign a,b as trial prices at g, keep outsider old prices damped by one minus the expected cheaper-endpoint charge against the corresponding clipped packet, as a fraction of that outsider's price. Any real quotient witness containing g can be joined to the original clipped packet: each outsider x can be removed or its actual conflicting packet labels removed, whichever is cheaper. Expected cost fraction is at most \(R d_\pm(x)\) by the true capped old inclusions, and summing covers costs no more than their sum. Thus the quotient prices really are feasible for each sign. Real witnesses omitting g already respect their respective old budgets.
+
+Push the original retained mass w to g. Original positive open sums of outsiders can increase only by \(D_0/p\), the row of g does not increase, and the atom w is at most \(1/p\). Hence \(y_Q\le(1+D_0)/(p(1-e))\) under the true retained normalization. Each old log damping loses at most \(2R d_\pm(x)\). Write the exact entropy decomposition of the original prior into O and its complement, then split off \(\mu_M\) inside the complement. The old entropy/price change from the compression is at least \(w[\mathcal I_M(\mu_M)-2/(e_{\rm Euler}R)]\), since the lost conditional entropy on M is \(w H(\mu_M)\). Sum the original proper score comparisons on the actual smaller Q and O, with weights \(1-e,e\); test the true optimum on O if nonempty. The two normalization logs add \(-\xi h(e)\), after reserving the indicated old O radius credit. This gives (47.4), with no fictitious quotient labels or optimized price transfer across unrelated scopes.
+
+This certificate pays an old rank contradiction if one bank's physically measured **global native** disagreement and actual radius increment are sufficiently small. A receiver-local decoder controlling only ordinary error to one guard side gives neither of these two inputs. The raw-vs-native fixture in the independent audit gives a quantitative reason not to drop the inverse price.
+
+## 6. What still must be forced
 
 The intrinsic gain (47.1) is usable in the exact R51.5/R51.7 old-price ledger, but these tests require a positive **net** saving after the true residual radius, history and cut charges. On a given test with donor F and receiver B, R47 improves the conversion of an already measured saving (see the independent audit). This conversion does not establish that the saving is positive. Section 2 identifies one actual failed negative sign rather than an arbitrary wrong pair. Outside (47.2)'s no-large-negative-biclique branch, its near-completeness is an ordinary statement, not a small old negative inverse-cap bill. A perfect matching of missing edges between two cliques can have superpolynomially small ordinary density and unit negative native flow (audit). Likewise even full fixed-prior log-optimality, tiny atoms and fixed H-freeness with a sparse row cap cannot force broad **empty** cuts from small native cuts without the full proper comparisons (audit).
 
