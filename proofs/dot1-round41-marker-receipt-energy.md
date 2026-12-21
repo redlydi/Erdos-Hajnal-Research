@@ -213,8 +213,25 @@ In particular if ρ=ν_T and relative width w0=ν(T), then K=α_u(T)/w0>=e^{-ξ}
 ```
 by (2) and Markov on log_+(a′/u). Thus on actual superpolynomially thin flat arms most labels can require the high tilt. It is incorrect to assume a universal polynomial tilt clamp from the original optimizer. One has to force genuinely wider relevant arms or use real matching without that clamp.
 
+### Scalar limits and the fixed decoder budget
+
+Writing ε_i=d_i/w_i<1, the cold charge of §1 obeys
+```
+ D_Ber^-(a_i ε_i||a_i) >= a_i(1−ε_i+ε_i log ε_i),
+ D_Ber^-(a_i ε_i||a_i) >= (1−a_i ε_i)log[1/(1−a_i)]−h_bin(a_i ε_i).
+```
+Expand the two Bernoulli terms; for the first bound use (1−aε)log((1−aε)/(1−a))>=a(1−ε) and for the second drop the nonnegative aε log(1/a) contribution. Thus taking a tiny fixed relative error need not lose an unrelated additive term when the actual old rank is itself very small. With only one direction broad, the direct active bound from §1 is still valid; the diffuse escape argument of §9 genuinely uses both.
+
+For the physical residual q-miss, a literal decoder union has an unavoidable mass budget not present for off-U deletions. If an actual failed return sublaw has q-unary≤D_q μ_U and J_0 is a fixed list of literal guard labels, set E_U=⋃_{b∈J_0}(U\N(b)). Its mass with b in J_0 and b missing q is at most D_q μ_U(E_U): every such recorded q lies in that one genuine union. Thus paying h of that loss by this strategy can require removal of at least h/D_q of the COMMON donor stock, even if each individual missing-label trace is extremely thin. In the equal-type q-miss fixture the exact uniform typed coupling attains this scale. This blocks replacing an actual cap transfer by a cheap union of all exceptions in U.
+
+An alternative relative-entropy test can be stated without factoring any already-paid core. For one true legal core and one appended actual return branch let P0 be the product of those TWO whole records, E the one compulsory last positive edge; d=P0(E)>0. Let P be a genuine joined law supported on E and Δ=D(P||P0 conditioned on E). Suppose the remaining wrong signs in E have actual P0-mass≤e, and all-correct records have actual P0-mass≤G j, verified on the same true marginals. Let h=P(all correct). Binary log-sum gives
+```
+ Δ≥(1−h)log(d/e)−log2,     Δ≥h log(d/(G j))−log2.
+```
+Thus if d>e and Δ+log2≤(1−r0)log(d/e) with r0>0, then j≥(d/G)exp[−(Δ+log2)/r0]. This subtracts the compulsory sparse-edge cost log(1/d) exactly and does not charge the dependence within the fixed core. In the genuine tagged factorization where only the last z depends on x before its original marker conditionals, Δ is I(X;z)+log d, not a sum of independent old marginal discrepancies. The hard type alignment can have e on the same scale as d; neither small excess information nor old-cap conservation alone beats that ratio.
+
 ## 10. Check and status
 
-Supplementary finite checks: 32,768 labelled six-label actual graphs were tested independently for the direct cold price transfer (184,320 genuine target-stable constraints and 327,680 numerical chord inequalities). Also 3,600 combinations of original incumbent income a, covariance e and damping b satisfy the Bernoulli chord/optimization inequality by direct evaluation; the threshold log(e−1)=0.5413248546 gives exp(log(e−1)−1)=1−1/e. These verify arithmetic only. The original-price comparisons, physical peeling and proved decoder are the actual arguments. In addition, the reset inequality was independently checked on 262,144 finite actual sign tables (64 tuples each); this tests its true sign and truncation accounting, not the asymptotic optimizer. The six existing Astra 6.2 Max tracks were assigned distinct follow-up work; see the handoff for exact non-implications. No Lean compilation.
+Supplementary finite checks: 32,768 labelled six-label actual graphs were tested independently for the direct cold price transfer (184,320 genuine target-stable constraints and 327,680 numerical chord inequalities). Also 3,600 combinations of original incumbent income a, covariance e and damping b satisfy the Bernoulli chord/optimization inequality by direct evaluation; the threshold log(e−1)=0.5413248546 gives exp(log(e−1)−1)=1−1/e. These verify arithmetic only. The original-price comparisons, physical peeling and proved decoder are the actual arguments. In addition, the reset inequality was independently checked on 262,144 finite actual sign tables (64 tuples each); this tests its true sign and truncation accounting, not the asymptotic optimizer. Six existing Astra 6.2 Max tracks were given distinct new assignments. Independent agent audits also tested repeated decoding on fixed physical examples, modelled tiny tag failure under synchronized true flows, and checked a one-prior score bound; their scope is recorded in the handoff. No Lean compilation.
 
 **PARTIAL.** A fixed qualifying two-thin slice has a real strict exclusion under the explicit shared-footprint / average-marker-energy condition. The general marker-to-private-reach transfer and strict overlap remain OPEN, hence no complete EH proof.
