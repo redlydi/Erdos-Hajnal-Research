@@ -1,0 +1,23 @@
+# Round 45 — six-agent synthesis
+
+**PARTIAL.** Six Astra 6.2 Max tracks were dispatched in parallel and their real proofs/limitations were integrated. Universal hard strict overlap and general Erdős–Hajnal remain open. No Codex or Lean was used.
+
+## Strongest new conclusions
+
+1. **Quantified hard-scope obstruction.** Any sufficiently late owner with the displayed normalization has a true seven-label known-EH motif. It yields pins and an adversarial nearfull D with polynomial common wing and actual polynomial populations for each of two conjunctions, but J=0. One variant keeps TWO donor wings polynomial and leaves the third atomic. A separate construction makes all three wings polynomial with an atomic 00 stock. No claim concerns a single preselected donor domain for all planted pairs, or combines those different scopes. This is stronger than extrapolating finite Cayley13, and is not an asymptotic construction of an EH counterexample.
+2. **Actual common mass and deletion.** With fixed true words, the original incidence-star packing has exact corewise minimum capacity and exact local destruction price. With real source capacity constraints the true common maxflow has a 3/2 destructive rounding, with weighted and paid-role alignment versions. Conditional Hall with three actual words is exact; it keeps one real center and does not create donor–donor chords.
+3. **Full energy consequence under failure.** Original proper-support comparisons alone grow a low-energy actual eligible 00 stock. In subpower widths the feedback removes the earlier log width factor when the stated measured regime allows it. Under tiny J and polynomial wings, the old capped stable LP of one real wing must be O(xi) at the displayed scales; most of that literal wing has correspondingly low original stable rank. This is not an a priori material donor assumption. What fails to close is excluding that low-price wing.
+4. **Quantitative gates.** Two-arm loads on the SAME apex prior give ordinary J via the sharp >1 threshold, only single rooted marginals needed for the unweighted bound. Three true failure colors have the index-price gate (45.5), not an assertion that the quotient is induced in the owner. The conditional energy calculation uses actual spectral covariance; direct cut payment retains the SAME R44.13 remainder. These tested parameters are not guaranteed from arbitrary fixed-role normalization.
+
+## Independent assignments
+
+- A, full variation: unconditional low-energy growth on true bad centers and self-controlled feedback; high-rank actual opposite packets there. Requires no wing width for the growth itself; small original low-wing budget isolated after it. No fictitious complement debit inferred.
+- B, conditional energy: centered old sign-energy bound under actual root covariance, entropy clipping on the same history, active ceiling and provenance distinctions; sparse affine reduced model showing why even low excess information alone is insufficient.
+- C, joint law: actual multi-Hall receiver and 3/2 true destructive rounding, paid-role alignment; joint pinned branches that may have lengths (1,2,3) or one prescribed direct 11 with lengths (1,3,3) in the named hard-width regime. These are bona fide simultaneous histories but NOT three direct contacts.
+- D, geometric repair: old pairwise loads on the SAME physical receiver, exact >1 test and equivalent actual Bayes-overlap view; direct pinned maxflow version of original row decrement. The regular reduced obstruction keeps all proper tests FAILING rather than being presented as a hard optimum.
+- E, cycle/packing: exact three-word matching and unassigned-word reuse on one true core; native outer capacities versus full joint donor chords; pooled resource caveats and explicit original J projection bound. Read Dot-3 Round51 and retained its distinction between projected code information and actual priced pivot pair information.
+- F, adversarial audit: checked original seven-label substitution and fixed D caveats, all-edge Cayley/Paley contrast, two-diagonal, parity, affine, atomic cases, and exact regular reduced replay. Hard-scale countermodels with proper-score failure are not passed as full critical optimizers.
+
+## Finite verification
+
+The standalone root suite [dot1_round45_verify.js](../experiments/dot1_round45_verify.js) verified 19,683 exact conditional word tables, 20,825 threshold profiles, and 2,925 one-arm surplus inequalities. It also checked the EH motif sign table and finite Cayley/Paley guard/C5 counts. Exact word-reuse improved 6,747 of those tiny matrices and revived 1,944 zero slot-constrained cases. These computations do not prove the normalized asymptotic extraction and are not Lean.
