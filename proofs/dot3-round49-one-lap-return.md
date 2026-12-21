@@ -147,6 +147,30 @@ For \(b\) fixed this is at most \((C_b t)^{1/t}\) for small \(t\), since \(\xi\l
 
 A robust analogue keeps literal guard negatives: for an actual broad wing \(E\) disjoint from the apex bank (e.g. remove all old closed neighborhoods of its specified guards from a broad donor bank), put \(d_E(x)=\sum_{y\in E\cap N(x)}\mu_E(y)/\max(u_x,u_y)\). For \(L=\{x:d_E(x)<d\}\), combine an actual old maximum stable witness of \(L\) with an independent capped old packet on \(E\) of expected old income \(a(E)\) and membership at most \(R\mu_E/u\) for \(R=\epsilon^{-2}\). Expected cheaper-endpoint deletion costs at most \(Rd\,\alpha_u(L)\). Thus \(\mu(L)\le [e^\xi(1-a(E))/(1-Rd)]_+^{1/t}\) when \(Rd<1\). With \(\epsilon=t,d=t^2/2\), for \(\mu(E)\ge b/2>0\) the bound is \((C_b t)^{1/t}\). Taking the union over any fixed number of genuine broad wings gives one physical apex with all direct positive contacts apart from the stated original \(\mu\)-mass exception; arbitrary remaining donor–donor signs and old donor unaries are not earned, nor are ultrathin wings broad by this argument.
 
+## 10. Simultaneous native payment if the exceptional pairs form a matching
+
+Let all signs/collisions outside an **untested matching** \(F\) have a literal mask of mass \(b>0\) under one true product of old role priors. For each \(ij\in F\) supply a single real signed subflow \(\Pi_{ij}\), old pair-capped, with unaries at most the old \(\nu_i,\nu_j\), and \(\Pi_{ij}(S\times T)\ge\kappa_{ij}(a)\) on every native rectangle of relative marginal widths at least \(a\). These pairs may require polynomial mass via inverse prices but have much less ordinary sign density. In any fixed order let \(m_0=b\) and
+\[
+ m_{q+1}=(m_q/2)\,\kappa_{e_{q+1}}(m_q/2).
+\]
+There is a true fully signed sublaw of mass at least \(m_{|F|}\), respecting every matching cap, and every other tested pair has projection at most its old unary product. In particular these other caps are met after one scaling if they dominate that product on the retained correct-sign mask at a fixed inverse-power price.
+
+Indeed at each next pair, conditioned on all other roles, the previous mask over its two variables is still a rectangle: every already tested predicate involving either variable becomes a unilateral sign check, with no test of their mutual sign. All previous substituted pair flows are on disjoint variables. With current accepted mass at least \(m_q\) and other-reference total at most one, the real contexts in which that rectangle has old product width at least \(m_q/2\) have subprobability mass at least \(m_q/2\). Both component widths are at least \(m_q/2\). Replacing the next product by the true capped \(\Pi_e\) therefore gives the claimed term. After all replacements the record law sits under a product of the original unary and pair factors cut by true masks; its cross-bundle pair caps follow by projecting that same product. If just the **last** matching edge lacks a single rich law, it suffices to have a fresh actual old-capped subflow of the stated mass and with old unary caps on each good physical rectangle. Choose it on that rectangle only. Its unary domination and mass at most one preserve all older pair caps, including tested cross caps. This last adaptive privilege does not justify using different conditional laws at every earlier substitution. The theorem does not force the original optimizer to leave only a matching of expensive signs, nor construct one single subflow rich on all \(\kappa_e\)-cuts where required.
+
+## 11. How much memory can an optimal return hide from Markov overlap?
+
+Let a literal signed return of mass \(b>0\) be dominated on every edge by supplied unit tables \(P_e\) with aligned unaries. Write \(L\) for its probability normalization. Split the ring into paths \(I_1,I_2\). Let \(M_i\) be the true open Markov law from the supplied local tables, \(S_i\) its joint endpoint marginal, and \(J_i=D(L_{I_i}\Vert\operatorname{Markov}(\text{adjacent marginals of }L_{I_i}))\). Factorization and entropy telescoping give
+\[
+ D(L_{I_i}\Vert M_i)=J_i+\sum_{e\in I_i}D(L_e\Vert P_e)
+             -\sum_{v\ \mathrm{internal\ to}\ I_i}D(L_v\Vert\nu_v)
+      \le J_i+|I_i|\log(1/b).
+\]
+Every term refers to actual projections of these laws. Both \(L_{I_i}\) have the same actual endpoint probability \(\rho\). Data processing at that pair and log-sum against the Hellinger density \(\sqrt{S_1 S_2}\) imply affinity at least \(\exp[-(J_1+J_2)/2]b^{k/2}\) for a \(k\)-edge ring. Cauchy–Schwarz against the max and min of the two projections now gives
+\[
+ \sum\min(S_1,S_2)\ \ge\ \tfrac12\,b^k e^{-J_1-J_2}.
+\]
+Thus tiny Markov contact plus polynomial funded return forces large *actual non-Markov memory*, not a rank contradiction. On the progression fixture in the audit the memory on the open two-edge path is exactly \(\log d\) and the other path is one edge. The formal bound is then sharp up to 2. A full normalizer inequality that prices this memory on arbitrary selected completions is not available.
+
 ## Conclusion
 
 The weakest usable input for a fixed target is a robust literal signed transversal on these exact old banks under the physical projection deletion budget of §1, or a quantified incidence/current input to §§3–6. After a truly legal and paid record, Round 48's replay and (7) address subsequent scopes. Dot-1 R42 broad short outside paths do not furnish a predetermined last edge. Dot-2 R39 all-projection replay does not give (6) for the optimum cyclic choice automatically and does not prove that the correct banks close. Neither rank comparison yields universal robustness or excludes the high-complexity native deletion witness on an actual asymptotic full optimizer. No general \(\delta(H)>0\) follows.
