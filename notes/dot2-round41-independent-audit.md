@@ -41,3 +41,5 @@ assert count == {0:254,1:16}
 ~~~
 
 The branch's input snapshot was Dot-1 `0bb4e9a`, Dot-2 `9409650`, Dot-3 `b43ec3b`, Astra `3f57003`; compare fresh heads when re-entering.
+
+**Late correction.** The bounded-score argument chooses a role differing from the removed vertex. If every role is an exact twin, the omitted graph is homogeneous and the elementary fixed-clique Ramsey bound plus the original radius sample already excludes the hard owner. An exact twin at a *particular* role is not used to infer breadth of a full last cofiber from proper caps. The separate triangle-flip proof was independently checked at the true dependent (Y,Z) step and at the exchangeable reference-slot count.
