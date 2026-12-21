@@ -186,3 +186,18 @@ Indeed independent actually clipped stable packets on F,B yield
 by real cheaper endpoint deletion and the weighted log-sum inequality. Compare ORIGINAL (2) only on B and ell/r0 with mixture weights b,r0 and use G_F^s<=G_F. Exact pointwise stationarity gives
     m G_F=-m Delta_F-m eta+xi m log p+xi(m-pi(F))+s m log(1/m).
 The active drift cancels with the exact two remaining parts. Actual residual entropy is at most m+b²/w since (w-b)log(1-b/w)<=-b+b²/w; its radius costs at most m+b-D_raw by log x<=x-1. These give (44.13). Strict reverse excludes these same failed fixed centers, rather than a path to another bank. We do not infer D_raw≈b, or that d is small relative to m for a prescribed atomically thin wing.
+
+
+## 11. A measured information-only destructive bound for a negative pivot chord
+
+Let Q be a true endpoint record sublaw of mass m>0 and let Phi be its actual product of conditionally independent true arm-pivot choices at the same endpoint history Z. Each outer arm and any paid endpoint mask is already native-capped, and each true pivot unary is at most its old unit prior nu_B,nu_D. Require the remaining pivot chord BD to be negative. Suppose prescribed native BD capacity covers L nu_B nu_D/max(v_B,v_D) on every true required negative. For arbitrary actual destructive deletion of old cost tau, keeping all outer arcs removes Phi-mass at most tau (union over consumed entries). Hence under normalized Phi the actual BD pair lies with probability at least 1-tau/m in the union of the wrong positive sign and the deleted correct negative entries. Under the old product this union has mass at most
+    delta0 + tau/L,   delta0<=1/[p max(mu(B),mu(D))],
+using whichever other original-bank row bound is smaller, and v<=1 for the deleted entry cost. Roles are disjoint; include any collision separately otherwise.
+
+Write Binfo=D_KL(Phi_hat_BD || nu_B tensor nu_D). Binary log-sum gives
+    Binfo >= (1-tau/m)log(1/(delta0+tau/L))-log 2
+whenever delta0+tau/L<=1. Thus for every e in (0,1),
+    tau >= min(e m, L[exp(-(Binfo+log 2)/(1-e))-delta0]_+).          (44.14)
+There is no circular assumption of robustness: the argument tested EVERY physical deletion of cost tau with the stated caps, using one real pretested history. Product conditional on the same Z implies
+    Binfo <= min(I(B;Z),I(D;Z)) + D(Phi_hat_B||nu_B)+D(Phi_hat_D||nu_D),
+with the last two terms at most 2log(1/m), or zero for exact unit bank unaries in a unit law. A single measured low-information true pivot side is sufficient if the sparse log cost leaves polynomial slack. Mere stationarity does not bound that information, and this negative-chord argument is not a positive-edge extraction.
