@@ -21,3 +21,16 @@ the residual divergence cancels in s KL + xi log(p y_Q), while KL(rho_i||mu)>=lo
 For arbitrary disjoint actual pairs (unequal atoms permitted), let U be the pair/singleton label, h_pair=H_mu(X|U). If one true deletion B of mass q hits every splitter triple {i,j,y} with {i,j} paired and y distinguishing their signs, every intact pair becomes a true module in the remainder. For a pair its D equals binary entropy (regardless of its internal edge), so Delta=(1-s)H(pair). Pushed quotient atom <=2M<1/p. The entropy chain shows intact pairs retain weighted entropy >= h_pair-H_bin(q)-q log2: record deletion flag in addition to U, then any conditional entropy of deleted vertices <=log2. MC1 therefore gives
     (1-s)h_pair <= (t+1-s)H_bin(q)+(1-s)q log2.
 If B avoids paired vertices, obtain sharper (1-s)h_pair<=t H_bin(q). This works at arbitrary atom scale; no conversion from raw error density to true vertex cover. It forces actual splitter mass but not its confinement to specified exterior roles.
+
+## Universal single-root two-rank toll (new, exact finite)
+For any Q=E union {r} with genuine prior root mass g in (0,1) and conditional rho on E, define
+    L(g)=2 H_bin((1-g)/2)-2(1-g)log 2.
+Then D(Q)>= (1-g)D(E,rho)+L(g).
+Proof: take actual optimizing feasible U,V on Q and optimizing a,b on E. E's actual matched stable law has weighted inclusions rho at prices a. Put A={x in E:x not adjacent r}, alpha=rho(A). Thus E_rho(U/a)<=1 and E_rho[1_A U/a]<=1-U_r: restrict that actual old local packet to A and add r in Q. Likewise E_rho(V/b)<=1 and E_rho[1_{E minus A} V/b]<=1-V_r. Jensen/log-sum yields -E_rho log(U/a)>=d_+(alpha||1-U_r), where d_+ is binary divergence if alpha>1-U_r and zero otherwise. To see the bound, choose total mean ratio<=1, A contribution<=1-U_r, and maximize average log ratio; the unconstrained optimum has contributions alpha,1-alpha, and otherwise optimum at A contribution 1-U_r, complement U_r. Same for clique with 1-alpha. For each sign minimize over root price z∈(0,1]:
+    min_z[-g log z+(1-g)d_+(alpha||1-z)]
+       =H_bin((1-g)alpha)-(1-g)H_bin(alpha).
+The minimizer is z=1-(1-g)alpha, including endpoint conventions. The sum of this expression at alpha and 1-alpha is convex and symmetric (differentiate twice on (0,1)); minimum at alpha=1/2 is L(g). This proves the claimed finite rank toll.
+
+Since y_Q>=max{g,(1-g)y_E}, actual optimized score satisfies
+    score(Q)<= (1-g) score(E)+t H_bin(g)-L(g).
+For proper E in original hypothetical owner score(E)<=0 at every prior. Consequently ANY positive actual quotient at a prior with one root g must have L(g)<t H_bin(g). In particular for every fixed a0<2log2 and t sufficiently small, g>=exp(-a0/t) excludes a positive score: as g→0 L(g)=2g log2-O(g²), H_bin(g)=g log(1/g)+O(g), and on compact intervals of (0,1] the ratio L/H is bounded below (limit at 1 is 1). This prevents concentrating excessive conditional mass on a single paid wing even if its true local entropy is large. It does not show marked failure impossible because under-threshold aggregate roots remain available.
