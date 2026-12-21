@@ -71,3 +71,12 @@ Suppose some genuine sublaw \(Q\) on anchor roles A is already signed and inject
                               \min_j(\gamma_j-\sum_{e\ni j}\delta_{je})\right) . \tag{6}
 \]
 Take T>0, omit the empty edge minimum. Proof: apply the physical quantile synchronization dual from the previous round with vertex capacities **unnormalized** \(\nu_j|B_j(a)\). The intersection surviving low-bag level sets now has unnormalized mass at least \(\gamma_j-\sum \delta_{je}\), and the broad tests are on unchanged old physical cuts. Rescale each component to common mass T, tree-glue it on actual shared marginal, and use normalized product for disjoint components before putting back the common T. Isolated roles use any true subprior mass T in the fiber. Integrate once over the SAME Q and scale by \(\min(1,\ell)\). Inside-U pair and unary caps are bounded before anchor integration; on A–U use \(Q_i\le\nu_i\) and the true conditional residual unary dominated by \(\nu_j\); original A–A caps only decrease. All signs paid are literal, not a nomination of one transport per pin followed by an independent reattachment. The size of A can depend on fixed H, but its legal tuple law and all joint fiber widths are real work. The original optimizer has not been shown to furnish (6)'s input on arbitrary prescribed banks.
+
+
+A convenient sharper form of (3) uses exactly the reset demand \(r_e=\sum_{F:e\notin F}q_F\) of a proposed flat packing, not a separately advertised \(\varepsilon_e\). Compute \(\delta_e=\|(r_e\pi_e-E_e)_+\|_1\) on the true data. The construction proves
+\[
+ b_*\ge
+ b-\sum_e\left[1+(|S_e|-1)\frac{b-r_e}{1-r_e}\right]\delta_e
+ \ \ge\ b-\sum_e |S_e|\delta_e ,
+\]
+where a bag never kept (\(r_e=1\)) pays only its cut deficit. Its cut dummy has mass \(\delta_e\) at cut scale \(r_e\); its kept dummy has mass at most \((|S_e|-1)\delta_e\) at kept reference scale \(1-r_e\), chosen by the weight \(b-r_e\). For two deterministic cuts \(r_e=b\), this is exactly (4). This is an explicit same-tuple error budget for any fixed H incidence plan, without treating low smoothing cost as a consequence of local upper caps.
