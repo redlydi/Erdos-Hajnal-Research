@@ -1,6 +1,6 @@
 # Round 37 — exact global variational approach to marked strict overlap
 
-**PARTIAL (interim verified theorem).** Original entropy owner and notation of Astra35 and Dot2 Round36 (30915e7). The universal marked strict-overlap implication is not assumed. Six MAX workers pursue independent attacks; the root begins with a stronger same-owner diffuse row transport and a global entropy test.
+**PARTIAL (final six-worker synthesis).** Original entropy owner and notation of Astra35 and Dot2 Round36 (30915e7). The universal marked strict-overlap implication is not assumed. Six MAX workers pursued independent attacks. The synthesis below identifies the precise remaining gate between real marked incompatibility and full optimization.
 
 ## 1. Old-diffuse row centers with common active receiver (AR3)
 
@@ -44,6 +44,42 @@ If at each real context the actual conditional support splits into nonempty pair
                      >=(1-s)H(w)
 when T_z is proper. Therefore any such real family under an AR3 receiver decomposition must have conditional average exact trace entropy at most O((xi+s)log p) (include the dummy eta error). This is a genuine simultaneous entropy toll on real frozen-test cells in varying neighborhoods, not a sum of overlapping local rank gains against the wrong prior. The missing step is forcing larger entropy/actual modular coverage from the original marked no-apex condition. A decoder with just one or a few concentrated trace classes need not violate (3).
 
-## 4. Interim scope
 
-AR3 can be used on one actual nearfull negative-guard scope, even after deleting arbitrary polynomially tiny extra center stocks. It cannot force centers into a narrow positive word. No conclusion that (3) is contradicted by arbitrary marked failure has yet been obtained; subsequent sections and the handoff will state the strongest new marked and variational tests explicitly.
+## 4. Final synthesis: exact original optimizer alternatives
+
+The following new proven statements are given with complete derivations in the companion notes. They use the initial Astra35 full comparisons and Round36 AM/RP, all on the original labels.
+
+**Original price gain (LR and RP-quantile).** Every physical S of polynomial old width has
+    alpha(S)omega(S)>=K mu(S)^s exp(c_H/lambda),
+and all real source priors <=p^L mu have exact old packet income
+    b^LR_L=(1-2s)K p^-Ls exp(c_H/lambda).
+The atom buffer for recursive genuine anticomplete splits is log(mu(S)/M)>=C_H/(s lambda). Every feasible two-price pair a',b' on S and every rho<=A mu satisfies
+    E_rho log(a'b'/(uv))<=log(1/K)+s log A+s
+                          -(1-min(1,A W*))c_H/lambda,
+W*=M exp(C_H/(s lambda)). This strengthens full optimization, not solely rooted comparisons. See local-rank-boost and reprice-quantiles.
+
+**Global physical contraction and splitting.** The entropy surplus Delta_C>=xi h/4 for every pwide proper bank (h~c_H lambda^-1 log(1/lambda)) yields MC1 after actual shared deletion, NM1 with non-scalar wrong-sign row charges, and SM1 a real priced fractional splitter flow. The global arbitrary-histories refinement RQ gives
+    eta+E[G_j+sum_i rho_j(C_ij)Delta_ij]
+                   <= s I(X;J)+xi E log(p y_Qj).
+In a common actual channel X~mu all active charges cancel. If each history collapses <=k narrow banks of total average conditional mass W, the RHS is NECESSARILY at least
+    t W log(p/k)-t H_bin(W)-xi(1-W).
+The exact single-root toll L(g)=2H_bin((1-g)/2)-2(1-g)log2 implies any positive quotient at root mass g requires L(g)<tH_bin(g); this excludes g>=exp(-a/t), fixed a<2log2, late. Thus boosting one or a few narrow banks cannot simply turn the known ES lower bound into a profitable quotient. These are strict usable tests and exact barriers. See variational-contraction-and-splitters, randomized-quotient-budget, active-transport-and-splitter-packing.
+
+**Literal marked geometry.** On the exact real pin diffuse setup of MS, zero three-wing contact implies one b side almost empty after an original-weight rank-critical restriction of relative mass p^-o(1). On a surviving pwide saturated hole, a common local stock has each a nearly constant individually to arbitrary fixed power precision. This is a genuine structural alternative, not a simultaneous exterior apex. In the corrected nearfull return regime PC1 gives a single joint law of mass >=h² p^-H/(65536·31), honoring all projected atom caps and the actual three canonical words (donor-donor bits free). Wrong return alternatives yield true wrong bicliques of arbitrary fixed size under specified true pair caps, not arbitrary mixed signed patterns. See mixed-pin-saturation and atomic-projection-repair.
+
+**Low income.** In t log(t/s)=o(1), exact real edge and nonedge transport with both marginals nu exists at respective caps 4(t/s)nu_x nu_y/max(u_x,u_y) and 4(t/s)nu_x nu_y/max(v_x,v_y). It applies at the indicated hard scale xi=P^-1/2,s=P^-3/4. For three wide disjoint sources there, first-reach mass w=p^-o(1) has t log w→−1. On three literal disjoint first stocks, either a true same-center positive 1,2,2 law (some direct arm), or two actual nearfull trims have old clique packet income >=1/(e-1)-o(1) and opposite-sign matching mass >=2/(e-1)-1-o(1). This does not yield 1,1,1 or all foreign nonedges. See low-income-path-or-rank.
+
+**Marked composition.** If the FULL actual signed skeleton already has raw product density >=p^-D, replacing one role by a justified present h-label motif retains density >=p^{-[(h+1)(D+1)+P_J]}; fixed iteration is allowed. But in any hypothetical original stabilized owner the seven-panel construction gives all proper chord projections around genuine planted P5s without a full 111 chord law in its PREASSIGNED repeated 11 banks. Therefore a universal marked composition argument must use the freedom to choose coherent banks or pay an additional actual joint-sign certificate. See marked-composition-obstruction.
+
+## 5. The precise unproved implication
+
+Attempted chain:
+    no canonical J
+       -> actual mark/trace failures
+       -> compulsory jointly placed old-price splitter conflicts
+       -> a true common quotient violating RP1, or actual canonical apex.
+The middle placement arrow is NOT proved. SM and hypergraph LP force many true distinguishing triples, but supply their exterior endpoint anywhere, not inside the prescribed marked role. On diffuse pinned stocks MS constrains failure while leaving genuinely saturated cases. PC1 needs corrected exceptions and common nearfull W, not merely width and ordinary error density. Exact global stationarity does not force any of these missing conjunctions. The low-income new path alternative has unprescribed extra edges/nonedges and no proved direct contraction of a two-hop arm. RQ only pays the quotient that genuinely exists, and RB/single-root toll prevent a generic shortcut that boosts a few wings.
+
+Thus we have new exact rank lower bounds, joint transport, quantitative original-price tests and obstructions, but not a theorem that physical incompatibility always violates full optimization. No general strict overlap closure. No universal marked composition. No general EH proof.
+
+[Six-worker results](../notes/dot2-round37-six-agent-results.md) · [Independent audit](../notes/dot2-round37-independent-audit.md) · [Handoff](../notes/dot2-round37-handoff.md)
