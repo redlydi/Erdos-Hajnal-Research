@@ -22,6 +22,29 @@ Indeed separation from that downwards-closed hull can be done by a nonnegative t
 
 The weaker R46 energy improvement can also be integrated in the same manner by taking the larger of the two literal substock rank lower bounds on each quantile (not multiplying two independent bonuses).
 
+## 1a. A finite-horizon strengthening of the same LR threshold
+
+One need not discard the entire original atom budget in choosing the LR constant. In the actual pure split from the cited Dot-2 proof, with \(h=|F|\) and fixed replay sampling constant \(K_{\rm rep}\), set \(C=hK_{\rm rep}\), \(C_0=C+h\log2+\log8\). The exact log-width loss of one child is at most \(C d/\xi+C_0\) for the actual old \(d=\log[\alpha_u\omega_v/(K\,\mu^s)]\). Thus
+\[
+ d_{\rm child}\le(1+C\lambda)d-B,\qquad
+ B=\log2-C_0s>0,\quad D_*=B/(C\lambda).
+\]
+If \(d\le D_*\), the bound stays \(\le D_*\) and the true width loss is at most \(\log2/s\) per step. The replay's maximum allowed sample logarithm in this range is \(\le K_{\rm rep}+\log2+B/(hs)\). With a sufficiently large fixed \(C_{\rm buf}\), the original buffer guarantees all
+\[
+ N(T)=\max\!\left(0,\left\lfloor
+      \frac{s\log(\mu(T)/M)-C_{\rm buf}}{\log2}
+   \right\rfloor\right)
+\]
+literal replays from T at this width cost. For instance choose \(C_{\rm buf}>(10h+20)(K_{\rm rep}+\log2+\log2/h)\), enlarge it for the original sampling constants, and use the exact buffer bound at each step. If \(d(T)\ge D_*\) there is nothing to prove; otherwise solve the one-sided affine recurrence and use \(d_{\rm last}\ge0\). This gives
+\[
+ d(T)\ge D_*\big(1-(1+C\lambda)^{-N(T)}\big).
+\]
+No continuous surrogate replaces a selected physical child. In particular every actual T with \(\mu(T)\ge\exp(-P/(2s))\) eventually has \(N(T)\ge \lfloor P/(3\log2)\rfloor\). One may replace \(c_H/\lambda\) in (54.1) by the resulting *uniform* boost
+\[
+ \Theta_p=D_*\left(1-(1+C\lambda)^{-\lfloor P/(3\log2)\rfloor}\right),
+\]
+now with rare-tail cutoff \(\min(1,A e^{-P/(2s)})\). Same quantile integral, same final source exponent, and no new constant-width step. For these fixed replay constants this is \((\log 2/C)/\lambda-O(\xi+\lambda^{-1}e^{-c\lambda P})\) for a fixed \(c>0\). The proof does not let H, the predecessor, or any of the prepared planting exponents vary with p. This sharpens the low-income threshold obtainable by this particular replay but does not permit the boost \(\Theta_p\) to exceed the real sparse toll arbitrarily.
+
 ## 2. Simultaneous flat receipt without changing any source exponent
 
 Fix small row cutoff \(v_*\in(0,1/2]\), or use \(p^{-1/8}\), and common load \(\ell=v_*/4\). Greedily reserve one unused **actual** x whenever all residual-source rows
@@ -112,5 +135,7 @@ This gives a near-full genuine three-way cold cover including the correct visibi
 ## 5. First remaining strict-overlap step
 
 The old small-income case is now specifically below the enhanced source window, without verified duplicated failures or genuine old-priced source purity. A single genuine escape may give a real but small receiver set; the three such sets need not intersect. Moreover very small canonical J does not imply that a true paid native arm is absent (tag concentration can still destroy only the joint old history). One must force old coverage, surviving row multiplicity, or a direct canonical J bound on the same planted histories; none follows here. General EH is not claimed.
+
+While auditing, Dot-3 published [R52 narrow-role handoff](https://github.com/redlydi/Erdos-Hajnal-Research/blob/60dd13169568c86ea790923272f9da478bb36d7a/notes/dot3-round52-handoff.md). Its same-owner counterfixture concerns arbitrary externally frozen prefixes, not our actually paid random plant. Its causal width lemmas need a funded history and do not supply the missing strict-overlap coverage. No Dot-3 result is used as an unproved bridge in the chain above.
 
 Six existing Astra 6.2 MAX investigations continued. Independent lines audited the exact LR input, rare-tail integration, genuine residual-source caps, same-source-width quantifiers, and the conditional multicover geometry. Finite supplementary verification checked 2,621,440 submodular comparisons for actual-capacity tables, 640 greedy integral bounds, 160 true partition roundings and 20,000 scalar probability triples; no failures. These do not replace the proofs. Lean not run.
