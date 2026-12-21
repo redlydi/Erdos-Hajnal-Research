@@ -1,0 +1,32 @@
+# Round 49 addendum — equality classes can contradict the original score on a near-full four-bank cover
+
+**Conditional structural alternative, not a way to force arbitrary pinned cycles.** This uses absence of ALL four rotations of a mixed square, with diagonals unchecked, not absence of a particular required rotation with specified diagonals.
+
+## Exact case
+
+Let \(B_1,B_2,B_3,B_4\) be four disjoint literal banks cyclically ordered. Every actual vertex in these banks has a nonneighbor in BOTH neighboring banks. Suppose that any actual three consecutive negative edges through the four roles close negatively: no orientation with three true negatives and one true positive across this cycle. Then there are aligned actual partitions of the four banks such that every adjacent negative pair has the SAME class and every such same-class pair is actually negative. Both diagonals are free.
+
+To see it, two same-bank labels \(x,x'\) sharing a negative neighbor y on one side have identical negative neighborhoods on the opposite side. For an actual opposite neighbor z of x, take a genuine negative neighbor w of z in the fourth bank. The path \(y,x,z,w\) forces \(y\not\sim w\); now the path \(x',y,w,z\) forces \(x'\not\sim z\), and swap x,x'. Nonempty neighborhoods then give the same claim on the first side. Thus the equivalence classes are the sets of labels with identical full adjacent negative sets; each adjacent negative table is the exact complete relation between corresponding classes and gives a bijection of the two class lists. Following three actual links must return to the correct class of the fourth interface, by the same closure condition. This aligns all four; the construction neither merges labels nor asserts any old sign outside these interfaces.
+
+On the ORIGINAL sparse and positive-price-optimal owner assume further, for some fixed \(c,B>0\),
+\[
+   \mu\!\left(\bigcup B_i\right)\ge1-p^{-c},\qquad \mu(B_i)\ge p^{-B}.
+\]
+Suppose \(B t^2\log p\le(1-\zeta)\log(1/t)\) for some fixed \(\zeta>0\). Then this exact class geometry is impossible for all sufficiently late owners.
+
+**Original stable payment.** Relabel cyclically with \(\mu(B_1)\ge1/5\). For any label in \(B_2\) or \(B_4\), the actual complementary positive rows into \(B_1\) force its class to have a \(B_1\)-part of width \(\ge\mu(B_1)-1/p\). At most one class k can do so. Hence the entirety of \(B_2\) and \(B_4\) is exactly anticomplete to the macro \(B_{1,k}\). The original radius/score floor gives \(\alpha_u(B_{1,k})\ge e^{-\xi}\mu(B_{1,k})^t\ge1-Ct\) for an absolute C. Add true original stable witnesses to get \(\alpha_u(B_2),\alpha_u(B_4)\le Ct\); hence both have original widths \(\le \delta_*=(e^\xi Ct)^{1/t}\). Since \(B_2\) is nonempty, use any one of its actual labels (class k) to deduce \(\mu(B_3\setminus B_{3,k})\le1/p\) from its true sparse positive row. The real set \(Z=B_{1,k}\cup B_{3,k}\) has mass at least \(1-p^{-c}-2\delta_*-2/p\) and is EXACTLY anticomplete to \(B_2\), whatever its unchecked internal signs. The original saturated stable law restricted to Z has expected old weight \(\mu(Z)\). Adding a real old stable witness in \(B_2\) gives
+\[
+ e^{-\xi}p^{-Bt}\le\alpha_u(B_2)\le p^{-c}+2\delta_*+2/p .
+\]
+This violates the displayed parameter inequality: \(\log\delta_* \le-[\log(1/t)-O(1)]/t\), while \(Bt\log p\le (1-\zeta)\log(1/t)/t\); the other errors are negligible because \(t\to0\). In particular the comparison covers the previously used thermal window \(t\log p\asymp\log(1/t)\) for fixed B. The proof does not identify p with the owner order, and it does not use any diagonal edge or nonedge.
+
+## The robust reductions needed before this test
+
+The exact hypothesis is stronger than low mass of just one previously nominated rotation. To apply the score after approximation, actual class-pair error must be paid in the old **native** prices on the relevant fixed cut. Ordinary density alone cannot provide this payment (R47 and R48 countermodels). However a useful true error audit is available once an approximate class cover has genuinely been built:
+* Take aligned actual class blocks of old relative width \(\ge\alpha>0\) in all four roles. Require that every remaining class-row on either adjacent interface has at most \(\alpha/64\) absolute old-conditional width of wrong bits into the named class under the **unchanged** neighboring bank prior. Work in the surviving actual scopes, and assume each rotation's native objective has maximum \(\le\kappa\) under the original caps and with no checked diagonal.
+* On a same-class WRONG positive arc, start from any real native subflow of such arcs. Draw the other two labels independently from their old unnormalized priors on that SAME class. On a given actual root pair, the two endpoint tests lose at most \(2(\alpha/64)\) times the opposite width, and the test between the fresh draws loses at most \(\alpha/64\) times its larger factor; the actual success fraction before normalizing is \(\Omega(\alpha^2)\). Each new pair uses at least one fresh ordinary draw and genuinely capped unary of the starting law, so each new sign is paid under old product/native caps. The result is a genuine mixed \(3-/1+\) rotation. Thus the total possible old native WRONG positive flow under these row controls is at most \(O(\kappa/\alpha^2)\).
+* For a different-class WRONG negative arc from class A to class B, draw both remaining labels in B. Its endpoint in B continues along two true negatives there; its endpoint in A closes positively by the different-class row error bound. The same quantitative payoff forces the old native WRONG negative flow to be \(O(\kappa/\alpha^2)\). All old role costs here are the original caps; any global resource repeated in the four occurrences needs an actual incidence factor at most four, not a history-count factor.
+
+A class cover with those exact row controls, near-full original width and sufficiently small native flows would permit the above score argument with accounted actual errors. This note does not derive all these hypotheses from the full old optimizer on a prescribed cyclic frame.
+
+**Check.** An independent worker exhaustively tested all 65,536 four-role negative tables with two labels per bank: 9 tables have both all-rotations closure and no adjacent dead neighborhoods, and every one has exactly the asserted aligned true components. This supplementary computation is not the proof. General strict overlap, unrestricted cyclic consistency, and EH remain open.
