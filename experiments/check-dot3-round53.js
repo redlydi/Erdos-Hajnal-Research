@@ -57,4 +57,10 @@ for(let h=3;h<=200;h++){
  assert(4*be*(h-1)<.04 && 1+be-2*be<1,'h-block stock audit');
 }
 out.hScales=198;
+let sharp=0;
+for(let t=1;t<=60;t++){
+ const m=3*t, js=new Set(),ks=new Set();for(let i=0;i<=2*t;i++){const j=(i+t)%(2*t+1),k=3*t-i-j;assert(k>=0&&k<=2*t,'sharp root legal');js.add(j);ks.add(k);sharp++}
+ assert(js.size===2*t+1&&ks.size===2*t+1,'sharp exact unaries');
+}
+out.sharpThreeWingRecords=sharp;
 console.log(JSON.stringify(out));

@@ -10,3 +10,5 @@ Six GPT-6.2 Astra MAX workers were launched read-only; neither foreign branches 
 - **Adversarial audit:** verified Paley compatibility failure with exact unit native pair tables; independently checked the protected-family, thinning, hard scores, uniform optimizer-only counterexample and the positive control for R52's different random-host construction.
 
 The synthesis stacks genuine results rather than combining different laws: hard counterconstruction plus paid width propagation, finite cut criteria, and the exact fixed-H extraction obligation. Different scope assumptions are not interchangeable. See [main proof](../proofs/dot3-round53-narrow-role-width-final.md).
+
+Follow-up synthesis adds the hidden-root fixed-age obstruction (flow and independent audit), true conditional faces via Dot‑2 WR, a maximal F-free reservoir variant, and the sharp three-wing literal cut price (adaptive-order worker). Individually paid face laws are not equated with the globally consistent proper projections in the main varying-age construction.
