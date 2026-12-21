@@ -161,7 +161,44 @@ when \(2d_*<1\): the expected distance from \(y_0\) over old B is at least \(h_*
 \]
 This handles arbitrarily high-dimensional codes whenever the ordinary receipt has enough width/slack after the single native cut. A different-interface outside path is not a receipt on the disputed sign; an inverse-old-price cap is not the ordinary cap \(L_o\). No proof forces this on all needed signs.
 
-## 11. Synthesis: exact first gap
+## 11. Two concrete original-supply consequences
+
+**The ordinary receipt can be automatic on the same broad positive interface in a genuine parameter window.** In the sparse positive orientation, let \(M=\max_x\mu_x\). A true saturated old stable witness \(I\) can be modified by replacing \(I\cap N[x]\) by \(x\), so its removed old weight is \(\ge u_x\). Average using the old matched stable law \(u_y\Pr(y\in I)=\mu_y\) to obtain \(u_x\le\mu(N[x])\le1/p+M\). On two disjoint macro banks \(A,B\), put \(q_0=\min(\mu(A),\mu(B))\). The actual positive pairs carry the **ordinary** law
+\[
+ \Gamma=\frac{p q_0}{1+pM}\,(\nu_A\otimes\nu_B){\bf1}_{+}.
+\]
+It meets the old pair caps \(\nu_A\nu_B/\max(u_x,u_y)\), and both unary caps by the original row bound into each opposite true bank. Therefore it is an actual receipt for (50.12) when the disputed sign is this very sign; no outside path is used. Suppose along an asymptotic sequence that the bank widths are bounded below, \(p\) times the raw positive density on these banks is bounded below, the balanced-width and opposite-side \(h_*\) hypotheses of §§6 and 10 hold with \(\zeta=o(1)\), and \(p^{-t}/t\to\infty\). Then \(v_*\) cannot be superpolynomially small. Indeed if it were, the quantitative flatness estimates with fixed small \(\epsilon,q\) give good stocks costing less than any specified constant, after choosing these constants small enough. The one \(F_\lambda\)-cut at a sufficiently small fixed level is negligible. The real receipt has constant mass and \(L_o=O(p)\), so (50.12) gives \(\nu_A(X)\gg p^{-1}\), \(\nu_B(Y)\gg1\). With the old lower factor \(B_0=e^{-\xi}\) and clipped packet choice \(\epsilon_{\rm pkt}=c_1 p^{-t}\) for small fixed \(c_1\), one has \(a(X)+a(Y)-1\gg p^{-t}\) (loss on Y is \(O(t+\epsilon_{\rm pkt})\)). Therefore (50.12) requires \(v_*\gg p^{-1-5t}\) in that situation. This excludes a concrete same-owner balanced high-complexity failure window. It does not cover interfaces with cross-density \(o(1/p)\), the negative orientation without its own law, unbalanced cuts, or the hard scale \(p^{-t}=O(t)\). Internal bank energy alone is not cross-interface energy.
+
+**A rank income from actual old arm width (no packet-law assumption in this subcase).** On an actual arm probability \(\rho=f\mu\) let \(L_t(f)=\int_0^1 f^*(u)u^{-t}\,du\), with nonincreasing old-probability rearrangement. In either old consumed sign the inherited rank bound \(B_0\mu(T)^t\) yields a genuine homogeneous packet law with weighted marginal \(B_0\rho/L_t(f)\) (allow independent thinning). To prove this, any nonnegative LP test g satisfies \(\max_I\sum_I w_x g_x\ge B_0 z\mu\{g\ge z\}^t\) by using the real superlevel's witness. Hence \(g^*(u)\le \max_I\sum_I w_xg_x/(B_0 u^t)\) almost everywhere. Rearrangement and separation against nonnegative tests in the downward-closed convex set of actual witnessed marginals prove the assertion. If \(f\le1/w_0\), then \(L_t(f)\le w_0^{-t}/(1-t)\) by maximizing the integral at the left endpoint of the rearrangement; thus available income \(\ge(1-t)B_0 w_0^t\). This removes a packet-law hypothesis for genuinely broad old conditional arm priors; it does not produce a broad prior after an arbitrary positive pin. Even \(w_0=p^{-C}\) can give guaranteed income \(o(t)\) when \(t\log p\) is large. Real domination of these packet marginals on the paid first and second legs still must be checked to apply (50.11).
+
+**Retaining the actual row radius strengthens (50.11).** In the smooth-partition argument sum Astra35 (2) without replacing the individual \(p y_T(\mu_T)\) by \(1/\mu(T)\). The entropy price on the actual partition becomes \(s\) instead of \(t\), and the missing term is \(\xi\sum_T\mu(T)\log(p y_T(\mu_T))\) on the real failure classes and complement stock, averaged over the good pivot law. Thus in (50.11) use \(s\) in its two entropy terms and subtract that measured average radius term in the numerator. The same derivation and old-arc domination apply; if all the actual failure colors have radius \(\le(1+\varepsilon)/p\) this gives a stronger old rank exit (possibly with income of order \(s\)). Conversely small \(\beta\) and a positive surplus before the radius term force actual row/radius nonuniformity on at least one such stock. No spectral bound for an abstract color matrix implies this physical radius estimate.
+
+## 12. Full-score active energy on the actual failure colors
+
+The original energy proof Dot-1 R43 can be applied to the **pointwise feasible smooth repricing** in (50.11), without replacing its gain by a minimum across a cell. In detail let \(T\) be a proper real stock on which an actual feasible old reprice has multiplier \(e^{g_x}\) in one sign; g may be negative. Put \(\lambda_0=s/\xi\), \(r=2+\lambda_0\), \(f_x=\pi_{\rm active}(x)/\mu_x\), and \(h_x=f_x+g_x/\xi\). For any real \(F\), let \(z_x=\mu_x\min(1,e^{(h_x-F)/\lambda_0})\) on T. On every actual nonempty \(U\subset T\) use the proper comparison with prior \(z|_U/z(U)\) and the true reprice restricted to U. Since \(h_x-\lambda_0\log(z_x/\mu_x)\ge F\), comparison (2) gives \(p y_U\ge e^{\eta/\xi-1+F}z(U)^{\lambda_0}\). Sparse actual largest-row/atom peeling then gives
+\(C_T=pr e^{1-\eta/\xi}E_+(T;\mu)\ge[\sup_F e^{F/r}z(T)]^r=W_T^r\),
+where \(E_+\) counts true unordered positive edges once and atom squares once. This uses exactly the same original induced sets as the rank repricing. The signed layer-cake identity
+\(\int_{\mathbb R}[z(T)/\mu(T)-{\bf1}_{F<0}]\,dF=E_{\mu_T}h+\lambda_0\)
+and the envelope \(\min(1,(W_T/\mu(T))e^{-F/r})\) imply
+\[
+ \frac{\pi_{\rm active}(T)}{\mu(T)}+
+    \frac{E_{\mu_T}g}{\xi}\le 2+\log(C_T/\mu(T)^r).
+\]
+Integrating over an actual partition \(E_j\) of D and adding each internal positive energy once yields
+\[
+ \frac{\pi_{\rm active}(D)}d+\frac{\sum_j q_j E_{\mu_{E_j}}g}{\xi}
+ \le2+\log(C_D/d^r)+(r-1)H(q),\qquad q_j=\mu(E_j)/d.
+\]
+Use the smooth feasible packet reprices of (50.11), \(\xi(r-1)=t\), and the same two weighted cap dominations. For the native square in that setting this gives the separate sufficient rank gate
+\[
+ \beta\ \ge\
+ \frac{v_0\,\big[\xi\{\pi_{\rm active}(D)/d-2-\log(C_D/d^r)\}
+                    -t\log\sum_j e^{-F_j/t}\big]_+}
+ {2[K_1\max_j(1-a_j)^{-1}+K_2\max_j D_j]} .                         \tag{50.13}
+\]
+The term \(C_D\) is the true old sparse induced energy of the fixed receiver, not an ordinary topology estimate on \(\chi\). In the near-floor energy regime \(C_D=O(d^r)\) this can pay at income \(\Theta(t)\) even if the actual old receiver width \(d\) is small; the asserted energy input does not follow from the lower inherited floor. In the hard residual case either the packet income or the measured energy can fail, with no original contradiction established.
+
+## 13. Synthesis: exact first gap
 
 The packing–cover chain now handles both diagonal masks, never subtracts fictitious invalid arm products, and can charge a broad/noisy high-complexity residual through (50.3), (50.4), or (50.6) at original prices. The alternative route (50.7) replaces a simultaneous master assumption by an upper bound on optimized cross-cut residual dependence, while §5 describes how one would use genuine block laws to close all induced signs. Dot-1 Round 43 supplies an actual weak/common receiver in the stated measured-income regimes and conditional old price surgery; it does not force these incomes on every prescribed thin stock or certify the true foreign diagonals. The finite full optimizer and asymptotic weakened countermodels in the audit explain why neither independent pair supplies nor small discrepancy can stand in for the missing information.
 
