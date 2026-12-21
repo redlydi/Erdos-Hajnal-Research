@@ -38,3 +38,5 @@ The independent auditor developed the random host sequence, including genuine mi
 The hard-scale strengthening uses the two host density bounds of §2a, a bootstrap (yle C(q+Mlog N)) and a second true cross-edge estimate to pin (yasymp q). Neither bound uses replacing the actual old optimum by a uniform law: the averaging is an exact convex decomposition used only to estimate its degree. Thus (slog psim k), not merely (p	oinfty).
 
 Paid-prefix extension audit: the extra history-filter bill is at most the sum of its declared history thresholds by disjoint prefix accounting within each scope. Conditional suffixes keep their lower relative mass only after division by the proved original reference, not by a replacement prior; stronger pair or full caps require explicit linkage. A fully paid global law alone does not bound the cost of later conditioning on a rare fixed prefix.
+
+Support clarification: all width-peeling claims about the surviving funded law initialize on its actual support; legal records of zero mass do not count as available labels. Deleting against that restricted support has the same proved cost bounds.
