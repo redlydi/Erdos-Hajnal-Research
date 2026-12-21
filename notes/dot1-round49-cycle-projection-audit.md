@@ -24,6 +24,16 @@ Average the true subflows across the actual pivot law to get one table \(\Gamma\
 \]
 In this measured old-rank test the **low** path-density priced stock is the toll; there is no division by the worst high density. But if it is the full paid law that is desired, the true cycle product may put \(Q\widetilde\Gamma\) above the old closing cap. One may instead join each actual originally funded conditional \(\Gamma_z\) into its two real arms: the path budgets survive by conditional endpoint unaries, and choosing a closing law from that result by the endpoint overlap rule restores the original closing cap. These are separate gates, not an extrapolation from positive Z to paid mixed cycles.
 
+## When the original path itself pays its closing endpoint price
+
+On one true old paid open Markov path with row and column masses at most one, suppose its visible factors have native multiplier at most L. For its endpoint kernel \(Q(x,y)\) against the original endpoint priors, the native cap of the actual first factor gives \(Q(x,y)\le L/w_{\rm first}(x)\): bound the first factor and integrate the entire remaining path backwards with the real old subcolumn bounds. The last factor similarly gives \(Q(x,y)\le L/w_{\rm last}(y)\). Thus
+\[
+  Q(x,y)\le L/\max(w_{\rm first}(x),w_{\rm last}(y)).
+\]
+Upon testing a true closing sign, the unchanged path sublaw already pays the resulting old closing cap whenever this is the same consumed sign at BOTH incident ends, or whenever
+\(\max(w_{\rm close}(x),w_{\rm close}(y))\le C\max(w_{\rm first}(x),w_{\rm last}(y))\)
+on the retained physical entries, with a verified polynomial C. No product-entropy assumption is required for this transfer. Its mass is exactly the actual path probability of the closing condition. The remaining substantive requirement is a lower bound for THAT event; if a sign price is swapped without such an ordering, the conclusion is not valid. Any other demanded chord still needs a true cap calculation.
+
 ## Same reflected kernel is not an arbitrary sequence of PSD Markov factors
 
 A real repeated alternating kernel and its reflected physical adjoint give the usual nonnegative Schatten even-cycle trace; this argument is not applicable to unrelated physical kernels. Even heterogenous PSD stochastic factors do not give a superpolynomial-safe lower bound: under the uniform three-label law let \(K_i\) be conditional expectation on the physical partition \(\{i\}\mid ([3]\setminus\{i\})\), for \(i=1,2,3\). On constants they act identically, on mean-zero their rank-one directions have pairwise inner products \(-1/2\). The sequence \(K_1,K_1,K_2,K_3\) therefore has trace \(1-1/8=7/8\): the product of the three off-diagonal overlaps is \(-1/8\). The real support tables of tensor copies on four disjoint physical banks give \(Z=(7/8)^d\), superpolynomial if \(d\gg\log p\). This supplies a separate reduced countertest for careless PSD mixing, not for the **same reflected** operator argument. It does not assert all hypotheses of the full EH optimizer.
