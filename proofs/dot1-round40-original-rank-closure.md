@@ -1,6 +1,6 @@
 # Dot-1 Round 40 — Original-rank closure attempt
 
-**PARTIAL.** No universal original-price contradiction, no universal fixed-bank strict overlap, and no full Erdős–Hajnal proof. This draft records proved statements on the actual owner as they are checked. All logarithms are natural. Original stable and clique prices and original conditional laws remain distinct from prices compared on proper induced restrictions.
+**PARTIAL.** No universal original-price contradiction, no universal fixed-bank strict overlap, and no full Erdős–Hajnal proof. The proved statements and exact limitations below are on the actual owner. All logarithms are natural. Original stable and clique prices and original conditional laws remain distinct from prices compared on proper induced restrictions.
 
 ## 1. The raw triangle information threshold cannot be beaten in the intended sparse regime
 
@@ -73,6 +73,57 @@ Stable budgets add on an anticomplete union, so optimize their allocation as q,1
 ```
 when the actual arm scores are nonpositive: use the sign attaining the union's score radius to see y_arm≤y_union/q_arm, including the conditional atoms. This is a fixed price deficit on actual balanced star posteriors, even after subtracting their obligatory sparse root information. It does not repair the missing lower score bound on those posteriors.
 
+### Signed rooted entropy excess pays a real closing matching
+
+With a fixed real center, let two disjoint literal endpoint wings have priors ρ_A,ρ_B and equal mixture ρ on their union U. Put H_G(ρ)=min I(X;I) for actual stable witnesses through X at this prior (as in §3), and define
+```
+ E_+ = H_G(ρ) - (H_G(ρ_A)+H_G(ρ_B))/2
+     = log 2 + G_s(U,ρ) - (G_s(A,ρ_A)+G_s(B,ρ_B))/2 .
+```
+Here G_s uses old stable prices alone. This is a SIGNED excess; complete/empty wings can have identical TOTAL two-price scores and opposite signed increments. Always 0<=E_+<=log2: condition on the true bank for the lower bound (restrict each real witness to it), and reveal it first for the upper bound. Let m be maximum mass of a true POSITIVE crossing flow with marginals <=ρ_A,ρ_B, without any extra per-arc cap. Weighted Konig/max flow gives a real vertex cover of mixture mass β=m/2. The two sides outside this cover are genuinely anticomplete. Reveal the cover indicator, reveal bank only for elements in the cover, and otherwise join independent local stable channels on the real two noninteracting sides. Specifically outside the cover, when X is in one bank draw its actual local witness through X and independently a witness at its unconditional law on the other bank. The joint output pair of such witnesses has the same product marginal regardless of which bank X came from; its true union is stable. Thus the local information cost is the average of the two graph entropies there. Concavity of H_G (minimum of the linear priors of log reciprocal stable inclusion vectors) bounds the within-bank averaged costs after splitting at the cover by the unsplit values. Consequently
+```
+ E_+ <= h_bin(β)+β log2 <=3 sqrt(β),       m >= (2/9) E_+^2 .
+```
+The negative version swaps stable and clique and the required sign. Integrating a family of these real matchings conditional on the SAME realized core yields real signed closing mass >=(2/9)(E E_sigma)^2 under fixed normalized cores, or multiply by their actual sublaw mass. The masses preserve wing unaries conditional on the actual core; this entropy argument alone gives no old per-arc price cap. A sufficient signed ORIGINAL variational input is a positive lower bound on
+```
+ log2+G_s(U,ρ) + (G_c(A,ρ_A)−B_A + G_c(B,ρ_B)−B_B)/2
+```
+for the positive case, because full (2) bounds each G_s+G_c by its actual B. This is a genuine transition to a correctly placed edge WHEN the excess is positive, not a proof this happens for all pinned guards. The old-price packet estimate in §4 is a separate way to retain the per-arc cap.
+
+### The signed entropy residual also pays an original-price arc cap
+
+For the same actual endpoint priors, let m_L be maximum positive flow with these unary caps and arc cap Lρ_A(x)ρ_B(y)/max(u_x,u_y), L>=1. Then
+```
+ E_+ <= h_bin(min(1/2, m_L/2+sqrt(2m_L/L))).
+```
+For a negative closing edge the same assertion holds with clique entropy and old v. Here the original price cap is relative to the ACTUAL rooted priors; it is not automatically a cap against the unconditional bank product.
+
+Proof for the positive case. Let a_A,a_B be local old-conditional log-optimal stable prices. Their actual matched stable packet laws give Pr(i included)=ρ_i/a_i. Old stable feasibility implies Eρ(u/a)<=1 on each arm, so per-arm prior mass of a_i<τu_i is <=τ. Take a mincut in the true capped flow. Its cost m_L=d_end+L c_edge is the sum of removed endpoint priors and capacity of remaining positive edges, where c_edge sums ρ_Aρ_B/max u on that remaining rectangle. Sample local packets independently given the actual root, pay the endpoint deletions, then delete low-local-price labels a_i<τu_i, and then the cheaper *local-price* endpoint of each remaining true positive conflict. Expected local-price costs are at most d_end, 2τ and c_edge/τ respectively, by the true original cap and membership formula. The union of the surviving packets is a genuine stable set. The average loss measured in the two normalized arm membership ratios is at most
+```
+ d_* = m_L/2 + sqrt(2m_L/L)
+```
+using τ=sqrt(m_L/(2L)), and the zero case by limit. Each retained membership ratio a_i Pr(retained i)/ρ_i is at most one. For d_*<1/2 mix this actual output law with probability 2d_* of a uniformly chosen single-arm saturated local witness. Each new ratio lies in [d_*,1−d_*], and its mean over the equal mixture of priors is at least 1−2d_*+2d_*². The chord upper bound for −log on that interval bounds the mean log loss by h_bin(d_*). By the stable witness variational formula of §3, the signed excess E_+ is the minimum over genuine global stable packet laws of that mean KL loss (the reference inclusion on arm j is exactly ρ_j/a_j). This proves the bound; if d_*>=1/2, use the unconditional E_+<=log2.
+
+The increasing capped function on the right is concave in m_L, so Jensen applies over an actual center/core distribution. If the mean signed residual is a0>0, the resulting average original-priced matching mass is at least [a0/(2(1/2+sqrt2)log(e/a0))]^2 for L>=1. Indeed d_*<=(1/2+sqrt2)sqrt(m_L), and h_bin(z)<=z log(e/z); at z=a0/(2log(e/a0)) the latter is <=a0. Thus a fixed inverse-power signed information gap buys a fixed inverse-power real closing flow, with the original-rooted arc cap. The missing implication is that arbitrary preassigned fixed-bank failures force a positive signed excess of this order. Equality of rooted summed scores alone is mathematically insufficient.
+
+### All three original pair caps under one additional tilted-rank bound
+
+The separate rooted cap can be made global under a precise physical hypothesis. Let b have true prior λ, with actual wing-conditionals ρ_{j,b}, and assume sum_b λ_bρ_{j,b}<=ν_j for the two outside bank priors. For each rooted arm suppose the actual tilted stable budget
+```
+ max_{I actual stable in that arm} sum_{x in I} u_x ρ_{j,b}(x)/ν_j(x) <= K0
+```
+on the used roots. For normalized original conditionals on literal arms of width w relative to ν_j this is <=1/w, so it is polynomial on truly polynomial-width arms; old matched price transport alone does not ensure this. Let m be maximum actual triangle mass under ALL three caps: two arm marginals <=λ_bρ_{j,b}, and closing positive arc <=L ν_A(x)ν_C(y)/max(u_x,u_y). Then the mean signed residual on the original root mixture obeys
+```
+ E_b E_+(b) <= h_bin(min(1/2, 1.5m+sqrt(6K0 m/L))).
+```
+Round a fractional triangle cover at 1/3, giving a real cover of cost ≤3m by two kinds of actual root-arm deletions and a single actual marked outer-pair set. For the actual local optimal stable prices a_{j,b}, the trial vector u_x ρ_{j,b}(x)/(K0 ν_j(x)) is feasible; the matched local witness implies ρ-mass <=τ at coordinates where a is less than τ times that vector. Use genuine conditional packets and pay those bad-price labels and the actual removed arms as in the two-arm proof. Remaining conflicts use only the marked outer pairs. On an outer pair with u_x>=u_y, the averaged local min-cost density of its remaining conflict is at most
+```
+ sum_b λ_b ρ_{A,b}(x) ρ_{C,b}(y)/max(a_{b,x},a_{b,y})
+   <= K0 ν_A(x) [sum_b λ_b ρ_{C,b}(y)]/(τ u_x)
+   <= K0 ν_A(x)ν_C(y)/(τ u_x),
+```
+using only roots where both survive the local cutoff; reverse endpoints otherwise. One old-price cover is charged once. Thus the mean loss is ≤τ+(3m/2)max(1,K0/(τ L)), and optimizing gives the bound stated by the same chord smoothing and concavity as above (the capped bound is trivial outside the small-loss range). This does not square an inverse ultralight atom, and it produces a genuine all-three-cap flow whenever the mean signed residual is polynomially positive and K0 is polynomial. The hard first gap is still forcing that signed residual and controlling this tilted budget where the pinned arms are too thin.
+
 ## 4. A quantitative genuine cyclic-payment criterion, and what is missing
 
 The following actual endpoint lemma applies in either sign. Let a true legal complementary path or core be fixed. Take two disjoint literal endpoint scopes T_1,T_2, making all required signs to that core true, and actual probabilities ρ_j on them. To seek a positive closing edge use old stable weight w=u; to seek a negative closing edge use old clique weight w=v. Let
@@ -94,11 +145,13 @@ For a fixed closing edge, averaging the lemma gives a valid lower bound with E B
  sum_{2k directed neighboring posteriors} E B_F(ρ) >= 2k log2 .
  E[s D(ρ_{Y|X}||μ)] = s[I(X;Y)+D(λ_Y||μ)].
 ```
-The remaining budget terms use the actual INTERNAL score radii of the wing posteriors, their actual active average, and eta. This is a genuine price-sensitive improvement over the raw information test of §1 and yields placement in the stated regime. It does NOT prove that the correct side of the inequality follows from full original optimality in every hard preassigned bank. High conditional internal radius and low-old-price arms remain substantive obstacles.
+In the positive triangle case, if the actual center x is adjacent to both real wings, then their old clique ranks are <=1−v_x. Thus each expected stable packet income in the displayed bound gains the factor 1/(1−v_x); more generally use the old clique rank of one genuine common-root clique positive to BOTH wings. Independent positive hopes at different centers cannot be combined this way.
+
+The remaining budget terms use the actual INTERNAL score radii of the wing posteriors, their actual active average, and eta. Every positive wing posterior ρ is supported on one original neighborhood, hence D(ρ||μ)≥log p. In the two-positive-wing case, beating the conditional Jensen bill requires at least one of the two axes to have geometric mean radius less than p^(−1−s/xi) exp((log2+eta)/xi−1+p E_{λ}theta); this follows by rearranging E B<log2 on that axis. In the low-active regime s log p→infinity and xi p E_{λ}theta=o(s log p), this means a radius improvement by p^(−s/xi+o(s/xi)) relative to the ambient scale. High radius has the wrong sign. This is a genuine price-sensitive improvement over the raw information test of §1 and yields placement in the stated regime. It does NOT prove that the correct side of the inequality follows from full original optimality in every hard preassigned bank. High conditional internal radius and low-old-price arms remain substantive obstacles.
 
 ### Existential packing at the original caps, without preselecting endpoint conditionals
 
-For a fixed actual core law Π of mass m (a partial signed cycle or H with two omitted roles), use literal disjoint wing scopes F,G, testing every required interaction to this core. For a fixed closing sign and its corresponding old weight w, let a_R(F) maximize expected old weight of an actual homogeneous packet supported in F with coordinate cap w_i Pr(i included)<=Rν_A(i) using the UNCONDITIONAL old bank prior; use b_R(G) similarly. Condition on the SAME core, sample the actual maximizing packets independently, and take a true fractional crossing matching as in §4. This yields an actual signed extension with mass >=∫(a_R+b_R−1)_+ dΠ. Core projections only decrease. End unary caps are Rν; core-to-end pair caps are Rν_core ν_end; the closing pair is bounded by R²ν_Aν_B/max(old closing prices). Thus for original pair multiplier L>=1 divide by D_R=max(1,R,R²/L) to fit all old unaries and original pair caps, without changing actual signs. If b* denotes optimum packing with those eventual unary and pair caps (not with arbitrary nominated edge marginals), then on any genuine core event E of mass m_E,
+For a fixed actual core law Π of mass m (a partial signed cycle or H with two omitted roles), use literal disjoint wing scopes F,G, testing every required interaction to this core. For a fixed closing sign and its corresponding old weight w, let a_R(F) maximize expected old weight of an actual homogeneous packet supported in F with coordinate cap w_i Pr(i included)<=Rν_A(i) using the UNCONDITIONAL old bank prior; use b_R(G) similarly. Condition on the SAME core, sample the actual maximizing packets independently, and take a true fractional crossing matching as in §4. This yields an actual signed extension with mass >=∫(a_R+b_R−1)_+ dΠ. Core projections only decrease. On any named subset S of core coordinates the joint old caps take the same form with a factor Π_S: core-plus-one endpoint is bounded by R Π_S ν_end, and core-plus-both by R² Π_S ν_Aν_B/max(w_A,w_B). End unary caps are Rν; core-to-end pair caps are Rν_core ν_end; the closing pair is bounded by R²ν_Aν_B/max(old closing prices). Thus for original pair multiplier L>=1 divide by D_R=max(1,R,R²/L) to fit all old unaries and original pair caps, without changing actual signs. If b* denotes optimum packing with those eventual unary and pair caps (not with arbitrary nominated edge marginals), then on any genuine core event E of mass m_E,
 ```
  ∫_E (a_R(F)+b_R(G)-1)_+ dΠ <= D_R b* .
 ```
@@ -181,6 +234,36 @@ Orient three genuine interfaces cyclically. Suppose EVERY correct-sign target of
 ```
 This pays genuine whole-token confinement at the log3 threshold. It cannot be applied to lists containing only the chosen transports or typical planted records. That stronger physical confinement is not proved in the hard regime.
 
-## First unpaid implication and result
+### Imperfect lists: no extra factor d0 in the normalized old-price bill
+
+For the same token marking, let E_i be the old correctly signed weighted integral of edges actually OUTSIDE the corresponding lists on interface i→j, using the original pair priors and original appropriate stable/clique denominator. Given retained fractions q_i and restricted outside-list cost E'_i (measured with unrenormalized old pair priors), put Z=product q_i, Z0=(1−ρ)θ³(1−θ)^{3d0}. Listed pairs cannot be wrong after marking; the whole actual wrong cost is from those outside-list edges. The proof above gives E Z>=Z0. Also E[Z sum_i E'_i/(q_i q_j)]=E sum_i q_other E'_i<=θ³ sum_i E_i, since at a triple of genuine labels retention at least requires all three distinct-bank own tokens marked. Interpret the product as zero where any q_i=0. Tilt the marking law by Z/E Z. The probability of Z<Z0/2 is <=1/2, and Markov shows probability >=2/3 that the normalized total old cost is <=3 θ³ sum E_i/Z0. A single physical marking satisfies both. With the actual R-capped stable/clique packets, old product floor and true three-vertex argument of a3db4f8 this yields
+```
+ [1+3R² sum_i E_i / ((1−ρ)(1−θ)^{3d0})]²
+ >= 3 B (1−ε)² (1−2ε)^t (w_1 w_2 w_3 Z0/2)^{t/3},
+ ε=R^(−1/2)<1/2.
+```
+There is no polynomial factor d0 in the normalized wrong-edge price because (1−θ)^{3d0}>=e^{-3}; the loss of width is still present. This strengthens the exact token test when true near-confinement is proved and actual costs are paid. Conditional laws alone do not bound E_i.
+
+### Two-thin fixed planted slice: one physical decoder deletion and a near-full-relative old-u cut
+
+This is a fixed-bank result, with additional qualifying inputs, not a way to rechoose the marker banks. Let the actual guards all satisfy μ(N_D(g) △ U)<=ε0=4p^{-d} for one real U⊂D of mass >=p^{-q}, with d−q>=6. Fix the true product guard priors τ_A,τ_B in this slice. Let j=E_{τ_A×τ_B} J be superpolynomially small on that fixed slice. Assume an actual first flow γ(q,x) on q∈U, x∈T⊂D\U, with true positive edge support, source≤μ_U, receiver ℓ μ_x on T, old pair cap μ_U(q) μ_x/max(u_q,u_x), constant 0<ℓ<=1, and width w=μ(T)=p^{-o(1)}. These are the qualifying first-return inputs from Dot-2 R39, not inferred merely from failure.
+
+Under χ=γ/(ℓw), a marker is eligible when it is positive to its actual q and negative to its actual x. The average excluded fraction of each fixed prior is <=ε0/w+ε0/(ℓw μ(U))=p^{-6+o(1)}. Write σ_y=μ_y/u_y and B_g=N(g)∩N(x)∩(D\U) for the actual pin (q,x). The joint expectation under χ and the two guard priors, restricted to both eligible, of
+```
+ min(1,σ(B_a\B_b)) min(1,σ(B_b\B_a))
+```
+is <=j/(ℓw μ(U)). Indeed each difference is in the corresponding real private wing, x misses both guards, and summing the true γ cap over eligible common q gives at most μ_x min(1,n(x,Q_ab))/μ(U). By Markov almost every x has some genuine pin q_x with each eligibility error <=p^-2 and eligible crossing defect arbitrarily small fixed inverse powers. Do not select or pretend a common q for all x.
+
+At each good pin choose a high δ0-quantile by σ(B_g) from the 50:50 mixture of the two eligible priors, splitting ties fractionally. Some shore supplies at least δ0/2 of the top quantile; averaging picks one ACTUAL decoder g_x there whose crossing defect with the opposite conditional prior is O(local defect/δ0). For all but ≤2δ0 opposite labels s their σ(B_s)≤σ(B_gx); there the crossing product is at least min(1,σ(B_s\B_gx))². Thus except O(T0/(δ0 ℓ0²))+2δ0+p^-2 of the opposite original prior, σ(B_s\B_gx)≤ℓ0 (T0 denotes the local crossing mean). The choices δ0,ℓ0 may be fixed tiny inverse powers by the assumed superpolynomial defect. Every such decoder has genuine ordinary leakage μ(N_D(g_x)\U)<=ε0, even when its old weights are ultralight.
+
+Choose a true class X⊂T of width >=(1/2−o(1))w with the SAME losing opposite shore S. Greedy positive row recurrence on successive actual residual sets of width ≥η0 μ(X) selects at most O(p(η0 μ(X))^{-lambda}log(1/η0))=p^{1+o(1)} centers in X whose neighborhoods cover all but η0 μ(X), for fixed inverse-power η0 (actual atom condition as in the optimizer). Delete ONCE the real decoder union E=⋃(N_D(g_x)\U), of mass <=p^{1+o(1)}ε0, and intersect the SAME opposite marker-good sets across those same centers. This loses o(1) of its original prior, since p^{1+o(1)} p^-2=o(1). The actual residual Y⊂X covered by the centers and outside E has mass (1−o(1))μ(X). Every retained actual marker s has
+```
+     sum_{y in Y intersect N(s)} μ_y/u_y <= (number of centers) ℓ0 .
+```
+The right side can be made smaller than any fixed inverse power. Any actual stable packet on Y with old unary cap R μ_Y/u has probability of meeting such a marker's positive row at most R/μ(Y) times the bound; pay just that actual marker's deletion once. In particular one old maximum stable set in the retained marker stock and a capped stable packet from Y satisfy their original sum-of-incomes bound with this explicit genuine loss. This proves an old-price cut on a **near-full relative substock**, not an ordinary width-squared estimate and not an assumed shared decoder prior across different q. It uses the two-thin qualifying inputs throughout. A single short decoder list can also be chosen for most of X: each good pin in the winning shore has Ω(δ0) true prior mass of acceptable high-quantile decoders (retain a constant fraction by Markov); sampling O(δ0^{-1} log(1/ζ)) actual guards from that FIXED shore and averaging finds one list hitting the acceptable sets for all but ζ of X. The physical donor union is still paid once. This does not justify a small marker–apex information bill for generic two-hop caps: conditional 1/max(u_s,u_x) can be huge on thin fibers.
+
+The original source here is the retained MARKER stock, not an arbitrary preassigned private first-reach donor stock; its old rank can be too low to force a contradiction. This is the first unpaid step of this direct slice argument.
+
+## 8. First unpaid implication and result
 
 The exact tasks left are to find one genuinely cheap, jointly chosen proposal for the pinned 110/011 roles (or a real full-score violation), and then to pay foreign/cyclic signs for arbitrary H. Bulk old rank, marginal matching, or conditional budgets alone do not provide this proposal. Section 5 eliminates a separate obstacle after a true legal event is known: whole relative-present motifs and their joint transversal caps can be installed simultaneously without adding artificial labels or renormalizing old prices. None of the sufficient return regimes above is proved forced by the full asymptotic optimizer for arbitrary preassigned banks.
