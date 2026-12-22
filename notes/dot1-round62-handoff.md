@@ -15,3 +15,15 @@ New checked tools:
 Next focus: get a quantitative bound for the actual first-tag tilt on the local rectangle of 62.1 (not its ordinary independent product), or pay the near-native reroot exponent and both tag caps on one actual record by a common original active-row budget. Do not replace these missing steps with arbitrary path continuations, independently conditioned tags, or abstract certificate labels. Exact full optimizer, not fixed-prior or approximate scores, is required.
 
 The prior Dot-2 work was superseded by the user's switch; the pre-switch checkpoint is separate and does not change the R62 target.
+
+
+## Exact next functional and alternative prepared-history input
+
+For the specific §8b.1 skeleton define, with the actual retained row kernels,
+\[
+ c_A(a,b,x)=\sum_{z\in N(x)} k_b(z\mid a),\qquad
+ c_B(a,b,x)=\sum_{y\in N(x)} k_a(y\mid b).
+\]
+Since these are the two independent private attachments conditional on the actual old \((a,b,q,x)\) before filters, the exact completed mass is \(\sum P^0(a,b,q,x)c_A(a,b,x)c_B(a,b,x)\), with \(P^0\) the true already funded common-plant/apex sublaw. No conditional independence after the tests is used. **This is the next explicit quantity to lower bound by a fixed inverse power or to pay its failure by the exact original score.** The private width is not arbitrary: the actual pointwise old kernel bound gives \(\mu(W_{10})\ge\lambda_0 u_a f_b(a)\), \(f_b(a)=\sum_z k_b(z\mid a)\), and dually. The row rejection estimates imply \(f_b(a),f_a(b)\ge1/2\) except negligible planted mass, but \(u_a,u_b\) may themselves be ultracold.
+
+On a genuinely prepared R36 history with common stock \(U\) of polynomial width and nearly universal signs from the prepared marker priors, another three-compound-law experiment uses §8b independently on \(A'\to D\setminus U\), \(B'\to D\setminus U\), \(U\to D\setminus U\). These sources are disjoint from the common nearfull destination (one real marker sees almost all U, so \(\mu(U)\le2/p\)). Before filters the three actual native first-edge laws are independent. The unwanted guard positives cost at most \(O(p^{-1+o(1)})\) by the true original sparse row and independent cross-compound sink priors \(\le p^{o(1)}\mu\); unwanted marker-common misses cost the actual preparation error. After these filters all trace words and three first edges are exact, and the same contract projections are paid. However the two surviving private spokes again need actual joint positivity: before filters their raw probability can be at most \(p^{-2+o(1)}\) by the independent sink priors and original degree cap, so the coarse \(p^{-1+o(1)}\) guard error cannot simply be deducted. Do not equate independence of the compound draws with a guarantee of success after their filters.
