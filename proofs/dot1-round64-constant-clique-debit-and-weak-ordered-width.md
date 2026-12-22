@@ -108,3 +108,31 @@ The exact LP dual is \(\min_{0\le f\le v}[\omega_f(U)+L\sum_{z\in U}(m_z/u_z)(v_
  C_U(L)\ge b_T E_{\mu_T}\min(1,Lw v_z/(b_T u_z)).
 \]
 This exactly identifies the donor price asymmetry and eliminates the previous simultaneous source price cutoff. If an actual measured income on that very U makes the LHS exceed one, this is a strict rank contradiction for the original optimizer. The required income is not guaranteed by the existing weighted floors when U is ultra-thin and v/u extremely small.
+
+## 6. Price-coherent subrectangle from a heavy strong-scalar Hall cut
+
+Use the true normalized priors \(\beta',\rho'\) of the physical cut (64.2), with \(\beta(S)\ge1/4,\rho(T)=1-o(1)\). Keep the original \(\ell_z=u_z\rho_{\rm original}(z)/m_z\) from the actual row, not a rescaled replacement. Put
+\[
+ R_0=E_{\beta'\rho'}\min(1,\max(v_b,v_z)/\ell_z).
+\]
+If \(R_0\ge p^{-C}\), the probability \(\max(v_b,v_z)\ge R_0\ell_z/2\) is at least \(R_0/2\). If its donor-saved part \(v_z\ge R_0\ell_z/2\) has \(\rho'\)-mass at least \(R_0/4\), take that genuine donor stock and all S. Otherwise \(\Pr(v_b\ge R_0\ell_z/2)\ge R_0/4\). Let \(A(v)=\rho'\{\ell_z\le2v/R_0\}\), monotone. Then \(\beta'\{A(v_b)\ge R_0/8\}\ge R_0/8\). Choose its minimum actual \(v_b=\tau\), and take the actual rectangle \(v_b\ge\tau,\ \ell_z\le2\tau/R_0\). Both relative masses are at least \(R_0/8\). On either retained rectangle every pair satisfies
+\[
+      1/\max(v_b,v_z)\le (2/R_0)/\max(\ell_z,v_b,v_z).
+\]
+Thus after normalization its old true native-v error mass is at most \(O(R_0^{-3})\) times the normalized (64.2) cut bill, superpolynomially small. Apply actual clipped local optimized clique packets on this rectangle exactly as §2 (now no weak scalar assumption): for every fixed d on a hard sequence,
+\(e^{-G_B}+e^{-G_Q}\le1+p^{-d}\).
+This is a constant combined original clique-score debt on two genuine stocks of polynomial relative width. If no such price-coherent rectangle exists at any fixed power, then \(R_0=p^{-\omega(1)}\); under these actual independent cut priors BOTH \(v_b/\ell_z\) and \(v_z/\ell_z\) are less than every fixed inverse power with all but superpolynomially small probability. This is a relative, not just absolute, old-price cheap branch. No counting of price bins or lower atom price has been used. The remaining proof must rule out either this measured relative cheap alignment or the constant exact original entropy debt on the same board.
+
+## 7. A single physical barycenter invoice for the clipped cross-income
+
+Let \(\Lambda\) be any probability on actual strong-cold boards g, each with donor stock \(T_g=D\cap N(a)\cap N(x)\) and a true marker clique \(C_g\subset B'_g\) of old weight \(w_g\ge w_0>0\). Every b in this clique has absolute native miss bill \(\sum_{q\in T_g:bq-}m_q/u_q\le\delta\). Write \(c_q=\min(1,v_q/u_q)\), \(U_g=\sum_{q\in T_g}m_qc_q\), and \(\nu_g(q)=m_qc_q1_{T_g}/U_g\) when nonempty. For \(r_q=v(C_g\setminus N(q))\), deleting only the missing marker vertices when adding an actual donor clique shows \(\omega_{(v-r)_+}(T_g)\le1-w_g\) (use the subclique of its profitable terms). The weighted clipped loss \(h_q=\min(1,r_q/v_q)\) satisfies \(E_{\nu_g}h_q\le\delta w_g/U_g\) by summing the true scalar miss bills weighted by v_b, since \(c_q/v_q\le1/u_q\). The feasible comparison \(v(1-\theta h_q)/(1-\theta w_g)\) and binary gain proof give \(G_v(T_g,\nu_g)\ge D^-_{\rm Ber}(\min(w_g,\delta w_g/U_g)\Vert w_g)\).
+
+Let \(U_*=\sum_g\Lambda(g)U_g\). The exact physical barycenter \(\sum\Lambda(g)U_g\nu_g\le\mu\) can be completed with ONE residual original prior of mass \(1-U_*\), so all original active terms cancel. Each actual relative prior density and relative radius is bounded by \(1/U_g\) (respectively \(p y\le1/U_g\)); the residual analogous. Jensen for \(U\log(1/U)\) and the convex lower-sided binary divergence, monotone in the second parameter above the first, show
+\[
+ U_*[D^-_{\rm Ber}(\min(w_0,\delta/U_*)\Vert w_0)+\eta]
+       \le t h_2(U_*).
+\]
+Here if \(U_*=0\) the claim is vacuous; the residual may be the whole owner so we did not charge η on it. This is one actual full-score comparison across ALL specified physical boards, without a separate entropy bill for their number. The new missing input is a measured sufficiently large common old clique weight \(w_0\) and sufficiently large cross-income \(U_*\). Neither is forced by the hard strong-scalar failure.
+
+One can retain a true radius debit as well. If the real marker bank \(B'_g\) has absolute old width \(d_g\), then summing scalar miss bounds over its actual μ gives \(\sum_{q\in T}m_qc_q\mu(B'\setminus N(q))\le\delta d_g\). Removing the actual q with missed marker width >\epsilon' d_g loses at most \(\delta/\epsilon'\) of the real \(U_g\). Every retained donor has at least \((1-\epsilon')d_g\) positive mass OUTSIDE T, so its original conditional positive absolute radius inside T is at most \(1/p-(1-\epsilon')d_g\) (with the genuine atom regularizer). In the preceding barycenter comparison one may subtract the corresponding weighted original allowance \(\xi\log(1/\max(pM,1-p(1-\epsilon')d_g))\), using the retained U's. This can help when the actual marker bank nearly occupies a whole original active row. It is not a uniform positive debit when \(d_g\ll1/p\).
+
