@@ -62,6 +62,23 @@ Multiplying by lambda0 and taking liminf, lambda0 d->1/D', s->0, yields
     liminf s log p >= 2 log 2/(3D').                        (45.BR)
 This excludes the small-entropy-gap regime s log p->0 even if xi log p is unbounded, using ONLY true physical tree signs and original rank, not local reoptimizations or free recipient banks in a pinned task. It does NOT force s log p small in the hard optimizer; no upper bound on p from s or xi has been proved. Does not close the remaining regime or arbitrary fixed-H nominated cut. Previous R35 partial regimes are not contradicted; this specifically integrates the stronger R66 high-information copy recurrence with a literal H-minus-one-edge branching argument under its verified omission premise.
 
+## 4. Stronger modular entropy tax: all nested actual quotient nodes paid once
+
+Here is a simpler simultaneous invoice improving §2's small/wide module case split. For every actual stock U at conditional old prior write D(U) for the R23 sum of the two rank entropies, A(U)=D(U)−sH(mu_U), and S_*(U)=A(U)+xi log y_U (negative of its optimal score). Every proper actual stock and actual induced quotient has S_*>=0. For a true module partition of U into M_i, masses lambda_i relative to U, exact substitution gives A(U)=A(Q)+sum lambda_i A(M_i).
+
+If the actual quotient Q is connected and co-connected and nontrivial, every quotient vertex has a neighbor in each sign; each true quotient open row lifts, and each quotient atom is bounded by the maximum physical open row in EACH sign of U. Hence y_Q<=y_U. Since log y_M<=0,
+    S_*(U)>=S_*(Q)+sum_i lambda_i S_*(M_i).
+At a prime quotient of size at most k, the elementary product-price bound sum f_i^{log_2 k}<=1 gives D(Q)>=H(lambda)/log_2 k, and log y_Q>=log max lambda>=-H(lambda). Thus S_*(Q)>=(1/log_2 k−t)H(lambda). For any larger actual proper quotient its S_* is still nonnegative; not claimed to have EH.
+
+If quotient Q is complete or empty, exact D(Q)=H(lambda); both original sign row maxima and atom bounds give y_U>=lambda_i y_{M_i} for every i. Thus log y_U>=sum lambda_i log y_{M_i}−H(lambda) and
+    S_*(U)>=(1−t)H(lambda)+sum_i lambda_i S_*(M_i).
+These two elementary facts can be iterated down an actual modular decomposition (standard maximal strong module tree; disconnected quotient decomposes into components giving an empty quotient, complement-disconnected into co-components giving a complete quotient). Equivalently take the laminar bad prime nodes of §2 and insert disjoint module partitions and component/co-component refinements wherever necessary; actual intermediate quotients with neither sign disconnected have the first bound. Actual quotients are obtained by selecting true representatives, not editing signs.
+
+For any proper T=V minus Z, r=mu(T)>0, compare to unchanged old prices on T and use y_T<=1/(pr). Old stationarity gives the exact upper
+    r S_*(T)<=−r eta +xi(r−pi(T))−t r log r <=kappa(Z).
+Therefore the sum, over ALL actual nested bounded-order prime quotient nodes, of mu(U)(1/log_2 k−t)H(child prior), AND over all series/parallel nodes of mu(U)(1−t)H(child prior), is at most the ONE old kappa(Z). No small-max-atom assumption for quotient beyond regularizer; large-atom radius costs are included. Empty T trivial; at Z empty the global original prime owner has no bad proper nodes (by R23 primeness).
+For §2 bad prime k-frames this charges the nonmax child mass directly at ALL scales, giving improved c_k=k/[(k−1)(1/log_2 k−t)] in (45.PR),(45.PH) and localization with no extra component bound. Touching-Z loss kD mu(Z) as before. Full Hall proof in §2 remains unchanged. This is a true general hereditary modular entropy budget, not a proof of arbitrary forbidden pattern.
+
 ## Boundary
 
 Full original primeness and proper-support module invoices now guarantee actual same-history finite prime extensions, and the true absent-edge tree excludes one parameter regime. Fixed prime H can still be absent from every such finite prime extension, and deeper trees lose width outside the verified information window. Arbitrary H, prescribed direct sign and universal composition remain open.
