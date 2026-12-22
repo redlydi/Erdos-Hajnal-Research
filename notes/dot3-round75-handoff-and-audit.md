@@ -1,0 +1,13 @@
+# Round 75 handoff and audit
+
+NARROW-ROLE WIDTH OPEN / PARTIAL.
+
+* New substantive input from the hard owner, rather than replay alone: (75.1) bounds the original-price weighted moment of any fixed-EH-certified F-free stock with atoms <=a by an explicit constant times K^(-1-1/delta) a^(1-s-s/delta). This uses the genuine hard singleton floor and fixed smaller type, grade-free.
+* (75.3) extracts one actual induced F-core with a shared physical receiver from a genuine old-price native law, by fractional packing in each literal receiver neighborhood. The collective actual receiver-root pair and unary caps survive, and optional individual history tags can be preserved collectively. No claim of common history or mixed extension word; section 3a adds the full physical atom-power cap via a different packing.
+* On the original R74 hard cold arrangement, all sources are tiny at the ORIGINAL density scale (<=12(pD)^-8). Select one of the original source banks. Then the result (75.4) gives actual F-core/receiver sublaw mass >=1/(458752 |F| D), uniformly over all D. This uses the EH property of proper types only in the prior stabilized class; do not assume EH for H.
+* Crucial limitation: all receiver-root bits are the same opposite-to-input sign, and receiver can be outside the prescribed cofiber. Native star projections alone do not fund source-source or complete tuple caps; section 3a provides separate all-projection atom-power ceilings, not arbitrary core-core native tariffs. A general H has a mixed missing word. Thus this is a physical core extraction but not narrow-role closure.
+* R71 exact exit saturation countermodel violates the hard singleton floor needed for the moment bound; no full optimizer counterexample claimed.
+* Tests: 111216 moment inequalities, 1500 explicit 2-root packing cases, 126729 record/tag products, 108000 projection comparisons, 10000 grade-exponent inequalities, 100 low-cover sample tests. No Lean or independent worker.
+* Next: look for induced smaller-core extraction with a mixed receiver word on the exact designated banks or a strict original comparison when the paid F-core cannot re-enter. Do not equate this exit with original cut.
+
+Strengthening section 3a: grade-wise sampling plus a second projection packing-cover dual provides P* mass >=g/(8(2^h-1)), all physical projection caps including full record at C_F K^-h(1+1/delta) g^-(h-1) times product m^(1-(2+1/delta)s), while preserving collective original receiver-native pair caps and individual history tags. Uniform over grade ages, prefactor polynomial pD, not p alone for superpolynomial D. Actual signs still uniform to receiver, no designated mixed-word return.
