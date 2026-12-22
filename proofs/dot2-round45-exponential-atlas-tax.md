@@ -67,6 +67,32 @@ where qproper=sum_{T_i proper}lambda_i. H(i|Z)=H(lambda)-I(i;Z) is true posterio
 
 We can bound the warm term on some real representative using raw pair frequencies. For any common masks J_e chosen before sampling, total surviving warm cost inside homogeneous label groups <= X(L0)=sum_e sum_{i<j}Pr(i,j in J_e) M^e_ij *1_{i,j homogeneous in sampled graph in sign e}. Independent sample gives E X=sum_e sum_{i<j}Pr(i,j in J_e) M^e_ij times true product probability of the compatible bit (equality can be added to upper bound). If good-row and collision event has probability >=1/2, there is a good actual representative with X<=2 E X. This supplies a measured original error test without assuming the nominal bit graph known in advance. It still cannot remove an actual high-native mismatch carried by a raw-rare sign at tiny old prices.
 
+## 5. True posterior-tree telescoping with protected comparators (no repeated original budget)
+
+Let a finite, possibly adaptive tree on actual labels carry node priors rho_v. At each internal node v the child priors sigma_{vi} and probabilities lambda_{vi} are genuine disintegrations:
+    rho_v = sum_i lambda_{vi} sigma_{vi}
+EXACTLY on physical old vertices. Let P_v be the actual probability of reaching node v. Child supports may overlap, and different histories may select entirely different groups. Let g(rho) be the sum of its two optimum log gains over OLD u,v. At each node take arbitrary legal fractional groups as in §2, with a sign for every group, weighted slot entropies L_v, total group mass Q_v<=2, measured OLD native capacity sum C_v (include equality). Put N=sum_internal P_v, S=sum P_v Q_v, L=sum P_v L_v, C=sum P_v C_v.
+
+There is an exact telescoping inequality for every 0<alpha<1 and R>=1:
+    L - [B_leaf-g(rho_root)] <= S ell_R 
+                 +2N log(1/(1-alpha)) + R² C/alpha.        (45.9)
+Here B_leaf is the ORIGINAL R55.2 budget evaluated on the genuine terminal-history prior mixture only (barycenter rho_root). No intermediate original budgets are spent again.
+
+Proof. At parent actual support use its local optimal price b_v^e for each sign, and PROTECT it by old price w^e:
+    beta_v^e=(1-alpha)b_v^e+alpha w^e.
+This is actually feasible on that parent and its child supports, beta>=alpha w. A child log-optimal packet clipped relative to beta has the proof in §1 (E beta/b_child<=1 by real feasibility). Its local gain measured relative to beta is nonnegative. The true child average of these comparison gains in sign e is EXACTLY average g^e(sigma_i)-g^e(rho_v)+E_rho_v log(b_v^e/beta_v^e) by the stated barycenter; the last term is between zero (parent optimality) and log(1/(1-alpha)). Both signs add. Any actual local native arc cap relative to beta is at most 1/alpha times its same old cap (including equality), so scaling any such feasible local flow by alpha pays the OLD cap with old endpoint priors unchanged. Apply §2 per parent, bounding comparison-measured capacities by the old C_v/alpha. Sum with P_v: the intermediate g values telescope EXACTLY, because each node appears at its actual reach probability as a child once and as parent once unless terminal. Terminal sum P_leaf g(rho_leaf)<=B_leaf by original all-prior comparisons. Thus (45.9), with no need for local prices to satisfy original full optimality. This is merely a feasible protected comparison on the same labels; the produced flow bills are OLD.
+
+For d=L-B_leaf+g(rho_root)>0 choose R=max(1,log(1+3S/d)) and alpha=min(1/2,d/(12N)). Then S ell_R<=d/3, and 2N log(1/(1-alpha))<=d/3, giving
+    C >= alpha d/(3R²).
+Thus for small slack this is order d²/[N log²(1+S/d)] rather than the old per-depth cubic tax. Any fixed polynomial positive slack and polynomial expected internal nodes force polynomial actual total native capacity across the nominated groups. It is not necessarily on a specific one of them.
+
+For the special same-label binary refinement with one group per parent using its own child proportions and either chosen sign, L=H(terminal tag). If root=mu, the exact terminal budget has I(tag;Z)=H(tag)-H(tag|Z); hence the LHS tax slack includes
+    (1-s)H(tag)+s H(tag|Z)-xi log p
+                    -xi E_leaf log(y_leaf)+eta qproper.
+The conditional entropy term is real even for overlapping randomized posterior trees. If every selected pair is genuinely cold and expected depth is polynomial, a long true posterior tree of repeated cold branches is impossible when this measured slack is visible. This does NOT produce such a tree from a single unlucky fixed cut; reusing the same already-revealed bank tag does not create new actual tax entropy.
+
+A variant without protection: use the actual parent optimum b and remove D={w/b>K0} from each child's physical comparison. Parent E(w/b)<=1 by genuine saturated packet; also E[(w/b)-1-log(w/b)]<=g^e(rho_v), so rho_v(D)<=min(1/K0, g^e(rho_v)/(K0-1-log K0)) for K0>1. On survivors local native arcs <=K0 old arcs. Therefore each parent local M^e_ij<=K0 M^old_ij+sigma_i(D)+sigma_j(D). With pair groups' true slot ledger, total bad-label error per sign <=2 rho_v(D) (for larger groups the multiplicity factor must be explicitly paid). This can be sharper at nodes whose actual original gain is small, including the root old optimum. The protected version (45.9) is uniform for all group sizes and cleaner.
+
 ## Boundary
 
 These are near-linear, weighted and masked OLD-price atlas taxes, not a direct gate on an arbitrarily narrow prescribed pair. Neither an exact actual representative nor a true packet mask forces low budget B or bounds the surviving off-diagonal native costs from fixed H alone. Need a genuine structure/information constraint on those specific cofibers; no arbitrary H closure.
