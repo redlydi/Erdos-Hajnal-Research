@@ -1,0 +1,72 @@
+# Round 45 — Sharp original packet clipping, soft fractional-atlas tax and true representative test
+
+**PARTIAL.** This strengthens the exact original native atlas comparison R55 (not its structural input). A cold prescribed pair is NOT proved to have positive budget slack. All price comparisons remain on the actual original owner.
+
+Use old R35/R42 notation: probability mu=m, old prices u,v, eta>0, y=1/p in sparse positive orientation, s,xi>0, t=s+xi, active pi with pi_i=p m_i theta_i. Hard M=max m, f=uv>=K m^s, K=e^{-xi}p^{-xi}. Use Dot-3 [R55](https://github.com/redlydi/Erdos-Hajnal-Research/blob/b2a3619dd5cccaf2b439820000562732da25297f/proofs/dot3-round55-fractional-native-atlas-tax.md) §§1–3. Labels i have actual priors sigma_i on supports T_i, positive mixing weights lambda_i summing to one, physical barycenter rho. Original optimized gains g_i^+,g_i^- over old u,v are nonnegative, their sum g_i. Let
+    B = s[D(rho||mu)+I(i;Z)] + xi sum lambda_i log(p y_i)
+            +xi(1-p E_rho theta) - eta sum_{T_i proper}lambda_i,
+where y_i is the true regularized radius for its own actual prior. Thus sum lambda_i g_i<=B exactly, by old all-prior comparisons and KL chain. M^e_ij is the true native conflict maxflow including equality on copies of the old labels, as in R55.3. On disjoint stocks there is no equality; for atom-power caps equality bill is superpolynomial in p as proved in R55.3. No new graph owner.
+
+## 1. Exponentially accurate old packet clipping, not cubic income loss
+
+For any positive random variable Z with E Z<=1, b=exp(E log Z)<=1 (finite expectation of the log, as here) and every R>0,
+    E min(Z,R) >= b - E Z exp(-R/b).                       (45.1)
+If R>=1 this is at least b(1-exp(-R)).
+Proof. For t>0 put r=R/b. Pointwise
+    log t <= min(t,r)-1 + log_+(t/exp(r-1)).
+For t<=r this is log t<=t-1, and for t>r the RHS is max(r-1,log t)>=log t. Since log_+(x)<=x/e, average at t=Z/b; E log t=0 gives (45.1). For b<=1,R>=1, exp(-R/b)<=b exp(-R) because R(1/b-1)>=log(1/b).
+
+For local genuine optimizing price w'_i in one old sign w, take its actual saturated packet law, w'_x P(x in packet)=sigma_i(x), and keep each label with probability min(1,Rw'_x/w_x). Set b_i^e=exp(-g_i^e). By old actual unit witness feasibility E_{sigma_i}(w/w'_i)<=1. The retained old packet weight a_i^e(R)=E min(w/w'_i,R) has old incidence <=R sigma_i, so for R>=1
+    -log a_i^e(R) <= g_i^e + ell_R, ell_R=-log(1-exp(-R)).  (45.2)
+The price in all later arcs is OLD w; local w' only constructs actual packets.
+
+R55.5's mincut-union proof works even with different positive R_i at each slot: sample real clipped packets independently only for the proof, delete endpoint copies billed in actual pair mincuts, and delete cheaper old weight at surviving conflicts/equalities. The respective cost coefficients are R_i, R_j on endpoint charges, R_i R_j on residual arc charges. The resulting genuinely homogeneous, distinct union has old total weight<=1. Thus on any group of slots
+    sum_i b_i -1 - sum_i exp(-R_i/b_i)
+       <= sum_{i<j} max(R_i,R_j,R_i R_j) M^e_ij.            (45.3)
+For a single actual pair put d=b_X+b_Y-1>0, R_i=b_i log(4/d). This loses at most d/2 on LHS, giving actual native mass
+    M_XY^e >= d/[2 max(b_X,b_Y)log(4/d) max(1,min(b_X,b_Y)log(4/d))].
+Unlike the old cubic clipping loss, this also exploits one very small income if the other is close enough to one, with only one logarithm when min(b) log(4/d)<=1. Still d>0 must be established.
+
+## 2. Arbitrary weighted groups, independent two-sign slot budgets
+
+In R55 fractional groups let a group J have actual nominated slots i_1,...,i_k with positive slot proportions r_a summing to one, group mass q_J, and one sign e_J. Assume for EACH sign separately the weighted slot marginal
+    sum_{J:e_J=e} q_J sum_{a:i_a=i} r_a <= lambda_i .
+Repeated labels and overlapping physical priors allowed; equality remains billed. Thus Q=sum q_J<=2, not necessarily <=1. Write L=sum q_J H(r_J), C=sum q_J sum_{a<b} M^{e_J}_{i_a i_b}. Log-sum with weights r_a on the old union lemma gives
+    L-B <= Q ell_R + sum_J q_J log(1+R² sum_{a<b} M^{e_J}_{i_a i_b})
+          <= Q ell_R + R² C.                              (45.4)
+Indeed H(r) - sum r g_i^e <= ell_R+log(1+R² C_J). Summation spends each measured g_i^e at most lambda_i separately, and the original budget is for both together. This does not add overlapping trial prices. For d=L-B>0 choose R=max(1,log(1+2Q/d)), for which ell_R<=d/(2Q). Then
+    C >= d/(2 max(1,log(1+2Q/d))²).                        (45.5)
+On SAME-history disjoint pairs, Q=1,L=log2 and d=log2-B, native flow averaged over the actual history >=d/(2 log(1+2/d)^2) when positive. This pays a polynomial margin at essentially its own order (only squared log loss), rather than R55's cubic. If averaged capacity is attained conditional on histories, selecting its actual maxflows and weighting by history law gives one true sublaw with conditional correct sign, unaries and original native pair cap. No assertion d>0. On old disjoint partition X,Y plus exterior with proportional slot weights the entropy balance was already R54.2; the new part is clipping, fractional overlapping/weighted groups and separate sign ledgers.
+
+## 3. Nominal graph test with tight-witness weighting AND optional label masks
+
+Let L0 be ANY simple graph on the atlas indices (not asserted physically induced). For each sign e let c_i^e>0 maximize sum lambda_i log c_i on its actual numerical unit homogeneous-set price polytope for L0. Its true finite tight-set law gamma^e on homogeneous label sets W has sum_{i in W} c_i^e=1 and c_i^e P(i in W)=lambda_i. This follows by the same finite log-KKT as R55 (on the finite abstract coefficient graph only). Write E_L=-sum_i lambda_i log(c_i^+ c_i^-). Fix R>=1.
+
+For every sign and after observing nominal W, choose ANY auxiliary random subset J_e of its labels, with q_{i|W}=Pr(i in J_e | W)>0 for i in W. This distribution must not use the subsequently sampled actual physical old packets. Define
+    Hmask_e(W)=-sum_{i in W} c_i^e log q_{i|W},
+    C_e(W)=E_J sum_{i<j in W cap J_e} M^e_ij.
+Then
+    E_L-B <= 2 ell_R + sum_e E_{W~gamma^e}
+                  [ Hmask_e(W)+log(1+R² C_e(W)) ].         (45.6)
+Indeed for each actual label subset W cap J use R55 physical union inequality with old clipped packets. Average the mask to get sum_{i in W} q_{i|W} a_i^e <=1+R² C_e(W). Since sum c_i^e=1 on W, weighted log-sum gives sum_{i in W} c_i^e log(q_{i|W} a_i^e/c_i^e)<=log(1+R² C_e(W)). Insert (45.2), then average W using its exact KKT incidence. Sum both signs and use the original combined gain budget. In particular with NO masks, linearized pair cost is weighted by true nominal tight-set inclusion Pr_gamma(i,j in W), NOT a sum over all nominal pairs. A nominal motif or coefficient graph is not a physical copy of H. R54.8 already tests nominal graphs for disjoint all-cold banks; the stronger here is arbitrary overlapping priors, optimal label-weighted witness cost, optional masks, and exponential clips.
+
+An entropy special case: choose a common random mask J_e independent of W and supported on independent label sets in the graph D_e whose edges are pairs homogeneous in L0's sign e with measured M_ij^e>delta. Set entropy cost h(D_e,lambda)=inf_{q in STAB(D_e),q_i>0} -sum lambda_i log q_i, where STAB denotes convex hull of incidence of genuine independent label subsets of D_e. Then
+    E_L-B <= 2 ell_R + h(D_+,lambda)+h(D_-,lambda)
+                           +2log(1+R²N²delta),             (45.7)
+N=#indices, since all pairs surviving W cap J cost <=delta. This is a graph entropy of the actual warm-mismatch LABEL GRAPH, not price installed on a fake edited physical graph. Can replace by soft penalties in (45.6) instead of imposing a hard threshold. For example, if all warm mismatch edges meet a label set S of low lambda mass b, choose with probability 1-b the entire complement and with probability b a uniform singleton in S; then h(D_e,lambda)<=h_bin(b)+b log|S|. Empty S cost zero. For independent masks with common inclusions q_i, (45.6) uses actual pair survival Pr(i,j retained), not product unless that mask was independently drawn.
+
+For a cograph nominal template, E_L=H(lambda) exactly: starting with leaves, join or disjoint union adds the rank constraint in one consumed sign while the other can be optimized separately; normalized child prices in additive sign multiply by child weight, other sign unchanged. The product at each leaf equals its lambda_i. Conversely for any feasible pair in a cograph sum_i c_i^+ c_i^-<=1 by induction using child additive budgets in one sign and max budgets in other; log-sum gives E_L>=H(lambda). This is only a numerical coefficient identity. Mixed-sign label hierarchies may thus generate entropy tax log k with fewer nuisance pair costs than a single homogeneous group. Constructing such a cold template on every actual pinned history is OPEN.
+
+## 4. Evaluate the template on a REAL proper representative graph, including overlapping priors
+
+Assume rho=mu, N<=p^A, each actual sigma_i<=p^D m^(1-bs), fixed constants; let Lmax=max lambda_i<=p^{-1-c} for fixed c>0. Independent draws x_i~sigma_i are physically distinct with probability 1-o(1), since maximum atom cap times N² is superpoly small. Conditioned on any actual x_i, the remaining positive row in sampled representative graph (with vertex priors lambda) is a sum of independent weights <=Lmax with mean<=mu(N(x_i))<=1/p and variance<=Lmax/p. Bernstein gives upper tail exp[-epsilon²/(2p Lmax(1+epsilon/3))] at row threshold (1+epsilon)/p. Choose epsilon=3 sqrt(p Lmax log(4N))=o(1); union bound over N and collision loss yields an actual distinct representative graph L0 with radius y_{L0}(lambda)<=(1+epsilon)/p (maximum atom also <=1/p). We need only this upper bound, not a lower bound or concentration in the dense sign. This is an actual proper support of the same original owner since N polynomial and M superpoly small implies |V|>N. Every feasible template price now IS a genuine trial price on these sampled labels. Exact proper score gives E_L>=s H(lambda)-xi log y_{L0}. Substitute B at rho=mu into (45.6):
+    eta qproper + s H(i|Z) + xi sum_i lambda_i log(1/y_i)
+       <= xi log(p y_{L0}) + 2 ell_R
+          +sum_e E_gamma[Hmask_e(W)+log(1+R² C_e(W))],       (45.8)
+where qproper=sum_{T_i proper}lambda_i. H(i|Z)=H(lambda)-I(i;Z) is true posterior label entropy under the common physical prior, not assumed zero. Thus some original native warm interface/label-mask entropy must cover the measured actual local radius deficit (plus overlapping-label entropy and eta). On a true all-cold atlas the delta test (45.7) pays no graph entropy and error optimized by clipping. If these measured RHS bounds are strictly smaller than LHS, original contradiction. Strictness must be checked quantitatively; do not conclude merely from eta>0 with an unknown superpolynomial error, since eta,s,xi could themselves be very small. With exactly zero mismatch, R→infinity is legitimate.
+
+We can bound the warm term on some real representative using raw pair frequencies. For any common masks J_e chosen before sampling, total surviving warm cost inside homogeneous label groups <= X(L0)=sum_e sum_{i<j}Pr(i,j in J_e) M^e_ij *1_{i,j homogeneous in sampled graph in sign e}. Independent sample gives E X=sum_e sum_{i<j}Pr(i,j in J_e) M^e_ij times true product probability of the compatible bit (equality can be added to upper bound). If good-row and collision event has probability >=1/2, there is a good actual representative with X<=2 E X. This supplies a measured original error test without assuming the nominal bit graph known in advance. It still cannot remove an actual high-native mismatch carried by a raw-rare sign at tiny old prices.
+
+## Boundary
+
+These are near-linear, weighted and masked OLD-price atlas taxes, not a direct gate on an arbitrarily narrow prescribed pair. Neither an exact actual representative nor a true packet mask forces low budget B or bounds the surviving off-diagonal native costs from fixed H alone. Need a genuine structure/information constraint on those specific cofibers; no arbitrary H closure.
