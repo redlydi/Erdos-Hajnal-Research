@@ -59,8 +59,42 @@ The first derivative vanishes (two-sided maximum). Maximise over the two linear 
 
 In particular a nonzero feasible old log-price exchange with mean zero that leaves all active rows unchanged is impossible when s<1. For example, two adjacent vertices that occur together or not at all in all tight old clique packets have m_i/v_i=m_j/v_j by the genuine matched law. Their exchange g_i=1/v_i, g_j=-1/v_j, zero elsewhere, is in F_v and has zero mean. If their actual active radius incidence is identical, choose h=g, d_h=0, violating (65.3). This confirms that actual old tight witnesses or active rows must distinguish such a pair. It does NOT force the distinguishing witness to belong to the desired pinned history or have the desired sign. This local test is for an actual full optimum, not merely the proper-support inequalities.
 
-## 4. What the cold invoice still requires
+## 4. A true two-representative entropy receipt
 
-On Round 64's genuine price-coherent Hall rectangle B',T' the original comparison R62.2 implies a local constant clique debit, or equivalently negative merged proper-support score. It does not improve the full score. Formula (65.2) is a sufficient actual original variation if one can pay its exterior knapsack; (65.3) restrict genuine indistinguishability, but do not bound that invoice. The paired actual contraction from [Dot-2 R43](https://github.com/redlydi/Erdos-Hajnal-Research/blob/aa9fc1406d33d539d0336c995cd5d4e96dbc3716/proofs/dot2-round43-original-price-star-and-contraction.md) similarly needs a controlled exterior disagreement stock. The adaptive Hall construction only controls the *pinned* interface, not all exterior disagreement.
+Define D_e(G,nu)=-max E_nu log w over feasible unit prices for the sign e; D=D_stab+D_clique. Equivalently D_e is the maximum H(J|L) over actual homogeneous packet channels with label J in L and law nu. Indeed log-sum gives H(J|L)<=-E log w for every feasible w; the optimal matched law attains equality by choosing J from each saturated packet by its price weights. Thus the original score is sH(nu)-D(G,nu)-xi log y(nu).
+
+Take two actual vertices b,z. Write m=min(m_b,m_z), w=m_b+m_z, r=1-w+m. Choose representative R=b,z by sigma=(theta,1-theta), with 0<theta<1, and retain only R in this pair. Give the representative unnormalized mass m, leave all other atoms unchanged, and normalize by r. The common coarse prior q is independent of R: the shared address c has mass m/r. Each actual induced Q_R has y(Q_R)<=y/r and score<=0. Use true quotient maximizing packet channels at q separately for both signs. The full trial prior nu has exterior m_j/r and pair m sigma/r.
+
+For the sign in which {b,z} is homogeneous, erase R from its actual optimal packet, retaining exterior L and the c-presence flag. Given J=c let A,D,F be the probabilities that this actual exterior admits only b, only z, or both. Neither is impossible, since J=c requires R in its packet. So A<=theta,D<=1-theta,F=1-A-D. In states F, reassign the true internal label by coin (theta-A)/F, and take both vertices as an internal homogeneous packet. In forced states use the unique allowed label and singleton packet. Its fine label has law sigma exactly, and it remains compatible with every actual exterior member. On states with J different from c, sample the same internal packet conditional on L independently of J; if c is absent take the empty internal packet. Then all packets are actual. Recover coarse J from the fine vertex; the extra entropy is (m/r)F h((theta-A)/F) because the free-pair internal packet hides the coin. The conditional coarse entropy is at least E D_e(Q_R,q): the choice R was erased (conditioning on R could only reduce entropy), and the new internal packet is sampled independently of J conditional on L. In the opposite sign do not swap labels: retain the representative only and use its conditional distribution when c is present. This yields at least the mean quotient entropy. Hence
+     
+    D(G,nu) >= E D(Q_R,q)+(m/r)B,
+    B=F h((theta-A)/F), H(nu)-H(q)=(m/r)h(theta).
+    
+Here h is binary entropy, B=0 if F=0.
+
+Stationarity at the OLD optimum is log(u_i v_i)=log K+eta+s log m_i+xi R_i with R_i=pi_i/m_i. Since the old prices are feasible at nu but D is the optimized comparison, to obtain a lower bound for sH(nu)-D(G,nu) use the full-support score inequality at the trial prior only in the correct direction: sH(nu)-D(G,nu) <= eta+xi log y(nu). This alone would not give the needed lower bound. Instead the *old* stationarity plus fixed-prior optimum at nu gives
+     
+    sH(nu)-D(G,nu) >= eta-xi log p
+                  +xi(E_nu R-1)-s KL(nu||m).
+    
+Indeed the optimized log-price sum is at least the old log-price sum. This lower bound and the preceding entropy comparison imply
+     
+    0 >= r E score(Q_R)
+       >= r eta + r xi log r + r xi(E_nu R-1)
+                             -s r KL(nu||m)+m(B-s h(theta)).
+    
+Compute r(E_nu R-1)=w-m-pi({b,z})+m E_sigma R and
+r KL(nu||m)=-r log r-m h(theta)-m E_sigma log(m_i/m).
+It follows that
+     
+    m[B+s E_sigma log(m_i/m)+xi E_sigma R_i]
+           <= -t r log r -xi(w-m)+xi pi({b,z})-r eta
+           <= s(w-m)+xi pi({b,z})-r eta.                    (65.4)
+
+This is the promised true proper-support comparison, checked without changing any old price on the native ledger. At theta=1/2, B>=2 log2 min(1/2-A,1/2-D) by the concavity chord of h. Thus for comparable actual atom masses and bounded R_i, one of A,D is at least 1/2-O(t). A genuine optimal quotient packet usually distinguishes one of the directions, but it does not place the distinguisher on the desired old pins. This neither asserts old-price closeness of quotient witnesses nor transfers any rank from the quotient to a native cap. The comparable-atoms proof is independently checked; the more involved unequal-atom variant is not required for this report.
+
+## 5. What the cold invoice still requires
+
+On Round 64's genuine price-coherent Hall rectangle B',T' the original comparison R62.2 implies a local constant clique debit, or equivalently negative merged proper-support score. It does not improve the full score. Formula (65.2) is a sufficient actual original variation if one can pay its exterior knapsack; (65.3)–(65.4) restrict genuine indistinguishability, but do not bound that invoice. The paired actual contraction from [Dot-2 R43](https://github.com/redlydi/Erdos-Hajnal-Research/blob/aa9fc1406d33d539d0336c995cd5d4e96dbc3716/proofs/dot2-round43-original-price-star-and-contraction.md) similarly needs a controlled exterior disagreement stock. The adaptive Hall construction only controls the *pinned* interface, not all exterior disagreement.
 
 **First gap:** starting with the actual R64 two-way Hall failure on the same conditional history, derive either a positive pair of private receipts with the old caps on that history, or a feasible true original score improvement. In particular no upper bound paying the exterior D_z in (65.2),, is proved. The hard case of ultra-cold old clique prices is not discarded. No proof of strict overlap or general EH is claimed.

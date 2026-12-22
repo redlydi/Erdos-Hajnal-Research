@@ -1,0 +1,33 @@
+# Round 65 — Handoff
+
+**PARTIAL — new verified original inequalities and real joint constructions. STRICT OVERLAP OPEN, general EH OPEN.** No fixed arbitrary-H exponent was obtained.
+
+The precise chain is:
+1. Original full/proper optimizer, R35 stationarity.
+2. Actual R64 adaptive two-way Hall cuts + negative foreign transport. On hard failure a real Hall rectangle has broad marker mass and nearfull conditional donor mass, with tiny inverse-price wrong sign invoice.
+3. New R65 maximum-flow comparison with mixed marks (65.5); old-price global fold (65.2) with exact exterior debit; two-point original proper-score entropy graft (65.4); second variation (65.3).
+4. Actual degree regularization (65.7) and, when fresh book-tail hypotheses hold, quantitative one-side warming (65.9). For full old planting the new law's density relative to the old original planting is at most (8/7)p^{2h/theta+4h}; hence if the old scalar is superpolynomially tiny in unchanged D, it remains so. To use the R63 tail, rerun it on the new true cells on Q* using their measured widths, not the old tail conditional without a proof.
+5. Exterior heat-bath Theorem 65.6 tests the real private eligibility event on the entire D. Conditional native matching under actual weak input gives a genuine co-matching, and for a co-leaf working target the fixed-H recurrence yields quantitative upgrading (65.10). Cold-positive boards contain genuinely joined fixed present motifs with all proved atom-power caps; their unwanted negative return remains unpaid.
+6. **FIRST GAP:** For every original hard fixed-H optimizer and its legitimate R35/R64 planting, derive a fixed-power lower bound for simultaneous same-history paid private arm mass, or a feasible true original-score improvement. Concretely, either bound the true exterior knapsack debt in (65.2) so the gain exceeds it and the exact original removal bill, or force a real joint full-arm law via (65.6) or another actual construction. No derivation yet from cold relative prices alone. Weak/unary-only W and strong shared-history survival are not both guaranteed.
+
+## Independent attacks and next mathematical target
+
+* Global original variance: fold gain/debit on one actual packet and proper support, independently verified. External disagreement is the obstacle; negative local score is not a positive full-owner score.
+* Optimizer entropy: true two-representative graft forces asymmetry; cannot choose the distinguisher on the pinned cut. Audited unequal-atom variant: B=m_b>=m=m_z, ell=1-m; retain b0 of mass B-m and shared test address of mass m. Q_b genuinely deletes z; Q_z is G with b reduced by m (proper also if B=m). Both y_Q<=y/ell. At r=b with probability alpha, let u0 be probability the actual same-sign quotient packet admits z, at r=z let v0 be probability it admits b. Put F=(alpha u0+(1-alpha)v0) h(alpha u0/(alpha u0+(1-alpha)v0)). The exact entropy graft comparison yields
+     
+    F <= s[1+h(alpha)]+(1-s)alpha log(1/alpha)
+              +xi[(1-alpha)R_b+alpha R_z]-ell alpha eta/m.
+     
+  The duplicate-address entropy correction is delta=F0(alpha m)-alpha F0(m) in [0,alpha m log(1/alpha)], F0(x)=(B-m+x)h(x/(B-m+x)); opposite-sign duplicate cancels exactly, giving D(G,trial)>=E D(Q_r)+(mF-delta)/ell. Set epsilon=s+xi(R_b+R_z)->0, alpha=1-sqrt(epsilon), then u0<=epsilon^{1/4} or v0=O(1/log(1/epsilon)). This does not claim both old directions. One may use the actual original z-saturated packet in Q_z with an additional KL comparison error <=2(1-alpha)m/(B ell); same asymptotic. These are independently audited optional refinements, not needed in the main proved chain.
+* Positive receipt: pre-b regularization and conditional information save marker cost, but only with the same original selection order. An actual pre-b donor still needs a positive x-spoke; cannot choose it after observing b. Whole exterior tariff can succeed even on reduced models where copied Gibbs always fails.
+* Portfolios: true stable packet on same pins can be reflattened after a fixed motif intersection of polynomial width, giving original income p^{-o(1)}. For an existing actual backed X,Z stock with true negative backed relation density d>=p^{-o(1)}, genuine recurrent fixed motifs on both sides can be selected with every cross pair backed and negative by two conditional density applications. These do not prescribe a common original marker to all those certificates.
+* Adversarial: exact Cayley13 original finite fixture with refusal permutations; fixed-omitted C5 reduced cold-history separation; old parity/copying and inverse-price countermodels still valid. No claim these are counterexamples to the hard asymptotic EH problem.
+* Dot-2 R42/R43: actual induced matching moment and truthful shared exterior star law. The fixed q_H condition needs a real fixed-age matching certificate on the actual tested sign. Neither ordinary positive path nor mirror exterior choice satisfies missing direct sign. Dot-3 R54 intrinsic score split explains negative merged score on near-pure stock, not full original improvement.
+
+Late Dot-2 R43.8 (3d04846783e5f8b80ba4be0ff31a9f11de206854) sharpens the exact remaining exterior question: for disjoint actual pairs of mass b_i and all genuine distinguishing sets S_i covered by actual marked blocks C, retain each block with probability pi_C and scale old masses by 1/pi_C. Genuine twin collapse is allowed only if every other block meeting S_i was dropped. With q_i the product of those drop probabilities, g_i the actual sum/max price gain and K0=max_C mu(C)/pi_C superpolynomially small, its original-score receipt is
+
+    (1-s) sum_i b_i q_i g_i <= s sum_C mu(C) log(1/pi_C)+E0'.
+
+This implies weighted mean shielding complexity exp(Omega(1/s)) in the stated bounded-mass, positive-gain regime or failure of the rescaled tiny-block condition (use the exact undivided inequality when s exceptionally small). It is compatible with (65.2) and the true quotient receipt, but our cold Hall rectangle has not produced such a bounded-complexity cover of ALL actual exterior distinguishing sets. That is a precise cross-team structural target. Its latest audit also forbids transferring polynomial p-scale tail estimates to superpolynomial scalar-T receipts.
+
+Priority attack: obtain one of the two outcomes in step 6 with **all** original width and old price payments. In the relative-cheap branch, positive joined frames and even original saturated-packet distinguishing witnesses do not yet imply missing private signs. Any further argument should preserve actual preselection and pay all exterior incidence. Do not start a new round automatically; user expressly requested only this Round 65.
