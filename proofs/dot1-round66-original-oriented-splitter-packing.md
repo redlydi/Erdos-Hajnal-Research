@@ -78,6 +78,20 @@ Combining half the two bounds and the nonnegative stable gain, log(1+c)≥ln2 mi
 
 These are precisely all the real Hall inequalities for the specified source demands and splitter unary capacities. The finite bipartite flow gives (66.3). No erroneous endpoint sign is used in the proof. Q may be an arbitrary legal law, no grade pairing or original-product marginal independence is assumed.
 
+## 3b. A single absolute original priority removes atom-grade restrictions
+
+The entropy-plus-stable part of deterministic transfer (66.2) already gives a different per-sink lower bound
+     
+    G >= sum_{assigned z} m_z g0_rz,
+    g0_rz=(1-s)log(1+m_r/m_z)+log(u_r/u_z).
+    
+Indeed the merged entropy contains each sink's term m_z log(M_r/m_z), with M_r≥m_r+m_z. This proof does not require u_r>=u_z. Define the actual scalar priority P_i=u_i m_i^{(1-s)/2}. Exactly,
+     
+    g0_rz = (1-s)log(2 cosh(0.5 log(m_r/m_z)))
+                            +log(P_r/P_z).
+    
+Thus if P_r>=P_z every assigned sink contributes at least (1-s)ln2 times its original atom, with no atom comparability and no prior u ordering. Activate/clip as in §3; on any actual Q with this priority ordering there is a FULL Q-marginal true directed splitter flow with unary σ+τ+D κ/[(1−d0)(1−s)ln2]. More generally retain only positive g0 records, use clipped g0 normalized by any chosen positive threshold, and the same all-cut proof applies using the exact gain. If both pair marginals are ordinary-dominated, orient each positive pair toward its higher-P endpoint (break ties by a fixed order); split by which physical bank is root and apply the theorem with the corresponding direction. Add the separate flows with their actually summed capacities. This gives a FULL oriented but priority-chosen actual splitter law (up to a fixed factor in unary cap), not merely an undirected law. It cannot prescribe independently which endpoint has the higher original priority. In the mixed row with ordinary marker sink and atom-power common root, the desired direction remains funded whenever this actual priority inequality holds on that portion. No comparison from other optimizers is used.
+
 ## 4. Arbitrary stable-price order: exact active-score payoff
 
 Keep the same original Q,D,σ,τ,d0 from §3, but drop u_r>=u_z. Assume d0<1/6 and let each nonzero input record have
@@ -127,3 +141,30 @@ On the target row h=(a,x) in the cold Hall board, take r from true common donor 
 Because the score may pay all oriented splitter mass outside T, and the order u_r≥u_z / discount a_rz need not hold on a polynomial portion of the given positive board, the theorem does not force strict overlap. In particular ultra-tiny atom and price ratios can suppress demand even with marginal mass on real arcs. This is the central remaining requirement, not a missing proof of the old score feasibility.
 
 No step changes the owner's original prices in a later transport tariff. All trial changes are used only inside (66.1). Complementary signs require a separate radius check; the positive-oriented theorem alone cannot be transposed by silently swapping u,v while keeping the positive sparse radius.
+## 7. Measured local coupon at an arbitrary genuine trial prior
+
+This is a way to ask for splitter placement in a specified physical domain rather than all V. Let W be a proper real induced stock and ν a real probability with full support W. Keep the original prices u,v. Define y0=max(max ν_i,max_{i∈W}ν(N(i)∩W)) in the fixed positive orientation and
+     
+    L_i=−s log ν_i+log f_i−xi log y0,
+    A=−E_ν L_i.
+    
+A>=0 by the original arbitrary-prior proper comparison (using positive-branch radius gives a lower score if the other sign is sparser). For any deletion U⊂W, r=1−ν(U), and actual redistribution that stays within W and keeps unnormalized row/atom radius <=y0, its gain G relative to the old prices and actual ν on W\U satisfies
+     
+    G <= A+ sum_{i∈U} ν_i(L_i+t)_+.                       (66.11)
+    
+Proof. The actual normalized comparison has r·score at least sum_{W\U}ν_i L_i+G+t r log r. Nonpositive proper score and −r log r≤1−r prove (66.11). A is one common coupon for the WHOLE localized flow, not one charge per record or per attempted history. Original stationarity explicitly gives
+     
+    A=s KL(ν||μ)+xi log(p y0)+xi(1−E_ν R)−eta.
+    
+Thus an arbitrary test prior does not become a free original normalization. For ν=μ_W the coupon multiplied by μ(W) is −t μ(W)log μ(W)+xi(μ(W)−π(W))−μ(W)eta + xi μ(W)log(p μ(W)y0). This exact local radius variation matters on small stocks.
+
+In the directed star proof use ν masses, not m, everywhere, while retaining the original actual u,v. For ordinary comparison Q unaries ≤Dν and the same u ordering, or priority computed using ν, and max ν_i/y0 small, the raw log-sum/entropy calculation and clipping still hold. The m-stationarity formula (66.4) must NOT be transferred unchanged to ν. Run the all-subfamily Hall proof deleting only the actual splitters INSIDE W. It yields an actual partial flow in W, with requested discounted source demands, loss at most D A/[c0(1-d0)] and splitter capacities σ+τ + D ν_i(L_i+t)_+/[c0(1-d0)] (constants can be sharpened for the priority criterion). This is one actual local-domain deficit. If W is an actual B-clique union T=N(a)∩N(x)∩D and sources are q∈T→b∈B, no oriented splitter can lie in the B-clique, so any returned splitter in W really is in the required physical T. Its extra old native caps still need payment. The issue is making the measured coupon smaller than the joint demands.
+
+There is a strict quantitative barrier for the naive two-bank mixture. If the cut is genuinely cold for the PURE original inverse-max clique tariff of R62.2 (not merely the smaller adaptive mixed tariff), put ν=θβ+(1−θ)ρ on the two banks. R62.1 bounds the entire optimized local score by −(1−t)h(θ)+d_m, since both starting proper scores are nonpositive. Hence
+     
+    A >= (1−t)h(θ)−d_m.
+    
+For a probability pair input with these two exact marginals, D>=1/min(θ,1−θ)=1/ell. Binary entropy concavity gives h(θ)/ell>=2 log2. When d_m=o(ell), D A >=2(1−t)log2−o(1)>1. A clipped demand has total ≤1, so this single-coupon estimate with c0≤1 cannot force local placement. This is a genuine limitation of that attempt; it does not prove the true native gate cold or contradict a larger original income. In particular mixed coldness alone does not imply the pure tariff premise.
+
+For arbitrary mixed-root law where max σ/D cannot be kept small, there is also a harmless original hard-regime alternative to clipping: each root's received sink mass is at most its ORIGINAL neighbor mass ≤y (each sink assigned once), so final atom ≤y+M automatically. Positive row cap is still y. Thus allow ξ log(1+pM) as ONE radius coupon in (66.1). After the same expectation and all-cuts proof the total deficit is at most D ξ p M divided by the fixed gain constant, superpolynomially small for polynomial D. No capacity assertion for arbitrary unbounded atomic reweighting follows.
+
