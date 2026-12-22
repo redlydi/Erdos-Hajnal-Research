@@ -96,6 +96,32 @@ Another useful quota improvement: if using R55's original one-sign groups, one m
 
 Known exact anchor stocks can be added in (67.4) without clipping if they have true specified uniform signs to the retained slots and to each other, and no overlapping physical labels. Their two old homogeneous maximizing witnesses need not coincide. The sum of their old product ranks^qexp is then an extra subtractive rebate from the right side of the template moment inequality. For actual fixed pins a,x in the strict overlap row with x missing a,b and common T seeing a,x, the nominal positive B–T graph augmented by these pins (after fixing actual ab bit) is a cograph. The rebate includes f_a+f_x, often atomically tiny; broad exact exterior anchor banks with true uniform bits could give more, but are NOT supplied by current cold Hall alone.
 
+## 4a. Do not recycle a finite list into arbitrary cold depth
+
+Suppose a true posterior tree is generated from one latent finite index J of size k and fixed real priors σ_j: each node and each child is an actual mixture of those SAME priors (there is a joint latent tree law with these conditional index weights). For each σ_j and each sign a pure native self-coupling (including equality) of mass at least 1/8 with old unit caps exists. Indeed take its actual local sign-optimal saturated packet stationary coupling and note E_{σ_j}(w/w')≤1. Discard labels w>4w' on either endpoint (loss≤1/2) and divide flow by four; exact old cap then holds. Equality is only for overlapping numerical packet union.
+
+If node children have component distributions α_j,γ_j, summing α_j γ_j times these real self-couplings gives a feasible pure flow between their actual mixtures: unaries are bounded by the mixtures, and the sum of these diagonal component products is at most the full product. Thus M_node>=Σ_j α_j γ_j /8. Bayes error for predicting the child bit from the true latent J, at this node of left weight θ, is
+     
+    e_node = Σ_j min(θ α_j,(1−θ)γ_j)
+            <= sqrt(k θ(1−θ)Σ_j α_j γ_j)
+            <= sqrt(2 k M_node).
+    
+Fano for a binary child and the chain rule, weighting each actual node, give
+     
+    H(leaf) <= H(J)+Σ_node r_node h(min(1/2,sqrt(2k M_node))).
+                                                              (67.5)
+    
+In particular a fixed pair of preexisting banks cannot provide arbitrarily many independent clean bits by nominal replay through a polynomial-depth tree of superpolynomially cold cuts. No claim for unrestricted enormous depth without the explicit error sum. This is a genuine obstruction to manufacturing a high entropy atlas by simply reweighting two fixed old priors. New actual conditional stocks are essential.
+
+## 4b. Matched groups force same-tag cross-history native positives (measured sign alternative)
+
+Take real paired histories (two slots per h), with true old pure negative capacities M_h^-. Independently sample k such histories conditional on any predeclared actual common tag C (for example the original x); tags/conditional probabilities come from the old history law. First use the k negative groups once per sample, each with weight 1/k. Secondly choose one slot uniformly per history and use their k-member positive group. Each family uses at most its own sign quota λ; the two together use one original gain budget B. Applying R55 (or (67.4) to the disjoint-union-of-edges numerical template), weighted Jensen gives
+
+    log(2k)−B <= 2/(eR)+E log(1+R² M_h^-)
+        + E log(1+R² Σ_{j<l} M^+_{h_j i_j,h_l i_l}).
+
+Equality arcs are always billed; they can be removed only under actual tiny-atom projection bounds. Thus if B≤C0 log p and the actual same-pair PURE negative receipts are superpolynomially cold, take k fixed-power sufficiently large (e.g. k>=exp(B+2)) and fixed R large enough. This forces a fixed-power average POSITIVE native receipt across a pair of independently rerandomized slots on that SAME declared tag. Conversely if these cross-history positives also remain cold on the genuine measured priors, then such growth overcomes B. It is not necessarily the required negative arm or the right target role; actual recipient may be a marker or another common donor, and all other original pins of the two random histories must still be compatible. Source/receiver marginals are the actual sampled slots, not free new banks. No independent history relabeling produces Strict Overlap by itself.
+
 ## 5. Boundary
 
 The new results use original native maxima and true overlapping priors, and allow alternating signs, depth and mixed nominal templates. They do not assert that the actual weak-v/full-u mixed Hall failure produces these cold pure-input conditions, a genuine recursively useful atlas, or a low entropy/radius bill. Large row/posterior disclosures can absorb the tax. The companion R67 mixed-receipt paper addresses conversion and original witness side information; its remaining gap must be retained. No arbitrary-H closure.
