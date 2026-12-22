@@ -93,7 +93,21 @@ It follows that
 
 This is the promised true proper-support comparison, checked without changing any old price on the native ledger. At theta=1/2, B>=2 log2 min(1/2-A,1/2-D) by the concavity chord of h. Thus for comparable actual atom masses and bounded R_i, one of A,D is at least 1/2-O(t). A genuine optimal quotient packet usually distinguishes one of the directions, but it does not place the distinguisher on the desired old pins. This neither asserts old-price closeness of quotient witnesses nor transfers any rank from the quotient to a native cap. The comparable-atoms proof is independently checked; the more involved unequal-atom variant is not required for this report.
 
-## 5. What the cold invoice still requires
+## 5. Original two-point distinguishing invoice, no substitute packet
+
+An additional original-price consequence of (65.2) removes atom ratio comparability without requiring any new optimized witness law. Take any two distinct vertices b,z homogeneous in the chosen price sign (clique sign w=v for an edge, stable sign w=u for a nonedge). Write c_i=m_i/w_i. Let M_{z->b} consist of actual outside vertices sign-compatible with b but incompatible with z; let N_z(M)=sum_{y in M}m_y/max(w_z,w_y). For an original saturated packet K containing b but missing z, the total w-weight of its vertices incompatible with z is at least w_z: otherwise delete precisely these vertices and adjoin z, producing a true unit-budget violation. They all lie in M_{z->b}; their sum of min(w_y,w_z)/w_z is at least one. Averaging the matched law w_y P(y in K)=m_y yields
+
+    N_z(M_{z->b}) >= P(b in K,z notin K) >= (c_b-c_z)_+.
+
+The reverse holds by symmetry. Independently apply (65.2) to source singleton S={z}, target T={b}, q_b=1. The only possible debit labels are M_{z->b}; the exact knapsack there is min(w_z,w_y). Therefore for every 0<e<1,
+     
+    N_z(M_{z->b}) >= [m_b log(1+e w_z/w_b)
+                    -kappa(z)+(1-m_z)eta]/[-w_z log(1-e)].
+    
+If m_b>=m_z and s+xi R_z<=0.10, then one of these two actual invoice directions is at least 0.06 max(c_b,c_z). Indeed if c_b>=2c_z or c_b<c_z/2 use the first original packet bound in the appropriate direction. Otherwise c_b/c_z in [1/2,2), and e=1/2 gives
+m_b log(1+w_z/(2w_b)) >= m_z log(1+1/4) > 0.20 m_z by the monotonicity of X log(1+a/X) in X. Kappa(z)<=0.10 m_z, yielding N_z>=0.10 c_z/log2 > 0.14 c_z >=0.07 max(c_b,c_z). The same proof holds in either appropriate original sign. This is a true quantitative distinguishing invoice even when mass ratios are unbounded. It does not impose the two other pinned roles' signs on the distinguishing label; c_i itself can be superpolynomially small. Individual pair comparisons cannot be added independently across overlapping roles: use the pooled actual source fold of §2 or another proved common debit.
+
+## 6. What the cold invoice still requires
 
 On Round 64's genuine price-coherent Hall rectangle B',T' the original comparison R62.2 implies a local constant clique debit, or equivalently negative merged proper-support score. It does not improve the full score. Formula (65.2) is a sufficient actual original variation if one can pay its exterior knapsack; (65.3)–(65.4) restrict genuine indistinguishability, but do not bound that invoice. The paired actual contraction from [Dot-2 R43](https://github.com/redlydi/Erdos-Hajnal-Research/blob/aa9fc1406d33d539d0336c995cd5d4e96dbc3716/proofs/dot2-round43-original-price-star-and-contraction.md) similarly needs a controlled exterior disagreement stock. The adaptive Hall construction only controls the *pinned* interface, not all exterior disagreement.
 
