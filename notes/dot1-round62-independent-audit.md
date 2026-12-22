@@ -11,3 +11,5 @@
 - Independent ordered-wedge finite audit: 110,592 binary weighted boards, 460,114 nonvacuous threshold tests, zero violations (attaining the product truncation bound). These are supplementary, not the reason for the theorem. No Lean run.
 
 The exact result remains conditional on actually reached original preparations, not arbitrary independently selected banks. See [R62 proof](../proofs/dot1-round62-strict-overlap-closure.md).
+
+Late independent check: in §8c a new actual distinguisher is outside both endpoints, the old markers and opposite-shore labels; it is outside the entire old rectangle only if those endpoints have identical signs to their own remaining shore. The correction is explicit. Both near-full private-kernel maxflow and the near-native Gibbs proof were checked independently; the latter's uniform grade atoms, b-order cancellation, geometric series and repeated-center bound all pass. Neither says that the last desired two physical spokes are asserted.

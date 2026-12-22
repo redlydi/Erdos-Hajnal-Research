@@ -35,7 +35,7 @@ Fix an actual prepared history and actual \(x\), and restrict the two independen
 \[
  (1-p^{-H})^2\,\min(1,C_x^{-1})^3\,2^{-200}\epsilon^{10}.
 \]
-It applies notably to the ordinary conditional donor prior on \(D\cap N(x)\) of real mass \(d_x>0\) (take \(C_x=1/d_x\)); **also** to a true native row \(\pi_x\) if its actual envelope gives \(C_x\le p^{O(1)}\). For a conditional marker-sign requirement, a retained wrong guard fraction and cost must be added explicitly; the independence assertion is before that extra guard filter. The ordinary original local radius bound implies that the low-row set \(\mu(D\cap N(x))<p^{-C}\) costs a fixed power of \(p\) for suitable \(C\), in the prepared near-full domain when applying the true hereditary degree test to the relevant stock.
+It applies notably to the ordinary conditional donor prior on \(D\cap N(x)\) of real mass \(d_x>0\) (take \(C_x=1/d_x\)); **also** to a true native row \(\pi_x\) if its actual envelope gives \(C_x\le p^{O(1)}\). For a conditional marker-sign requirement, a retained wrong guard fraction and cost must be added explicitly; the independence assertion is before that extra guard filter. On an actual stock of apexes inside \(D\), put \(T=\{x:\mu(D\cap N(x))<p^{-C}\}\). The original (37.2) on \(T\) gives \(\mu(T)^{1+\lambda}\le ep\max(M,p^{-C})\), since every real positive open row there is bounded by the stated old absolute threshold. Thus relative to any polynomial-width apex stock the low-row exceptional cost is polynomially small for sufficiently large fixed \(C\).
 
 Thus strict failure has a genuinely large local near-pure rectangle alternative even at an apex-dependent, high-complexity board, not only a Boolean label certificate. The near-pure sign can be positive or negative. A native flow on that same rectangle is **not** obtained by replacing its donor measure by another prior or multiplying its two row/column error estimates by unbounded inverse prices. In particular with donor measure \(\pi_x\), passing from ordinary marker×donor error to the actual first kernel introduces another possibly unbounded inverse price. This is exactly the missing strict-overlap invoice.
 
@@ -157,6 +157,8 @@ from dyadic atoms and its verified relative EH exponent \(\delta_J\). Summing th
 \]
 The H-free hit probability is at least \(1/l\); repeats \(x'=x\) cost \(p^{O(1)}K^{-1}M^{1-s}\) by the one-slot joint bound and the posterior maximum calculation. Thus in this **single positive-slot** target case the old direct reroot has inverse-polynomial capacity without an ordinary row KL hypothesis. With several positive slots one cannot simply use a single observed slot in H's positive pattern. The near-native general bound (62.7) instead pays the whole prefix.
 
+There is also a genuine grade-dividend condition using the actual new endpoint. In the proof define \(j'=\lfloor\log_p(1/\max(u_{x'},u_z))\rfloor\) on the returned record; the observed ancestor grade is \(j\le j'\). Restricting to \(j'\ge(1+C_2\lambda)j-B\) for any fixed \(B\) restores the **exact** native exponent by the same geometric summation (cost \(p^{O_H(1)+B}\)). This does not assume the new endpoint faster-cooling condition. With a true attached A tag of old grade \(j_A=\lfloor\log_p(1/\max(u_a,u_z))\rfloor\), the actual full arm is also paid if \((1+C_2\lambda)j+j_A\le\lfloor\log_p(1/u_z)\rfloor+B\), using the original tag pointwise cap on this very donor. The ordinary AX history still needs its separate clipping, or a genuine polynomial bound on one inverse leg and the other leg's pooled unary. No favorable grade order is inferred automatically.
+
 A clean sufficient extra premise is an actually **unused fixed fraction** of the old inverse-price power: if the input native row already obeys \(\pi_x(z)\le p^C m_z/\max(u_x,u_z)^{1-\kappa}\) for fixed \(\kappa>0\), the same grade calculation in Theorem 62.3 gives \(1-\kappa+C_2\lambda\le1\) eventually. Hence the returned real pair is now native with constant mass, no absolute price cutoff. This does not derive that spare exponent from the optimizer. Establishing it for any actual polynomial-mass last-flow branch is another precise sufficient target.
 
 Neither result on a bare reciprocal bridge supplies the legal A/B tag and both inverse/history ceilings on the new endpoint. In the general bound, multiplying an actual returned record by \(\max(u_{x'},u_z)^{C_2\lambda}\) does restore the unit old inverse-price power after polynomial normalization, but its remaining mass is not guaranteed polynomial. Conditioning before Gibbs and asserting the iid copy likelihood of the dependent panel would be a different, invalid experiment. This precise residual exponent and the unchanged original tag costs remain outstanding.
@@ -224,6 +226,34 @@ For each actual opposite marker b use \(T_b=D\setminus N(b)\), disjoint from A. 
 \]
 Choose the kernel separately at each actual b, with fixed finite tie breaks. Do the reverse for W01. The genuine planted marker law is bounded by a fixed power of \(p\) times \(\tau_A\tau_B\) (R35 (4)); even on its polynomial guard-sign subevent these two actual conditional rejection costs remain negligible by integration. Draw the two real arms on the same planted pair and retain its original common label q. The domains are disjoint by true words; every required marker sign is exact. This gives native **first** private-arm coverage with almost-full mass even at all-cold original ranks. It has no common 00 apex yet. Neither this proof nor the reciprocal construction implies ordinary width or independent cap bounds conditional on a fully fixed narrow leaf history.
 
+## 8b.1 Strongest new unconditional reduction: an already paid skeleton, only two literal spokes absent
+
+This uses the near-full receiver gate of §8b directly on the original planted law, **without** assuming that the reciprocal bridge or the flexible masks have been resolved. Let \(q=Y_0\) be the actual common plant, \(S_{ab}=D'\cap N(a)\cap N(b)\). The original planting formula gives
+\[
+ P(a,b,q)\le p^{\beta+2h}\tau_A(a)\tau_B(b)m_q,\qquad
+ q\mid(a,b)\le p^{2h}\mu_{S_{ab}}
+\]
+with \(\beta,h\) of R35: conditional positive marker-hit denominators on each real planted q belong to \([p^{-h},1]\). Moreover \(\Pr_R[\mu(S_{ab})<p^{-D_0}]\le p^{\beta+2h-D_0}\). This is a genuine bound on the *same* marker law, not a resampling of previously fixed markers. Fix \(D_0\) sufficiently large depending on a desired fixed error exponent and discard just this exceptional event. Now apply §8b to original source \(S_{ab}\) and true near-full receiving stock \(W_{00}=D\setminus(N[a]\cup N[b])\). They are disjoint, and the receiving complement costs at most \(p^{-c}+2/p+2M\), so the genuine kernel \(k_{ab}(x\mid q)\) has negligible rejection under the true q law and
+\[
+ k_{ab}(x\mid q)\le 2m_x/\max(u_q,u_x),\qquad
+ \sum_{q\in S_{ab}}\mu_{S_{ab}}(q) k_{ab}(x\mid q)\le 2m_x/B_q,\quad
+ B_q\ge(1-t)e^{-\xi}p^{-D_0t}.
+\]
+It strictly places x outside both neighborhoods and positively adjacent to the same actual q.
+
+Given the same real \((a,b,q)\), use that subkernel for x and the two private first subkernels of §8b for \(z\in W_{10}, y\in W_{01}\). Draw the three attachments independently **at this genuine conditioning**, not after checking any of the new spokes. Their total mass is \(1-p^{\beta+2h-D_0}-p^{-\omega(1)}\) or better before an optional fixed-power guard-sign restriction. All role labels are distinct by their real words/domains. The pre-filter joint law L has all the following exactly funded projections, for a single fixed polynomial \(C_0=p^{O(\beta,h,D_0,\log_p(1/\mu(A)),\log_p(1/\mu(B)))}\):
+\[
+\begin{gathered}
+ L_{abx}\le C_0 \tau_A\tau_B m_x,\qquad
+ L_{abxq}\le C_0\tau_A\tau_B m_x m_q/\max(u_x,u_q),\\
+ L_{abxz}\le C_0\tau_A\tau_B m_x m_z/u_z,\qquad
+ L_{abxy}\le C_0\tau_A\tau_B m_x m_y/u_y .
+\end{gathered}                                                     \tag{62.10}
+\]
+Indeed the source conditional q bound and actual pooled \(S_{ab}\)-kernel give the ordinary history ceiling \(L_{abx}\). The actual plant joint and individual new \(k_{ab}\) cap give the common arm. Multiplication by the respective original private kernel, which depends on the markers only, gives the last two bounds. The unaries and every symmetric pair ceiling also hold up to a single fixed polynomial: the actual marker–own-leaf pair uses its old pair cap; cross-marker/private-leaf and common-leaf/private-leaf use the genuine pooled marker kernel and the ordinary planted reference; \(xz,xy\) use the ordinary history then pool the private source over the original markers; \(xq\) uses the common cap. For the donor pair \(zy\), condition on the true pair a,b, use one pointwise inverse cap and integrate the other over its actual source marker, uniformly for the opposite marker. This pays each of \(1/u_z\) and \(1/u_y\) bounds, hence inverse max. No donor chord is tested. These are bounds before the filters, so pass to any actual sublaw.
+
+**Only the two real signs \(xz+,xy+\) are still untested.** The law already has all other desired signs, unaries and full-arm constraints on the same original banks. A polynomial success probability of these two actual tests on this one law (or another joint law with these ceilings on the same stocks) gives the strict target by the original R37 projection argument. No pairwise promise or separate positive redraw has been used to assert simultaneous success. Thus the general problem is now reducible directly from the official planted input to a two-spoke same-history completion; the earlier reciprocal-mask route remains an alternative. The two-spoke completion, not the initial payment of three separate legs, is OPEN.
+
 ## 8c. An unconditional same-owner symmetry-breaking Hall kernel
 
 Suppose \(P(x,y)\) is any real measure of distinct ordered labels with each unary at most \(D\mu\) (D a real constant in this statement; polynomial in applications). It can be extended by a true outside label z seeing exactly one of x,y, preserving the whole input measure and every prior record marginal, with new unary at most
@@ -239,7 +269,7 @@ Indeed for any subset \(E\) of actual pair records let \(S\) be the union of the
 \]
 This is exactly the necessary Hall inequality \((\mu+\xi\pi_{\rm act})(S)\ge(1-s)P(E)/(2D)\) for every subset of pair records and its actual legal distinguisher stock. Finite weighted Hall therefore constructs the one subkernel into genuine distinguishing vertices with (62.9). The endpoints themselves are not candidates by definition.
 
-For a real same-tag typed rectangle of §8, choose two distinct labels from the same shore of its actual paid law (with ordinary unary envelopes). All markers and opposite-shore vertices of that rectangle see the endpoints identically, so the new distinguisher is outside the entire displayed uniform frame. This breaks the module obstruction of §8 on the same owner with a genuinely paid unary and no change of old records. It does **not** control the new paired inverse-price caps, the sign orientation without a further restriction, or the new label's bits to a,b. In particular it need not be the required common 00 apex. This distinction is the exact limitation of the new Hall argument.
+For a real same-tag typed rectangle of §8, choose two distinct labels from the same shore of its actual paid law (with ordinary unary envelopes). All markers and opposite-shore vertices see the endpoints identically, so the new distinguisher lies outside these labels and the two endpoints. It is outside the entire displayed rectangle if the chosen two labels are twins within their own displayed shore (for instance if that induced shore is homogeneous); in a nonhomogeneous shore another label of that shore may distinguish them. This breaks the module obstruction of §8 on the same owner with a genuinely paid unary and no change of old records. It does **not** control the new paired inverse-price caps, the sign orientation without a further restriction, or the new label's bits to a,b. In particular it need not be the required common 00 apex. This distinction is the exact limitation of the new Hall argument.
 
 ## 9. Fixed-age adversarial audit and exact outstanding implication
 
