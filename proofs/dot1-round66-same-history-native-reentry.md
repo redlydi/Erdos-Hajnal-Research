@@ -160,6 +160,29 @@ Since the original radius satisfies y>=λ_i y_i for every module, entropy decomp
     
 For distinct i,j the quotient either joins or separates them, so f_i+f_j<=1. If F=max f_i≤1/2, the sum is ≤r 2^-1/t. If F>1/2, bound the sum by F^(1/t)+(r−1)(1−F)^(1/t), whose convexity on [1/2,1] bounds it by max(1,r2^-1/t). Consequently no such full proper-module partition has r≤2^(1/t). For a cograph quotient arbitrary size, join/union induction gives sum f_i≤1, and already the weighted Gibbs bound contradicts positive score for t<1. Hence exact repeated repaired substitutions across the WHOLE owner cannot by themselves be a hard original optimizer of bounded quotient size. This is an actual original-score exclusion, not a way to turn local repaired banks into full modules. The latter is still unproved.
 
+## 5d. Measured physical partition tax without exact modules
+
+Let an arbitrary literal stock T of original width r be partitioned into real nonempty T_i, relative widths λ_i, use their actual old conditional priors μ_i. Assume each T_i is proper. No cross purity or module condition. Fix clipping level R>=1. For each stock and each sign choose its true local log-optimal saturated packet law; these comparison prices are NOT used as new prices in any old tariff. In each packet retain labels by factor min(1,R w'_x/w_x), where w is the old price and w' the local optimum. Then its old weighted incidence is ≤R μ_i. Let a_i, b_i be expected retained old stable and clique weights. If G_i is the sum of the two optimized local log-price gains, Jensen and E_{μ_i}(w/w')≤1 give
+     
+    −log(a_i b_i) <= G_i+2/(e R).
+    
+Indeed the original expected retained price for one sign is E min(w/w',R), and the lost positive log term E log_+(w/(R w'))≤1/(eR). Both a_i,b_i are in (0,1]. Component proper scores and y_T>=λ_i y_i yield old score at μ_T bounded above by t H(λ)+Σ λ_i log(a_i b_i)+2/(eR).
+
+For each pair i≠j define the ORIGINAL signed native crossing error totals
+     
+    c^e_ij = sum over actual conflicts xy (μ_i(x) μ_j(y)/max(w_x,w_y)),
+    
+w=u for positive conflicts, v for negative conflicts. Independently sample the actual clipped homogeneous packets in i,j of either sign. Delete the cheaper old-price endpoint of each true conflict, charging union only once or overestimating it by the sum. Expected loss is ≤R² c^e_ij by the paid old endpoint incidences. The remaining actual homogeneous witness has old weight ≤1. Thus a_i+a_j≤1+R² c^+_ij and b_i+b_j≤1+R² c^-_ij. For f_i*=a_i b_i≤min(a_i,b_i), obtain f_i*+f_j*≤1+R² min(c^+,c^-). Taking AM-GM and averaging real pair comparisons (not adding physical deletion bills), set
+     
+    Γ=Σ_{i≠j}λ_i λ_j log(1+R² min(c^+_ij,c^-_ij)).
+    
+Then −Σ λ_i log f_i*≥(1−Σ λ_i²)log 2−Γ. Combining with old stationarity/radius on the literal T gives the exact necessary receipt
+     
+    r[(1−Σλ_i²)log2−Γ−t H(λ)−2/(eR)] + r eta
+       <= kappa(V\T).                                    (66.13)
+
+Thus a wide genuine partition with small **actual old native** crossing errors (in at least one sign per cut, not necessarily a common sign), moderate partition entropy and one original exterior budget can be excluded by strict inequality. This is a true physical partition criterion even without exact modules. The studied cold Hall cut generally has conditional β,ρ rather than these actual old restrictions, and no broad partition with jointly small Γ has been derived. In particular no use of optimal untrimmed homogeneous witnesses on a different carrier, and no automatic charge of the local sparse radius. The obstruction is precisely extracting this partition or putting the oriented splitter on its required real marked receiver domain.
+
 ## 6. First unclosed gate
 
 The exact initial barrier remains: from an arbitrary fixed-H original optimizer and honest planting derive a polynomial common same-history strong law for both private arms, or a strict original-score violation. (66.6) removes price issues for the join-separated structural class, (66.7) does so only under measured ordinary/native conditions, (66.8) gives the actual conditional correlation debt for arbitrary H. A graph of arbitrary prime structure need not be a join. Pure co-matching tables with arbitrary enriched shores miss some fixed H, and no global covering theorem is available. The new original oriented splitter law in the companion proof still lacks the other required pins. No unconditional strict-overlap or EH claim.
