@@ -137,3 +137,64 @@ Their sum is \(\log(16/(u_xv_x))\le s\log(1/m_x)+\xi\log p+O(1)\le 2s\log(1/m_x)
                          u_x,v_x\le e^{-c''_H/s}.          \tag{69.12}
 \]
 No assumed balance of old u/v and no lower bound on s in p. This strictly strengthens the R49 typical O(s) theorem in the deep scale. For a true weak compatible same-x law with atom-paid unaries and per-spoke joint density ≤p^C e^{c''_H/s} against its ACTUAL original source and terminal priors, remove the above negligible labels and divide by p^C: all corresponding unit native pair caps hold by (69.12). Additional history/full-arm and foreign guards remain to be paid. For the cold proxy, the exact same-label conditional density invoice of §3 now includes a compulsory factor e^{c''_H/s} as well as B^{-1}; this is a fixed-H quantitative improvement, not a guarantee of affordable history overlap. It may pay superpolynomial ambiguity when s log p→0, but not a full atom-scale decoder. No comparison from another owner.
+
+
+## 6. Exponential threshold applies also to the NEW actual cut prices; effective rank sufficient
+
+Simpler proof of a stronger (69.12): for ANY given globally feasible stable vector W and the given old v, in a real atom bin (a/2,a] take T={W>exp(−c*/s)}. Its ordinary α≤e^{c*/s}, ω≤K^-1(2/a)^s. Fox–Sudakov implies log|T|≤c_H^-1 log(2+e^{c*/s}) log(2+K^-1(2/a)^s)≤(1/2)log(1/a) for sufficiently small fixed c* depending only H, uniformly at hard scale. Any fixed atom-paid prior loses negligible mass over all actual dyadic bins. Exchange signs for any given feasible clique vector. In particular use W=D/(8kB) from (69.6); after its own actual negligible atom-paid deletion all billed labels have \(D_z\le8kB e^{-c*/s}\). This is ABSOLUTE, not relative to u, and has no \(m^{-b'st}\) factor. Thus even atom-power weak unaries have recordwise opposite conditional log-density ≥\(\log(1/(8kB))+c*/s+\log\delta\) except δ on surviving charged fibers by §3. Bad sets depend on the actual given trial W, no simultaneous tail over uncountably many W claimed.
+
+Let truly compatible actual weak spokes G_i(s,x) share the SAME terminal d of inverse-poly mass g≤1, old source and terminal unaries σ_i,m (σ_i atom-paid), but do not assume any pair cap. Define actual marginals a_i,b_i and normalized matrix T_i=diag(a_i)^(-1/2) G_i diag(b_i)^(-1/2) on positive supports. Conditional Cauchy gives ||T_i||op≤1, and
+\[
+ r_i=\|T_i\|_F^2=\sum_{s,x} G_i(s,x)^2/(a_i(s)b_i(x))\le \operatorname{rank}_{\mathbb R}G_i .
+\]
+On arcs G_i>L σ_i m their total mass≤r_i/L by a_i≤σ_i,b_i≤m. Delete all high-price labels (69.12) at negligible total true unary cost for fixed k; thin surviving columns to their pointwise minimum across i, losing at most total actual deleted mass. With L=4k max r_i/g and g≥p^-C, remaining common mass≥g/2 eventually. Divide by max(1,L e^{-c*/s}) to restore exact unit native caps. Thus
+\[
+ F\ge (g/2)\min(1,g e^{c*/s}/(4k\max r_i)).
+\]
+Alternatively choose L=e^{c*/s} to keep unscaled \(F\ge g-o(g)-e^{-c*/s}\sum r_i\). A cold original F therefore forces some genuine *same-terminal* weak spoke to have effective/ordinary matrix rank ≥\(g^2 e^{c*/s}/(8kF)\), not just an independently chosen sparse cross matrix. Works also on actual previously retained weak sublaws with measured common g. No nonnegative factorization required and no inference from spectral rank to homogeneous rank. Exponential fixed-H price cap upgrades the earlier R49 list allowances, but an incompressible actual weak common law (or none at all) remains possible according to currently proved inequalities.
+
+
+## 7. A single fixed-H joint price moment (no atom bins needed)
+
+From the same Fox–Sudakov theorem there is a constant C_H for which, for ANY genuine feasible stable/clique pair U,V on the same induced-H-free owner,
+\[
+ \sum_z \exp[-C_H\log(4/U_z)\log(4/V_z)]\le1.             \tag{69.13}
+\]
+Zero prices contribute zero. Indeed use dyadic U,V bins j,k≥0 (all singleton prices≤1). Any cell has α≤2^{j+1}, ω≤2^{k+1}, thus its cardinality ≤exp(C'_H(j+2)(k+2)). The displayed exponent is at least C_H(log2)^2(j+2)(k+2). Increasing fixed C_H leaves a summable double geometric bound with sum≤1. No general EH product moment is assumed. For actual paid σ≤p^A m^{1-bs} and θ<1−bs, except actual σ-mass at most \(p^A M^{1-bs-\theta}\),
+\[
+ C_H\log(4/U_z)\log(4/V_z)\ge\theta\log(1/m_z).
+\]
+On bad labels \(m_z^\theta\le \exp[-C_H\log(4/U_z)\log(4/V_z)]\), so use (69.13). Taking θ=1−(b+C)s gives a controlled old loss p^{A−C+o(1)}. For U=W=D/(8kB), V=old v, every retained billed label therefore obeys \(\log(32kB/D_z)\ge \theta\log(1/m_z)/(C_H\log(4/v_z))\), recovering the exponential price cap and quantifying actual aspect ratios. The inequality can also test separately obtained genuine global certificates in both signs together. This gives a nonlinear joint-rank moment from a verified fixed-H asymmetric Ramsey estimate, not the conjectured EH power norm.
+
+
+## 8. Adaptive price certificates on actual histories
+
+For every actual history h choose a genuine feasible trial pair (W_h,V_h) on its actual support, extended by zero. From (69.13), Gibbs on the *true conditional candidate law* gives \(H(Z|H)\le C_H E[\log(4/W_H(Z))\log(4/V_H(Z))]\). With actual pooled cap P_Z≤p^A m^{1-bs} the product moment is therefore at least \([(1-bs)E\log(1/m_Z)-A\log p-I(H;Z)]/C_H\). This allows fully adaptive choices of feasible prices, not an independence assertion.
+
+Stronger on high-price event B={W_h(Z)>e^{-c_H(\theta)/s}}: for any fixed θ>0 and appropriately small c_H(θ), the argument in §6 on atom bins bounds each history's actual high-price set by \(\sum_{z∈B_h}m_z^\theta\le1\) eventually (use size ≤a^{-θ/2} and sum over a). Here W_h stable-feasible and V_h may simply be the old v. With r=P(B), the conditional entropy of Z on the bad event given each history is ≤θ E log(1/m_Z) there, by Gibbs on subprobability m^θ. Apply the relative-entropy chain against P_Z, retaining only this bad event contribution:
+\[
+ I(H;Z)+h_2(r)\ge (1-bs-\theta)E[1_B\log(1/m_Z)]-r A\log p .
+\]
+This is near-full on-bad atom-scale disclosure, not just a coarsest-atom estimate. For ordered actual histories with proper joint projection \(P(h,z)\le p^A m_z^{1-ds}\prod_j m_{h_j}^{1-ds}\) and \(\sum_j\log(1/m_{h_j})\le C\log(1/m_z)\) on retained records, pull out \(\prod_j m_{h_j}^{-ds}\le m_z^{-Cds}\) and sum over actual histories. Their bad W_h-price mass is at most \(p^A M^{1-ds(1+C)-\theta}\). No independence and no count of histories; actual joint projection and cumulative LOG age are essential. This may combine with Dot2 R49 synchronized age only if the price-selecting histories themselves are controlled, not an unrelated coarse pair. Does not deny an adaptive tiny panel can reveal this much.
+
+
+## 9. Intrinsic positive-support matrix rank, not just a chosen weak table
+
+For a fixed actual allowed sign-mask E in one spoke, suppose its uncapacitated transportation polytope contains a nonnegative table G with row and column marginals a,d. For ANY finite matrix A positive precisely on E, there is a feasible table with the SAME two marginals of rank≤rank_R A: mix G with ε times a positive-on-E law of the same total mass, then minimize KL to A at the mixed marginals. Strict positivity of the minimizer on E follows from the interior feasible point and infinite derivative at a vanished entry. Stationarity on the genuine row/column constraint kernel gives multiplicative row/column scaling diag(r) A diag(c). Compactness as ε→0 and vanishing minors give the result with exact original marginals, including boundary zeros. No optimizer-price change; only an actual weak transportation table reconstruction. Thus §6 may use the intrinsic minimum positive-support real rank of each permitted physical mask, or its ordinary 0–1 incidence rank, and force a high intrinsic rank if common raw g polynomial but native F cold. This needs only weak *marginal* constraints, not preservation of other original full projection histories; once those additional budgets exist do not rebuild arbitrarily.
+
+
+## Concurrent synchronization
+
+Dot2 R50 at a843213d independently developed the TWO-bank single-union proxy (with even sharper piecewise scalar thinning), fractional common bill and adaptive old income selector, BNSS static-price rebate, and price-rate-distortion (50.W)/(50.P). Read its actual proofs at final sync. Our k-source simultaneous common d, physical allocation on repeated source labels, Fox–Sudakov two-price exponential/Orlicz moment and effective/intrinsic-rank implications are the extensions here; no priority claim for the overlapping two-bank result. Its R50.B static-score rebate can be put directly into the right-hand comparison in (69.8) at a genuinely paid proper charged prior, adding the positive rebate to the necessary information invoice; it is not guaranteed larger than actual disclosure. Its R50.W ordinary price-sensitive word test complements (69.10)'s inverse-max native distortion and actual conditional error-flow. The two measurements need not be equal.
+
+Optional true unary-constrained role graph rank extension of §9: suppose ONE actual legal weak tuple law exists on fixed disjoint role banks with all prescribed signs, and only its actual unaries need preservation. Choose a baseline product of nonnegative two-role matrices A_ij positive exactly on each permitted sign mask (include all necessary diagonals; equality exclusions explicitly masks). Entropic projection of a positive-on-legal-mixed interior prior and limit as above yields a law of form lim \(\prod_i d_i(v_i)\prod_{ij}A_{ij}(v_i,v_j)\) on the SAME physical legal tuples with exact old unaries. Across a role cut S|S^c tensor flattening rank≤product of ranks of the crossing A_ij (expand each matrix as sum of rank-one terms; same-side factors act diagonally). Limits preserve rank inequalities. Each pair marginal rank is bounded by the minimum such product over cuts separating its roles, since summing coordinates is linear. Actual high-price and high-pair-likelihood union deletion then pays all specified native pair caps on one retained real law if those measured cut ranks are small enough as in §6. To preserve original R or ABX history joint, regard it as ONE compound coordinate; component sign masks lift with their ranks, while their Hadamard product may multiply ranks. No other overlapping projection cap is preserved for free. This is a genuine entropy-rebuilding criterion after an actual compatible weak law, not proof of such input or an intrinsic rank bound for general H.
+
+
+For the actual weak common spoke laws of §6 after genuine price trims, let their common mass be g0>0, marginal table rows a_i and common d. On normalized actual same-terminal product conditional on x, let information density \(\iota_i=\log(g_0G_i/(a_i d))\) under \(G_i/g_0\). Original spoke cap ratio \(G_i\max(w_s,w_x)/(\sigma_i m_x)\le \exp(\iota_i+\log(1/g_0)-c*/s)\). Thin each actual record by the minimum of one and all corresponding reciprocal ratios. All true marginals decrease together, yielding
+\[
+ F\ge g_0 \exp[-\sum_i E_{G_i/g_0}(\iota_i+\log(1/g_0)-c*/s)_+].
+\]
+This handles high ordinary matrix rank if the **actual information density excess** beyond fixed-H price credit is only O(log p), not just an upper bound on its signed mean. No positive weak mass or guard inference.
+
+
+Direct R35 specialization (no auxiliary broad carrier threshold): take compound h=(a,b,x) equipped with actual \(H_0(h)=R_{ab}m_x1_{\rm guards,00}\). The three genuine masks to donor z are xz+ and its true words 11,10,01; the words ensure distinct donors. Given an actual weak common load g≤H0 with each donor unary≤D m for fixed power D, apply the above rank reconstruction on these compound tables (same h marginal) and genuine price threshold on each donor. A low effective/intrinsic-rank table yields common d with full-arm caps \(G_i(h,z)\le L H_0(h)m_z/u_z\) at measured polynomial L, by the density trim/rescale proof; only donor price is needed in this full-arm tariff. Then \(n_i(x)\ge d_h/(L H_0(h))\) and directly \(E_R J\ge(\sum d)^3/L^3\) by Jensen (no R67 width≥8p^-1/4 needed). Pay remaining actual signed pairs separately if a full law with them is desired. For component 0–1 masks on a,b,x the compound mask rank is at most \(r_x(r_a+1)(r_b+1)\) by replicated rows, negatives as complement, and Hadamard expansion. This has NOT been bounded by a fixed H. Caution: low VC dimension or sign-rank is not low positive-support ordinary rank: the actual upper triangular half-graph on n+n labels has sign-rank≤2 and VCdim1, but any exactly positive-on-mask matrix has nonzero triangular diagonal and rank n; with both equal uniform marginals the legal table is forced to diagonal by Y≥X and E(Y−X)=0. Not a counterexample to EH or cold native on this host.
