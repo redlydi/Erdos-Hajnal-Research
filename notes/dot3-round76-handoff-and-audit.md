@@ -1,0 +1,9 @@
+# Round 76 handoff and audit
+
+NARROW-ROLE WIDTH OPEN / PARTIAL.
+
+* New theorem (76.1)–(76.2): a supplied original native sign law can be expanded at BOTH ends into any two fixed EH-certified motifs on their actual banks, verifying all internal signs and every cross sign in the actual native support. The output law has collective input unary ceilings and all atom-power projections, including FULL record, at fixed polynomial density scale. It does not preserve exact unit native tariffs on every new cross pair; the proved all-projection atom-power ceilings are the actual output guarantee.
+* Key stronger section 5: if the tiny source has original mass alpha<=C_g g, as in R74's disjoint splitting (alpha<=q, g>=q/28672), no receiver buffer relative to pD is needed. Original native cap controls the coarse receiver prior at density independent of g^-1; source-normalized low-tail deletion cancels alpha in the cross density. Asymmetric coarse/fine sample sizes plus R62 real fingerprints and dependent choice give a true joined record. Grade only the coarser original endpoint, never force a fine grade. All D>=1 uniformly, after increasing the original cold exponent by a fixed motif-dependent amount.
+* Mathematically used fixed F_1,F_2 EH only on sampled induced subsets; no EH of minimal absent H itself. Exact original source atom bounds, radius, native prices and probability caps carried. A uniform-sign join/disjoint union need not equal prime H.
+* Tests: 800 literal DRC cases, 229 nonvacuous lower bounds, 781 actual K22 records, 100 low-cover sample cases, 15000 symmetric and 15000 asymmetric algebra tests. No Lean or independent worker.
+* Scope: this expands the supplied opposite-sign exit or any genuinely supplied mass-efficient native law. It does not force the original sign on the exact designated banks. Main gate G(C) still open, as is mixed-word completion. Do not iterate exits as if same physical cofiber.
