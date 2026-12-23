@@ -1,0 +1,13 @@
+# Round 94 — Handoff and audit
+
+**PARTIAL / Narrow-role width OPEN.** Original stationarity correction to R93. Exact minimax (94.1) yields half-to-one comparison (94.2) with the observed old stationary field variation Vtheta. Thus the original log(u v/m^s) field, not some arbitrary new active distribution, is the precise zero-credit obstruction. Small actual prior tilt is permitted by the full comparisons and all its entropy/active effects are paid in (94.5)-(94.6). Original old error laws and real disjoint representative choices only.
+
+Audit:
+- max atom<old radius ensures theta is an actual convex combination of saturated sparse OPEN rows, as in Astra35. No atom row omitted when it is active; theorem explicitly assumes strict inequality. Centered mean-zero tilt and weighted-median LP are on original labels, and theta remains the stationary field from old u,v, not a row probability.
+- Bilinear cross term between tilted masses and representative probabilities is NOT omitted: absolute mean correction <=2bQ. Independent selections, conditional shift <=2(1+b)a and collision mass <=(1+b)R. Deletions measured in the old pi, m, then transferred with explicit multiplicative 1+b only.
+- Old-price stationarity explicitly contributes xi t0/y to radius credit and sD(m'||m) as entropy debit. Optional cutoff not asserted. Deleted tilt costs use residual divergence exactly, log(1+f)>=-2b, and explicit pi'=(1+f)pi, not renormalized probability. Full no-contraction trial with L>eta contradicts original full optimum; otherwise proper score comparison applies.
+- Original rank error laws restricted to true retained labels. Tilted within-cell D lower bounded via nonnegative linear functions; entropy upper bounded by monotonicity and homogeneity. Nonnegative g_C lost proportionally via b1, H_t correction from all activations, credit only on actual successes.
+- Wide-grade b²/Q goes to zero faster than any fixed p-power, no hidden grade comparability. Credit xi Delta/(3y) not necessarily polynomial if xi tiny. A zero defect requires original field flat, not literal adjacency equality; no H-freeness theorem to exclude it.
+- Algebra audit executed 791 finite graphs, 15,820 dual inequalities, 4,810 row cross-term checks, 9,440 deletion-score checks, 100 hard-scale logarithmic bounds. Not Lean or independent-agent proof; finite tests do not verify the general conjecture.
+
+Next: exploit cold records whose original log(uv/m^s) is flat, or use the nonflat credit to pay real **eligible** same-bank required-sign receipts. No new proof of strict overlap/cyclic consistency and no general EH claim.
