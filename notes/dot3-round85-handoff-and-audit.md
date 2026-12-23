@@ -1,0 +1,16 @@
+# Dot-3 Round 85 — handoff and audit
+
+Status PARTIAL / Narrow-role width OPEN. No independent worker or Lean. 
+New proof: proofs/dot3-round85-physical-distinguishing-receipts.md.
+
+Key advance: convert an exact original-score contraction deficit into an ACTUAL entropy-tariff distinguishing triple receipt, rather than only a lower bound on an abstract external error invoice.
+
+1. For arbitrary optional label deletion, keep the same representative or delete its whole cell. Actual local gain loss when nonrepresentatives are removed is <=sum deleted (2-s)m_x(1+log(c/m_x)), by a real feasible two-part rank-price extension and conditional entropy chain rule. Pushed row mass only decreases; original active and deletion prices used.
+2. Actual discrepancy edges partition into direct resources or indirect whole-earlier-cell star resources. A bounded fractional edge packing with original label deletion-price vertex capacities and per-star F entropy capacities has mass >=one third of real score deficit (85.3). Dual rounding at 1/3 and cell closure proves this. Residual error laws consist of actual stars, not a fictional quotient.
+3. Push each actual paid edge to its literal directed distinguisher (own rep r, source nonrep x, tester z outside cell), and average independent actual representatives. Indirect cell-resource cap F(m_x,c_D) times the real selection probability m_z/c_D is <=F(m_x,m_z) by concavity. Tag cap (m_r/c_C) F(m_x,m_z), source capacity (m_r/c_C)(T_x+b_x); an exterior singleton tester has exact receiver cap T_z=s m_z+xi pi_z. Positive expected paid mass when R84 concentration/entropy scale applies. Entropy tariff NOT native tariff.
+4. Via R82/R83 single global cover and cell-mass marks c_r^(q0*s), a cold proper-capped master gives actual Q<=P after almost no loss and true aggregate distinguishing receipt on the same row tags. No required low discrepancy, no per-row entropy bound, no common grade. Mass >=kappa/12 E_Q H(mu_row) (unnormalized) minus O(p^2/(Zs^2)). Polynomial row entropy and s^-1<=p^C give polynomial true receipt.
+5. Exact R81 interface: if a polynomial mass of those actual testers is legal replacement into the prescribed original internal slot and c_r^-1<=p^U m_z^(-D s), then F/c pays conditional replay caps with fixed exponent 1-(D+1)s. Use SAME global selected projection masks for both extraction and replay. No native arc or arbitrary new combination asserted.
+
+Audit suite experiments/check-dot3-round85.js: 1100 literal uneven-atom partition cases, 8791 representative realizations, 57560 actual directed distinction tests, 46260 resource-cap checks, 25404 tag/source cap checks, 6602 receiver cap checks, 4752 residual coverage checks, 26373 actual cell closure and 26373 local deletion loss checks. Tests verify combinatorial accounting with feasible sampled packings, not existence of a full original optimizer or the LP optimality lemma (which is proved by dual rounding).
+
+NEXT exact gap: under fixed H/full optimizer, on this actual cold master either prove enough such paid testers are eligible and sufficiently fine for replay, find another strict original comparison, or address superpolynomial average row entropy / out-of-bank/coarser testers. No claim that entropy tariff automatically yields native cap. Avoid purely structural private-array palette attack ruled out by R83.
