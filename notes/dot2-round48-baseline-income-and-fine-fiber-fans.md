@@ -1,0 +1,26 @@
+# Round 48 — Baseline income reduction and same-history fine-fiber motif fans
+
+**PROVEN.** Late native/structural advances. The result remains PARTIAL. The relevant cold atom-power-only LP is larger than a simultaneous relative-native+atom constrained LP; coldness of the latter does NOT imply coldness of former.
+
+## 1. Baseline entropy alone suffices for inverse-polynomial R95 income
+
+For a fixed actual cell C of at most h≥2 labels with probability r, local deficit D(C,r)=inf over its feasible a,b of Σ r_i[-log(a_i b_i)]. Every pair i,j: either stable or clique price sum≤1, other price each≤1. Therefore two-label log loss ≥F(r_i,r_j). Sum over distinct unordered pairs: (h−1) D≥Σ_i r_i Σ_{j≠i} log(1+r_j/r_i)≥Σ r_i log(1/r_i)=H(r) by product≥1+sum. Also D≤2H since choose both feasible prices equal r (sum 1). Thus g_C/c=D−sH≥(1/(h−1)−s)H.
+
+Original active field θ∈[0,1], actual cell MAD≤2(1−max r)≤2H. R94 stationary-corrected Δ_a≤Vtheta≤2Σ t_r c_r H, and in nonflat branch Δ_a>ε Q_a, b_a²=κ Q_a=o(Δ_a) uniform. R94 real credit L_a ≤η+C ξ(p Δ_a+b_a²)≤η+C ξ p Δ_a as in late note. Exact single atom proper comparison η≤Cp m_* and geometric sum of Z_a^-1 over a≥m_* makes ηΣ Z_a^-1 negligible. Thus
+    Σ_nonflat L_a/Z_a ≤ negligible +C_h ξ p G,
+where G=Σ retained P(r) g_C/c_r. Whenever combined guaranteed entropy+radius income inverse polynomial, G already inverse polynomial (at worst ONE fixed extra p-power). Run the honest unbiased R93/R95 baseline instead, no need tilt for polynomial receipt existence. This removes extra L,b tilt coarse charges entirely, leaving original base s m+ξπ and membership charges. If G negligible, actual mean 1−max r negligible (entropy equivalence H≤h_bin(e)+e log(h−1)); after polynomial trims almost all source cells nearly atomic in mass, so radius cannot covertly rescue the guaranteed income. Does not force non-atomic source master for arbitrary fixed pair.
+
+## 2. Stronger literal R95 fine-fiber structural dichotomy (not all fine widths)
+
+On polynomial genuine eligible noncoarse R95 receipt (r,r_C,x,z) with source row cap≤C_hp P(r), split at m_z≤c_r² (much less restrictive than superfine c_r≥m_z^{B s}). For fixed justified J let f_z=(u_zv_z)^q, omission Σ_{J-free}f≤C_J, q fixed. On m_z≤c², R95.5 summed actual x,rep finite choices gives
+    λ_r(z)=R(r,eligible z)/P(r) ≤ C_h F(c,m_z)/c
+                              ≤ C_h m_z(1+log(1+c/m_z))/c.
+For qs<1/8, log(1+c/m_z)≤C m_z^-1/8, f_z≥K0^q m_z^{qs}. Hence λ_r(z)/f_z≤C_h K0^-q m_z^(3/4)/c≤C_h K0^-q c^(1/2)=p^-omega uniformly. Dropping every other class allowed; true actual eligible support only. If measured mean T_r=Σ_zλ_r(z) polynomial, rows with poly T_r retain poly P mass by C_hp ceiling. For each such actual row solve LP of true ordered induced J copies within its literal eligible tester stock, collective tester incidence≤λ_r (sum occurrences over positions). If optimum<T_r/(2|J|), dual threshold 1/|J| deletes actual λ-mass<T_r/2 hitting EVERY such J. Remaining stock has f-weight≫1 contradicting relative EH omission. Thus true motif law mass≥T_r/(2|J|) with tester collective global unary still R95.7, all actual vertices share the SAME original required signs to retained root(s) and opposite distinguishing bit to replaced root. No false joint projection caps on old tester tuple. Applies to any fixed exponent L>1 in cutoff m_z≤c^L by choosing log/cost exponents small enough; yields fixed-small age loss, not automatically O(s) atom caps. This yields rich genuine common-history motif fans even when superfine full-payment cap does not hold.
+
+Other side m_z>c² with m_z≤a and a≤c exp(1/s), trim tiny distinguished x,rep old labels (m/c<p^-D) using true row bounds from R48 scale proof. Then all three actual endpoint atoms comparable on log scale m_min≥m_max^3 eventually (since c≤M hard absorbs exp(1/s) and p^D). For h=2 use R48 structural same-trial hypergraph matching with min f^q mark; or unary-only induced marked alteration with common index triples. Each of three same-array shore positions is rich in every justified motif. No independent selection of shore motifs at common indexes, and no implication for arbitrary fixed H (matching-immune H survives). This completes a structural alternative across noncoarse eligible age ranges, not desired universal placement.
+
+## 3. Mask plus true local omission
+
+For eligible receipt z∈X replacing x with old retained y∈Y seeing z in e, if real N_e(z)∩Y is J-free for a justified motif, old moment Σ_neighbor f_y≤C_J at power q. With source occupancy U(y)=Σ_{r:y∈C_r}P(r)/c_r and D*=max_y U(y)/f_y, actual tagged mask source load L_z≤Σ_neighbor U(y)≤C_J D*. R48 pooled mask invoice then gives |R of this class|≤C_h C_J D*(t+pκ a0+η). Measured surplus forces actual J in same original target-neighbor fiber for visible tester mass. Does not derive such surplus on arbitrary narrow bank, nor the other mixed signs of H.
+
+Audit: source row normalization, local pair entropy lower, stationary field upper, no inverse-s, true weighted omission and LP covering on actual tester labels, and distinction between full atom-only vs stricter relative-native flow all verified by specialists/auditor. These sharpen first gap without solving it.
