@@ -78,3 +78,10 @@ More generally choose possibly different true saturated decompositions on the so
 No independent reoptimization of old prices; actual unaries after conditioning must pay r_i. These are optimizable original packet-face tests; full optimum has not been shown to force near-total wing rank.
 
 **OPEN:** no unconditional bound making (71.11) positive with polynomial full-arm betas for the actual pinned histories, nor unconditional eligible backward-bit payment from §§1–3. 
+
+
+## 7. Late original-packet sufficient condition with two invariant wings
+On three literal ordinary-paid wing priors sigma_i<=D_i mu, let a_i true local stable-opt and G_i=E log(a_i/u) (true old-price gain). Sample independent real saturated local packets; clip each included z by min(1,L a_i(z)/u_z), L>=1. Keep original u weights for matching. Actual expected clipped old ranks T_i=E_sigma_i min(u/a_i,L)>=exp(-G_i-1/(e_math L)) by E(u/a_i)<=1, and T_i>=1-sqrt(G_i/2) by subprobability KL as above. If G_i=0, equality forces u/a_i=1 almost surely so T_i=1 exactly. True source weighted inclusion <=L sigma_i. Match all three to ONE original globally saturated terminal packet trimmed to actual X=W00, take min common demands before averaging. Then
+    g >= [mu(X)-sum_i(1-T_i)]_+,
+    J(a,b) >= g³/[mu(X)² L³ product_i D_i].
+Two actual invariant wings (G_1=G_2=0, or sufficiently small genuinely measured deficits) suffice for a THIRD ordinary polynomially wide wing even if its old gain is much larger: original proper comparison G_3<=(xi+A s)log p+O(xi)=o(log p) for sigma_3<=p^A mu, so T_3=p^-o, while 1-mu(X)<=mu(D^c)+2/p. Dot2 R52's old heat-bath dissipation can certify measured G by actual same-stock packet entropy; no inference of invariance of any actual strict wing is asserted. This is a more asymmetric sufficient condition, not a transfer between local histories.
