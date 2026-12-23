@@ -1,0 +1,11 @@
+# Round 80 handoff and audit
+
+NARROW-ROLE WIDTH OPEN / PARTIAL.
+
+* BG hybrid gate extends R79 from one internal slot to arbitrary fixed jointly legal block of unexposed roles on their original banks. Weighted receipt uses coarsest new atom omega=(max m_new)^(-kappa s), which pays EVERY conditional projection even if finer coordinates are omitted. Product inverse-age weighting is false (actual fixed-bank counterexample).
+* Exact conditional full-block capacity LP V_{xy,J} with all new projections; amplified alternative max mass = sum q_xy min(1,8p^B sum_J V_{xy,J}). Two cold cuts intersect at true original pair-record mass>1/2. Coarsest weighting maps unit law to enlarged projection cone; its mass contradicts residual conditional capacity. Then actual grade restoration pays all full/partial projections at fixed p-power without comparison of new and old atom ages.
+* Kept-face variant can replay any proper subset of unexposed roles, even deleting the bookkeeping finest input slot if it is not externally committed; restore only the original proper face outside the actual removed block. Never move external pins or replace designated physical banks.
+* R77 same-history native receiver motif gives unit joint replacement cap if a literal full batch passes all assigned-bank and retained-sign tests against the actual sampled partner and pins; coarsest-weighted eligible receipt must still be polynomial in p. Cannot use motif existence in a wrong bank or infer signs among separate replicas.
+* Explicit fixed-age lock fixture (not hard optimizer) shows legal two-slot move despite no single-slot move, and product-age receipt can be enormous despite a tiny actual singleton cap. These are counterexamples only to weakened replay inferences.
+* Tests: 1000 coarsest-weight cases/88581 joint projections, 800 conditional packing LPs/19200 checks, 1200 row cases, 800 batch/kept-face restorations/64000 projection checks, 294 lock and 15000 product-weight comparisons. Coordinator audit; no Lean or independent worker.
+* First missing implication: fixed H and exact hard optimizer must force either original power return OR polynomial coarsest-weighted fully legal batch eligibility on every relevant actual pair-record trim, or strict old-score violation. This new gate accepts more genuine moves; it is NOT shown to hold. No general EH claim.
