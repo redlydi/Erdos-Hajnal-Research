@@ -85,3 +85,9 @@ On three literal ordinary-paid wing priors sigma_i<=D_i mu, let a_i true local s
     g >= [mu(X)-sum_i(1-T_i)]_+,
     J(a,b) >= g³/[mu(X)² L³ product_i D_i].
 Two actual invariant wings (G_1=G_2=0, or sufficiently small genuinely measured deficits) suffice for a THIRD ordinary polynomially wide wing even if its old gain is much larger: original proper comparison G_3<=(xi+A s)log p+O(xi)=o(log p) for sigma_3<=p^A mu, so T_3=p^-o, while 1-mu(X)<=mu(D^c)+2/p. Dot2 R52's old heat-bath dissipation can certify measured G by actual same-stock packet entropy; no inference of invariance of any actual strict wing is asserted. This is a more asymmetric sufficient condition, not a transfer between local histories.
+
+
+### Exponential (asymmetric) rank-dividend threshold
+In §4 use globally union-feasible b_j and thin each sampled true local saturated packet by min(1,L a_j/b_j). Expected b-rank >=exp(-d_j-1/(e_math L)) by E_sigma(b/a)<=1 and log_+(r/L)<=r/(e_math L). On the ONE shared thinned terminal packet, the same native Hall and min of source loads yield
+    g >= [exp(-1/(e_math L))sum_{j=0}^k exp(-d_j)-k]_+,
+with common terminal <=Lnu. For canonical sources sigma_i=a_i(m/u)/beta_i, their raw inclusion is <=(m/u)/beta_i; matched arc weight <=b_x, retained terminal inclusion <=Lnu_x/b_x. Thus actual arm <=Lnu_x(m_z/u_z)/beta_i, giving J>=mu(X) product beta_i (g/L)^k. In balanced mixture Delta_e<log((k+1)/k) with positive margin is sufficient, for k=3 log(4/3), stronger than the square-root test. Asymmetric sum exp(-d_j)>k is the exact stated sufficient threshold. For ordinary sigma_i<=D_i mu thin instead min(1,L a_j/max(b_j,u)); expectation b-rank >=exp(-d_j-2/(e_math L)) since both true prices feasible on the respective local packets; old native arm <=L² sigma_i nu_x/max(u_z,u_x), yielding J>=mu(X)(g/L²)^k/product D_i. If margin polynomial choose L polynomial. No assertion this margin or canonical width is forced.
