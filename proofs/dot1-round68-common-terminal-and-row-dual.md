@@ -178,3 +178,22 @@ A useful consequence of (68.14), without original-score inequalities: for k real
  F^2/(2k)\le J_{\mathrm{fair}}\le F.
 \]
 At \(t=F/(2k)\) the true common terminal width is ≥F/2, and all preselected fair flows can be thinned there without new row choices. The exponent two is sharp for ordinary network polytopes: a set E of terminal mass ε, complement mass 1−ε; network one with total source cap ε and uniform feasible receiver load throughout T (fair score ε), network two cap ε and all receivers confined to E (fair score 1 on E). Then F=ε and \(J_{\mathrm{fair}}=\epsilon^2\); a third unrestricted system can duplicate the second. This is physical flow accounting, not an assertion that the full optimizer provides F>0.
+
+## 11. Canonical entropic preselection for arbitrary finite cap tables
+
+Section 10's squared recovery extends to the original arbitrary convex downward terminal polytopes C_i (including genuine R40 multi-resource cap tables), by a different auxiliary choice. Let \(S_i\) be the actual union of reachable terminal labels. Choose \(h_i\in C_i\) maximizing \(\sum_{x\in S_i} m_x\log(h_i(x)/m_x)\). A jointly positive feasible load on S_i exists by finite averaging; the maximum exists with positive entries there. This is only an auxiliary choice inside the ACTUAL flow polytope, not a new graph optimum or repricing. Put \(v_i(x)=h_i(x)/m_x\) on S_i, zero off S_i. Directional differentiation toward any actual d∈C_i gives
+\[
+ \sum_{x\in S_i}\frac{d_x}{v_i(x)}\le\mu(S_i).
+\]
+For a feasible common d of mass F, d is zero off the intersection of supports. Since \(v_i\le1\), \(\max_i1/v_i\le\sum_i1/v_i-k+1\). Cauchy and \(d\le m\) yield
+\[
+ F^2\le\left(\sum m_x\min_i v_i(x)\right)
+             \sum_x\frac{d_x^2}{m_x\min_i v_i(x)}
+ \le \left(\sum m_x\min_i v_i(x)\right)[k-(k-1)F].
+\]
+The independently preselected entropic terminal flows thus recover at least \(F^2/[k-(k-1)F]\) common mass. Also for \(K_{\rm joint}=\sum_x m_x\prod_i v_i(x)\), generalized Hölder applied to
+\[
+ d_x\le (m_x\prod_i v_i(x))^{1/(k+1)}
+             \prod_i(d_x/v_i(x))^{1/(k+1)}
+\]
+gives \(K_{\rm joint}\ge F^{k+1}/\prod_i\mu(S_i)\ge F^{k+1}\) (trivial if F=0). This is an actual independent acceptance experiment GIVEN THE SAME x with original prior m on T: accept in each system with probability v_i(x), then sample its genuinely certified input metadata conditional at x. Each per-system old cap is preserved since the other acceptance factors are ≤1. Pooled resources and the joint foreign signs must still be checked; they are not consequences of the terminal-only objective. This extends canonical carrier recovery without the single-commodity exchange theorem; tight low sets and the fair price-free fork of §8 STILL require those real networks. Most importantly, nothing here shows \(F>0\) from full original optimization.
