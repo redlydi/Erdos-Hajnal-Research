@@ -170,3 +170,11 @@ On one fixed fair low level d, after actual mincut trims as in §8, suppose a ph
   +[s h_2(e)+\xi e\log(1/e)-\eta]/w.                      \tag{68.15}
 \]
 If k=3 and r=2, with uniform gain \(b_0=(1-o(1))b\) from actual normalized residual source packets and \(\liminf b/t>\log(3/2)\), choose a sufficiently small fixed \(\delta>0\). If at most δ mass had two or more strong fair scores \(z_i>d\), remove that stock along with already explicitly small mincut/target losses. Every remaining x has at least two failures; then (68.15) contradicts the strict numerical margin. Hence some genuine fixed pair of original sources has simultaneous \(z_i>d\) on constant positive old mass. Thin those two particular preselected fair flows to the same \(d m\) there. This is a true polynomial pair-common carrier, no specified pair nor third source guaranteed. It gives a strict hierarchy of actual extraction thresholds without adding assumptions about compatibility. For r=1 it recovers the old triple threshold of R35 in this ordinary setting, not a new unconditional proof.
+
+## 10. Canonical fair flows recover EVERY existing shared mass
+
+A useful consequence of (68.14), without original-score inequalities: for k real single-commodity networks with common endpoint cap m, preselect maximum-total quadratic-fair flows independently. Let \(J_{\mathrm{fair}}=\int m\min_i z_i\). For any shared feasible load f of total F and any t, \(f(\{z_i\le t\})\le r_i(E_i(t))=d_i(E_i(t))\le t\) (since \(\mu(T)\le1\)). Thus old width where all fair scores exceed t is at least \((F-kt)_+\). By layer cake,
+\[
+ F^2/(2k)\le J_{\mathrm{fair}}\le F.
+\]
+At \(t=F/(2k)\) the true common terminal width is ≥F/2, and all preselected fair flows can be thinned there without new row choices. The exponent two is sharp for ordinary network polytopes: a set E of terminal mass ε, complement mass 1−ε; network one with total source cap ε and uniform feasible receiver load throughout T (fair score ε), network two cap ε and all receivers confined to E (fair score 1 on E). Then F=ε and \(J_{\mathrm{fair}}=\epsilon^2\); a third unrestricted system can duplicate the second. This is physical flow accounting, not an assertion that the full optimizer provides F>0.
