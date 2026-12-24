@@ -1,0 +1,466 @@
+{
+  "discipline": "R150 proves native-or-paid-exterior on the logcard owner. A foreign-warm fixture is the remaining localization obstacle, not an EH counterexample. Original R35 scores on the same hosts test whether the alternative can be quoted on the entropy optimizer; a negative score means the host is not a hard R35 owner.",
+  "fixtures": [
+    {
+      "Gamma_XY_native": "0",
+      "Gamma_X_exterior": "0",
+      "Gamma_Y_exterior": "0",
+      "alpha": 9,
+      "both_cold": true,
+      "exterior_warm": false,
+      "hard_R35_owner": false,
+      "kind": "both_cold",
+      "native_warm": false,
+      "omega": 1,
+      "original_R35_score": -1.9775021196025977,
+      "p": 9.0,
+      "proper_conditional_max": 0.0,
+      "y": "1/9"
+    },
+    {
+      "Gamma_XY_native": "0",
+      "Gamma_X_exterior": "612/953",
+      "Gamma_Y_exterior": "0",
+      "alpha": 6,
+      "both_cold": false,
+      "exterior_warm": true,
+      "hard_R35_owner": false,
+      "kind": "foreign_warm",
+      "native_warm": false,
+      "omega": 2,
+      "original_R35_score": -2.0782615086966776,
+      "p": 3.0,
+      "proper_conditional_max": 0.0,
+      "y": "1/3"
+    },
+    {
+      "Gamma_XY_native": "1",
+      "Gamma_X_exterior": "0",
+      "Gamma_Y_exterior": "0",
+      "alpha": 6,
+      "both_cold": false,
+      "exterior_warm": false,
+      "hard_R35_owner": false,
+      "kind": "native_warm",
+      "native_warm": true,
+      "omega": 2,
+      "original_R35_score": -2.078261508696677,
+      "p": 3.0,
+      "proper_conditional_max": 0.0,
+      "y": "1/3"
+    }
+  ],
+  "r150_constants": {
+    "S_displayed_1_100": {
+      "S_le_1_100": true,
+      "temp_ineq_128": false,
+      "temp_ineq_log": true
+    },
+    "S_displayed_satisfies_all_written_temperature_lines": false,
+    "S_max_from_1_128_line": 5.012887148347987e-05,
+    "S_used_for_gN": 5.012887148347987e-05,
+    "S_used_ineqs": {
+      "S_le_1_100": true,
+      "temp_ineq_128": true,
+      "temp_ineq_log": true
+    },
+    "gN_samples": [
+      {
+        "S": 5.012887148347987e-05,
+        "b": 0.5,
+        "g_N_float": 2.6067682992956915e-54
+      },
+      {
+        "S": 5.012887148347987e-05,
+        "b": 0.0625,
+        "g_N_float": 2.5967336648430502e-54
+      },
+      {
+        "S": 5.012887148347987e-05,
+        "b": 9.5367431640625e-07,
+        "g_N_float": 2.543864380277367e-54
+      },
+      {
+        "S": 5.012887148347987e-05,
+        "b": 7.888609052210118e-31,
+        "g_N_float": 2.295232496519743e-54
+      }
+    ],
+    "note": "If the displayed S=1/100 fails a written temperature line, that is an audit of the constant arithmetic in R150 \u00a72, not an EH obstruction."
+  },
+  "transfer_to_original_R35": [
+    {
+      "n": 5,
+      "name": "C5",
+      "original_R35_score": -1.2600079289044779,
+      "p": 2.5,
+      "positive_full_score": false,
+      "proper": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 30,
+        "max_conditional_score": 0.0
+      },
+      "y": "2/5"
+    },
+    {
+      "n": 6,
+      "name": "C6",
+      "original_R35_score": -1.6472408813332466,
+      "p": 3.0,
+      "positive_full_score": false,
+      "proper": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 62,
+        "max_conditional_score": 0.0
+      },
+      "y": "1/3"
+    },
+    {
+      "n": 6,
+      "name": "K33",
+      "original_R35_score": -1.6472408813332466,
+      "p": 3.0,
+      "positive_full_score": false,
+      "proper": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 62,
+        "max_conditional_score": 0.0
+      },
+      "y": "1/3"
+    },
+    {
+      "Gamma_XY_native": "0",
+      "Gamma_X_exterior": "0",
+      "Gamma_Y_exterior": "0",
+      "alpha": 9,
+      "both_cold": true,
+      "exterior_warm": false,
+      "hard_R35_owner": false,
+      "kind": "both_cold",
+      "name": "both_cold_host",
+      "native_warm": false,
+      "omega": 1,
+      "original_R35_score": -1.9775021196025977,
+      "p": 9.0,
+      "proper_conditional_max": 0.0,
+      "y": "1/9"
+    },
+    {
+      "Gamma_XY_native": "0",
+      "Gamma_X_exterior": "612/953",
+      "Gamma_Y_exterior": "0",
+      "alpha": 6,
+      "both_cold": false,
+      "exterior_warm": true,
+      "hard_R35_owner": false,
+      "kind": "foreign_warm",
+      "name": "foreign_warm_host",
+      "native_warm": false,
+      "omega": 2,
+      "original_R35_score": -2.0782615086966776,
+      "p": 3.0,
+      "proper_conditional_max": 0.0,
+      "y": "1/3"
+    }
+  ],
+  "width_credit": [
+    {
+      "KL_le_7": true,
+      "KL_nats": 0.0,
+      "dichotomy_ok": true,
+      "name": "uniform_n3",
+      "no_width_step": true,
+      "tails": [
+        {
+          "T": "2",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "3",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "4",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "8",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        }
+      ],
+      "width_step": null
+    },
+    {
+      "KL_le_7": true,
+      "KL_nats": 0.0,
+      "dichotomy_ok": true,
+      "name": "uniform_n4",
+      "no_width_step": true,
+      "tails": [
+        {
+          "T": "2",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "3",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "4",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "8",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        }
+      ],
+      "width_step": null
+    },
+    {
+      "KL_le_7": true,
+      "KL_nats": 0.0,
+      "dichotomy_ok": true,
+      "name": "uniform_n5",
+      "no_width_step": true,
+      "tails": [
+        {
+          "T": "2",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "3",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "4",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "8",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        }
+      ],
+      "width_step": null
+    },
+    {
+      "KL_le_7": true,
+      "KL_nats": 0.0,
+      "dichotomy_ok": true,
+      "name": "uniform_n6",
+      "no_width_step": true,
+      "tails": [
+        {
+          "T": "2",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "3",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "4",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "8",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        }
+      ],
+      "width_step": null
+    },
+    {
+      "KL_le_7": true,
+      "KL_nats": 1.3862943611198906,
+      "dichotomy_ok": true,
+      "name": "dirac_n4",
+      "no_width_step": false,
+      "tails": [
+        {
+          "T": "2",
+          "pi_tail": "1",
+          "tail_bound_holds": false
+        },
+        {
+          "T": "3",
+          "pi_tail": "1",
+          "tail_bound_holds": false
+        },
+        {
+          "T": "4",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "8",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        }
+      ],
+      "width_step": {
+        "C": [
+          0
+        ],
+        "muC": "1/4",
+        "piC": "1"
+      }
+    },
+    {
+      "KL_le_7": true,
+      "KL_nats": 1.791759469228055,
+      "dichotomy_ok": true,
+      "name": "dirac_n6",
+      "no_width_step": false,
+      "tails": [
+        {
+          "T": "2",
+          "pi_tail": "1",
+          "tail_bound_holds": false
+        },
+        {
+          "T": "3",
+          "pi_tail": "1",
+          "tail_bound_holds": false
+        },
+        {
+          "T": "4",
+          "pi_tail": "1",
+          "tail_bound_holds": false
+        },
+        {
+          "T": "8",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        }
+      ],
+      "width_step": {
+        "C": [
+          0
+        ],
+        "muC": "1/6",
+        "piC": "1"
+      }
+    },
+    {
+      "KL_le_7": true,
+      "KL_nats": 2.0794415416798357,
+      "dichotomy_ok": true,
+      "name": "dirac_n8",
+      "no_width_step": false,
+      "tails": [
+        {
+          "T": "2",
+          "pi_tail": "1",
+          "tail_bound_holds": false
+        },
+        {
+          "T": "3",
+          "pi_tail": "1",
+          "tail_bound_holds": false
+        },
+        {
+          "T": "4",
+          "pi_tail": "1",
+          "tail_bound_holds": false
+        },
+        {
+          "T": "8",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        }
+      ],
+      "width_step": {
+        "C": [
+          0
+        ],
+        "muC": "1/8",
+        "piC": "1"
+      }
+    },
+    {
+      "KL_le_7": true,
+      "KL_nats": 0.11968759358350922,
+      "dichotomy_ok": true,
+      "name": "mild_tilt_n5",
+      "no_width_step": true,
+      "tails": [
+        {
+          "T": "2",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "3",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "4",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "8",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        }
+      ],
+      "width_step": null
+    },
+    {
+      "KL_le_7": true,
+      "KL_nats": 0.2938933324510595,
+      "dichotomy_ok": true,
+      "name": "heavy_atom_n6",
+      "no_width_step": true,
+      "tails": [
+        {
+          "T": "2",
+          "pi_tail": "1/2",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "3",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "4",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        },
+        {
+          "T": "8",
+          "pi_tail": "0",
+          "tail_bound_holds": true
+        }
+      ],
+      "width_step": null
+    }
+  ],
+  "width_credit_all_dichotomy_ok": true
+}

@@ -1,0 +1,385 @@
+{
+  "c5_parameter_scan": [
+    {
+      "s": 0.2,
+      "score": -0.8811486322582394,
+      "xi": 0.2,
+      "y": "2/5"
+    },
+    {
+      "s": 0.1,
+      "score": -1.133721496689065,
+      "xi": 0.1,
+      "y": "2/5"
+    },
+    {
+      "s": 0.05,
+      "score": -1.2600079289044779,
+      "xi": 0.05,
+      "y": "2/5"
+    },
+    {
+      "s": 0.01,
+      "score": -1.3243854454018418,
+      "xi": 0.05,
+      "y": "2/5"
+    },
+    {
+      "s": 0.05,
+      "score": -1.296659558179444,
+      "xi": 0.01,
+      "y": "2/5"
+    },
+    {
+      "s": 0.6213349345596119,
+      "score": 0.33596999026126684,
+      "xi": 0.7882480158932288,
+      "y": "2/5"
+    }
+  ],
+  "census_n3": {
+    "infeasible_price_repairs": 0,
+    "labelled_graphs": 8,
+    "max_score": {
+      "Elog_uv": -1.0986122886681096,
+      "H": 1.0986122886681096,
+      "P": 3,
+      "alpha": 3,
+      "bits": 0,
+      "edges": 0,
+      "feasible": true,
+      "n": 3,
+      "omega": 1,
+      "p": 3.0,
+      "score": -0.9887510598012986,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "1/3"
+    },
+    "mean_score": -1.0677714465446684,
+    "min_score": {
+      "Elog_uv": -1.203972804325936,
+      "H": 1.0986122886681096,
+      "P": 4,
+      "alpha": 2,
+      "bits": 1,
+      "edges": 1,
+      "feasible": true,
+      "n": 3,
+      "omega": 2,
+      "p": 3.0,
+      "score": -1.094111575459125,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "1/3"
+    },
+    "n": 3,
+    "positive_full_score": 0,
+    "s": 0.05,
+    "xi": 0.05
+  },
+  "census_n4": {
+    "infeasible_price_repairs": 0,
+    "labelled_graphs": 64,
+    "max_score": {
+      "Elog_uv": -1.3862943611198906,
+      "H": 1.3862943611198906,
+      "P": 4,
+      "alpha": 4,
+      "bits": 0,
+      "edges": 0,
+      "feasible": true,
+      "n": 4,
+      "omega": 1,
+      "p": 4.0,
+      "score": -1.2476649250079015,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "1/4"
+    },
+    "mean_score": -1.3572599747033036,
+    "min_score": {
+      "Elog_uv": -1.540445040947149,
+      "H": 1.3862943611198906,
+      "P": 6,
+      "alpha": 3,
+      "bits": 1,
+      "edges": 1,
+      "feasible": true,
+      "n": 4,
+      "omega": 2,
+      "p": 4.0,
+      "score": -1.40181560483516,
+      "u_budget": 0.9999999999999999,
+      "v_budget": 1.0,
+      "y": "1/4"
+    },
+    "n": 4,
+    "positive_full_score": 0,
+    "s": 0.05,
+    "xi": 0.05
+  },
+  "census_n5": {
+    "infeasible_price_repairs": 0,
+    "labelled_graphs": 1024,
+    "max_score": {
+      "Elog_uv": -1.3862943611198906,
+      "H": 1.6094379124341005,
+      "P": 4,
+      "alpha": 2,
+      "bits": 220,
+      "edges": 5,
+      "feasible": true,
+      "n": 5,
+      "omega": 2,
+      "p": 2.5,
+      "score": -1.2600079289044779,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "2/5"
+    },
+    "mean_score": -1.5803206856126513,
+    "min_score": {
+      "Elog_uv": -1.7917594692280554,
+      "H": 1.6094379124341005,
+      "P": 9,
+      "alpha": 3,
+      "bits": 127,
+      "edges": 7,
+      "feasible": true,
+      "n": 5,
+      "omega": 3,
+      "p": 2.5,
+      "score": -1.6654730370126427,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "2/5"
+    },
+    "n": 5,
+    "positive_full_score": 0,
+    "s": 0.05,
+    "xi": 0.05
+  },
+  "named": [
+    {
+      "Elog_uv": -1.3862943611198906,
+      "H": 1.6094379124341005,
+      "P": 4,
+      "alpha": 2,
+      "edges": 5,
+      "feasible": true,
+      "n": 5,
+      "name": "C5",
+      "omega": 2,
+      "p": 2.5,
+      "proper_conditional": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 30,
+        "max_conditional_score": 0.0
+      },
+      "rank_floor": {
+        "checked": 31,
+        "failures": 15,
+        "holds": false,
+        "worst_mask": 1,
+        "worst_ratio": 0.29819491506151663
+      },
+      "score": -1.2600079289044779,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "2/5"
+    },
+    {
+      "Elog_uv": -1.7917594692280547,
+      "H": 1.7917594692280547,
+      "P": 6,
+      "alpha": 3,
+      "edges": 6,
+      "feasible": true,
+      "n": 6,
+      "name": "C6",
+      "omega": 2,
+      "p": 3.0,
+      "proper_conditional": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 62,
+        "max_conditional_score": 0.0
+      },
+      "rank_floor": {
+        "checked": 63,
+        "failures": 50,
+        "holds": false,
+        "worst_mask": 1,
+        "worst_ratio": 0.202454343645909
+      },
+      "score": -1.6472408813332466,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "1/3"
+    },
+    {
+      "Elog_uv": -1.6094379124341007,
+      "H": 1.6094379124341005,
+      "P": 5,
+      "alpha": 1,
+      "edges": 10,
+      "feasible": true,
+      "n": 5,
+      "name": "K5",
+      "omega": 5,
+      "p": 5.0,
+      "proper_conditional": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 30,
+        "max_conditional_score": 0.0
+      },
+      "rank_floor": {
+        "checked": 31,
+        "failures": 30,
+        "holds": false,
+        "worst_mask": 1,
+        "worst_ratio": 0.24696858882483763
+      },
+      "score": -1.4484941211906908,
+      "u_budget": 1.0,
+      "v_budget": 0.9999999999999999,
+      "y": "1/5"
+    },
+    {
+      "Elog_uv": -1.6094379124341007,
+      "H": 1.6094379124341005,
+      "P": 5,
+      "alpha": 5,
+      "edges": 0,
+      "feasible": true,
+      "n": 5,
+      "name": "E5",
+      "omega": 1,
+      "p": 5.0,
+      "proper_conditional": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 30,
+        "max_conditional_score": 0.0
+      },
+      "rank_floor": {
+        "checked": 31,
+        "failures": 30,
+        "holds": false,
+        "worst_mask": 1,
+        "worst_ratio": 0.24696858882483763
+      },
+      "score": -1.4484941211906908,
+      "u_budget": 0.9999999999999999,
+      "v_budget": 1.0,
+      "y": "1/5"
+    },
+    {
+      "Elog_uv": -1.7917594692280547,
+      "H": 1.7917594692280547,
+      "P": 6,
+      "alpha": 3,
+      "edges": 9,
+      "feasible": true,
+      "n": 6,
+      "name": "K33",
+      "omega": 2,
+      "p": 3.0,
+      "proper_conditional": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 62,
+        "max_conditional_score": 0.0
+      },
+      "rank_floor": {
+        "checked": 63,
+        "failures": 50,
+        "holds": false,
+        "worst_mask": 1,
+        "worst_ratio": 0.202454343645909
+      },
+      "score": -1.6472408813332466,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "1/3"
+    },
+    {
+      "Elog_uv": -1.3862943611198906,
+      "H": 1.6094379124341005,
+      "P": 4,
+      "alpha": 2,
+      "edges": 5,
+      "feasible": true,
+      "n": 5,
+      "name": "Paley5",
+      "omega": 2,
+      "p": 2.5,
+      "proper_conditional": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 30,
+        "max_conditional_score": 0.0
+      },
+      "rank_floor": {
+        "checked": 31,
+        "failures": 15,
+        "holds": false,
+        "worst_mask": 1,
+        "worst_ratio": 0.29819491506151663
+      },
+      "score": -1.2600079289044779,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "2/5"
+    },
+    {
+      "Elog_uv": -2.19722457733622,
+      "H": 2.5649493574615376,
+      "P": 9,
+      "alpha": 3,
+      "edges": 39,
+      "feasible": true,
+      "n": 13,
+      "name": "Paley13",
+      "omega": 3,
+      "p": 2.1666666666666665,
+      "score": -2.030317615051469,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "6/13"
+    },
+    {
+      "Elog_uv": -2.5177473274340776,
+      "H": 2.4849066497880012,
+      "P": 16,
+      "alpha": 8,
+      "edges": 8,
+      "feasible": true,
+      "n": 12,
+      "name": "P3array_n4",
+      "omega": 2,
+      "p": 6.0,
+      "score": -2.3039140214832745,
+      "u_budget": 1.0,
+      "v_budget": 1.0,
+      "y": "1/6"
+    }
+  ],
+  "note": "Positive full-graph score on a small graph is not a hard-owner certificate: the hard regime requires p\u2192\u221e, s,\u03be\u21920, proper-support scores \u22640 for ALL priors and prices, and the atom ceiling. This census measures the actual objective.",
+  "objective": "s H(rho) + E log(u v) - xi log y_T(rho), natural log, original R35"
+}
