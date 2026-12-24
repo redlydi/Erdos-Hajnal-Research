@@ -1,0 +1,41 @@
+# R61 — Broad paid compatible-transfer packing, no graph edit
+
+PARTIAL. Dot-2 root, Safe and Audit workers. Combines literal compatible dominance transfer with a new simultaneous pair-desynchronization dual and weighted matching decomposition. Unlike R60 microscopic matching edit bill, this obtains broad (fixed T-power) demand from a genuinely diffuse native foreign-trigger law. It does NOT force the missing prescribed-bank edge or pay every new joint witness face.
+
+## 1. Original-score setting and orientation
+
+Use R58 graph-only hard owner, original positive m, normalized old compatible homogeneous price w (stable for required positive e, clique for required negative e), w_i in [1/W,1], W<=CT. Other old price unchanged. For true physical F deletion, exact original proper power bound gives sum over retained labels of m_z(w'_z/w_z)^(1/s) <= 1−gamma |F|/n for every genuinely feasible w' on the retained graph (F empty: <=1 by full Gibbs). Here gamma=(c−xi(1+1/q_n))/s∈(0,1), and h0_z=m_z−gamma/n≥0 is the single original label tariff. Zero weights permitted by feasible limit. This uses actual induced restrictions, no virtual graph or H-safety condition.
+
+Let a,x be physically distinct old-compatible vertices (not e-adjacent). Put M_pair=max(m_x,m_a), m_pair=min. One orientation of them as source x and recipient a permits a positive demand
+    d=M_pair/(2W) <= m_a,
+and a transfer 0<t<=w_x such that
+    m_a[(1+t/w_a)^(1/s)−1]−m_x=d.                     (61.1)
+If m_pair<=M_pair/(2W), take large-mass vertex as recipient, then ratio w_x/w_a>=1/W and Bernoulli gives raw demand at t=w_x >=M_pair/(sW)−m_pair>=d for s<=1/2. If m_pair>d, both endpoints can afford d. For either orientation the raw demand is continuous increasing in t; one raw value >=m_pair: indeed the product ((1+r)^(1/s)−1)((1+1/r)^(1/s)−1)>=1/s²>=4, whereas if both raw demands <m_pair the product would be <(m_x+m_pair)(m_a+m_pair)/(m_xm_a)<=4. Hence (61.1) by intermediate value. Orientation is fixed once per edge; may reverse the original foreign/source tags, which remain recorded.
+
+## 2. Simultaneous physical transfer and dual
+
+Take ANY matching of disjoint compatible pairs (x_i,a_i), with the above orientation, demands d_i and transfers t_i. All 2k endpoints are distinct; sources need NOT form a homogeneous set. For each i define true reverse discrepancy D_i=N_e(x_i)\N_e(a_i). Original pair compatible, so endpoints do not lie in D_i. Define a finite cover with label variables f_b>=0, cancellation variables g_i>=0:
+ - for every b in D_i: f_{a_i}+f_b+g_i>=1;
+ - for every i<j with actual x_i x_j sign e and actual a_i a_j compatible: f_{a_i}+f_{a_j}+g_i+g_j>=1.
+The second constraints are actual pair-desynchronization records, not assumed absent. Costs of g_i are d_i; costs of f_b are h0_b+d_i if b=a_i for some i, else h0_b. Round at 1/4 to actual deleted labels F and cancelled edges R, all constraints hit, rounded cost<=4 fractional cost.
+
+Call i active if i not in R and a_i not in F. On the *actual* G[V\F], zero old w-price at every surviving active source x_i, increase w_{a_i} by t_i at active recipients, leave all other prices old. To verify feasibility, take any literal compatible packet in retained graph, remove all zeroed sources, append original x_i for each active recipient in that packet. The appended labels are distinct, and can lie in F (they are used only in the ORIGINAL graph for price comparison). Every appended x_i is compatible with every retained positive-weight label b: if b=a_i this is input, otherwise b is compatible with a_i, and a conflict x_i b would give b∈D_i, forbidden by hit first constraint. Any two appended x_i,x_j are compatible because their actual recipients are compatible and both active, so second constraint would otherwise be unhit. Thus this is a genuine old-compatible packet of w-weight at least the trial weight (w_xi>=t_i). Hence all actual trial inequalities hold. Other price unchanged and feasible. No H edit, no need to prove simultaneous edit safety.
+
+The actual retained power is at least 1−m(F)+sum_active d_i (zeroing an already removed source incurs no extra debit; inequality allows the double subtraction). Original proper power gives sum_active d_i<=h0(F), including F empty. Inactive demands are charged to cancelled edges or deleted recipients. Therefore total D=sum_i d_i<=sum_F ell_b+sum_R d_i<=4 fractional cover cost. LP dual gives one concurrent actual record packing of total >=D/4, with label resources ell_b<=2m_b and edge resources d_i. Every record is either a true reverse-discrepancy triple or a true source/recipient desynchronization four-tuple. It does NOT assert their remaining crossed signs (except those by definition); if crossed signs needed, check separately. A dual record can be charged to one of its actual participating transfer edges, retaining both resource bounds on pair records.
+
+## 3. Broad weighted demand from a genuinely paid pair law
+
+Let F(x,a) be ANY actual sublaw of compatible pairs between two disjoint physical banks, mass g>0, both unaries<=D0 m (here original x/a roles not the demand orientation). In applications R60 independent fixed-target native law gives this on the opposite x,a face only on the measured separated component sector, or the new stationary separated return; otherwise require this actual cap separately. Define for each true pair
+    p_i=F_i/(D0 max(m_x,m_a)).
+Then sum incident p_i<=1 at each physical label, so p lies in the bipartite matching polytope. Decompose as a distribution of actual disjoint matchings with edge inclusion exactly p_i (empty matching allowed). For each realized matching choose the finite dual packing from §2. Their weighted mixture has total
+    g/(8 W D0) or greater,
+because E sum_i d_i = sum_i p_i max(m_x,m_a)/(2W)=g/(2W D0).
+Each actual label resource is <=2m (not a separate copy per history), and the aggregate incident edge-resource cap is
+    p_i d_i = F_i/(2W D0).
+Tag a record by one of its participating edges. Its tag marginal is dominated by this scaled actual old pair law; any original history given that actual pair can be attached by its true original conditional law without rerolling either endpoint, even if orientation of transfer reversed. This pays all original tag faces (and measured other endpoints of pair records under their own edge-resource bounds), not every mixed face of a new witness with that history. After normalization broad mass yields T-power label and tag caps if g>=T^-A and D0,W=T^O.
+
+Optional randomized construction helpful for later multi-edge analysis: select each edge independently with probability p_i/4, retain only isolated selected edges. Given edge selected, probability any other incident edge selected<=1/2 by union bound, so its inclusion between p_i/8 and p_i/4, and joint inclusion of any prescribed disjoint set <= product of p_i/4. Use this distribution instead, mass≥g/(64 W D0), old tag cap still holds. But each two-edge witness has dual coefficient at most min(d_i,d_j), NOT product d_i d_j; joint inclusion does not itself pay the full four-role record face.
+
+## 4. Application to foreign replay and limits
+
+In R60 fixed-target cold cut, separated true foreign x,a are compatible, x in original X, a outside X, actual new edge a−z desired, x−z incompatible to that sign, and root-history/foreign cap as in R60.C2. Hence if separated sector has polynomial mass, §3 turns it into a broad physical dual on these actual pairs, retaining z as a tag. If orientation uses source x, a reverse b∈N_e(x)\N_e(a) gives actual x−b desired, a−b compatible, x−a compatible. With original a−z desired and x−z compatible, b−z bit determines literal P4 or 2K2; if b=z impossible for that orientation. Reverse orientation has different known signs and may have b=z. Pair-desynchronization records involve two actual compatible trigger pairs and a genuine e/non-e discrepancy. These are new broad funded certificates rather than old microscopic demand. They still may live outside prescribed banks or disclose new labels. No estimate forces every new record to lie in the desired X×Y, nor a strict full score violation once the dual can pay all demand. No arbitrary H or universal two-bank gate concluded.
