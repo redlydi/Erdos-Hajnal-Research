@@ -10,6 +10,8 @@ SCRIPTS = [
     "verify_multishore_and_prices.py",
     "verify_small_graph_bills.py",
     "verify_quotient_entropy_budget.py",
+    "verify_stage2_price_barrier.py",
+    "verify_stage2_modular_width.py",
 ]
 
 

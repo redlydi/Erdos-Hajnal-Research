@@ -273,3 +273,5 @@ PYTHONDONTWRITEBYTECODE=1 python3 grok-eh/r2-03-alternative-path-bypass-so/check
 ```
 
 The scripts use `fractions.Fraction` for every reported comparison.
+
+Stage 2 continues this route against the unrestricted-range price threshold, \(q\ge 3\) cold-sink extraction, and bounded modular width: see [`STAGE2.md`](STAGE2.md).
