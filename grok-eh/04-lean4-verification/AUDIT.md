@@ -12,13 +12,13 @@ This report audits every `formal/*.lean` file on the synchronized heads below, r
 
 | Branch | Requested SHA | Actual HEAD at audit | Formal files |
 |---|---|---|---|
-| `research/dot1-general-eh` | `72b9660` | `466c12693ad6960b158f01e5a7dae7bbcb88832c` | 15; identical to `72b9660` |
+| `research/dot1-general-eh` | `72b9660` | `c73223ce012bacfa5f22edc2662846449ea1189d` | 15; identical to `72b9660` |
 | `research/dot2-general-eh` | `c55babb` | `c55babbb21dccf959f87891b66cedc0208049362` | 9 |
 | `research/dot3-general-eh` | `0dc4cdd` | `0dc4cddc9694062481eb2f35be2382ed4c95d70c` | 20 |
 | `research/astra-general-eh` | `ecf48ad` | `ecf48ad81dbc9edee5c2d0837d2c6e757a92ca9b` | 3 |
-| `research/grok-general-eh` | — | `1d136f2be4944ef37ba2b76fe754662978d28ebd` | none before this pass |
+| `research/grok-general-eh` | — | `5eebcd4846d7ea668d984d5d1015afffff741f85` | none before this pass |
 
-Dot1 advanced from the requested `72b9660` to `466c126` (R83). The `formal/` tree did not change.
+Dot1 advanced from the requested `72b9660` through `466c126` to `c73223c` (R83 notes). The `formal/` tree did not change. Grok advanced from the empty initial commit to `5eebcd4` with localization notes and still no Lean files.
 
 Shared files `MatchingEnergy.lean`, `Robust.lean`, and `SimultaneousPaths.lean` are byte-identical on astra, dot1, and dot2.
 
@@ -177,7 +177,7 @@ The following files compile, but their theorems are integer or Boolean identitie
 
 The latest notes on the four heads agree on the global status.
 
-- Dot1 R83 proves an unconditional prescribed-direction splitter for actual positive native laws, and states **Strict Overlap remains OPEN**. The unpaid implication is a same-apex / same-bank return, or a genuine original-score gain.
+- Dot1 R83 proves an unconditional prescribed-direction splitter for actual positive native laws, and later R83 notes record same-mate native redraw and fixed-type replenishment. Those notes still mark cross-bank Strict Overlap **PARTIAL / OPEN**. The unpaid implication is a same-apex / same-bank return, or a genuine original-score gain.
 - Dot2 R67 gives overlap-safe entropy bounds **assuming** an EH-valid quotient; extraction of that quotient is missing.
 - Dot3 R150 records a partial native-or-paid-exterior descent.
 - Astra Round 40 is explicitly **PARTIAL**. Astra `notes/general-eh.md` states **OPEN**.
