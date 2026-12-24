@@ -1,0 +1,18 @@
+# R58: ambient-filled Poisson batching, width-free local blocker veto
+PARTIAL. Audit worker, exact score algebra audited. Work on OLD R57 capped-cardinality owner (not graph-only R58). This importantly removes mean-source age debt for actual blockers contained in the SAME narrow stock. It is not a pure-cut proof.
+
+Let ν be a mean source law on actual T, and 0<λ≤1 with λν≤m pointwise. All blockers F_h⊂T disjoint from corresponding actual source ρ_h. Let charge σ=m|T/λ (dominates ν on T), b_h=σ(F_h), independent Poisson intensity κ p_h/b_h, Q=Σ N_h(b_h/κ)ρ_h with deterministic zero-blocker contributions. E Q=ν. Raw q=m−λν+λQ, E q=m; keep original exterior except activated union deleted, resulting raw q' with mass R, actual support k. Palm as preceding proof: expected old m(F_union)≤λκ since Σ intensity m(F_h)=λκ. Expected local Q(F_union)≤κ via E Palm background, true own source avoids each blocker. Thus E raw q(F_union)≤2λκ. S=ΣQ has E S=1, variance B/κ, B=Σp_h b_h. Raw total T_full=1−λ+λ S; E T_full S=1+λB/κ.
+
+The logarithmic Palm bound improves χ²: EΣ Q_z log(1+Q_z/ν_z)≤Cκ=E_{h,x∼ρ_h} log(2+b_hρ_h(x)/(κν_x)), via independent Poisson add-one and Jensen (mean background ν). Deterministic contributions at b=0 are bounded by log2 using Jensen. Log-sum with deterministic filler gives Σ q log(q/m)≤λ Σ Q log(Q/ν). Deleting negative summands costs at most m(F_union)/e. Hence expected retained raw entropy≤λ(Cκ+κ/e). Also E R log R≥(E R)log(E R)≥−2λκ.
+
+Apply exact stationarity R57 log uv=s log m+η+c log n−xi log p+xi(R_i−1), E_m R_i=1, 0≤R_i≤p. On actual retained support choose genuine feasible upgrade w'_z=w_z/max retained old packet through z. If g_h is truncated sum of two packet-deficit logs as previous proof, expected actual gain d_gain=Σ q' log(u'v'/uv)≥λ(G−2Lκ) (filler has nonnegative gain). Exact original comparison on EVERY outcome, using S_new≤η+c log k also for full support, gives
+ d_gain+c R log(n/k)≤sΣ q' log(q'/m)−s R log R−xi Σ q'(R_i−1)+xi R log(Y_new/Y).
+Activity term expected loss≤2xi p λκ. Raw sparse rows and atoms≤Y+λ S, and cap term R a0≤T_full a0≤Y+λ S; thus Y_new/Y≤(1+λ p S)/R. Drop favorable cardinal fee, combine -t R log R, t=s+xi, and use log1+λp S≤λ p S. Consequently
+ G≤2Lκ+s(Cκ+κ/e)+2xi p κ+2tκ+xi p(1+λ B/κ).
+Per-source comparison has NO log(1/λ) and no local reoptimization. All actual exterior price constraints present.
+
+For old odds blockers in T, geometric calculation with charge σ gives W_ν≤4 L_o σ(T)=4 L_o m(T)/λ and Cκ≤log(2+W_ν/κ). λB≤m(T). If ν≤D_loc m_T set λ=m(T)/D_loc. With κ=√(s+xi p), log D_loc, log L_o=o(1/s), and R57 capped diagonal e.g. xi p→0, RHS=o(1) even arbitrarily ultranarrow m(T); ξp λB/κ≤ξp/κ→0. This is a genuine width-free physical blocker veto on same T. Foreign/coarse blockers require larger T and potentially huge charge; cannot ignore.
+
+Tilted base a,b variant: let d_i=log(ab/uv), Γ_m=E_m d≤0 by global KKT. Charge σ_z=(m_z/λ)[1+(d_z)_+] on actual T. Expected deleted positive base cost≤2λκ using Palm and charge. Then G_base≤same RHS−Γ_m/λ+2κ; W≤4L_o σ(T), λB≤m(T)+Σ_T m d_+. Thus only a true cheap global tilt Γ_m=−O(λ) and manageable charge has useful relative price. Arbitrary base tilt not free.
+
+WARNING: an exact opposite-sign X′,Y′ cut inside T by itself gives local price gain, not globally feasible repricing keeping exterior constraints. R57 pure hierarchy comparison still charges (eps+xi) h2(m(T))≈r(eps+xi)log(1/r). Do not apply this width-free upgrade theorem to an arbitrary local price optimum on T. The missing implication is that fixed-bank no-J implies substantial true GLOBAL retained-packet deficit under low localized blocker charge, or supplies measured cheap tilt or actual direct contact. Neither known nor assumed.
