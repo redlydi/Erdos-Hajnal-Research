@@ -54,3 +54,10 @@ A,B may instead be arbitrary actual activation stocks with the same inclusion ca
 
 ## Remaining implication
 No proof that fixed H and the positive hard singleton constraints force sufficient measured overlap of these actual shadows on arbitrary prescribed banks. In the hard low-income regime even the best clipped Gibbs score can remain unproved positive. This is a new quantified direct native certificate, not an unconditional placement theorem.
+
+## Row-aware refinement and finite convex certificate
+For any h in (54.S3) retain the measured H_row=p times the largest raw attenuated mass of an actual atom or selected-sign open row centered on T. Then y_T(q)<=H_row/(pr), so add the nonnegative term -xi r log H_row to (54.S3) and (54.S5). The actual row set, not a surrogate average, defines H_row. A convenient conservative optimization uses ALL original rows, including centers deleted by h: fix r and row ceiling H in (0,1] and require sum_{z in row}m_z h_z<=H/p for every actual row and atom. Then solve the finite concave program maximizing
+    sum_z m_z h_z [log(1-l_z)+xi(R_z-1)-s log h_z]
+over 0<=h<=1, h=0 where l=1, sum m h=r and those true linear inequalities. At a strictly feasible choice of r,H its dual takes row multipliers lambda_j>=0 and one mass multiplier; a maximizing h has coordinate form
+    h_z=min(1,c k_z exp[-sum_{j:z in row_j}lambda_j/s]).
+The multipliers are for real old rows, not independent receiver prices. This is obtained by maximizing each separable concave summand with the linear constraints dualized. Boundary optima can be approached by finite feasible perturbations, or the primal program used directly without a dual existence claim. Insert its measured feasible value plus -xi r log H in (54.S4). The opposite-price upgrade can still be obtained on the resulting actual support. This refinement pays the actual radius improvement (e.g. uniform attenuation no longer loses xi log r unnecessarily) but does not show strict positivity for every fixed bank.
