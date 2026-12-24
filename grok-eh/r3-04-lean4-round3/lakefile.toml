@@ -1,0 +1,12 @@
+name = "grokEH3"
+version = "0.1.0"
+defaultTargets = ["GrokEH3"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "GrokEH3"
+leanOptions = { warningAsError = true }
