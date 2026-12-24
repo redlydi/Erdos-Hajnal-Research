@@ -1,0 +1,28 @@
+# R55 — Allocated record projection with literally assigned blockers
+
+**PROVEN.** Independent audit and coordinator. Improves noninjective projection by removing the density multiplication from the real entropy bill; permits blocking actual history-dependent sets including high odds, with explicit occupancy. Does not assert target localization.
+
+## Allocated true law
+Let j_e≤Q_e be a physical sublaw on disjoint banks with incident l_z=Σ_{e∋z}j_e≤m_z, total g. For ordinary Q_z≤D m_z use j_e=Q_e min(1,m_x/Q_x,m_y/Q_y), yielding g≥1/D. No cloned labels. Activate actual (possibly marked) records independently at theta_e. Put A_e=j_e 1_e/theta_e, T_z=Σ_inc A_e, rho_z=m_z−l_z+T_z. E rho=m and T_z≤rho_z. Convex xlogx applied to mixture of baseline residual and activated endpoint payload gives expected entropy ≤L_P=2Σ_e j_e log(1/theta_e). With theta_e=k j_e/(1+k j_e), Var T_z=l_z/k, so using size-biased Jensen on T_z/l_z and mixture with residual gives sharper L_P≤Σ_{l_z>0}l_z log(1+1/(k l_z)). Row block jump ≤2 max_e j_e/theta_e (≤2a+2/k for logistic).
+
+Apply the exact two-rank projection 55.P after actual row repair. Its raw gain budget is M0=s L_P+2beta(s+xi)+xi log(1+delta); no extra negative-entropy repair needed: after −r log r≤1−r, expected retained entropy plus d_removed has excess from bad raw labels bounded by m_z x(1−log x)≤m_z (x=rho_z/m_z), and unconditional row failure≤2beta. Active repair term remains ≤2xi beta. Both endpoints of an activated record survive row cleanup except raw expected mass≤4beta g.
+
+Throttle actual records by min(1, all four ratios bar_rho_z^w/rho_z). For each sign each physical label's lost mass is ≤T_z(1−bar_rho/ rho)_+≤sqrt(2 T_z D_I,z), using T≤rho. Since E ΣT_z=2g, Cauchy over both vertex-rank deficits gives loss ≤2sqrt(2g M0). Each rank's BOTH endpoint-slot packet marginals now jointly dominated by rP_w because roots carry ≤bar_rho^w per actual label. Dropping packet weights <1−kappa in any of four slots loses ≤M0/kappa. Hence
+ mass≥[g(1−4beta)−2sqrt(2g M0)−M0/kappa]_+.
+For constant theta=exp(−c/s), M0≤2gc+small errors: relative loss O(sqrt(c)+c/kappa), independent of original D and of unrelated bank mass. Unlike 55.M, deterministic residual may leave inactive bank labels on A, so this is not a claim of all-order spread for packet labels. The actual recorded pairs are still selected by the same edge bits. Native entry cap not implied.
+
+## Hybrid actual record-assigned deletion
+Allow each marked record e=(x,y,F_e,metadata) to carry any actual deletion stock F_e that excludes its own endpoints x,y; it may contain labels of OTHER records, even other bank labels. j is a sublaw on these marked records with l_z≤m_z as above. Independently activate each marked record. Put S_z=1 if no activated F_e contains z, h_z=E S_z=prod_{e:z∈F_e}(1−theta_e)≥h0>0. S_z is independent of every endpoint activation forming T_z, by own-endpoint exclusion. Use ONE physical raw prior
+ rho_z=(m_z−l_z+T_z) S_z/h_z.
+E rho=m and true selected records whose endpoints survive have their incident T_z≤rho_z. The full assigned F_e is absent whenever e is active, regardless of other overlaps. Exact entropy splits:
+ E Σrho log(rho/m)≤L_P+L_F,
+ L_F=Σ_z m_z log1/h_z=Σ_e m(F_e) log1/(1−theta_e).
+For the radius use positive additive envelope rho≤(m−l+T)/h0. Original row conditional on an active record has numerator mean increase≤b, b=2 max j_e/theta_e, variance≤b/p. Conditioning an actual surviving center S_z=1 only fixes some other independent edge bits inactive; mean cannot increase, variance no larger. At b≤delta/(2p) the same beta bounds failing envelope row; actual row cap (1+delta)/(p h0). Raw/active cleanup ≤2beta by decomposing numerator baseline plus endpoint terms and conditioning S_z=1 and optionally its own active record; independence of S_z is used. Unconditional bad-envelope-row probability≤2beta also pays any negative entropy restoration. If c=max_z Σ_{e:z∈F_e}theta_e, conditional on e active the probability its endpoint is blocked by other selected records≤c each. Thus expected cleaned raw record loss≤(2c+4beta)g. For surviving selected endpoints T≤rho as above; use T only on surviving endpoints in deficit estimate. Four true actual nearunit packets reconstructed by projection on this SAME remaining A all avoid the WHOLE assigned F_e. With
+ M0=s(L_P+L_F)+2beta(s+xi)+xi[log(1+delta)+log(1/h0)],
+ final mass≥[g(1−2c−4beta)−2sqrt(2g M0)−M0/kappa]_+.
+No assumption of disjoint blockers or truncated old log age; indexed choices are marked physical records, not additional vertices.
+
+### Same-record old saturated opponent stock
+Mark each true Q record by actual old consumed packet J|y, using original KKT. It avoids x (required conflict), let F_e=J\\{y}. If allocated j_y≤m_y then the aggregate unrooted packet law is dominated by original Pi_w: sum_{y∈J}j_y/Pr(y∈J)≤w(J). Hence Σ_{e:z∈F_e}j_e≤q_z=m_z/w_z. Hard floor w≥K m^s gives qmax≤K^-1 a^(1−s), m(J)≤same qmax. With logistic theta_e=k j_e/(1+k j_e), c≤k qmax, h0≥exp(−k qmax), L_F≤k g qmax (log(1+k j_e)≤k j_e). Payload entropy bill uses only l_z, no count of marked opponent packets. This is a true way to avoid even HIGH-ODDS labels of the same actually drawn opponent packet when all three budgets suffice. It does not force the four returned nearunit packets to be inside prescribed banks, nor guarantee simultaneous affordability of k, L_P and radius. This is the exact remaining gate.
+
+Independent audit confirmed allocation weighted deficit, entropy split, raw inverse-retention and own-endpoint conditioning. No extrapolation of the permitted microscopic budget.
