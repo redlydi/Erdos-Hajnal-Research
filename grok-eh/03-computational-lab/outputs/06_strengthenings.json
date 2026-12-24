@@ -1,0 +1,654 @@
+{
+  "claims": [
+    {
+      "claim": "Two unit incident native laws plus permission to rebuild imply a paid triple of comparable mass",
+      "evidence": {
+        "history_ceiling_L": "1/4",
+        "price_ratio": "2/3",
+        "triple_factor_matches_audit": true
+      },
+      "id": "S1",
+      "scope": "Intermediate lifting step of Astra R40. Not an EH counterexample; audit hosts fail the full positive comparison.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "Unit incident laws that fit native caps automatically fit the full triple cap",
+      "evidence": {
+        "L": "8/15",
+        "n_uz": "15/32",
+        "native_unit_laws_fit": true
+      },
+      "id": "S2",
+      "scope": "Astra R40 audit second example. Intermediate only.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "Polynomially paid proper faces of a weak motif law force polynomial full-motif density",
+      "evidence": [
+        {
+          "M0": 3,
+          "d": 1,
+          "every_proper_r_minus_1_face_injective": true,
+          "full_density_vs_product": "1/5",
+          "max_preimage_on_omit_face": [
+            1,
+            1,
+            1
+          ],
+          "note": "Injective proper faces give polynomial L in the R67 writeup after distance pigeonhole; full K_r density is 1/product. This is a reduced-hypothesis obstruction to proper-face \u21d2 full density, not an EH counterexample: the host is r-partite with large independent parts.",
+          "product_of_stocks": 45,
+          "r": 3,
+          "role_stock_sizes": [
+            3,
+            3,
+            5
+          ],
+          "weak_law_support": 9
+        },
+        {
+          "M0": 2,
+          "d": 2,
+          "every_proper_r_minus_1_face_injective": true,
+          "full_density_vs_product": "1/9",
+          "max_preimage_on_omit_face": [
+            1,
+            1,
+            1
+          ],
+          "note": "Injective proper faces give polynomial L in the R67 writeup after distance pigeonhole; full K_r density is 1/product. This is a reduced-hypothesis obstruction to proper-face \u21d2 full density, not an EH counterexample: the host is r-partite with large independent parts.",
+          "product_of_stocks": 144,
+          "r": 3,
+          "role_stock_sizes": [
+            4,
+            4,
+            9
+          ],
+          "weak_law_support": 16
+        },
+        {
+          "M0": 3,
+          "d": 1,
+          "every_proper_r_minus_1_face_injective": true,
+          "full_density_vs_product": "1/7",
+          "max_preimage_on_omit_face": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "note": "Injective proper faces give polynomial L in the R67 writeup after distance pigeonhole; full K_r density is 1/product. This is a reduced-hypothesis obstruction to proper-face \u21d2 full density, not an EH counterexample: the host is r-partite with large independent parts.",
+          "product_of_stocks": 189,
+          "r": 4,
+          "role_stock_sizes": [
+            3,
+            3,
+            3,
+            7
+          ],
+          "weak_law_support": 27
+        }
+      ],
+      "id": "S3",
+      "scope": "Dot-2 R67 \u00a74 reduced fixed-H diagnostic. Hosts have large independent parts and fail the hard rank floor.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "R67 triangle flip: t+u \u2265 1/(24 L^4) on panels with paid proper pair faces",
+      "evidence": {
+        "failures": 0,
+        "min_t_plus_u": "1",
+        "panels_tested": 12
+      },
+      "id": "S4",
+      "scope": "Finite check of a proved inequality; survival is consistency, not a new proof.",
+      "status": "SURVIVES"
+    },
+    {
+      "claim": "A positive 4-cycle role law automatically yields a positive flipped 4-cycle law",
+      "evidence": {
+        "checked": 65536,
+        "full_positive_flip_zero": 19881,
+        "minimal_examples": [
+          {
+            "L": "4",
+            "bits": 4383,
+            "full": 1,
+            "t": "1/16"
+          },
+          {
+            "L": "4",
+            "bits": 4411,
+            "full": 1,
+            "t": "1/16"
+          },
+          {
+            "L": "4",
+            "bits": 4415,
+            "full": 1,
+            "t": "1/16"
+          }
+        ]
+      },
+      "id": "S5",
+      "scope": "Intermediate cycle-flip strengthening. R67 leaves cycles \u22654 open. Not EH.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "A positive 5-cycle role law automatically yields a flipped 5-cycle",
+      "evidence": {
+        "cold_c4_flip_positive": 12288,
+        "cold_c4_flip_zero": 18296,
+        "panels_full_no_flip": [
+          {
+            "flip": 0,
+            "full": 243,
+            "kind": "complete_c5_blowup",
+            "n": 3,
+            "t": "1"
+          },
+          {
+            "flip": 0,
+            "full": 33,
+            "kind": "affine_c5",
+            "n": 3,
+            "t": "11/81"
+          },
+          {
+            "flip": 0,
+            "full": 1024,
+            "kind": "complete_c5_blowup",
+            "n": 4,
+            "t": "1"
+          }
+        ]
+      },
+      "id": "S6",
+      "scope": "Explicit C5 panels, plus cold C4 exhaustive counts. Intermediate only.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "A prescribed-direction splitter for a positive edge can always be taken in an arbitrary fixed named bank",
+      "evidence": {
+        "direction_reversed_on_named_bank": true,
+        "exterior": [
+          4,
+          5
+        ],
+        "exterior_plus_r_minus_s": [
+          4
+        ],
+        "exterior_plus_s_minus_r": [
+          5
+        ],
+        "global_plus_r_minus_s": [
+          4
+        ],
+        "hard_owner": false,
+        "named_bank": [
+          6
+        ],
+        "named_plus_r_minus_s": [],
+        "named_plus_s_minus_r": [
+          6
+        ],
+        "note": "R83 gives an unconditional prescribed-direction splitter on positive native edges, but not inside a prescribed named bank. This fixture separates those claims.",
+        "original_score": -1.9268910278285474,
+        "proper": {
+          "argmax_mask": 1,
+          "argmax_vertices": [
+            0
+          ],
+          "checked_proper_supports": 126,
+          "max_conditional_score": 0.0
+        },
+        "source_positive_edge": [
+          0,
+          2
+        ],
+        "splitter_exists_outside_named_bank": true
+      },
+      "id": "S7",
+      "scope": "Dot-1 R82/R83: splitter existence is not named-bank placement.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "Every positive edge in every finite graph has a prescribed-direction splitter",
+      "evidence": {
+        "examples": [
+          {
+            "bits": 1,
+            "edge": [
+              0,
+              1
+            ],
+            "n": 5
+          },
+          {
+            "bits": 1,
+            "edge": [
+              1,
+              0
+            ],
+            "n": 5
+          },
+          {
+            "bits": 2,
+            "edge": [
+              0,
+              2
+            ],
+            "n": 5
+          },
+          {
+            "bits": 2,
+            "edge": [
+              2,
+              0
+            ],
+            "n": 5
+          },
+          {
+            "bits": 3,
+            "edge": [
+              1,
+              0
+            ],
+            "n": 5
+          },
+          {
+            "bits": 3,
+            "edge": [
+              2,
+              0
+            ],
+            "n": 5
+          }
+        ],
+        "without_splitter": 4320
+      },
+      "id": "S8",
+      "scope": "R83 needs hard-owner native caps; the pure graph statement is false.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "R82 opposite-price trial w^-_s = max_{r\u227cs} w_r is feasible on T=V\\Z",
+      "evidence": {
+        "feasibility_violations": 0,
+        "feasible_opposite_price_models": 76,
+        "graphs_checked": 64,
+        "holds": true,
+        "n": 4,
+        "nonvacuous_cuts": 45
+      },
+      "id": "S9",
+      "scope": "Finite census on n=4. Survival is consistency with the proved trial.",
+      "status": "SURVIVES"
+    },
+    {
+      "claim": "R150 width-credit dichotomy (150.1)\u2013(150.2) on finite rational priors",
+      "evidence": {
+        "all_ok": true,
+        "n_priors": 9
+      },
+      "id": "S10",
+      "scope": "Finite check of a proved dichotomy.",
+      "status": "SURVIVES"
+    },
+    {
+      "claim": "Exterior warmth on a repair context is the same as native warmth on the prescribed banks X,Y",
+      "evidence": {
+        "Gamma_XY_native": "0",
+        "Gamma_X_exterior": "612/953",
+        "Gamma_Y_exterior": "0",
+        "alpha": 6,
+        "both_cold": false,
+        "exterior_warm": true,
+        "hard_R35_owner": false,
+        "kind": "foreign_warm",
+        "native_warm": false,
+        "omega": 2,
+        "original_R35_score": -2.0782615086966776,
+        "p": 3.0,
+        "proper_conditional_max": 0.0,
+        "y": "1/3"
+      },
+      "id": "S11",
+      "scope": "Dot-3 R150 remaining foreign-warm branch. Not EH.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "The R150 native-or-foreign alternative on the logcard owner transfers verbatim to the original R35 entropy optimizer",
+      "evidence": {
+        "any_positive_full_score_on_tested_hosts": false,
+        "hosts": [
+          {
+            "name": "C5",
+            "score": -1.2600079289044779
+          },
+          {
+            "name": "C6",
+            "score": -1.6472408813332466
+          },
+          {
+            "name": "K33",
+            "score": -1.6472408813332466
+          },
+          {
+            "name": "both_cold_host",
+            "score": -1.9775021196025977
+          },
+          {
+            "name": "foreign_warm_host",
+            "score": -2.0782615086966776
+          }
+        ]
+      },
+      "id": "S12",
+      "scope": "Tested hosts are not hard R35 owners (scores \u2264 0). Transfer remains an unpaid implication.",
+      "status": "OPEN"
+    },
+    {
+      "claim": "Native two-cofiber maxflow at the original stable prices is always at least (pD)^{-C} for a fixed C, uniformly in D",
+      "evidence": {
+        "n_rows": 7,
+        "original_price_failing_rows": [],
+        "sample_n6_C1": {
+          "C": 1,
+          "Gamma_concentrated_complete": "1",
+          "Gamma_flat_complete": "1",
+          "Gamma_matching_concentrated": "1/6",
+          "Gamma_matching_original_prices": "1",
+          "Gamma_matching_unit_prices": "1/6",
+          "conc_complete_beats_target": true,
+          "flat_beats_target": true,
+          "matching_conc_beats_conc_target": true,
+          "matching_original_beats_flat_target": true,
+          "matching_unit_beats_flat_target": false,
+          "n": 6,
+          "original_u_equals_1_over_n": true,
+          "p": "12/5",
+          "target_conc_(pD)^{-C}": "5/72",
+          "target_flat_(pD)^{-C}": "5/12",
+          "y": "5/12"
+        }
+      },
+      "id": "S13",
+      "scope": "Original K_{n,n} prices u=1/n. Survival on these panels is not a proof of the asymptotic two-cofiber gate. Not an EH counterexample.",
+      "status": "SURVIVES"
+    },
+    {
+      "claim": "The same (pD)^{-C} lower bound holds for native matching panels at unit prices w=1",
+      "evidence": {
+        "unit_price_failing_rows": [
+          {
+            "C": 1,
+            "Gamma": "1/4",
+            "n": 4,
+            "target": "3/8"
+          },
+          {
+            "C": 1,
+            "Gamma": "1/6",
+            "n": 6,
+            "target": "5/12"
+          },
+          {
+            "C": 2,
+            "Gamma": "1/6",
+            "n": 6,
+            "target": "25/144"
+          },
+          {
+            "C": 2,
+            "Gamma": "1/8",
+            "n": 8,
+            "target": "49/256"
+          }
+        ]
+      },
+      "id": "S13b",
+      "scope": "Unit prices are feasible but are not the original log-optimal prices. This tests a simplified price model and is recorded separately from S13.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "The displayed R150 temperature S=1/100 satisfies every written temperature line in R150 \u00a72",
+      "evidence": {
+        "S_displayed_1_100": {
+          "S_le_1_100": true,
+          "temp_ineq_128": false,
+          "temp_ineq_log": true
+        },
+        "S_displayed_satisfies_all_written_temperature_lines": false,
+        "S_max_from_1_128_line": 5.012887148347987e-05,
+        "S_used_for_gN": 5.012887148347987e-05,
+        "S_used_ineqs": {
+          "S_le_1_100": true,
+          "temp_ineq_128": true,
+          "temp_ineq_log": true
+        },
+        "gN_samples": [
+          {
+            "S": 5.012887148347987e-05,
+            "b": 0.5,
+            "g_N_float": 2.6067682992956915e-54
+          },
+          {
+            "S": 5.012887148347987e-05,
+            "b": 0.0625,
+            "g_N_float": 2.5967336648430502e-54
+          },
+          {
+            "S": 5.012887148347987e-05,
+            "b": 9.5367431640625e-07,
+            "g_N_float": 2.543864380277367e-54
+          },
+          {
+            "S": 5.012887148347987e-05,
+            "b": 7.888609052210118e-31,
+            "g_N_float": 2.295232496519743e-54
+          }
+        ],
+        "note": "If the displayed S=1/100 fails a written temperature line, that is an audit of the constant arithmetic in R150 \u00a72, not an EH obstruction."
+      },
+      "id": "S17",
+      "scope": "Constant-arithmetic audit of R150 \u00a72 under natural logarithms. Not an EH obstruction.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "The explicit P3 matching array already realizes the R40 forced pattern with shore homogeneous numbers \u2264 2p^2+2",
+      "evidence": [
+        {
+          "C5_free": true,
+          "K222_free": true,
+          "global_alpha": 4,
+          "global_omega": 2,
+          "n": 2,
+          "pattern_40_19": true,
+          "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+          "shore_A": {
+            "alpha": 2,
+            "omega": 1
+          },
+          "shore_X": {
+            "alpha": 2,
+            "omega": 1
+          },
+          "shore_Z": {
+            "alpha": 2,
+            "omega": 1
+          },
+          "this_array_shore_alpha_equals_n": true
+        },
+        {
+          "C5_free": true,
+          "K222_free": true,
+          "global_alpha": 6,
+          "global_omega": 2,
+          "n": 3,
+          "pattern_40_19": true,
+          "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+          "shore_A": {
+            "alpha": 3,
+            "omega": 1
+          },
+          "shore_X": {
+            "alpha": 3,
+            "omega": 1
+          },
+          "shore_Z": {
+            "alpha": 3,
+            "omega": 1
+          },
+          "this_array_shore_alpha_equals_n": true
+        },
+        {
+          "C5_free": true,
+          "K222_free": true,
+          "global_alpha": 8,
+          "global_omega": 2,
+          "n": 4,
+          "pattern_40_19": true,
+          "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+          "shore_A": {
+            "alpha": 4,
+            "omega": 1
+          },
+          "shore_X": {
+            "alpha": 4,
+            "omega": 1
+          },
+          "shore_Z": {
+            "alpha": 4,
+            "omega": 1
+          },
+          "this_array_shore_alpha_equals_n": true
+        },
+        {
+          "C5_free": null,
+          "K222_free": null,
+          "global_alpha": 10,
+          "global_omega": 2,
+          "n": 5,
+          "pattern_40_19": true,
+          "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+          "shore_A": {
+            "alpha": 5,
+            "omega": 1
+          },
+          "shore_X": {
+            "alpha": 5,
+            "omega": 1
+          },
+          "shore_Z": {
+            "alpha": 5,
+            "omega": 1
+          },
+          "this_array_shore_alpha_equals_n": true
+        },
+        {
+          "C5_free": null,
+          "K222_free": null,
+          "global_alpha": 12,
+          "global_omega": 2,
+          "n": 6,
+          "pattern_40_19": true,
+          "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+          "shore_A": {
+            "alpha": 6,
+            "omega": 1
+          },
+          "shore_X": {
+            "alpha": 6,
+            "omega": 1
+          },
+          "shore_Z": {
+            "alpha": 6,
+            "omega": 1
+          },
+          "this_array_shore_alpha_equals_n": true
+        }
+      ],
+      "id": "S14",
+      "scope": "Independent shores have \u03b1=n. The R40 array is forced only together with small shore hom numbers on a hard owner.",
+      "status": "FALSE"
+    },
+    {
+      "claim": "Exact packing LP (40.2) is feasible and returns a finite L on the tested boards",
+      "evidence": [
+        {
+          "L": "1/5",
+          "legal_triples": 2,
+          "n": 2,
+          "primal_feasible": true,
+          "status": "optimal"
+        },
+        {
+          "L": "359/520",
+          "legal_triples": 10,
+          "n": 3,
+          "primal_feasible": true,
+          "status": "optimal"
+        },
+        {
+          "L": "19/22",
+          "legal_triples": 21,
+          "n": 4,
+          "primal_feasible": true,
+          "status": "optimal"
+        }
+      ],
+      "id": "S15",
+      "scope": "Algebra of the R40 test LP.",
+      "status": "SURVIVES"
+    },
+    {
+      "claim": "A positive original full-graph score on a finite graph certifies a hard R35 owner",
+      "evidence": {
+        "C5_positive_when_s_xi_not_small": [
+          {
+            "s": 0.6213349345596119,
+            "score": 0.33596999026126684,
+            "xi": 0.7882480158932288,
+            "y": "2/5"
+          }
+        ],
+        "C5_proper_conditional_max": 0.0,
+        "n5_max": -1.2600079289044779,
+        "n5_positive_full_score_at_s_xi_0_05": 0,
+        "named_C5_score_at_0_05": -1.2600079289044779
+      },
+      "id": "S16",
+      "scope": "At the small parameters s=\u03be=0.05 every labelled n\u22645 graph has negative full score. C5 becomes positive when s,\u03be are order-one, while p=5/2 stays tiny. Hard owners need p\u2192\u221e, s,\u03be\u21920, and proper-support comparisons for all priors and prices.",
+      "status": "FALSE"
+    }
+  ],
+  "discipline": "No claim in this census is a counterexample to General Erd\u0151s\u2013Hajnal. FALSE means the stated intermediate strengthening has an explicit finite witness.",
+  "general_EH": "OPEN",
+  "strict_overlap": "OPEN",
+  "summary": {
+    "FALSE": [
+      "S1",
+      "S2",
+      "S3",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S11",
+      "S13b",
+      "S17",
+      "S14",
+      "S16"
+    ],
+    "OPEN": [
+      "S12"
+    ],
+    "SURVIVES": [
+      "S4",
+      "S9",
+      "S10",
+      "S13",
+      "S15"
+    ]
+  }
+}
