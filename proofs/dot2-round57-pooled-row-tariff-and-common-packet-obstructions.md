@@ -1,0 +1,37 @@
+# R57: pooled old row tariff, actual packet median and fixed-H diagnostic
+
+PARTIAL. This records nontrivial limits of physical repair even with original fixed-prior optimality. No full hard optimizer counterexample.
+
+## 1. One actual row dual after global repricing
+
+For any actual global feasible pair with product old uv lambda², original fixed-n full prior comparison (old or cardinal-penalized same full n) gives
+ E_q(2log lambda+xi R_act)-s D(q||m) <= xi[1+log(Y(q)/Y(m))].
+R_act old actual centered row mixture as in original KKT; cap case use original Y and constant active floor. Use original selected sparse-sign literal open rows and individual atoms R_j, with old max<=y=Y(m)=1/p. Fix r>y; if all R_j q<=r then Y(q)<=r. Finite entropy dual with strict feasible m (Slater) yields one nonnegative actual row tariff alpha_j, zeta_i=sum alpha_j R_j(i), such that
+ s log sum_i m_i exp[(2log lambda_i+xi R_act(i)-zeta_i)/s]+r sum alpha <= xi(1+log(pr)).
+Proof: maximize the displayed strictly concave prior objective with those actual linear constraints; dualize them and evaluate unconstrained entropy variational maximum by Gibbs. At m, E_m R_act=1 gives (r-y)sum alpha<=xi log(pr)-2E_m log lambda. Thus r=2/p and polynomial global target lift old loss O(log p) yield polynomial total tariff. More precisely at any b,
+ m{2log lambda+xi R_act-zeta>=b}<= exp[(xi(1+log(pr))-r sum alpha-b)/s].
+For every actual target prior tau, the same Gibbs dual gives
+ E_tau zeta >=2E_tau log lambda-sD(tau||m)+xi E_tau R_act+r sum alpha-xi(1+log(pr)).
+If on a measured stock zeta>=g>0, sample K=ceil(A/g log(1/eps)) real rows iid alpha/A (A=sum alpha>0) and cover stock except expected fraction eps for its actual prior; one realization works. This is a genuine polynomial old marker/row panel for polynomial g^-1,A. Singleton rows hit negligible original m when maximum atom supercold, and negligible tau if its pointwise atom-power floor has appropriate exponent. Exponentially tiny m mass does NOT imply tiny tau mass by mere atom-power bound; keep true measured tau stock. Rows may be arbitrary foreign/ineligible relative prescribed banks, so this is not canonical placement.
+
+## 2. Robust shared packet threshold (extends critical-edge certificate)
+
+For ANY actual opposite homogeneous S, define a_x=w_x-w(S∩N_e[x]), likewise y, g=1-w(S). If a_x+a_y>g, then distinct x,y must have e sign: if opposite, remove actual S∩(N_e[x]∪N_e[y]), append both, yielding true opposite packet weight>1. This covers possible endpoints originally in S via closed N_e. For a law supported on this threshold given SAME S, conditional product swap and near-full Hall proof in critical-edge file hold verbatim (no anticompleteness premise). Any caps U_x,V_y, not necessarily probability, and actual probability reference nu_S with q_{S,X}<=D nu_S U_x, q_{S,Y}<=D nu_S V_y suffice to rebuild actual law mass>=1-eps-1/(2L), pair cap L D² U_x V_y/eps, preserving all history+one endpoint upper projections.
+
+For true old saturated J use K_x=J∩N_e[x], d_x=w(K_x)-w_x>=0. Let p_z,q_z be respective actual endpoint marginal probabilities that z∈K_x,K_y. Choose a SINGLE root-independent literal mask L={z∈J:p_z+q_z>1}, S=J-L. For each root record effective surplus equals
+ w(K_x∩L)+w(K_y∩L)-w(L)-d_x-d_y <=1.
+Its actual mean M=sum_{z∈J} w_z(p_z+q_z-1)_+ - E(d_x+d_y) is exact maximum over root-independent L by coordinatewise choice. Positive M forces >=M mass of records satisfying shared threshold. Restricted two-record swap implies original independent product e mass >=M²/2. Every cold prescribed cut must therefore satisfy M<=sqrt(2d) for EVERY globally saturated J, simultaneous physical mask debt paid only once. This can fail to be positive even with per-root robust overlap, as next fixture demonstrates.
+
+## 3. Fixed-H affine hyperplane diagnostic, exact both fixed-prior KKT
+
+Let J actual independent labels be all points of F_q^k, q prime power>=4, k>=q²; w(J)=1 uniform. Let K_i all distinct affine hyperplanes, each w-mass a=1/q, pair intersections <=a², number n large. X={x_i},Y={y_i} each actual clique, cross only diagonal edges. x_i,y_i both joined to precisely K_i in J. T one actual clique of companions t_i,t'_i; each has same J-neighborhood K_i and is adjacent to ALL X∪Y except corresponding x_i (or y_i respectively). Set w_x=w_y=3a/4, w_comp=a/4. This is feasible opposite price: an independent set contains <=one from each of X,Y,T. Two distinct-index X,Y points have combined weight 1.5a and union J-neighborhood>=2a-a²>=1.5a. Same index forbidden. A companion may coexist only with designated matched same-shore endpoint, combined w=a, exact offset K_i; no other T mixed. Every label belongs true saturated packet (J itself, {x_i,t_i}+J\K_i etc). Let Pi choose J with prob1/2, and each of 2n two-label companion packets with prob1/(4n); m=w times incidence positive, exact old w fixed-prior optimum. Optimize compatible price separately at SAME m: exact same-prior two-price KKT, not full prior optimum. m_x=3a/(16n), Q diagonal uniform has ordinary paid unaries <=(16/(3a))m_x. Sparse max ordinary degree Theta(a): X,Y,T total mass O(a), J-neighborhood mass Theta(a); each J point sees O(a) from hyperplanes by symmetry. Thus p=Theta(q), raw diagonal matching cross d=1/n=p^-omega as k>=q². J itself has D=a,L=a/2 under diagonal law, actual rank surplus a/2, but D²-L<0 and median mask is empty (p_z=q_z=a). Each diagonal edge is rank-critical using S=J\K_i. Every such deletion (even subsets) is H-safe for fixed 5x5 rook graph H: the four actual homogeneous classes J,X,Y,T persist, and alpha(H)=omega(H)=5, so induced H on 25 vertices could contain at most 4*5=20. Rook H fixed independently of q,k.
+
+Crucial failure of hard original optimizer: true clique X forces sum_X compatible price<=1; symmetry of actual affine group and fixed prior, strict convex log optimization => each <=1/n; old product <=3a/(4n), far below required hard m_x^s floor for s->0. Also no full prior score claim. This only rules out obtaining polynomial D²-L from robust shared overlaps, fixed H, sparse scale and both fixed-prior KKT alone. It does NOT falsify the universal theorem under full hard hypotheses.
+
+## 4. Dense sign edit scope
+
+Sparse min-edge tie cannot guarantee critical witness for dense e-edge deletion, which adds sparse edge. Exact test instead: let w be opposite consumed price and c compatible price. On true e-edge xy define gamma=[alpha_w(V\(N_e[x]∪N_e[y]))+w_x+w_y-1]_+. Let d_x=1-max c(I) over actual old compatible I containing x but not y, similarly y. Deleting e xy leaves no compatible packet with both, so increasing c_x,c_y respectively by d_x,d_y feasible. Reduce consumed w_x,w_y by nonnegative t_x,t_y totaling gamma (strict positivity retained if possible). Every newly admissible opposite packet contains both, so actual feasibility. For H-safe edit global score-max original comparison gives
+ m_x log(1+d_x/c_x)+m_y log(1+d_y/c_y) <= inf_{t_x+t_y=gamma} sum m_i log[w_i/(w_i-t_i)] + xi log(Y'/Y).
+Use actual new sparse radius; if e dense and thus sparse edge added, row rise <=max(0,m_y-(Y-m(N_sparse(x))),m_x-(Y-m(N_sparse(y)))) for selected sparse orientation. Sparse e deletion nonincrease. Need true global graph score maximum, not merely min-edge tie; no dense criticality from neutral change. This is measured original comparison only.
+
+Status: row tariff and median package are exact, affine fixture is rigorous method obstruction; desired global positivity or prescribed direct sign still unproved.
