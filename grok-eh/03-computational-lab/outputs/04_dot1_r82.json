@@ -1,0 +1,267 @@
+{
+  "c6_failure_cycle": {
+    "C6_blowup_2_n": 12,
+    "alpha": 3,
+    "contains_induced_C6": true,
+    "note": "R82: C6 blowup reduced fixture has a signed cycle without a common apex.",
+    "omega": 4,
+    "original_score": -2.316887880430906,
+    "y": "5/12"
+  },
+  "discipline": "Named-bank direction reversal and missing finite splitters obstruct intermediate placement lemmas. They do not refute EH. Hard-owner status is tested with the original R35 score and proper conditional supports.",
+  "domination_preorder": {
+    "feasibility_violations": 0,
+    "feasible_opposite_price_models": 76,
+    "graphs_checked": 64,
+    "holds": true,
+    "n": 4,
+    "nonvacuous_cuts": 45
+  },
+  "fixed_bank_direction_reversal": {
+    "direction_reversed_on_named_bank": true,
+    "exterior": [
+      4,
+      5
+    ],
+    "exterior_plus_r_minus_s": [
+      4
+    ],
+    "exterior_plus_s_minus_r": [
+      5
+    ],
+    "global_plus_r_minus_s": [
+      4
+    ],
+    "hard_owner": false,
+    "named_bank": [
+      6
+    ],
+    "named_plus_r_minus_s": [],
+    "named_plus_s_minus_r": [
+      6
+    ],
+    "note": "R83 gives an unconditional prescribed-direction splitter on positive native edges, but not inside a prescribed named bank. This fixture separates those claims.",
+    "original_score": -1.9268910278285474,
+    "proper": {
+      "argmax_mask": 1,
+      "argmax_vertices": [
+        0
+      ],
+      "checked_proper_supports": 126,
+      "max_conditional_score": 0.0
+    },
+    "source_positive_edge": [
+      0,
+      2
+    ],
+    "splitter_exists_outside_named_bank": true
+  },
+  "k6_minus_two": {
+    "alpha": 2,
+    "complement_edges": 2,
+    "edges": 13,
+    "hard_owner": false,
+    "max_stable_sets": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "missing_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "n": 6,
+    "note": "R82 records that the bare 3\u00d73 matrix missed two marker guards; this graph is the finite witness. It is not an EH counterexample.",
+    "omega": 4,
+    "original_score": -1.7179440379630755,
+    "proper": {
+      "argmax_mask": 1,
+      "argmax_vertices": [
+        0
+      ],
+      "checked_proper_supports": 62,
+      "max_conditional_score": 0.0
+    },
+    "stable_sets": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "y": "1/6"
+  },
+  "r83_splitter_census_n5": {
+    "directed_positive_edges": 10240,
+    "examples_without": [
+      {
+        "bits": 1,
+        "edge": [
+          0,
+          1
+        ],
+        "n": 5
+      },
+      {
+        "bits": 1,
+        "edge": [
+          1,
+          0
+        ],
+        "n": 5
+      },
+      {
+        "bits": 2,
+        "edge": [
+          0,
+          2
+        ],
+        "n": 5
+      },
+      {
+        "bits": 2,
+        "edge": [
+          2,
+          0
+        ],
+        "n": 5
+      },
+      {
+        "bits": 3,
+        "edge": [
+          1,
+          0
+        ],
+        "n": 5
+      },
+      {
+        "bits": 3,
+        "edge": [
+          2,
+          0
+        ],
+        "n": 5
+      }
+    ],
+    "n": 5,
+    "note": "R83 asserts a splitter law for native positive laws under the hard owner hypotheses (rank floor, sparse rows). Finite graphs without a splitter for some edge show the claim is not a pure graph-theoretic tautology.",
+    "with_prescribed_direction_splitter": 5920,
+    "without_splitter": 4320
+  },
+  "star_sectors": [
+    {
+      "alpha": 4,
+      "intrastar_edge": [
+        1,
+        2
+      ],
+      "k": 4,
+      "leaf2_blocks_some_splitters": true,
+      "n": 8,
+      "omega": 3,
+      "original_score": -2.1418258185296914,
+      "persistent_clique": [
+        5,
+        6,
+        7
+      ],
+      "persistent_mass": "3/8",
+      "proper": {
+        "argmax_mask": 1,
+        "argmax_vertices": [
+          0
+        ],
+        "checked_proper_supports": 254,
+        "max_conditional_score": 0.0
+      },
+      "splitters_distinguishing_center_from_leaf1_positive_direction": [
+        3,
+        4
+      ],
+      "y": "1/2"
+    },
+    {
+      "alpha": 5,
+      "intrastar_edge": [
+        1,
+        2
+      ],
+      "k": 5,
+      "leaf2_blocks_some_splitters": true,
+      "n": 9,
+      "omega": 3,
+      "original_score": -2.4380509166234443,
+      "persistent_clique": [
+        6,
+        7,
+        8
+      ],
+      "persistent_mass": "1/3",
+      "proper": "skipped_n>8",
+      "splitters_distinguishing_center_from_leaf1_positive_direction": [
+        3,
+        4,
+        5
+      ],
+      "y": "5/9"
+    },
+    {
+      "alpha": 6,
+      "intrastar_edge": [
+        1,
+        2
+      ],
+      "k": 6,
+      "leaf2_blocks_some_splitters": true,
+      "n": 10,
+      "omega": 3,
+      "original_score": -2.75590186574573,
+      "persistent_clique": [
+        7,
+        8,
+        9
+      ],
+      "persistent_mass": "3/10",
+      "proper": "skipped_n>8",
+      "splitters_distinguishing_center_from_leaf1_positive_direction": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "y": "3/5"
+    }
+  ]
+}

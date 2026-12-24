@@ -1,0 +1,730 @@
+{
+  "c4_panels": [
+    {
+      "L_pair_from_full_law": "1",
+      "flip_density_vs_full": "0",
+      "flip_survives_positive": false,
+      "flipped_cycle_count": 0,
+      "full_cycle_count": 81,
+      "kind": "complete_c4_blowup",
+      "n": 3,
+      "original_cold_t_le_1_over_n": false,
+      "pair_density": {
+        "01": "1",
+        "12": "1",
+        "23": "1",
+        "30": "1"
+      },
+      "path_face_count": 81,
+      "r": 4,
+      "t_full": "1",
+      "u_flipped": "0"
+    },
+    {
+      "L_pair_from_full_law": "3",
+      "flip_density_vs_full": "6",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 18,
+      "full_cycle_count": 3,
+      "kind": "matching_c4",
+      "n": 3,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "1/3",
+        "12": "1/3",
+        "23": "1/3",
+        "30": "1/3"
+      },
+      "path_face_count": 3,
+      "r": 4,
+      "t_full": "1/27",
+      "u_flipped": "2/9"
+    },
+    {
+      "L_pair_from_full_law": "18/7",
+      "flip_density_vs_full": "1/14",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 1,
+      "full_cycle_count": 14,
+      "kind": "shift_c4",
+      "n": 3,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "5/9",
+        "12": "2/3",
+        "23": "2/3",
+        "30": "2/3"
+      },
+      "path_face_count": 20,
+      "r": 4,
+      "t_full": "14/81",
+      "u_flipped": "1/81"
+    },
+    {
+      "L_pair_from_full_law": "9/5",
+      "flip_density_vs_full": "0",
+      "flip_survives_positive": false,
+      "flipped_cycle_count": 0,
+      "full_cycle_count": 15,
+      "kind": "affine_c4",
+      "n": 3,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "2/3",
+        "12": "2/3",
+        "23": "2/3",
+        "30": "2/3"
+      },
+      "path_face_count": 24,
+      "r": 4,
+      "t_full": "5/27",
+      "u_flipped": "0"
+    },
+    {
+      "L_pair_from_full_law": "1",
+      "flip_density_vs_full": "0",
+      "flip_survives_positive": false,
+      "flipped_cycle_count": 0,
+      "full_cycle_count": 256,
+      "kind": "complete_c4_blowup",
+      "n": 4,
+      "original_cold_t_le_1_over_n": false,
+      "pair_density": {
+        "01": "1",
+        "12": "1",
+        "23": "1",
+        "30": "1"
+      },
+      "path_face_count": 256,
+      "r": 4,
+      "t_full": "1",
+      "u_flipped": "0"
+    },
+    {
+      "L_pair_from_full_law": "4",
+      "flip_density_vs_full": "21",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 84,
+      "full_cycle_count": 4,
+      "kind": "matching_c4",
+      "n": 4,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "1/4",
+        "12": "1/4",
+        "23": "1/4",
+        "30": "1/4"
+      },
+      "path_face_count": 4,
+      "r": 4,
+      "t_full": "1/64",
+      "u_flipped": "21/64"
+    },
+    {
+      "L_pair_from_full_law": "16/5",
+      "flip_density_vs_full": "3/10",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 9,
+      "full_cycle_count": 30,
+      "kind": "shift_c4",
+      "n": 4,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "1/2",
+        "12": "5/8",
+        "23": "1/2",
+        "30": "11/16"
+      },
+      "path_face_count": 40,
+      "r": 4,
+      "t_full": "15/128",
+      "u_flipped": "9/256"
+    },
+    {
+      "L_pair_from_full_law": "3",
+      "flip_density_vs_full": "1",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 16,
+      "full_cycle_count": 16,
+      "kind": "affine_c4",
+      "n": 4,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "1/2",
+        "12": "1/2",
+        "23": "1/2",
+        "30": "1/2"
+      },
+      "path_face_count": 32,
+      "r": 4,
+      "t_full": "1/16",
+      "u_flipped": "1/16"
+    },
+    {
+      "L_pair_from_full_law": "1",
+      "flip_density_vs_full": "0",
+      "flip_survives_positive": false,
+      "flipped_cycle_count": 0,
+      "full_cycle_count": 625,
+      "kind": "complete_c4_blowup",
+      "n": 5,
+      "original_cold_t_le_1_over_n": false,
+      "pair_density": {
+        "01": "1",
+        "12": "1",
+        "23": "1",
+        "30": "1"
+      },
+      "path_face_count": 625,
+      "r": 4,
+      "t_full": "1",
+      "u_flipped": "0"
+    },
+    {
+      "L_pair_from_full_law": "5",
+      "flip_density_vs_full": "52",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 260,
+      "full_cycle_count": 5,
+      "kind": "matching_c4",
+      "n": 5,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "1/5",
+        "12": "1/5",
+        "23": "1/5",
+        "30": "1/5"
+      },
+      "path_face_count": 5,
+      "r": 4,
+      "t_full": "1/125",
+      "u_flipped": "52/125"
+    },
+    {
+      "L_pair_from_full_law": "125/42",
+      "flip_density_vs_full": "3/14",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 18,
+      "full_cycle_count": 84,
+      "kind": "shift_c4",
+      "n": 5,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "13/25",
+        "12": "16/25",
+        "23": "3/5",
+        "30": "16/25"
+      },
+      "path_face_count": 126,
+      "r": 4,
+      "t_full": "84/625",
+      "u_flipped": "18/625"
+    },
+    {
+      "L_pair_from_full_law": "5/2",
+      "flip_density_vs_full": "15/2",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 75,
+      "full_cycle_count": 10,
+      "kind": "affine_c4",
+      "n": 5,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "2/5",
+        "12": "2/5",
+        "23": "2/5",
+        "30": "2/5"
+      },
+      "path_face_count": 40,
+      "r": 4,
+      "t_full": "2/125",
+      "u_flipped": "3/25"
+    }
+  ],
+  "c5_panels": [
+    {
+      "L_pair_from_full_law": "1",
+      "flip_density_vs_full": "0",
+      "flip_survives_positive": false,
+      "flipped_cycle_count": 0,
+      "full_cycle_count": 243,
+      "kind": "complete_c5_blowup",
+      "n": 3,
+      "original_cold_t_le_1_over_n": false,
+      "pair_density": {
+        "01": "1",
+        "12": "1",
+        "23": "1",
+        "34": "1",
+        "40": "1"
+      },
+      "path_face_count": 243,
+      "r": 5,
+      "t_full": "1",
+      "u_flipped": "0"
+    },
+    {
+      "L_pair_from_full_law": "3",
+      "flip_density_vs_full": "10",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 30,
+      "full_cycle_count": 3,
+      "kind": "matching_c5",
+      "n": 3,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "1/3",
+        "12": "1/3",
+        "23": "1/3",
+        "34": "1/3",
+        "40": "1/3"
+      },
+      "path_face_count": 3,
+      "r": 5,
+      "t_full": "1/81",
+      "u_flipped": "10/81"
+    },
+    {
+      "L_pair_from_full_law": "18/11",
+      "flip_density_vs_full": "0",
+      "flip_survives_positive": false,
+      "flipped_cycle_count": 0,
+      "full_cycle_count": 33,
+      "kind": "affine_c5",
+      "n": 3,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "2/3",
+        "12": "2/3",
+        "23": "2/3",
+        "34": "2/3",
+        "40": "2/3"
+      },
+      "path_face_count": 48,
+      "r": 5,
+      "t_full": "11/81",
+      "u_flipped": "0"
+    },
+    {
+      "L_pair_from_full_law": "1",
+      "flip_density_vs_full": "0",
+      "flip_survives_positive": false,
+      "flipped_cycle_count": 0,
+      "full_cycle_count": 1024,
+      "kind": "complete_c5_blowup",
+      "n": 4,
+      "original_cold_t_le_1_over_n": false,
+      "pair_density": {
+        "01": "1",
+        "12": "1",
+        "23": "1",
+        "34": "1",
+        "40": "1"
+      },
+      "path_face_count": 1024,
+      "r": 5,
+      "t_full": "1",
+      "u_flipped": "0"
+    },
+    {
+      "L_pair_from_full_law": "4",
+      "flip_density_vs_full": "60",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 240,
+      "full_cycle_count": 4,
+      "kind": "matching_c5",
+      "n": 4,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "1/4",
+        "12": "1/4",
+        "23": "1/4",
+        "34": "1/4",
+        "40": "1/4"
+      },
+      "path_face_count": 4,
+      "r": 5,
+      "t_full": "1/256",
+      "u_flipped": "15/64"
+    },
+    {
+      "L_pair_from_full_law": "8/3",
+      "flip_density_vs_full": "5/3",
+      "flip_survives_positive": true,
+      "flipped_cycle_count": 40,
+      "full_cycle_count": 24,
+      "kind": "affine_c5",
+      "n": 4,
+      "original_cold_t_le_1_over_n": true,
+      "pair_density": {
+        "01": "1/2",
+        "12": "1/2",
+        "23": "1/2",
+        "34": "1/2",
+        "40": "1/2"
+      },
+      "path_face_count": 64,
+      "r": 5,
+      "t_full": "3/128",
+      "u_flipped": "5/128"
+    }
+  ],
+  "cactus_vs_noncactus": {
+    "cactus_two_triangles_n3": {
+      "cactus_count": 243,
+      "cactus_flip_count": 0,
+      "density": "1",
+      "flip_density": "0",
+      "total": 243
+    },
+    "diamond_n4": {
+      "diamond_count": 256,
+      "diamond_density": "1",
+      "diamond_flip_count": 0,
+      "flip_density": "0",
+      "k4_count": 0,
+      "total": 256
+    }
+  },
+  "discipline": "Failure of a cycle flip on a finite panel obstructs the intermediate strengthening 'proper faces + cold original \u21d2 flipped cycle', not EH. Triangle L^{-4} is a proven R67 bound; the census checks the inequality on explicit panels.",
+  "exhaustive_c4_parts2": {
+    "both_positive": 12496,
+    "checked_cycle_edge_graphs": 65536,
+    "cold_t_le_1_4_and_flip_positive": 12288,
+    "cold_t_le_1_4_and_flip_zero": 18296,
+    "flip_positive": 32377,
+    "full_positive": 32377,
+    "full_positive_flip_zero": 19881,
+    "minimal_flip_fail_examples": [
+      {
+        "L": "4",
+        "bits": 4383,
+        "full": 1,
+        "t": "1/16"
+      },
+      {
+        "L": "4",
+        "bits": 4411,
+        "full": 1,
+        "t": "1/16"
+      },
+      {
+        "L": "4",
+        "bits": 4415,
+        "full": 1,
+        "t": "1/16"
+      },
+      {
+        "L": "4",
+        "bits": 4431,
+        "full": 1,
+        "t": "1/16"
+      },
+      {
+        "L": "4",
+        "bits": 4463,
+        "full": 1,
+        "t": "1/16"
+      },
+      {
+        "L": "4",
+        "bits": 4474,
+        "full": 1,
+        "t": "1/16"
+      },
+      {
+        "L": "4",
+        "bits": 4478,
+        "full": 1,
+        "t": "1/16"
+      },
+      {
+        "L": "4",
+        "bits": 4511,
+        "full": 1,
+        "t": "1/16"
+      }
+    ],
+    "note": "A graph with a full 4-cycle law and zero flipped 4-cycles is an obstruction to automatic cycle-bit reversal, not to EH. Global coldness of the original motif is the extra R66/R67 hypothesis; these finite graphs are not hard owners."
+  },
+  "geometric_kr": [
+    {
+      "M0": 3,
+      "d": 1,
+      "every_proper_r_minus_1_face_injective": true,
+      "full_density_vs_product": "1/5",
+      "max_preimage_on_omit_face": [
+        1,
+        1,
+        1
+      ],
+      "note": "Injective proper faces give polynomial L in the R67 writeup after distance pigeonhole; full K_r density is 1/product. This is a reduced-hypothesis obstruction to proper-face \u21d2 full density, not an EH counterexample: the host is r-partite with large independent parts.",
+      "product_of_stocks": 45,
+      "r": 3,
+      "role_stock_sizes": [
+        3,
+        3,
+        5
+      ],
+      "weak_law_support": 9
+    },
+    {
+      "M0": 2,
+      "d": 2,
+      "every_proper_r_minus_1_face_injective": true,
+      "full_density_vs_product": "1/9",
+      "max_preimage_on_omit_face": [
+        1,
+        1,
+        1
+      ],
+      "note": "Injective proper faces give polynomial L in the R67 writeup after distance pigeonhole; full K_r density is 1/product. This is a reduced-hypothesis obstruction to proper-face \u21d2 full density, not an EH counterexample: the host is r-partite with large independent parts.",
+      "product_of_stocks": 144,
+      "r": 3,
+      "role_stock_sizes": [
+        4,
+        4,
+        9
+      ],
+      "weak_law_support": 16
+    },
+    {
+      "M0": 3,
+      "d": 1,
+      "every_proper_r_minus_1_face_injective": true,
+      "full_density_vs_product": "1/7",
+      "max_preimage_on_omit_face": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "note": "Injective proper faces give polynomial L in the R67 writeup after distance pigeonhole; full K_r density is 1/product. This is a reduced-hypothesis obstruction to proper-face \u21d2 full density, not an EH counterexample: the host is r-partite with large independent parts.",
+      "product_of_stocks": 189,
+      "r": 4,
+      "role_stock_sizes": [
+        3,
+        3,
+        3,
+        7
+      ],
+      "weak_law_support": 27
+    },
+    {
+      "M0": 2,
+      "d": 2,
+      "every_proper_r_minus_1_face_injective": true,
+      "full_density_vs_product": "1/16",
+      "max_preimage_on_omit_face": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "note": "Injective proper faces give polynomial L in the R67 writeup after distance pigeonhole; full K_r density is 1/product. This is a reduced-hypothesis obstruction to proper-face \u21d2 full density, not an EH counterexample: the host is r-partite with large independent parts.",
+      "product_of_stocks": 1024,
+      "r": 4,
+      "role_stock_sizes": [
+        4,
+        4,
+        4,
+        16
+      ],
+      "weak_law_support": 64
+    }
+  ],
+  "triangle_panels": [
+    {
+      "L": "9/4",
+      "blue_triples": 2,
+      "bound_1_over_24_L4": "32/19683",
+      "n": 3,
+      "pair_density_ab": "5/3",
+      "pair_density_bc": "2",
+      "pair_density_ca": "5/3",
+      "red_triples": 8,
+      "rooted_bound_holds": true,
+      "rule": "1/2",
+      "t": "8/27",
+      "t_plus_u": "10/27",
+      "triangle_bound_holds": true,
+      "u": "2/27"
+    },
+    {
+      "L": "9",
+      "blue_triples": 8,
+      "bound_1_over_24_L4": "1/157464",
+      "n": 3,
+      "pair_density_ab": "1",
+      "pair_density_bc": "1",
+      "pair_density_ca": "1",
+      "red_triples": 1,
+      "rooted_bound_holds": true,
+      "rule": "1/3",
+      "t": "1/27",
+      "t_plus_u": "1/3",
+      "triangle_bound_holds": true,
+      "u": "8/27"
+    },
+    {
+      "L": "9/4",
+      "blue_triples": 1,
+      "bound_1_over_24_L4": "32/19683",
+      "n": 3,
+      "pair_density_ab": "2",
+      "pair_density_bc": "2",
+      "pair_density_ca": "2",
+      "red_triples": 8,
+      "rooted_bound_holds": true,
+      "rule": "2/3",
+      "t": "8/27",
+      "t_plus_u": "1/3",
+      "triangle_bound_holds": true,
+      "u": "1/27"
+    },
+    {
+      "L": "1",
+      "blue_triples": 0,
+      "bound_1_over_24_L4": "1/24",
+      "n": 3,
+      "pair_density_ab": "3",
+      "pair_density_bc": "3",
+      "pair_density_ca": "3",
+      "red_triples": 27,
+      "rooted_bound_holds": true,
+      "rule": "1/1",
+      "t": "1",
+      "t_plus_u": "1",
+      "triangle_bound_holds": true,
+      "u": "0"
+    },
+    {
+      "L": "4",
+      "blue_triples": 8,
+      "bound_1_over_24_L4": "1/6144",
+      "n": 4,
+      "pair_density_ab": "2",
+      "pair_density_bc": "2",
+      "pair_density_ca": "2",
+      "red_triples": 8,
+      "rooted_bound_holds": true,
+      "rule": "1/2",
+      "t": "1/8",
+      "t_plus_u": "1/4",
+      "triangle_bound_holds": true,
+      "u": "1/8"
+    },
+    {
+      "L": "4",
+      "blue_triples": 14,
+      "bound_1_over_24_L4": "1/6144",
+      "n": 4,
+      "pair_density_ab": "3/2",
+      "pair_density_bc": "3/2",
+      "pair_density_ca": "2",
+      "red_triples": 8,
+      "rooted_bound_holds": true,
+      "rule": "1/3",
+      "t": "1/8",
+      "t_plus_u": "11/32",
+      "triangle_bound_holds": true,
+      "u": "7/32"
+    },
+    {
+      "L": "24/13",
+      "blue_triples": 2,
+      "bound_1_over_24_L4": "28561/7962624",
+      "n": 4,
+      "pair_density_ab": "11/4",
+      "pair_density_bc": "11/4",
+      "pair_density_ca": "3",
+      "red_triples": 26,
+      "rooted_bound_holds": true,
+      "rule": "2/3",
+      "t": "13/32",
+      "t_plus_u": "7/16",
+      "triangle_bound_holds": true,
+      "u": "1/32"
+    },
+    {
+      "L": "1",
+      "blue_triples": 0,
+      "bound_1_over_24_L4": "1/24",
+      "n": 4,
+      "pair_density_ab": "4",
+      "pair_density_bc": "4",
+      "pair_density_ca": "4",
+      "red_triples": 64,
+      "rooted_bound_holds": true,
+      "rule": "1/1",
+      "t": "1",
+      "t_plus_u": "1",
+      "triangle_bound_holds": true,
+      "u": "0"
+    },
+    {
+      "L": "25/9",
+      "blue_triples": 12,
+      "bound_1_over_24_L4": "2187/3125000",
+      "n": 5,
+      "pair_density_ab": "13/5",
+      "pair_density_bc": "3",
+      "pair_density_ca": "13/5",
+      "red_triples": 27,
+      "rooted_bound_holds": true,
+      "rule": "1/2",
+      "t": "27/125",
+      "t_plus_u": "39/125",
+      "triangle_bound_holds": true,
+      "u": "12/125"
+    },
+    {
+      "L": "25/4",
+      "blue_triples": 34,
+      "bound_1_over_24_L4": "32/1171875",
+      "n": 5,
+      "pair_density_ab": "8/5",
+      "pair_density_bc": "9/5",
+      "pair_density_ca": "2",
+      "red_triples": 8,
+      "rooted_bound_holds": true,
+      "rule": "1/3",
+      "t": "8/125",
+      "t_plus_u": "42/125",
+      "triangle_bound_holds": true,
+      "u": "34/125"
+    },
+    {
+      "L": "50/23",
+      "blue_triples": 4,
+      "bound_1_over_24_L4": "279841/150000000",
+      "n": 5,
+      "pair_density_ab": "17/5",
+      "pair_density_bc": "17/5",
+      "pair_density_ca": "4",
+      "red_triples": 46,
+      "rooted_bound_holds": true,
+      "rule": "2/3",
+      "t": "46/125",
+      "t_plus_u": "2/5",
+      "triangle_bound_holds": true,
+      "u": "4/125"
+    },
+    {
+      "L": "1",
+      "blue_triples": 0,
+      "bound_1_over_24_L4": "1/24",
+      "n": 5,
+      "pair_density_ab": "5",
+      "pair_density_bc": "5",
+      "pair_density_ca": "5",
+      "red_triples": 125,
+      "rooted_bound_holds": true,
+      "rule": "1/1",
+      "t": "1",
+      "t_plus_u": "1",
+      "triangle_bound_holds": true,
+      "u": "0"
+    }
+  ]
+}

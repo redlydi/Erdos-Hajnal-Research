@@ -1,0 +1,621 @@
+{
+  "discipline": "Audit examples refute the two-edge lifting step, not General EH and not the planted positive comparison. Matching arrays with independent shores have large homogeneous numbers, so they do not realize the R40 forced pattern with shore hom \u2264 2p^2+2.",
+  "hfree_array_search_n6": {
+    "C4": {
+      "H_free_checked_labelled": 32768,
+      "graphs_with_size2_array": 600,
+      "max_array_found": 2,
+      "n": 6
+    },
+    "C5": {
+      "H_free_checked_labelled": 32768,
+      "graphs_with_size2_array": 1140,
+      "max_array_found": 2,
+      "n": 6
+    },
+    "K3": {
+      "H_free_checked_labelled": 32768,
+      "graphs_with_size2_array": 1140,
+      "max_array_found": 2,
+      "n": 6
+    }
+  },
+  "history_ceiling": [
+    {
+      "audit_claimed_triple_factor_8_over_c": "32/3",
+      "az_cap_unique": "1/12",
+      "c": "3/4",
+      "component_stable_budgets_equal": true,
+      "d": 4,
+      "history_mass_L": "1/2",
+      "k": 16,
+      "m_a": "3/32",
+      "m_z": "3/256",
+      "materialized_small": {
+        "N": 38,
+        "contains_induced_K222": null,
+        "extra_clique_v": "1",
+        "main_edge_clique_v": "1",
+        "mass_sum": "1",
+        "max_stable_u_candidate": "1",
+        "n_components": 2,
+        "note": "small materialization uses extra clique size n, not ceil(2^{d^2})",
+        "shore_A": {
+          "alpha": 2,
+          "omega": 1,
+          "size": 2
+        },
+        "shore_X": {
+          "alpha": 2,
+          "omega": 1,
+          "size": 2
+        },
+        "shore_Z": {
+          "alpha": 32,
+          "omega": 1,
+          "size": 32
+        },
+        "simultaneous_matching_array": true,
+        "stable_budget_candidate_eq_1": true
+      },
+      "n": 2,
+      "n_histories": 2,
+      "price_ratio_40_11": "2/3",
+      "price_ratio_lt_1": true,
+      "rho_z": "1/32",
+      "shore_Z_stable_price": "3/8",
+      "shore_ax_stable_price": "3/8",
+      "triple_cap_factor_1_over_n2_uz": "32/3",
+      "triple_factor_matches_audit": true,
+      "u_a": "3/16",
+      "u_z": "3/128",
+      "unit_unique_edge_fits_az_cap": true,
+      "v": "1/2"
+    },
+    {
+      "audit_claimed_triple_factor_8_over_c": "32/3",
+      "az_cap_unique": "1/27",
+      "c": "3/4",
+      "component_stable_budgets_equal": true,
+      "d": 4,
+      "history_mass_L": "1/3",
+      "k": 24,
+      "m_a": "1/16",
+      "m_z": "1/192",
+      "materialized_small": {
+        "N": 81,
+        "contains_induced_K222": null,
+        "extra_clique_v": "1",
+        "main_edge_clique_v": "1",
+        "mass_sum": "1",
+        "max_stable_u_candidate": "1",
+        "n_components": 3,
+        "note": "small materialization uses extra clique size n, not ceil(2^{d^2})",
+        "shore_A": {
+          "alpha": 3,
+          "omega": 1,
+          "size": 3
+        },
+        "shore_X": {
+          "alpha": 3,
+          "omega": 1,
+          "size": 3
+        },
+        "shore_Z": {
+          "alpha": 72,
+          "omega": 1,
+          "size": 72
+        },
+        "simultaneous_matching_array": true,
+        "stable_budget_candidate_eq_1": true
+      },
+      "n": 3,
+      "n_histories": 3,
+      "price_ratio_40_11": "2/3",
+      "price_ratio_lt_1": true,
+      "rho_z": "1/72",
+      "shore_Z_stable_price": "1/4",
+      "shore_ax_stable_price": "1/4",
+      "triple_cap_factor_1_over_n2_uz": "32/3",
+      "triple_factor_matches_audit": true,
+      "u_a": "1/8",
+      "u_z": "1/96",
+      "unit_unique_edge_fits_az_cap": true,
+      "v": "1/2"
+    },
+    {
+      "audit_claimed_triple_factor_8_over_c": "32/3",
+      "az_cap_unique": "1/48",
+      "c": "3/4",
+      "component_stable_budgets_equal": true,
+      "d": 4,
+      "history_mass_L": "1/4",
+      "k": 32,
+      "m_a": "3/64",
+      "m_z": "3/1024",
+      "materialized_small": {
+        "N": 81,
+        "contains_induced_K222": null,
+        "extra_clique_v": "1",
+        "main_edge_clique_v": "1",
+        "mass_sum": "1",
+        "max_stable_u_candidate": "1",
+        "n_components": 3,
+        "note": "small materialization uses extra clique size n, not ceil(2^{d^2})",
+        "shore_A": {
+          "alpha": 3,
+          "omega": 1,
+          "size": 3
+        },
+        "shore_X": {
+          "alpha": 3,
+          "omega": 1,
+          "size": 3
+        },
+        "shore_Z": {
+          "alpha": 72,
+          "omega": 1,
+          "size": 72
+        },
+        "simultaneous_matching_array": true,
+        "stable_budget_candidate_eq_1": true
+      },
+      "n": 4,
+      "n_histories": 4,
+      "price_ratio_40_11": "2/3",
+      "price_ratio_lt_1": true,
+      "rho_z": "1/128",
+      "shore_Z_stable_price": "3/16",
+      "shore_ax_stable_price": "3/16",
+      "triple_cap_factor_1_over_n2_uz": "32/3",
+      "triple_factor_matches_audit": true,
+      "u_a": "3/32",
+      "u_z": "3/512",
+      "unit_unique_edge_fits_az_cap": true,
+      "v": "1/2"
+    },
+    {
+      "audit_claimed_triple_factor_8_over_c": "32/3",
+      "az_cap_unique": "1/192",
+      "c": "3/4",
+      "component_stable_budgets_equal": true,
+      "d": 4,
+      "history_mass_L": "1/8",
+      "k": 64,
+      "m_a": "3/128",
+      "m_z": "3/4096",
+      "materialized_small": {
+        "N": 81,
+        "contains_induced_K222": null,
+        "extra_clique_v": "1",
+        "main_edge_clique_v": "1",
+        "mass_sum": "1",
+        "max_stable_u_candidate": "1",
+        "n_components": 3,
+        "note": "small materialization uses extra clique size n, not ceil(2^{d^2})",
+        "shore_A": {
+          "alpha": 3,
+          "omega": 1,
+          "size": 3
+        },
+        "shore_X": {
+          "alpha": 3,
+          "omega": 1,
+          "size": 3
+        },
+        "shore_Z": {
+          "alpha": 72,
+          "omega": 1,
+          "size": 72
+        },
+        "simultaneous_matching_array": true,
+        "stable_budget_candidate_eq_1": true
+      },
+      "n": 8,
+      "n_histories": 8,
+      "price_ratio_40_11": "2/3",
+      "price_ratio_lt_1": true,
+      "rho_z": "1/512",
+      "shore_Z_stable_price": "3/32",
+      "shore_ax_stable_price": "3/32",
+      "triple_cap_factor_1_over_n2_uz": "32/3",
+      "triple_factor_matches_audit": true,
+      "u_a": "3/64",
+      "u_z": "3/2048",
+      "unit_unique_edge_fits_az_cap": true,
+      "v": "1/2"
+    }
+  ],
+  "matching_arrays": [
+    {
+      "C5_free": true,
+      "K222_free": true,
+      "global_alpha": 4,
+      "global_omega": 2,
+      "n": 2,
+      "pattern_40_19": true,
+      "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+      "shore_A": {
+        "alpha": 2,
+        "omega": 1
+      },
+      "shore_X": {
+        "alpha": 2,
+        "omega": 1
+      },
+      "shore_Z": {
+        "alpha": 2,
+        "omega": 1
+      },
+      "this_array_shore_alpha_equals_n": true
+    },
+    {
+      "C5_free": true,
+      "K222_free": true,
+      "global_alpha": 6,
+      "global_omega": 2,
+      "n": 3,
+      "pattern_40_19": true,
+      "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+      "shore_A": {
+        "alpha": 3,
+        "omega": 1
+      },
+      "shore_X": {
+        "alpha": 3,
+        "omega": 1
+      },
+      "shore_Z": {
+        "alpha": 3,
+        "omega": 1
+      },
+      "this_array_shore_alpha_equals_n": true
+    },
+    {
+      "C5_free": true,
+      "K222_free": true,
+      "global_alpha": 8,
+      "global_omega": 2,
+      "n": 4,
+      "pattern_40_19": true,
+      "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+      "shore_A": {
+        "alpha": 4,
+        "omega": 1
+      },
+      "shore_X": {
+        "alpha": 4,
+        "omega": 1
+      },
+      "shore_Z": {
+        "alpha": 4,
+        "omega": 1
+      },
+      "this_array_shore_alpha_equals_n": true
+    },
+    {
+      "C5_free": null,
+      "K222_free": null,
+      "global_alpha": 10,
+      "global_omega": 2,
+      "n": 5,
+      "pattern_40_19": true,
+      "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+      "shore_A": {
+        "alpha": 5,
+        "omega": 1
+      },
+      "shore_X": {
+        "alpha": 5,
+        "omega": 1
+      },
+      "shore_Z": {
+        "alpha": 5,
+        "omega": 1
+      },
+      "this_array_shore_alpha_equals_n": true
+    },
+    {
+      "C5_free": null,
+      "K222_free": null,
+      "global_alpha": 12,
+      "global_omega": 2,
+      "n": 6,
+      "pattern_40_19": true,
+      "r40_small_hom_bound_2p2_plus_2_requires_quasi_random_shores": true,
+      "shore_A": {
+        "alpha": 6,
+        "omega": 1
+      },
+      "shore_X": {
+        "alpha": 6,
+        "omega": 1
+      },
+      "shore_Z": {
+        "alpha": 6,
+        "omega": 1
+      },
+      "this_array_shore_alpha_equals_n": true
+    }
+  ],
+  "original_scores_on_hosts": [
+    {
+      "N": 9,
+      "feasible": true,
+      "name": "P3array_n3",
+      "p": 4.5,
+      "positive_full_score": false,
+      "score": -2.0497805745738393,
+      "y": "2/9"
+    },
+    {
+      "N": 12,
+      "feasible": true,
+      "name": "P3array_n4",
+      "p": 6.0,
+      "positive_full_score": false,
+      "score": -2.3039140214832745,
+      "y": "1/6"
+    },
+    {
+      "N": 38,
+      "name": "history_n2",
+      "note": "original price optimization skipped for n>12; radius still exact",
+      "p": 2.375,
+      "score": null,
+      "y": "8/19"
+    }
+  ],
+  "packing_lp_40_2": [
+    {
+      "L": "1/5",
+      "legal_triples": 2,
+      "n": 2,
+      "primal_feasible": true,
+      "status": "optimal"
+    },
+    {
+      "L": "359/520",
+      "legal_triples": 10,
+      "n": 3,
+      "primal_feasible": true,
+      "status": "optimal"
+    },
+    {
+      "L": "19/22",
+      "legal_triples": 21,
+      "n": 4,
+      "primal_feasible": true,
+      "status": "optimal"
+    }
+  ],
+  "rank_obstruction_40_18": {
+    "ST_frobenius": 2.0,
+    "g": 1.0,
+    "h": "1/4",
+    "history_term_sharp": true,
+    "inequality_holds": true,
+    "n": 4,
+    "rank_S": 4,
+    "rank_T": 4,
+    "rhs_40_18": 1.25
+  },
+  "triple_ceiling": [
+    {
+      "L": "8/9",
+      "c": "3/4",
+      "d": 4,
+      "m_a": "3/32",
+      "m_x": "9/64",
+      "m_z": "9/128",
+      "materialized": {
+        "N": 10,
+        "ax_edges": 0,
+        "contains_induced_K222": false,
+        "indep_stable_u_weight": "3/4",
+        "indep_weight_equals_c": true,
+        "row_clique_size": 2
+      },
+      "n": 2,
+      "n_uz": "9/16",
+      "native_unit_laws_fit": true,
+      "price_ratio_1_over_uz": "32/9",
+      "u_a": "3/16",
+      "u_z": "9/32"
+    },
+    {
+      "L": "2/3",
+      "c": "3/4",
+      "d": 4,
+      "m_a": "1/16",
+      "m_x": "5/48",
+      "m_z": "1/36",
+      "materialized": {
+        "N": 18,
+        "ax_edges": 0,
+        "contains_induced_K222": null,
+        "indep_stable_u_weight": "3/4",
+        "indep_weight_equals_c": true,
+        "row_clique_size": 3
+      },
+      "n": 3,
+      "n_uz": "1/2",
+      "native_unit_laws_fit": true,
+      "price_ratio_1_over_uz": "6",
+      "u_a": "1/8",
+      "u_z": "1/6"
+    },
+    {
+      "L": "8/15",
+      "c": "3/4",
+      "d": 4,
+      "m_a": "3/64",
+      "m_x": "21/256",
+      "m_z": "15/1024",
+      "materialized": {
+        "N": 28,
+        "ax_edges": 0,
+        "contains_induced_K222": null,
+        "indep_stable_u_weight": "3/4",
+        "indep_weight_equals_c": true,
+        "row_clique_size": 4
+      },
+      "n": 4,
+      "n_uz": "15/32",
+      "native_unit_laws_fit": true,
+      "price_ratio_1_over_uz": "128/15",
+      "u_a": "3/32",
+      "u_z": "15/128"
+    },
+    {
+      "L": "8/21",
+      "c": "3/4",
+      "d": 4,
+      "m_a": "1/32",
+      "m_x": "11/192",
+      "m_z": "7/1152",
+      "materialized": null,
+      "n": 6,
+      "n_uz": "7/16",
+      "native_unit_laws_fit": true,
+      "price_ratio_1_over_uz": "96/7",
+      "u_a": "1/16",
+      "u_z": "7/96"
+    }
+  ],
+  "two_cofiber_scaling": [
+    {
+      "C": 1,
+      "Gamma_concentrated_complete": "1",
+      "Gamma_flat_complete": "1",
+      "Gamma_matching_concentrated": "1/4",
+      "Gamma_matching_original_prices": "1",
+      "Gamma_matching_unit_prices": "1/4",
+      "conc_complete_beats_target": true,
+      "flat_beats_target": true,
+      "matching_conc_beats_conc_target": true,
+      "matching_original_beats_flat_target": true,
+      "matching_unit_beats_flat_target": false,
+      "n": 4,
+      "original_u_equals_1_over_n": true,
+      "p": "8/3",
+      "target_conc_(pD)^{-C}": "3/32",
+      "target_flat_(pD)^{-C}": "3/8",
+      "y": "3/8"
+    },
+    {
+      "C": 2,
+      "Gamma_concentrated_complete": "1",
+      "Gamma_flat_complete": "1",
+      "Gamma_matching_concentrated": "1/4",
+      "Gamma_matching_original_prices": "1",
+      "Gamma_matching_unit_prices": "1/4",
+      "conc_complete_beats_target": true,
+      "flat_beats_target": true,
+      "matching_conc_beats_conc_target": true,
+      "matching_original_beats_flat_target": true,
+      "matching_unit_beats_flat_target": true,
+      "n": 4,
+      "original_u_equals_1_over_n": true,
+      "p": "8/3",
+      "target_conc_(pD)^{-C}": "9/1024",
+      "target_flat_(pD)^{-C}": "9/64",
+      "y": "3/8"
+    },
+    {
+      "C": 1,
+      "Gamma_concentrated_complete": "1",
+      "Gamma_flat_complete": "1",
+      "Gamma_matching_concentrated": "1/6",
+      "Gamma_matching_original_prices": "1",
+      "Gamma_matching_unit_prices": "1/6",
+      "conc_complete_beats_target": true,
+      "flat_beats_target": true,
+      "matching_conc_beats_conc_target": true,
+      "matching_original_beats_flat_target": true,
+      "matching_unit_beats_flat_target": false,
+      "n": 6,
+      "original_u_equals_1_over_n": true,
+      "p": "12/5",
+      "target_conc_(pD)^{-C}": "5/72",
+      "target_flat_(pD)^{-C}": "5/12",
+      "y": "5/12"
+    },
+    {
+      "C": 2,
+      "Gamma_concentrated_complete": "1",
+      "Gamma_flat_complete": "1",
+      "Gamma_matching_concentrated": "1/6",
+      "Gamma_matching_original_prices": "1",
+      "Gamma_matching_unit_prices": "1/6",
+      "conc_complete_beats_target": true,
+      "flat_beats_target": true,
+      "matching_conc_beats_conc_target": true,
+      "matching_original_beats_flat_target": true,
+      "matching_unit_beats_flat_target": false,
+      "n": 6,
+      "original_u_equals_1_over_n": true,
+      "p": "12/5",
+      "target_conc_(pD)^{-C}": "25/5184",
+      "target_flat_(pD)^{-C}": "25/144",
+      "y": "5/12"
+    },
+    {
+      "C": 2,
+      "Gamma_concentrated_complete": "1",
+      "Gamma_flat_complete": "1",
+      "Gamma_matching_concentrated": "1/8",
+      "Gamma_matching_original_prices": "1",
+      "Gamma_matching_unit_prices": "1/8",
+      "conc_complete_beats_target": true,
+      "flat_beats_target": true,
+      "matching_conc_beats_conc_target": true,
+      "matching_original_beats_flat_target": true,
+      "matching_unit_beats_flat_target": false,
+      "n": 8,
+      "original_u_equals_1_over_n": true,
+      "p": "16/7",
+      "target_conc_(pD)^{-C}": "49/16384",
+      "target_flat_(pD)^{-C}": "49/256",
+      "y": "7/16"
+    },
+    {
+      "C": 3,
+      "Gamma_concentrated_complete": "1",
+      "Gamma_flat_complete": "1",
+      "Gamma_matching_concentrated": "1/8",
+      "Gamma_matching_original_prices": "1",
+      "Gamma_matching_unit_prices": "1/8",
+      "conc_complete_beats_target": true,
+      "flat_beats_target": true,
+      "matching_conc_beats_conc_target": true,
+      "matching_original_beats_flat_target": true,
+      "matching_unit_beats_flat_target": true,
+      "n": 8,
+      "original_u_equals_1_over_n": true,
+      "p": "16/7",
+      "target_conc_(pD)^{-C}": "343/2097152",
+      "target_flat_(pD)^{-C}": "343/4096",
+      "y": "7/16"
+    },
+    {
+      "C": 3,
+      "Gamma_concentrated_complete": "1",
+      "Gamma_flat_complete": "1",
+      "Gamma_matching_concentrated": "1/10",
+      "Gamma_matching_original_prices": "1",
+      "Gamma_matching_unit_prices": "1/10",
+      "conc_complete_beats_target": true,
+      "flat_beats_target": true,
+      "matching_conc_beats_conc_target": true,
+      "matching_original_beats_flat_target": true,
+      "matching_unit_beats_flat_target": true,
+      "n": 10,
+      "original_u_equals_1_over_n": true,
+      "p": "20/9",
+      "target_conc_(pD)^{-C}": "729/8000000",
+      "target_flat_(pD)^{-C}": "729/8000",
+      "y": "9/20"
+    }
+  ]
+}
