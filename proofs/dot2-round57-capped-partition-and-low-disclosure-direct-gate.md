@@ -1,0 +1,42 @@
+# R57: sharp capped cardinal normalization and low-disclosure prescribed-bank gate
+
+PARTIAL. This is the central integration of R57 root + audit + information. Original owner reselected BEFORE banks; proper tax must be retained. No assertion for arbitrarily ancient posteriors.
+
+## 1. Simple sharp cap via actual partition
+
+From singleton proper deletion inequality (R57 normalization), with M=max atom, every label m_i satisfies
+ m_i >= a/n, a=(1-M)c/(s+xi p).
+Indeed (1-m_i)c log(n/(n-1)) <= m_i(s+xi p), and log(n/(n-1))>=1/n. Since m_i<=M, bound follows. Thus TV(m,uniform)<=1-a; for s=h, xi=h², eps=s-c=h⁴, p<=p0 and hard n, a>=1-O(h p0).
+
+For any true partition of V into proper nonempty cells T_i of mass r_i and cardinal k_i, let G_i actual sum of local two-price gains at m restricted and normalized. Summing actual proper comparisons, using weighted leaf entropy identity and sum r_i log(n/k_i)=H(r)+D(r||k/n), gives exact
+ eta+sum_i r_i G_i+c D(r||k/n)+xi sum_i r_i log(Y(m)/Y_i) <= eps H(r).
+No active-field loss remains; entire original prior covered exactly once. Since Y_i<=Y/r_i, can also bound first three terms by (eps+xi) H(r). Cap also gives eps H(r)+xi log p0.
+
+Fix p0 large, beta small, then h tiny relative ALL fixed p0,beta constants, independently of n. Ordinary fixed-accuracy Rodl theorem iterated on genuine remainders gives bounded number of actual pieces of cardinal at least rho n each, all max degree in one sign <=a0 k_i/10, covering ≥1−beta/2 fraction of original labels; remainder one piece if nonempty. For instance apply on each remaining set >=beta n/2 at fixed tolerance, choose fixed retention rho*, after finite log(1/beta)/rho* iterations finish; n sufficiently large. Since m nearuniform, true piece relative degree and atom max <=a0=1/p0 for h sufficiently small, piece cap Y_i=a0, total uncovered mass<=beta. All comparable thresholds are fixed before h. Exact partition yields
+ xi log(Y(m)/a0) <= eps log K + beta xi log p0
+with K bounded depending on p0,beta,H, since other terms nonnegative. Choose beta log p0->0, h tiny for eps/xi log K->0; gives p=(1-o(1))p0 and all actual sparse rows <=(1+o(1))/p0. Thus no need for random deletion to prove capped normalizer; sharper random mask result remains useful. Hard singleton product floor improves to e^(eta-xi) a^c p^-xi m_i^eps and same for both individual prices. t log p=o(1). Effective eps, not original s, controls arbitrary posterior price bound.
+
+## 2. Direct physical gate
+
+For any two prescribed disjoint actual banks X,Y and normalized priors sigma,tau supported there (never replace banks), assume
+ D(sigma||m), D(tau||m) <=1/(16 eps).
+From R57 layer-cake local bound, sum of both local price gains at either prior <=1/8 for late diagonal parameters: eps[D+log(2(D+1))]+xi(log p+1)+c log(1/a), last two o(1), first <=1/16+o(1). All sign-specific gains nonnegative, so each <=1/8.
+
+For either required sign e, w old opposite price. At actual local w-log optimizer on X take actual saturated packet prior sigma; its weighted OLD incidence k_z=w_z inclusion, sum k<=1 and D(sigma||k)=local price gain. Clip actual inclusion to min(k,8 sigma) independently per vertex; Jensen and log_+r<=r/e give old expected rank ≥exp(-1/8-1/(8 e_math)). Analogous on actual Y. Draw these two true old packet laws independently (only across disjoint physical banks), maximum weighted matching of required e-sign cross arcs with old capacities w. Actual vertex-cover dual gives matching at least combined old rank−1, because uncovered union true opposite homogeneous. Entry expectation bounded by 64 sigma_x tau_y/max(w_x,w_y); unary <=8 sigma,8 tau. Dividing by 64 produces old unit-native actual law on original prescribed cut of mass
+ [2 exp(-1/8-1/(8e_math))-1]/64 > 1/100.
+This is uniform in all actual label choices; no grade comparison, no assumption of compatible cut, no unknown positive native mass. If supplied proper atom-power marginals, old w>=K m^eps converts to corresponding full cap with explicitly increased exponent (apply whichever endpoint has larger old w, and bound by max atom to eps). Exact history+new mixed caps must still be checked.
+
+On SAME genuine history law h with E[D(sigma_h||m)+D(tau_h||m)]<=1/(64 eps), Markov leaves >=3/4 histories where both <=1/(16 eps). On each actual history choose the above true conditional pair sublaw, then integrate dominated by original history marginal; total >=3/400. No history reroll. If mixed projections require stronger self-normalized kernel or cross-role caps, include those in R57 service polytope; unaries alone do not prove them. In particular this closes prior-controlled fixed banks with a vastly larger information range than ordinary polynomial m-density, not arbitrary ancient roles.
+
+## 3. Why effective eps does not automatically close all atom-power ages
+
+Fixed-H BNSS theorem: for every fixed H there is c_H>0 such that any induced H-free graph of order N large has homogeneous subset size >=exp(c_H sqrt(log N log log N)); primary source Bucić, Nguyen, Scott, Seymour, Induced subgraph density I, https://arxiv.org/abs/2301.10147. Using hereditary application on actual remaining sets of >=n/2 labels, greedily remove disjoint homogeneous packets each of size >=g_H(n/2) until >=n/2 labels covered. For each such packet I, one actual old price has sum<=1, so sum_{z∈I} -log(u_z v_z)>=|I| log |I| (Jensen, other price<=1). Since all m_z>=a/n, D=-E log uv>=a/2 log g_H(n/2)>=c'_H sqrt(L log L), L=log n. Positive score implies D<=eps L+xi log p0. As h tiny, xi log p0=o(1) and L→infinity, infer eps² L>=c''_H log(1/eps). Thus even cardinality-penalized nearuniform weights have an unavoidable possible information age eps L; allowed atom-power priors with D≈d eps L can exceed the direct threshold 1/eps. Parameter tuning alone cannot assert eps² L=o(1). This is a true lower-scale obstruction, not existence of bad fixed banks. The user's desired uniform conditional native mass now depends on excluding high-disclosure histories or extracting real rank/forbidden motif within them.
+
+## 4. Packet flow interface and entropy clipping
+
+One genuine saturated consumed-w prior Pi has inclusion q_y=m_y/w_y. On each actual packet I define maxflow M_I from actual history caps r_h to allowed signed cell y∈I∩A_h, donor capacities w_y, unlimited legal arcs. Omega=E_Pi M_I is actual service with history<=r, donor<=m, entry<=r_h q_y. Conversely any legal F with donor<=D m can be transferred through SAME packet I by raw F_I(h,y)=F(h,y)w_y/m_y 1_{y∈I}, columns<=D w. Average exactly F. For total g, normalized rooted law Q proportional Pi F_I, if D(Q_{hI}||Q_h tensor Pi)<=B, average positive log row-ratio <=B+1/e. Trim rows (h,I) whose raw row exceeds e^(4B+4) F_h, retaining >=half; divide by max(D,e^(4B+4)) to satisfy actual I row and donor budgets. Hence Omega>=g/[2 max(D,e^(4B+4))]. Conversely every averaged allocation has normalized history-packet density<=r_h Pi(I)/Omega, giving KL<=log(1/Omega) if r unit. Additional actual projection caps preserved by thinning, but reverse requires measured constraints. Cold Omega has exact decoder: mincut M_I=min_{S⊂Hist}[r(Hist\S)+w(I intersect union_{h∈S} A_h)]. Choose minimizing S_I, remove that true union's labels inside I. This provides globally near-saturated true old packet law with expected deficit<=Omega and under independent r tensor Pi all but Omega histories h have no allowed donor contact into retained I. One actual deletion per packet works for ALL h∈S_I. No implication from old rank alone that Omega positive.
+
+For any wing service F mass g with all mixed projections and average clipped conditional invoice E log_+(P(y|h)/q_y)<=B=O(log p), discard histories with invoice>2B (loss<=g/2), discard within remaining rows ratios with log>8B+1 (row loss<=1/4), normalize retained rows. Conditional cap <=(4/3)e^(8B+1) q_y, retained mass>=3g/8. Thus fits same all-face service LP from R57. Still need robust actual one-wing service and information bound uniformly over the fixed failing-history classes, not merely on one selected law.
+
+## Status
+Audit worker independently derived deterministic sharp normalization, partition, arbitrary posterior bound and direct gate. All owner changes explicitly before banks, original comparisons retained with tax. No R50.B lower-degree rebate assumed. Exact partial advancement: low-disclosure fixed-bank sign gate, all-face framework for multiple wings, concrete high-disclosure obstruction. General EH OPEN.
