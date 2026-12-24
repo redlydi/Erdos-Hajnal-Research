@@ -1,0 +1,72 @@
+# R74 — Quantitative obstruction to actual mixed-sign bank atlas; common source gain
+
+**PARTIAL.** Two separate mechanisms: an unconditional obstruction to broadly spread near-pure physical atlases and a same-source product-price increase across actual cold tiles. Neither establishes extraction of such an atlas or strict improvement at the named lower marker.
+
+All use the same actual R35 original graph, feasible old u,v, measure m, positive eta, y=1/p in sparse orientation, t=s+xi, hard asymptotic s,xi,s/xi→0. All proper supports satisfy original comparisons. Fixed H used via Dot2 R50.B static-score rebate Gamma_H>0 at polynomial ordinary-paid priors (Gamma_H/xi→∞ under its parameters).
+
+## 1. Literal induced quotient from true all-pair wrong-native cut bounds
+Let T_i be genuine pairwise disjoint nonempty cells of widths w_i=m(T_i), all >=p^-C, count k>=2 polynomial, W=sum w_i, normalized q_i=w_i/W. Declare either sign to each pair of cells. Let n_ij be the genuine unit-native wrong-sign capacity between their actual conditional old priors (positive conflict paid at u if nominal nonedge, negative paid at v if nominal edge). Assume sum n_ij=N<1. The actual wrong sign ORDINARY independent pair probability ≤n_ij since the real product measure restricted to wrong bits obeys the native cap (old weights<=1). Independently sample actual representatives; by union bound some true set of representatives realizes the entire declared quotient Q. Q is an actual induced graph on physical vertices, no fictitious quotient transfer. It is proper since k polynomial and old original atoms microscopic (in a finite version explicitly assume k<|V|).
+
+On each T_i separately optimize true fixed-prior old stable and clique log gains G_i^u,G_i^v. Sample actual saturated local packet and clip back to old prices at D_i>=1. Let b_i,c_i be the resulting true old expected incomes (do not replace prices), at least exp(-G_i^u-1/(e_math D_i)), exp(-G_i^v-1/(e_math D_i)), and weighted incidence <=D_i mu_i. This is the old R50 clipping proof. For any actual homogeneous index set of Q, combine independently its corresponding genuine packets on disjoint banks. Delete old-native mincut unary labels and cheaper old endpoint of each remaining true wrong pair. Expected old-weight loss <=E=sum_{i<j}D_i D_j n_ij (overcount allowed, only harmless upper bound). Hence b/(1+E) is feasible stable price on the actual representative Q, c/(1+E) feasible clique price. True quotient proper score at q gives
+    sum_i q_i G_i >= s H(q)+xi log(1/y_Q)
+                       -2log(1+E)-2sum_i q_i/(e_math D_i),       (74.1)
+G_i=G_i^u+G_i^v. No need for Q perfect or any EH exponent of Q, only actual proper comparison.
+
+On each T_i use R35 exact original stationarity and its actual proper-support comparison at mu_i:
+    G_i <= s log(1/w_i)+xi log(p y_i)+xi(1-E_{mu_i}R)-eta,
+where y_i is the real local regularized radius. Thus
+    xi[log(1/y_Q)-log p-sum q_i log y_i]
+      +eta+xi(E_{mu_U}R-1)-s log(1/W)
+      <= 2log(1+E)+2sum_i q_i/(e_math D_i).                  (74.2)
+Every stock and trial is literal. In particular with actual full coverage W=1 the activity term cancels, not by guessing original fixed-prior optimality on Q.
+
+The exact sparse quotient row bound: every nominal positive row i of Q has unnormalized weight sum_{j:ij nominal+}w_j <=1/p+sum_{j:ij nominal+}w_j n_ij, by averaging original genuine sparse rows in T_i and paying respective wrong nonedge mass. Consequently
+    y_Q <= max(max_i w_i, 1/p + max_i sum_j w_j n_ij)/W.      (74.3)
+This upper-bounds the actual sparse-sign open row and largest atom, so also the regularized min-of-signs radius. If w_i>(1+eps)/p and every n_ij<eps/(1+eps), no nominal positive edge can connect i to any j: averaging real original rows in T_j would otherwise give at least w_i(1-n_ij)>1/p. This simple observation is independent of internal structures.
+
+## 2. Static fixed-H rebate makes the obstruction unconditional on internal radii
+For every actual proper polynomial-width T_i, apply Dot2 R50.B directly to true separately optimized local trial prices and its actual paid prior mu_i <=p^C m. No unpaid arbitrary posterior used. Substitute stationarity as R50:
+    G_i <= s log(1/w_i)+xi(log p+1)-eta-xi E_mu_i R-Gamma_H.
+Then (74.1) yields the necessary inequality
+    xi[log(1/y_Q)-log p]+Gamma_H+eta
+         +xi(E_{mu_U}R-1)-s log(1/W)
+        <= Err:=2log(1+E)+2sum_i q_i/(e_math D_i).           (74.4)
+If all w_i≤(1+o(1))/p and all n_ij uniformly superpolynomially small, (74.3) yields log(1/y_Q)>=log(pW)-o(1). Take all D_i=p^A with fixed A large enough that 1/D_i=o(xi) (in the hard regime xi^-1=p^o or if not, retain explicit Err; the old parameter lower lambda log p ≳ loglog p and s→0 do not by themselves imply xi^-1=p^o, see caveat below). Then Err=o(xi) provided measured scales. More generally keep Err explicit. With activity>=0, necessary
+    t log(1/W) >= Gamma_H-xi-Err-o(xi)+eta.                (74.5)
+This excludes any such atlas of constant ordinary width, or smaller W satisfying strict reverse bound, WHEN Err=o(Gamma_H) and true hard parameters permit chosen D. In particular a parametric gate, not a proof of a quantitative upper bound on 1/s or 1/xi.
+
+Alternative avoiding static-rebate dependence on 1/xi: apply actual qualitative weighted Rödl at fixed target accuracy, by R23 §2.2 clone blow-up, fractional stock and actual Bernoulli rounding with ultra-small atoms. For each polynomial-width cell, select repeatedly a genuine constant-relative-width substock with y<=exp(-L0), until leftover≤.1 relative mass; repeat a number depending only on H,L0. The refinement entropy per cell O_{H,L0}(1). Local trial on entire cell restricts feasible to all pieces, so its G_i is at most average of true individual piece gains. Summing exact proper comparisons of actual pieces (their activity weighted sum is the original activity once) yields previous upper bound with s O_{H,L0}(1)-.9 xi L0 in place of -Gamma_H. For fixed W>=w0>0 and chosen L0>4+2log(1/w0), this gives the same contradiction if Err=o(xi). This only uses a constant-accuracy weighted Rödl stock, not an alleged polynomial-in-accuracy theorem. It does NOT remove the need to pay actual clipping losses relative to xi. One may use the lossless cap-two geometric mean from R73 as an alternative, but its induced quotient income is squared and does not immediately reproduce (74.1). Keep the quantitative error condition visible.
+
+For a macro atlas with some cells larger than (1+eps)/p, all such large cells are nominal isolated as above. If union of small cells has constant width, (74.5) applies to that literal subatlas. If large cells' union is macro but distributed over several macroscopic pieces, group actual cells into two nontrivial ordinary macro unions. Their true positive native capacity <=sum all cross n_ij by restricting any union flow to an actual constituent pair (the normalized conditional cap only becomes larger). Then R73 localized partition entropy test with one actual remainder, or §4 below, contradicts two macro stocks having a cold cut. Thus under the stated small-error relative-to-parameter scales, ANY macro atlas of many actual cells with uniform all-pair wrong-sign cold capacities must have one dominant cell. This is stronger than merely excluding a same-sign laminar cold family. The missing step is deriving SUCH all-pair actual near-pure atlas from R72 same named marker–tile coldness; the latter does not constrain all tile-to-tile interfaces.
+
+## 3. Shared physical source price mixture across distinct real tile cohorts
+Let S'_j disjoint actual tiles with widths w_j and W=sum w_j, pi_j=w_j/W, and common original marker prior alpha on B. Suppose for each j a true source trim B'_j⊂B of alpha mass>=1-eps and actual feasible local price pair on B'_j with pointwise product≥uv/Z_Bj; likewise on true S'_j local pair product≥uv/Z_Sj. Assume Z_Bj+Z_Sj<=1+delta. These are precisely the uniform cold-share hypotheses obtainable at paid scale by the R73 minclip ray, with genuine individual tile cuts; do not assume all B'_j intersect.
+
+Extend each source trial by zero to all B (still genuinely feasible on B) and take its arithmetic pi-weighted mixture in each rank. Put d_j=1/sqrt(Z_Bj). The alpha expectation of sum pi_j d_j 1_{B\B'_j} is <=eps sum pi_j d_j. By Markov one actual B* of alpha mass>=1-sqrt(eps) has total missing weight<=sqrt(eps) times sum pi_j d_j. On B*, by Cauchy, the arithmetic mixed true trial pair has pointwise product relative to old uv at least
+    (1-sqrt(eps))² (sum_j pi_j d_j)²
+     >= (1-sqrt(eps))²/(1+delta-sum_j pi_j Z_Sj).
+The mixture may have zeros on other B labels; restrict actual B* where it is positive. Its local feasibility and uniform gain are literal. One original proper partition {S'_j}+their ONE complementary stock has eta+sum w_j(-log Z_Sj)<=t H(partition) because both-price true local gains at those priors at least -log Z_Sj. Thus by weighted Jensen sum pi_j Z_Sj>=exp[-(tH-eta)/W]. Finally
+    product gain on B* >=
+    (1-sqrt(eps))²/[1+delta-exp(-(tH(partition)-eta)/W)].    (74.6)
+If the denominator is nonpositive the premises already contradict the measured strictly positive shares. If W macro, H=O(1), delta=o(t), this gives Omega(1/t) on the same near-full original marker prior. All these gains arise from ONE arithmetic mixture on one physical B, not summing scores from different priors. Do not count B* in the same partition if not proved disjoint from all S'_j. More importantly the two inflated prices are feasible only on B*, not globally; cannot run the same repeated source-to-exterior mechanism as a nested cold tree of R73. Ultra-cold original proper-support budgets can still absorb log(1/t).
+
+## 4. Complement repricing on exact exception masks
+An elementary exact cap-two clipping improvement helps when target T is nearly full on the actual owner. Let rho be its conditional old prior; r a genuine old weighted incidence from true local old log optimum, Gamma=D(rho||r)>=0, d=1-|r|. For x=r_i/rho_i, E_rho(x-1-log x)=Gamma-d. For L>1 this convex function >=(1-1/L)(x-L)_+ by derivative. Thus truncate r' to min(r,Lrho), an ACTUAL old packet incidence (true downward closure), obtaining
+    1-|r'|<=d+L(Gamma-d)/(L-1)<=L Gamma/(L-1).
+For L=2 there is no additive clipping loss, just 2 Gamma. For E=V\T of width w, original R73 proper conditional-prior estimate
+    (1-w)G_u(T) <=s w+xi pi(E)-(1-w)eta
+bounds this true local packet deficit. On an actual retained source stock B_C disjoint T with every marker inverse-u row to T bounded by d1, independently combine its old maximum stable packet with this actual clipped T law (weighted inclusion<=2mu_T); delete hit marker labels. Then
+    (1-2d1/(1-w))alpha_u(B_C) <= 2 G_u(T)
+whenever prefactor positive. This measured rank deficit replaces deleting a large part of one unrelated global packet; it pays actual active mass once. With small epsilon profile erasures C from R72, true T must be exactly V minus source, omitted remainder and erased tiles (unless all other actual rows also obey d1). If those other rows are not controlled, the inequality does not apply to the entire complement. This improves the loss only when the retained genuine clean target is nearfull and source/active scores favorable. It does not deduce nearfullness in the cold general regime.
+
+### Error scales follow already from any real polynomial-width cold cut
+If both banks have ordinary widths>=p^-C, their actual original local total gains obey G<=t C log p+xi by R35. R55 moderate-density actual old clip test gives unit native >=[1-sqrt(2(t C log p+xi))]_+ in either chosen sign. Thus the existence of even one supercold ordinary pair in an atlas forces xi log p bounded below by a positive constant depending on C (since s/xi→0). In this setting xi^-1=O(log p), so the explicit Err=o(xi) condition in §2 is automatic for polynomially many cells, uniformly supercold n_ij and D_i=p^A large fixed. More explicitly if k<=p^C, take D_i=p^{C+2} and n_ij<=p^{-(4C+6)}: E<=p^-2, E_price=o(xi). This cures the parameter caveat; no tuning of xi after measuring p. In absence of a supercold pair keep the finite explicit Err. In particular the asymptotic macro mixed-atlas obstruction of §2 is unconditional once such an actual atlas is supplied.
+
+### Precise weighted Rödl refinement
+For completeness the constant-accuracy variant in §2 can be implemented with ordinary Rödl exactly as in R23. Fix actual cell T of conditional prior nu and maximal conditional atom a=o(1). Choose δ in (0,1), ordinary Rödl tolerance ε=δ/256 for a fixed prime forbidden supergraph of H (independent clones preserve exclusion). Take rational weighted clone blowups and pass to fractional retained measure f≤nu, mass v≥rho_H(ε)>0, whose true chosen-sign distinct weighted pair area <=ε v². Independently retain each actual physical label with probability f_z/nu_z. Raw mass mean v, variance<=a v, so mass>=v/2 except o(1). Actual ordered chosen-sign area has mean<=ε v², so <=4ε v² with probability≥3/4. Pick one real retained stock achieving both, actual sign area<=16ε relative to its squared mass. Trim its actual high chosen-sign open rows >δ/2; relative mass lost<=32ε/δ=1/8 by row averaging. Remaining real conditional row max<δ, atom max<=a/(7v/16)<δ. This yields actual piece of width at least rho_H(ε)/4 relative to T and y<=δ; no assumption of independent actual edges. On each cell repeat at most fixed K0=ceil(log(1/r0)/c)+1 times for c=rho_H(ε)/4 until leftover fraction<=r0 (fixed <.1). All iterated residuals before stopping have polynomial original widths, so atom error uniformly negligible. Its refinement entropy ≤log(K0+1). Restriction of the actual local optimal price pair on each T_i is feasible on every piece. Consequently
+    sum_i q_i G_i <=sH(q)+slog(1/W)+slog(K0+1)+xi log p
+                    +xi(1-pi(U)/W)+(1-r0)xi log δ-eta.
+Combine (74.1) and the true radius (74.3). Put E_rad=log max{1,p max w_i,1+p max_i sum_j w_j n_ij}. Exact inequality
+    eta+(1-r0)xi log(1/δ)
+      <=t log(1/W)+slog(K0+1)+xi(1-pi(U)/W)+xi E_rad+E_price.
+Activity error (pi(V\U)-(1-W))/W <=min(1,p(1-W))/W; do not falsely cancel it unless W=1. For W≥constant, choose fixed δ=e^{-L} with L>4+2log(1/W_lower), r0≤.1; E_rad=o(1), E_price=o(xi) as above; contradiction. Static R50.B improves fixed accuracy to Γ_H and gives threshold (74.5) down into shrinking W.
