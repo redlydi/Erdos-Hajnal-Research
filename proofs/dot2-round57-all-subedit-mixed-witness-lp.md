@@ -16,7 +16,7 @@ If cold, finite LP dual chooses nonnegative vertex/arc covers with sum on each r
 
 ## 3. Exact original price invoice of H-safe repair
 
-On T=V-F, k=|T|, use true virtual u' restricted (still feasible after restoration, which only removes stable sets), and let v^R be exact clique log optimizer of repaired graph at rho=m_T/r. Let L_exact=sum_T m log(v'/v^R)>=0 (clique feasibility of v^R also on virtual T; local v' not necessarily optimal, so use positive part if negative). Actual edited radius does not exceed Y(m)/r (remaining edges subset original, atom included). Exact old stationarity gives
+On T=V-F, k=|T|, use true virtual u' restricted (still feasible after restoration, which only removes stable sets), and let v^R be exact clique log optimizer of repaired graph at rho=m_T/r. Let L_exact=sum_T m log(v'/v^R) (signed: local v' need not be optimal, so it may be negative). Actual edited radius does not exceed Y(m)/r (remaining edges subset original, atom included). Exact old stationarity gives
  r S_T >= r S_old+sum_T m d-L_exact+xi(m(F)-pi(F))+t r log r.
 For proper T, S_T<=c log k. Since -r log r<=m(F), rearrange
  eta+B+c r log(n/k) <=sum_F m(s+eta+xi R+d)+L_exact.
