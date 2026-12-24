@@ -1,0 +1,35 @@
+# R61 — Fixed physical receiver heat bath and native separated replacement
+
+PARTIAL. Information and Motif workers, root and audit. New relative to R60 independent fixed-bank receiver and R138 variable-cofiber replay: here the original physical receiver y is UNCHANGED, even if its true conditional bank is a singleton. The replacement can still be foreign; no prescribed original source-bank theorem.
+
+## 1. Exact stationary kernel on one actual neighbor set
+
+Old w feasible normalized compatible price, actual saturated packet law Π with q_a=Pr(a∈I)=m_a/w_a. For real receiver y and true required-sign neighbor set B_y=N_e(y), whenever I contains any x∈B_y it excludes y. Actual (I\B_y)∪{y} is compatible; hence w(I∩B_y)>=w_y. Given the SAME real x∈B_y draw I from Π conditional x, then a∈I∩B_y proportional to w_a. Define
+    K_y(x,a)=sum_{I∋x,a} Π(I) w_a/[q_x w(I∩B_y)].
+It is an exact stochastic nonnegative kernel on B_y. For each output a, a−y is literal required sign; either a=x or a−x is actual compatible. No independently resampled y, no alternate bank. 
+    m_x K_y(x,a)=sum Π(I)w_x w_a/w(I∩B_y)=m_a K_y(a,x).
+Indeed the matrix is PSD after diagonal similarity (mixture of outer products). Thus sum_{x∈B_y}m_xK_y(x,a)=m_a on this actual B_y. Every actually capped input face P(h_S,x,y)≤D prod m_h m_x m_y is transferred to replacement P(h_S,a,y) with SAME cap D, even after arbitrary iterations on fixed y. This is stronger than using general R138 1/w factors for those measured faces. Retained old x is a tag, not a fully paid additional role. Guard signs to a not automatically kept.
+
+Native variant: Metropolis accept a proposed a≠x with factor min(1,max(w_x,w_y)/max(w_a,w_y)), put rejections on diagonal. Reversible for R_y(x)=m_x/max(w_x,w_y) on B_y. Thus a true native input bound D prod m_h m_y R_y(x) transfers exactly to the same cap on a for any number of steps. For any actual permitted subset A⊂B_y (including guard trace and original source bank), first-return trace kernel is reversible for R_y|A, by path reversal. For stationary normalized R_y on a communicating component C, Kac's identity for nonempty A∩C gives average return time R_y(C)/R_y(A∩C). Killed first-hit sublaw over <=L steps, from a native input, is pointwise bounded by L times original native envelope (sum over possible first hit times; row losses only decrease each layer). Thus polynomial L and positive measured hit mass would give a genuine paid reentry. A can have arbitrarily small actual native occupation. Reversibility does not bound return time/conditional density on hard arbitrary pinned cofibers.
+
+## 2. Component-separated replacement works even on a WEAK original pair
+
+Choose entropy-max old Π, as R60.C1/R77. On true original law Q(h,x,y) with actual required sign x−y, draw old I conditional x and another independent K~Π. Select a via above K_y rule (independent of K before filtering). Retain only a distinct from x and in a DISTINCT actual conflict component of I△K; shared labels may be treated as isolated singleton slots. Condition on whole original history (h,x,y). Fair independent component orientations or the actual component-swap involution show
+    Pr(x,a∈I, separated) <= q_x q_a
+in UNCONDITIONED old I,K; divide by q_x after actual x Palm. Selection probability given I is <=min(1,w_a/w_y). Hence
+    P_sep(h,x,y,a) <= Q(h,x,y) m_a/max(w_a,w_y).         (61.2)
+
+This pointwise conditional cap is the new part: no cap on original full Q(h,x,y) is assumed, only its actual signed support. After DROPPING x as output role, sum over original x:
+    P_sep(h,a,y) <= Q(h,y) m_a/max(w_a,w_y).
+If Q(h,y) is a paid proper face, every new full replacement face is thus paid native, even though old original x,y weak law may be maximally correlated. Actual required guard signs of y preserved because it never changed; guard signs of a must be measured, not inferred. If a must avoid old guards one can discard equality using (61.2) and actual atom floor; negative guards can be tested using actual available paid faces and sparse rows.
+
+Exact lost mass before any additional tests is
+    E_{Q,I|x,K} [w(I∩B_y∩C_x)/w(I∩B_y)],
+where C_x contains x in actual conflict components and shared x is singleton. In particular identity loss alone <=w_x/w_y, so orienting a separated price gap pays that part. Need an actual lower bound on separated mass; unconditional covariance energy cannot be transferred to narrow conditioned cofibers for free. If a is in same component, actual shortest e-path connects it to x, but no arbitrary target chords inferred. If enough separation mass and original x∈X,y∈Y cold, native pair cap forces almost all paid outputs a outside X (because original signed area tiny). This is genuine paid exterior source, not direct source placement.
+
+## 3. Literal component obstruction and Gallai graph variant
+
+Consider connected components of the cooccurrence graph on B_y, joining labels contained in one true old saturated packet with positive Π weight. If x,a belong to different such components and I,K are old packet choices rooted there, all their B_y-labels respectively lie in those components. They must be linked by a conflict component of I△K: if a chosen pair were in distinct components, swapping one would produce a true saturated positive-support packet containing both, via entropy-max symmetry. A shortest conflict path between the two neighbor sets is odd (opposite bipartite shores), chordless and its interiors are NOT in B_y by distance minimality. With y it yields induced triangle or odd hole. This provides a concrete structural consequence for some forbidden patterns, not arbitrary H; existence of odd cycle is not enough for arbitrary fixed H.
+
+One may also add a reversible lazy Metropolis move on B_y along any literal compatible pair x,a with conductance m_x m_a (self-loop fill). Alternating endpoint updates on actual required-sign edges yields random-scan chain supported on induced-P3/Gallai moves (replace one endpoint keeping other true). Every nontrivial Gallai edge component's vertex support S is a true module: its edges form a connected graph on S; if an outside y sees one S label but misses another, some edge of this component is crossed by the cut of y, and the induced P3 joins y's edge to the component, contradiction. Thus on a prime actual graph every such component spans V. That does NOT mean stationary measure of a particular signed cut is large, nor that root/guard restrictions survive moves; cannot select only primes without paying the change of original proper comparison. 
+Actual stationary μ|B_y may be age-paid (append exchange and old incidence give m(N_e[y])≥w_y, so open mass≥w_y−m_y); but intersection with *prescribed* bank/guard cofiber may be tiny. No proof of short paid hitting or fixed-H contradiction. Status PARTIAL.
