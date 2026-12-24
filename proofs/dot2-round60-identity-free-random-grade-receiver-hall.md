@@ -1,0 +1,34 @@
+# R60 — Identity-free actual receiver Hall, without age/rank comparison
+**PARTIAL.** Information worker, audit worker and root combined two independent insights (original odds orientation and randomized local price grade). This strictly improves R59 physical three-way fork: identity/wrong-sign branch C can be eliminated completely, while preserving a genuine constant-mass required-sign receiver return on the original bank and a relative unary cap. Source localization remains open. This is not a new local owner, nor a direct native law on both banks.
+
+## 1. Exact input
+Use graph-only R58 hard owner, R136 exact original tariff h on every true microscopic blocker (r B_F≤h(F), r=m(V\F), rho=m_T/r; full proper Gibbs). Old actual consumed homogeneous price w (for sparse positive required e use stable u, for negative e use clique v). Fixed disjoint original physical banks X,Y; any genuine Q probability on actual required-sign pairs, unaries σ,τ; f=σ/m,g=τ/m. All actual supports positive; ignore zero-unary labels. Fix L_o≥1, 0<γ,δ<1/8.
+On each bank B take real compatible local log optimum α_B at its own unary and actual saturated α_B packet law Π_B. The genuine KKT identity α_B(z) Pr(z∈J)=unary(z) holds. α_B is globally feasible zero-extended. Define χ_z=w_z/α_B(z)>0; **old odds** q_z=m_z/w_z, local odds q^loc_z=unary(z)/α_B(z), so fχ_x=q^loc_x/q_x (and gχ_y=q^loc_y/q_y). All packets compatible in the original graph and hence micro in old m under hard singleton floor. These local prices are used only as feasible test functions, not as replacements for original price or score.
+
+## 2. Old odds orientation eliminates effective-density tail
+Orient EACH actual Q record by f_xχ_x≤g_yχ_y, reverse others (tie fixed). In X-source branch draw actual local receiver J from Π_Y conditional on containing actual y. Its true kernel Π_Y(J)1_{y∈J}/q^loc_y. Record y's **original** q_y grade h_j/2<q_y≤h_j. Since q^loc_y≥q_y f_xχ_x, conditional kernel ≤2Π_Y(J)/(h_j f_xχ_x). Summing original Q over y bounds actual unnormalized root+J+j branch by
+   [2 Π_Y(J)/h_j] m_x/χ_x.                        (60.1)
+No source-density grade D; no pair product assumed. The argument works with any disjoint-bank pair law, since locality excludes x from receiver packets even if the original pair bit is not used. We retain the original required-sign record in the present application.
+
+## 3. Random grade of actual lower odds prefix
+Let J0=J∩{q_z≤L_o h_j}; actual y∈J0. Set t=α_Y(J0). Reject t<γ. Under full Palm receiver marginal τ_y Π(J|y)=Π(J)α_Y(y)1_{y∈J}, y is α-weighted in J. Since J0 contains all labels q_z≤q_y, lower weighted quantile shows rejection≤γ per orientation. Ties included. Choose actual χ grade k with probability t_k/t, where a_k=2^k, F=J0∩{a_k≤χ_z<2a_k}, t_k=α_Y(F)>0. Thus F is the WHOLE chosen actual column bank, not merely the anchor y or a density-selected intersection. x∉F. Put θ0=δ a_k t_k≤δ w(F)≤δ. Note y need not belong to F; x is outside Y and original xy has required sign. In particular no need to exclude y again merely to prove actual Hall edges to F.
+R59 relative hull with α_X test on actual source labels gives probability Π_F on true old w-packets I⊂V\F of w(I)≥1−θ0 and weighted source incidence p satisfying
+ Σ_X (rho_x−p_x)_+/χ_x≤3 B_F/θ0.
+For empty good family B_F≥θ0 and count entire source demand as lost. Reject roots p_x<rho_x/2 costing against old reference Σ_bad m_x/χ_x≤6h(F)/θ0; on others take a genuine conditional Π_F(I|x). This is the same actual original root; no replacement.
+Multiply (60.1) by t_k/t≤t_k/γ and use above root cost. The entire inverse small t_k factor cancels before any summation. X-source failure ≤
+ 12/(δγ) Σ_{j,J,k} Π_Y(J) h(F)/(h_j a_k).
+Each actual z lies in one and only one χ grade k. Original odds occupancy is
+ Σ_{j,J} Π_Y(J)1_{z∈J,q_z≤L_o h_j}/h_j
+ ≤2 L_o q^loc_z/q_z=2 L_o g_zχ_z.
+Dividing by a_k gives≤4 L_o g_z. Thus source+receiver orientation combined good history mass
+ M≥1−2γ−48 L_o/(δγ) Σ_z(f+g)h_z.                 (60.2)
+On graph-only hard diagonal Σ(f+g)h≤2(s+2xi/a_min)+n^-1+o under actual atom-power caps; for fixed γ,δ or tending slowly to zero, loss tends to zero as s→0 after L_o. No p-width factor, rank ratio or number of grades; finite dyadic occupancy or infinite harmless geometric series.
+
+## 4. All Hall output is literal required sign, NO identity
+On each good history I,F are disjoint real w-compatible packets. For every A⊂F, delete all true opposite-sign neighbors of A in I and append A; actual w feasibility implies w(N_e(A)∩I)≥w(A)−θ0. Weighted Hall actual e subflow from I to F with old row and column caps w, total≥w(F)−θ0. Scale each column z by 1/(χ_z t_k). Total output ≥α_Y(F)/t_k−θ0/(a_k t_k)=1−δ, and ≤1. Column ≤α_Y(z)/t_k. Since F∩I empty, no identity edges or repeated labels; signs actual e. Since all output z∈F⊂Y, receiver stays in assigned original physical bank. Unconditioned over grade choice t_k/t, each physical z output ≤α_Y(z)/t≤α_Y(z)/γ conditional real original (x,y,J); after averaging true original J marginal ≤Π_Y gives receiver unary≤τ_z/γ. Reverse orientation symmetric; combine common-bank unaries with explicit factor two if needed. Overall actual required-sign output mass ≥(1−δ)M. This is a genuine true two-label sublaw with original receiver-relative unary; source z'∈I may be outside original X. Original source x and its original marker y retained in the history. No atom-age exponent introduced by identity avoidance.
+Split into (A) matched z'∈X and (B) z'∉X. These are exhaustive, both true e (unlike R59). Cannot call B a prescribed-bank success. A still requires full native/mixed caps, not just receiver unary. If z' differs from original x, literal w sign x−z' also known. Identity branch C eliminated by choice of entire actual F, not by denominator or treating equality as edge.
+
+## 5. Strong simultaneous upper incidence variant (same proof)
+Use R59 §5 signed test on actual retained graph with thresholds 2θ, θ=θ0/2. There is ONE Π_F of above good packets with both Σ_X (rho−p)_+/χ and Σ_T(p−rho)_+ sum≤3B_F/θ. Root conditional cap Π_F(I|x)≤2w_x Π_F(I)/rho_x; after (60.1) grade weighting, source+packet cap ≤4Π_Y(J) r (t_k/t) α_X(x) Π_F(I)1_{x∈I}/h_j; summing actual x uses α_X(I)≤1. For extra t_z=w_z min(1,rho_z/p_z), actual weighted incidence≤rho, expected clip weight≤3B_F/θ. These costs integrate with same geometry to at most twice (60.2) constant for root loss and additional actual unscaled clip. For Hall rescaling a receiver column by 1/(a_k t_k), clipping loss needs a SEPARATE relative weighted bound; do not infer clipped Hall output retains mass just from unscaled clip. Even with paid packet upper incidence, a conditional source-native bound after summing foreign histories remains unproved.
+
+Status: real relative receiver service, identity fully paid. Universal two-bank native law depends on forcing A or paying B and all source/mixed caps.
