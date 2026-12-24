@@ -12,6 +12,8 @@ SCRIPTS = [
     "check_02_convertible_native.py",
     "check_03_hall_transport.py",
     "check_04_quantifiers_tree_moment.py",
+    "check_05_variational_tilt.py",
+    "check_06_word_cell_barrier.py",
 ]
 
 

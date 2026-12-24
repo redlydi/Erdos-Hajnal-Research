@@ -366,6 +366,8 @@ Three measured attacks remain legitimate and uncompleted:
 2. A full-R35 comparison that charges persistent ineligible tester columns against radius or activity.
 3. A partner-preserving conversion that keeps every R84 tree coordinate on the same current marginals.
 
+Stage 2 (`stage2-hall-variational-attack.md`) carries out the variational and cell-collapse attacks on this residual. The Hall population survives those attacks.
+
 Sparse-hub and active-row outcomes of Miya Theorem 1 remain separate original-owner branches. They are not resolved by tester conversion.
 
 ---
@@ -380,6 +382,8 @@ All scripts use `fractions.Fraction` for every quantitative comparison.
 | `checks/check_02_convertible_native.py` | Theorem C fixture, (151.1), matching-plus-blocker obstruction, eligibility trim, partner change |
 | `checks/check_03_hall_transport.py` | \(h^2\) native lift, convertible deletion under (H.2), Hall max-flow, ordinary-column necessity |
 | `checks/check_04_quantifiers_tree_moment.py` | Alex aggregate gap, subcut \(D/h\), R84 glue \(99/100\), fixed-type moment, collision trim |
-| `checks/run_all.py` | runs the four scripts |
+| `checks/check_05_variational_tilt.py` | Stage 2: Hall width, KL surrogate, radius/KL cancellation |
+| `checks/check_06_word_cell_barrier.py` | Stage 2: \(C_5\)-free Hall barrier, twin cell, indicator KKT |
+| `checks/run_all.py` | runs the six scripts |
 
 The checkers certify arithmetic, finite witnesses, and local native/ordinary comparisons. They do not search for a hard original optimizer and they do not test general EH.
