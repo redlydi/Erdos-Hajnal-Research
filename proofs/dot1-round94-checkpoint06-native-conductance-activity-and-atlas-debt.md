@@ -1,0 +1,40 @@
+# DOT-1 R94 CP06 — full original native conductance, active rank floor and true conflict atlas debt
+
+PROVEN original LOG comparisons; not local pinned-edge closure. Apex/bypass/Hall lanes and root. Fresh Dot2 R79 CP05 29fb86e91d26182ae45aabcdf5a33ab51b64ede6 (both-flips parity/tight cut), CP04 579f2eeb (binary critical gadget), CP03 66665360 (active predecessor), CP02 a4c665ff (clipped activity); Dot3 R191 7d4b0103; Astra d4c0d12, Grok 02608ab. CP05 actual same-history failure; CP03/04 relative contraction; R93 diffuse debt. No owner substitution.
+
+## 1. Global old native conductance from exact local true packet gains
+
+Partition real V into k>=2 disjoint nonempty proper physical stocks C_i, weights q_i=m(C_i), true conditional mu_i. Let g_i be maximum of E_mu_i log(a_i/u) over actual feasible stable prices a_i in C_i. This is merely true local log-gain computation within exact R35(2), not substituting new owner. From original proper comparisons with y_i≤1/(p q_i), old activity cancels, so Σ q_i g_i≤t H(q)−η. Thus log Σ e^-g_i≥H(q)−Σ q_i g_i≥(1−t)H(q)+η.
+
+For each actual optimal a_i the stable witness stationarity law has true inclusion mu_i(x)/a_i(x); let R_x=u_x/a_i(x). E_mu_i R≤1 (old stable budget) and E log R=−g_i. Thin each physical independent packet independently with retention min(1,L/R_x). Its expected old rank≥exp(−g_i−1/(eL)) by Jensen since log^+(R/L)≤R/(eL), and weighted inclusion≤L mu_i(x). Combine genuine independent packets across disjoint stocks, delete cheaper OLD-u endpoint on every actual red cross conflict, once per physical label. Expected old deletion ≤L² times exact cross relative native area N_rel=Σ_{i<j} Σ_{xy+}mu_i(x)mu_j(y)/max(u_x,u_y). Global actual rank≤1 yields
+ N_rel ≥ L^-2 [ exp((1−t)H(q)+η−1/(eL))−1 ].    (94.6.1)
+Same for blue with old v and local clique gains. No old uniform rank floor or ancient price assumptions beyond true R35. In particular any real full partition into many equal microscopic classes has exponentially-in-entropy total normalized native cross bill even in ultra-deep cold. Does NOT control ordinary cross area or force required named donor.
+
+For nearwhole T=V\F, w=1−f, use normalized weights q_i=m(C_i)/w and same local priors. Exact old activity average gives Σq_i g_i≤tH(q)+t ln1/w+xi(pi(F)−f)/w−η, latter ≤ tH(q)+O(t f(1+ln1/f))−η by actual R65 proper bound on pi(F). Hence (94.6.1) with that small error subtracted in exponent. Any two genuine sides of polynomial old width separated after sufficiently tiny actual F must have polynomial ABSOLUTE native cross area (multiply by old widths); choose L polynomial after widths and f sufficiently deep. Valid even when original K is tiny.
+
+## 2. Actual native path routing and a genuine triangle-free seam obstruction
+
+For actual two endpoint priors rho_A,rho_B≤D m, D=p^B, choose τ=p^-C after fixed ε=p^-a,D. Network split each vertex into in/out with vertex arc cap m, add native red arcs x_out→y_in cap m_xm_y/max(u_x,u_y), and source/sink τ rho_A,τ rho_B. Positive cut with value<τ(1−ε) may be made monotone: if out source-side but in sink-side move in to source-side (only reduces incoming cut arcs). Thus real separator F with split vertices, and genuine sides L,R of remainder. Cut bills τrho_A(R)+τρho_B(L)+m(F)+actual red native area(L,R), so m(F)≤τ, rho_A(L),rho_B(R)≥ε−Dτ, widths≥ε/(2D). By §1 polynomial native area between L,R >τ for sufficiently deep C, contradiction. Actual finite path decomposition owes mass ≥τ(1−ε), vertex capacities imply mean length ≤1/[τ(1−ε)], so polynomial truncation possible. Does not imply a prescribed direct edge or fixed-length induced path, no hidden substitution of paths.
+
+If for actual broad two sides A,B every cross red neighborhood N(z)∩A (z∈B) is a TRUE stable set, then cross old native absolute area ≤K^-2 M^(1−2s), superpoly tiny: on genuine stable C, sum_C u≤1 and u≥K m^s imply sum_C m^s≤K^-1; also m/u≤K^-1 m^(1−s)≤K^-1 M^(1−2s)m^s. Sum over z using denominator≥u_x. This contradicts §1 for nearwhole broad partition. Exact actual absence of all A-A-B triangles therefore impossible there. Measured ordinary cross-donor redraw failure CP06 is FAR weaker, not support-wide triangle absence; no inference to this branch.
+
+## 3. Activity-sensitive original rank floor and conditional Hall entropy invoice
+
+Direct CP05 at true conditional mu_S on actual diffuse S, using old u/alpha(S),v/omega(S), Euler (1), yields
+ alpha(S)omega(S) >= K exp(eta+d/lambda−o) m(S)^s exp(xi pi(S)/m(S)).
+Always preserve actual pi. Dot2 R79 CP02 stronger: choose z_x=(uv)^(1/s), Z_c(S)=Σ min(z_x,c), true Gibbs prior rho_x=min(z_x,c)/Z_c. If c/Z_c≤exp(-A xi/s²), CP05 yields alpha omega≥exp(d/lambda−o) Z_c^s. In particular choose clip c=K^(1/s) M_S e^C, C=ln(m(S)/M_S)−A xi/s²≥0. Since Z_c≥K^(1/s)m(S), diffuse condition holds. Euler gives
+ alpha omega≥K exp(d/lambda−o) [m(S) E_{mu_S} exp(min(eta/s+pθ/lambda, ln(M_S/m_x)+C))]^s
+ ≥K exp(d/lambda−o) [m(S) E exp(min(eta/s+pθ/lambda,C))]^s.
+Thus high actual activity quantile can boost source rank removed by native Hall failure. NOT all activity high, average pθ=1; no automatic constant boost.
+
+For any real same-history target prior rho_h≤p^B m^(1-bs), fixed k actual source priors sigma_{i,h}≤p^L m off target, run actual R35 Thm2 greedy allocation with columns ell rho_h(x), arcs sigma rho_h/max u (rho_h(x)≤u_x late by tiny original atom floor). Failed classes assignments on actual target as usual; residual source LP bounds alpha(E_i) and hence its true G_i≥b_L−o independent of target prior (old actual stable witness on E_i). Target history classes of conditional mass ≥p^-C have diffuse true priors automatically since original hard M and CP03 sP≥c0; CP05 supports actual average budget
+ Σ P(h) w_{i,h} G_i <= s[D(rhobar||m)+I(H;X)+E_h H(w_h)]
+       +xi P+xi(1−p E_rhobar θ)−η
+       −Σ P(h)w_{i,h} max{xi ln1/y_i,d/lambda}+o(1).
+Here partition of ALL target mass includes reserved remainder with proper true zero-or-positive gain, and omit added d/lambda on genuinely tiny classes (total O(k p^-C)). This is exact conditional KL chain, old active mass averaged once. Cannot assume I(H;X)=O(P), or activity quantile large, or ignore remainder support. If source priors measured boosted rank and budget reverse strict, common columns forced; deep cold still possible. 
+
+## 4. Overlapping actual pure-cut atlas: entropy ledger
+
+Take any tag law Z, each true Z has disjoint pairwise anticomplete cells C_Zj, weights q_Zj, actual conditional rho_Zj, global label mixture nu. Define D(ρ)=-max feasible true E log(ab) (sum of two old rank log optima at that actual prior). Use actual local optimal stable witness J_j for each cell. Choose independently all J_j, combine entire union (truly stable since all cells anticomplete). Generate j~q_Z and then X via its local conditional weighted inclusion channel from J_j. Exact Nish Nash channel gives H(X|all J,Z)=H(q_Z)+Σq D_s(rho_Zj) (each chosen witness normalized actual price). Thus H(X|combined stable witness)≥that. For clique choose local actual clique only from sampled cell; H(X|clique)≥Σq D_c. Graph entropy dual: D_s(ν)=max actual stable-witness law conditional entropy H(X|I), similarly clique, so D(ν)≥E D(rho_Zj)+E H(q_Z). This is a true lower bound across OVERLAPPING histories, not adding rank on different carriers. If each conditional CP05 diffuse, entropy chain H(ν)=E H(rho_Zj)+E H(q_Z)+I(X;Z) yields
+ D(ν)−sH(ν) ≥ d/lambda+(1−s)E H(q_Z)−s I(X;Z)−o(1).
+Mirror red case via clique union. In nearfull exact ν=m, original full optimizer D(m)−sH(m)=xi P−η, so contradiction if side entropy>(xi P−eta−d/lambda+sI)/(1−s). This only needs exp(O(xi P+sI)) truly compatible branches (subpower p if sI small), not necessarily p^constant, a promising target. CP04 R79 genuine binary lex prefix gadget yields 2^k branches with k ln2 entropy but pays depth; fixed predecessor recurrence doesn't guarantee cheap tag info. A low mutual info single randomly chosen tag does NOT control entire guard dictionary conflict entropy. Strict Overlap OPEN.
