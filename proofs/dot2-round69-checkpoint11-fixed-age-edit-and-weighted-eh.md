@@ -1,0 +1,19 @@
+# R69 CP11 — fixed-age edit barrier and quantitative weighted EH equivalence
+
+PARTIAL/OBSTRUCTION. Counter proof, checked root. These clarify which countermodels would genuinely matter; no claimed fixed-H hard optimizer counterexample.
+
+## 1. Bounded-clique edit stability of fixed exclusion and small homogeneous rank
+Fix H and integer r>=2. There exists fixed J(H,r) with the following property: if G0 is induced-H-free and the edge difference graph D=G xor G0 is K_r-free, then G is induced-J-free. In addition
+ max(alpha(G),omega(G)) <= C_r max(alpha(G0),omega(G0))^(r-1).
+Proof of fixed age: choose finite ordered graph F containing induced H,K_r,bar K_r. The finite structural Ramsey theorem for ordered graphs (Nešetřil–Rödl, see Hubička–Nešetřil arXiv:1606.07979, finite ordered relational Ramsey case) applied twice, to the ordered two-vertex edge and two-vertex nonedge, gives an ordered finite J such that every 2-coloring of its pairs has an induced ordered copy F with all F-edges one color and all F-nonedges one color. To see the iteration, take an intermediate L homogeneous for the nonedges with F as target, then J homogeneous for edges with L as target; inside monochromatic-edge L restrict to the monochromatic-nonedge F. If unordered G contains J, transport J order and color each pair changed/unchanged. If all F-edges changed, D contains K_r; if all F-nonedges changed, D similarly contains a K_r on the independent r-set. Both impossible. So entire F unchanged, yielding H in G0. For rank bound, homogeneous S of G has a D-independent subset of size >=c_r |S|^(1/(r-1)), by ordinary Ramsey R(r,k)<=binom(r+k-2,r-1); any such subset is homogeneous in G0. Absorb small sizes in constants.
+
+Consequence: conditional on an EH-failing fixed-age graph sequence, bounded-clique protected edits preserve both fixed exclusion (possibly different fixed J) and subpolynomial homogeneous rank. But no claim that minimum positive induced support after editing retains the protected banks, or that the full original R35 optimizer survives. This is precisely why pure fixed-H assumptions and sparse edit counts alone may not exclude the old token shadow pattern.
+
+## 2. Quantitative equivalence of weighted EH and cardinal EH, hereditary classes
+Suppose any hereditary class has cardinal EH exponent delta>0. For any actual feasible stable/clique weights u,v let z_x=u_x v_x. Both weights <=1. Any tail {z>=q} has both ranks <=1/q (each u,v>=q), thus size <=q^(-1/delta). For distinct x,y, z_x+z_y<=1 by actual adjacency bit: one of u- or v-price sums <=1. Choose integer k>=max(2/delta,1/delta+2). Layer cake over z<=b gives
+ sum_{z<=b} z^k <= k/(k-1/delta) b^(k-1/delta) <=2 b^(k-1/delta).
+If maximum z<=1/2, sum <=1. Otherwise unique z_*>1/2 and all others <=1-z_*, so sumothers<=2(1-z_*)^(k-1/delta)<=1-z_*; z_*^k<=z_* bounds total <=1. Therefore sum_x (u_x v_x)^k<=1. Logsum/Gibbs inequality yields H(rho)+k E_rho log(uv)<=0 for EVERY prior. Conversely that power sum bound for all feasible weights yields |G|<=(alpha(G)omega(G))^k by uniform prices. Since y>=maxatom>=exp(-H(rho)), R35 score is <= (s+xi)H(rho)+E log(uv)<=0 for t<=1/k.
+
+Hence no fixed-age class with a proved EH exponent can contain even a positive R35 optimizer at arbitrarily small t. Finite C5/P4/etc token fixtures cannot refute full hard hypotheses simply by matching one optimizer identity. This equivalence does not provide an exponent for arbitrary H and is not circularly used as an upper bound on unknown bad H.
+
+CP01 erratum/extension: a literal nontrivial module A with m(A)>1/p has no exterior sparse neighbor by the old row cap. Thus it is anticomplete to its exterior, and R68 exact separation entropy test gives eta<=-(1-t)h_bin(m(A))<0. Together CP01 small-module compression excludes ALL exact nontrivial modules of original owner (a<1 and |A|>=2), as earlier R23 prime normalization already established. No new claim of exact primeness beyond that.
