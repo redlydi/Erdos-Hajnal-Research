@@ -107,3 +107,14 @@ Take $A=p^{2e_j}$. For j positive the bound is $O_h(p^{-e_j+(2k+2)\delta+o(1)})=
 Next test whether the large forbidden price can be absorbed by a second, stronger cut on the tree demands. The unchanged native caps alone have not yet ruled out this event.
 
 Research inputs (snapshot): Dot1 25959c0695e9629d0d63e0ba7841588c6ee2fe3a, Dot2 c55babbb21dccf959f87891b66cedc0208049362, Dot3 7484cb34575b7d2bb9fa19a239328b3cbdad8df4, Grok 02608ab3b22116892de8d1c510f055d47477b3f9.
+
+
+## 9. Checkpoint 10. Broad roles and a simultaneous two-price test
+
+In §7 assume every starting unary is bounded by $p^a m$ with $a+k\delta<1$. Then the forest conclusion holds **without any price condition**, including forests with both kinds of steps. Indeed final unary domination is $D=p^{a+k\delta+o(1)}$. Every independent pair sees an edge with probability at most $D/p=o(1)$ by the original sparse radius. Thus no nonedge is marked. For any nonedge step use the independent product coupling and flag its edges (cost at most $D/p$). Every forbidden chord is now an edge. A path containing a product step has independent endpoints before flag restrictions, so costs at most $D/p$. Otherwise all steps use u and §7 applies. The same proof requires only one broad endpoint for each pair, hence permits **one arbitrary polynomially concentrated role**. For this variant take the maximum fixed domination exponent over all roles in §5 and use the broad endpoint on each pair to estimate edge probability. No change of optimizer is involved.
+
+For arbitrary polynomial domination run §7 also testing caps with price $c_i=\max(u_i,v_i)$ for each sign, in the same loop with $k'=2h(h-1)$ replacing k everywhere. At a native cut mark its c version too if necessary, since its raw sum is smaller. Count both marks in j. A jump by two only strengthens the scale separation, since the total number of restrictions is at most the number of marks. All estimates in §7 apply individually to these caps, using identical histories. A forest with c-unmarked steps controls every native marked forbidden chord by §7, since c dominates either price. More generally one c step controls any forbidden chord whose larger endpoint price is at the incident path endpoint of that step, by §8. The extra c marks need not be native marks, so a prescribed native tree may fail this test.
+
+Remaining step. For narrow roles decide whether the loss of tree steps can actually happen after the simultaneous §5 minimization, and distinguish loss of transport from failure of full R35 optimality. For broad roles the availability of the right tree and the treatment of cyclic demands remain open.
+
+Research inputs (snapshot): Dot1 25959c0695e9629d0d63e0ba7841588c6ee2fe3a, Dot2 c55babbb21dccf959f87891b66cedc0208049362, Dot3 7484cb34575b7d2bb9fa19a239328b3cbdad8df4, Grok 02608ab3b22116892de8d1c510f055d47477b3f9.
