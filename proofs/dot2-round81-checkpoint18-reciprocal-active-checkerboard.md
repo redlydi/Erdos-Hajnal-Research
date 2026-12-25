@@ -1,0 +1,27 @@
+# R81 CP18 — original-rank veto for reciprocal active checkerboards
+
+PARTIAL, actual target-specific predecessor motifs. Same original u,v,m and original sparse red orientation 1/p, no edited graph. Assume a fixed EH-certified J with a designated BLUE pair, and let B be active literal BLUE pairs occurring as designated endpoints in an actual induced J. Its independence stocks are J-free. For f_x=u_xv_x, threshold f_x>=a implies both prices >=a (u,v<=1), homogeneous cardinal <=1/a, hence J-free threshold cardinal <=a^(-1/delta_J). Layer cake gives sum f_x^k<=C for a constant k>1/delta_J. Thus a_x=f_x^k/C is a valid active-B-independent price (increase C to >=1). For sampled subgraphs use active relation only if the witness is wholly in sample; active-independent still J-free by same argument.
+
+## Actual motif witnesses and common endpoint law
+
+Sample old labels independently with inclusion r=m^(1-B0s), beta_x=m_x/r_x. E sum_sample beta=1, variance<=max beta. On good samples total W<=2, run the common-row native LP for ordinary red and sampled active BLUE, with row d<=beta and pair caps L beta_x beta_y/max(u_x,u_y) or L beta_x beta_y/max(a_x,a_y), respectively. For fixed error delta choose L>16/delta² and B0 sufficiently large in hard M regime that max beta/w<=delta/4 for each price w; this uses original floors u,v>=K m^s and f>=K²m^(2s).
+
+Here is the quantitative slack argument: if optimal common row mass<W-delta, slack stock has beta mass>=delta. The unsaturated incidence cones on that stock for the two relations must be disjoint after normalization (otherwise simultaneously increment equal rows). A separating linear functional partitions the slack stock into two halves (signs of functional; ties assigned consistently); on one half of beta mass t>=delta/2 all actual relevant-sign edges are saturated. Activate its labels independently with probability 2 beta_x/(t w_x)<=1. Expected w-weight is 2. Delete lower-price endpoint of every forbidden pair to get relation-independent stock of price <=1. Thus expected deletion cost >=1 implies ordered native area sum beta_x beta_y/max(w_x,w_y)>=t²/2>=delta²/8. Saturation would use mass >2, contradiction. Therefore common d has mass>=W-delta. Average over good samples; Chebyshev and Cauchy bound bad contribution by o(1) from max beta. Exact common endpoint b<=m, mass>=1-O(delta); genuine pair laws capped by L m_xm_y/max(old price). Each sampled active pair is equipped with ONE actual J witness in sample. Averaging the per-sample cap with the event all designated labels are sampled gives face with endpoints x,y and retained guards F cap L m_xm_y/max(a_x,a_y) product_{z in F} r_z. One-endpoint face cap m_x product r_z (row cap), guard-only face <=2 product r_z (W bound). No equality edges. This constructs real predecessor witness law, not yet a shared history for two distinct active pairs.
+
+## If reciprocal active BLUE checkerboard missing
+
+Suppose no literal alternating four-cycle with BOTH blue edges active (diagonals unrestricted). Choose actual old saturated red clique C0. Every active-blue neighbor lies outside C0. For two distinct roots x,x' in C0, each pair of distinct respective active-blue neighbors has literal BLUE between them: otherwise red root edge plus red neighbor edge gives the forbidden alternating checkerboard. Multi-neighbor stock O (active to >=2 clique roots) is stable, since any two distinct y,z in O allow distinct respective roots. All four labels distinct. Thus sum_O u<=1 and old floor gives
+sum_O m_y^(1-2ks) <= K^-1 M^(1-(2k+1)s)
+for late s. On good roots b_x>=m_x/2, active conditional pair cap <=2L m_y/a_y, so mass lost to O <=2LC K^(-2k-1) M^(1-(2k+1)s), <=1/2 in hard M regime. Outside O private active neighbor stocks D_x are disjoint and mutually blue. Their m-mass >=a_x/(4L), by conditional cap <=2L m_y/a_x. Since their weighted stable ranks sum <=1, old floor alpha_u(D)>=K m(D)^s gives
+sum_{x in C0 good} f_x^(ks) <= K^-1(4LC)^s.
+Average old saturated red clique law, inclusion m_x/v_x, obtaining the original-price necessary test
+sum_good m_x u_x^(ks) v_x^(ks-1) <= K^-1(4LC)^s.
+Mirror for reciprocal active RED uses old stable packets and reverses the roles of u and v.
+
+## Strict global consequence across two orientations
+
+If an EH-certified J has both a designated blue and a designated red pair, construct each of the above laws separately. If BOTH orientations of reciprocal active checkerboard were absent, intersect their good-root stocks (old mass >=1-O(delta)), and apply Cauchy to the two inequalities:
+E_{m|good unnormalized} f^(ks-1/2) <= K^-1(4LC)^s=p^o(1)
+in the original hard regime. For ks<=1/4, mass of f<p^-1/2 there is <=p^-1/8+o(1) in exponent notation (precisely p^(-1/8+o(1))). Hence old mass >=1/2 has u>=f>=p^-1/2. Greedy independent extraction removes closed-neighborhood old mass <=1/p+M<=2/p each step, yielding at least floor(p/4) actual labels and stable u-rank >=floor(p/4) p^-1/2>1. Contradiction.
+
+Thus at least ONE orientation has a literal reciprocal active checkerboard with actual J witness completions at its two active edges. This is a true original-rank contradiction for simultaneous absence of the two orientations, not a proof of either designated orientation, a common frozen witness history, or arbitrary induced H. All collision cases checked above. Dependencies CP01, R79 common-row LP, R35 full original normalization, Astra CP13. 
