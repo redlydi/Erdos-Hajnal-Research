@@ -1,0 +1,22 @@
+# R69 CP10 — fixed-age diffuse score gap and literal quotient shielding
+
+PARTIAL. Counter + root synthesis. R35 exact proper support comparisons, R69 CP01–02. Use Chudnovsky–Scott–Seymour–Spirkl, Strengthening Rödl's theorem (arXiv:2105.07370, bounded partition into epsilon-restricted graphs for fixed forbidden graph).
+
+For fixed forbidden H, append one private leaf to every vertex to get H+. Distinct nonadjacent H+ vertices cannot be false twins (the original vertices have distinct private leaves; leaves have distinct neighbors; a leaf and a nonadjacent original have different private-neighbor structure). Thus the graph obtained by blowing up each actual vertex of an H-free graph into independent clones is H+-free: an induced H+ has injective projection, hence would give H. This observation allows rational weighted priors to be handled by the bounded Rödl partition theorem, without pretending that arbitrary substitutions preserve H-freeness.
+
+Let A be an actual proper nonempty support with prior rho and largest atom M_rho; feasible local OLD-price-reranked pair a,b. Define Z(A,rho)=sH(rho)+E log(ab). For fixed epsilon in (0,1/2), choose N=N(H+,epsilon) by bounded partition. Rational clone counts realize rho; project the bounded partition to real stochastic tags T on labels, with masses d_j. Each tag with d_j>=M_rho/epsilon has max conditional atom<=epsilon, and one sparse open row orientation <=epsilon. Indeed that tag was epsilon-restricted on clones; projection discards same-label pairs and can only reduce the relevant open row bound. Total discarded tag mass <=N M_rho/epsilon. Real priors follow by rational approximation and compactness of the finite tag mixtures (including their sparse signs). Every tag support remains actual subset of A, hence proper; full R35 comparison gives Z_j<=xi log y_j<=0, with y_j<=epsilon for good tags. Entropy chain yields
+ Z(A,rho) = sum_j d_j Z_j+s I(label;T)
+ <= s log N+xi (1-N M_rho/epsilon)_+ log epsilon.
+Uniformly for diffuse M_rho->0 and s/xi->0, for every fixed c, eventually Z<=-c xi. This applies to any true feasible local price pair, not just a scalar old-rank comparison.
+
+## Approximate literal module shield
+Let A be real |A|>=2, mass a<=y=1/p; let E disjoint exceptional exterior, mass e<1-a. Suppose every actual label outside A union E is either complete or anticomplete to A with a uniform genuine bit. Collapse A to any real representative on Q=(V\(A union E)) union {rep}; give rep prior a/(1-e), outside priors old normalized by 1-e; rep prices r_A=alpha_u(A),c_A=omega_v(A), other prices old. Feasible on Q by exact actual signs (weighted packet replaced by old maximizing rank). Radius y_Q<=y/(1-e); for exterior rows uniform A edges counted exactly, rep atom <=y/(1-e), sparse row to exterior <=y/(1-e). Let Z_A be unpenalized old local objective with prior m_A and prices u/r_A,v/c_A, Z_E with restricted old prices and prior m_E. Exact entropy+log split
+ Z_V=s h_bin(e)+(1-e)Z_Q+a Z_A+e Z_E.
+Proper comparisons Z_Q<=xi(log y-log(1-e)), Z_E<=xi(log y-log e) yield
+ eta<=t h_bin(e)+a Z_A.
+For diffuse normalized A, previous bound yields eta+a c xi<=t h_bin(e) for every fixed c eventually. Thus not merely e>0: e log(1/e)/a must diverge (since s/xi->0). If e=0 exact nontrivial module excluded. For a>y, every retained exterior label must be anticomplete to A (sparse row radius). A nonvacuous pure split can be priced separately; no claim when one retained side disappears.
+
+## Sparse support quotient needs no purity
+Partition full original owner into actual banks, mass a_i, at least two nonempty parts. Q has an edge iff ANY actual sparse edge between banks exists, q_i=a_i+sum_{j~i}a_j, r_i=alpha_u(B_i). Independent Exp(a_i) clocks give literal stable collection of local minima in Q with inclusion a_i/q_i. Combining maximizing actual old stable packets shows sum a_i r_i/q_i<=1, hence sum a_i log r_i<=sum a_i log q_i by Jensen. Old score decomposition and proper support comparisons (y_i<=y/a_i, old clique rank<=1) yield eta<=t H(a)+sum a_i log q_i. In equal T-bank case max support degree Delta must satisfy Delta+1>T^(1-t). This excludes sparse shielding by a low-degree actual quotient, not dense erroneous quotients.
+
+The approximation and sparse-support tests use no double paid packet or new forbidden graph assumption on an abstract quotient. Remaining: force one of these low-error literal module/quotient certificates from actual cyclic incompatibility. Enormous native error concentration on tiny exterior atoms may evade both.
