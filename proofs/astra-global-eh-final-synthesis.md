@@ -76,3 +76,19 @@ $$
 =qt z(1+\log(1/z))\le qt a(1+\log(1/a)).
 $$
 The final function is increasing even though $\phi$ need not be. Thus $m\{u\ge x\}\le\exp(1-(1-q)(x+\eta)/(qt))$ for $x\ge0$. Layer cake on $[0,D]$ for any density bounded by D and the same concavity give $E_\sigma(u+\eta)\le qt(1+\log D)/(1-q)$.
+
+## 7. Physical quotient and forest embedding at separated scales
+
+Fix h disjoint actual banks, a probability f on their tuple histories with unaries at most $p^{O(1)}m$, $p\to\infty,t\to0$. Fix $\epsilon>0$, $k=h(h-1)$, $e_j=\epsilon 4^{-j}$ for $0\le j\le k$, and $\delta=e_k/(16(k+1))$. Restrict first to one of the $2^h$ unary price order types of largest mass. Native arcs have caps $\sigma(x)\tau(y)/\max(w_x,w_y)$ on true literal pairs with current unaries as endpoint caps.
+
+Initially and after each marking perform §5 with $d=\sqrt{ht}$. At stage j with j marked literals, if any unmarked literal has flow at most $p^{-e_j}$ on the marginal pair of any common subevent of conditional mass at least $p^{-\delta}$, restrict to that subevent. Take a minimum cut, keeping tags with endpoints on the source-side left and sink-side right. Removed probability is at most $p^{-e_j}$ by the unary cut terms. The raw sum of arc capacities across the retained rectangle is at most $p^{-e_j}$ before this trimming. Mark the literal and repeat.
+
+There are at most k markings. Each §5 step retains $p^{-o(1)}$ by its explicit bound, inductively since current unary domination stays polynomial. Final mass is at least $p^{-k\delta-o(1)}$. If the process ends at j, every marked literal has final raw sum at most
+$p^{-4e_j+2k\delta+o(1)}$
+by conditioning both unaries. Independent representatives simultaneously avoid all marked literals with probability $1-o(1)$ since prices are at most one. This produces a real H-free quotient whenever the host is H-free. Opposite literals cannot both be marked.
+
+Every unmarked literal admits a flow of mass at least $1-p^{-\delta}$ with arc caps multiplied by $L=p^{e_j+2\delta}$. Otherwise a cut of smaller value has retained rectangle X,Y with unary mass sum greater than $1+p^{-\delta}$. Their common tag event has probability $r>p^{-\delta}$. By termination raw capacity there exceeds $r^2p^{-e_j}$, contradicting the inflated cut.
+
+**Embedding consequence.** Prescribe a complete pattern. Suppose a spanning forest of unmarked desired literals is chosen. Every other pair must have its undesired literal marked. For such a pair in the same component require that at either endpoint the incident path edge uses a conflict price at least the marked literal's price there. Then the pattern occurs for sufficiently large p.
+
+Indeed complete each flow to a coupling by pairing its residual marginals, flagging the added mass. Glue by conditional sampling down each tree, independently across components. Flags cost at most $(h-1)p^{-\delta}$. Along a path with no flags the endpoint joint sublaw is bounded by $L\sigma(x)\tau(y)/w_x$ from its first edge: later substochastic transitions send each reference marginal to at most the next. Reversing gives the denominator $w_y$ too. Thus each forbidden chord costs at most L times its raw sum, which tends to zero. Across components independence suffices. A union bound proves the assertion. Mixed endpoint prices or cycles of genuinely unmarked demands remain a gap.
