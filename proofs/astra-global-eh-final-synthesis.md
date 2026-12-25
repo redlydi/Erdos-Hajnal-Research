@@ -92,3 +92,18 @@ Every unmarked literal admits a flow of mass at least $1-p^{-\delta}$ with arc c
 **Embedding consequence.** Prescribe a complete pattern. Suppose a spanning forest of unmarked desired literals is chosen. Every other pair must have its undesired literal marked. For such a pair in the same component require that at either endpoint the incident path edge uses a conflict price at least the marked literal's price there. Then the pattern occurs for sufficiently large p.
 
 Indeed complete each flow to a coupling by pairing its residual marginals, flagging the added mass. Glue by conditional sampling down each tree, independently across components. Flags cost at most $(h-1)p^{-\delta}$. Along a path with no flags the endpoint joint sublaw is bounded by $L\sigma(x)\tau(y)/w_x$ from its first edge: later substochastic transitions send each reference marginal to at most the next. Reversing gives the denominator $w_y$ too. Thus each forbidden chord costs at most L times its raw sum, which tends to zero. Across components independence suffices. A union bound proves the assertion. Mixed endpoint prices or cycles of genuinely unmarked demands remain a gap.
+
+
+## 8. Checkpoint 09. A path test without endpoint ordering
+
+Assume §7, on the very same final unaries. Write $a_e$ for the maximum of the two realized conflict prices on tree edge e, and b for the corresponding maximum for the forbidden chord xy. Let R be its marked raw sum. On a path of length l, for any A positive,
+$$
+\Pr(\text{forbidden xy, path unflagged},\ b\le A\max_e a_e)\le l L A R.
+$$
+Indeed fix the two endpoint values first. For each witness edge e delete it and sample the two rooted halves independently from their reference laws, using the original tree transitions outwards (reverse conditionals exist on positive marginals). On the event $a_e\ge b/A$ the unflagged bridge density relative to this split experiment is at most $LA/b$ by the arc cap. All other flag restrictions can be dropped. Under the split experiment the fixed endpoints have product mass. Sum over witnesses and forbidden endpoint values. This uses the substochastic transport principle of Dot2 R67 bd4718e and needs no uniform price bins.
+
+Take $A=p^{2e_j}$. For j positive the bound is $O_h(p^{-e_j+(2k+2)\delta+o(1)})=o(1)$; for j zero there are no marked chords. Consequently, in a pattern-free host satisfying the combinatorial forest hypotheses of §7, with probability $1-o(1)$ some forbidden intra-tree chord actually occurs with **every** path price below $b/A$. This follows by the flag and cross-component bounds of §7. It is an obstruction on one common law, including arbitrary correlations of the starting histories. It does not force the large price to occur at a predetermined role.
+
+Next test whether the large forbidden price can be absorbed by a second, stronger cut on the tree demands. The unchanged native caps alone have not yet ruled out this event.
+
+Research inputs (snapshot): Dot1 25959c0695e9629d0d63e0ba7841588c6ee2fe3a, Dot2 c55babbb21dccf959f87891b66cedc0208049362, Dot3 7484cb34575b7d2bb9fa19a239328b3cbdad8df4, Grok 02608ab3b22116892de8d1c510f055d47477b3f9.
