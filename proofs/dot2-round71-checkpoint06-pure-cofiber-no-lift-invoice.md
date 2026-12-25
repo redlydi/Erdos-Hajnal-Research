@@ -1,0 +1,25 @@
+# R71 CP06 — arbitrary relaxed-lift failure gives exact pure physical cofiber invoice
+
+PROVEN necessary original-price information barrier for arbitrary EH-certified index Q. Glue + root. Actual relaxed lift definition R22 (z_i z_j=z_i b_j=Q_ij for i≠j, apex opposite on two layers, own and b-b free). No assumption arbitrary H EH. Does not close information budget in hard regime.
+
+## Twin-free reduction
+Take Q*=Q[P4,...,P4], EH-certified by standard EH substitution (Q and P4 certified). Q* has no twins: within P4 no pair shares all external-to-pair internal incidences; between different modules, if cross bit red choose nonneighbor of first role in its own P4, if blue choose its neighbor. Each role has both internal neighbor and nonneighbor. An actual relaxed lift Q* restricts to one index per original Q module, giving literal relaxed lift Q with all signs and no b-b assumption. Thus to find lift for Q it suffices to find it for Q*, and no extra universal-vertex exception. Complement Q* also twin-free, no universal or isolated role.
+
+## Pure no-lift consequence on actual positive-apex records
+CP12 (or Dot3 R184) on a true positive active port yields genuine polynomial-mass law on actual (w,z_1,...,z_h), w positive to all, z induces Q*, all-face atom-power bounds. Fix an actual realized record and role i. Freeze actual Y=Z_{−i}, let C_i(Y) be real labels outside Y matching exactly row Q*_i against Y (own omitted), with z_i in C_i. w is not in C_i because sees all Y but Q*_i has a nonneighbor. If EVERY C_i has some b_i outside N[w], choose such actual b_i. Each different b_i automatic distinct: a single external label realizing roles i,j would give identical Q* rows on all common other roles, i,j twins. All b_i distinct from every z_j (w sees z_j, misses b_i) and w. All required off-diagonal z_i-b_j actual, so literal relaxed positive lift exists. Therefore failure of lift Q* forces on EACH actual positive-apex core record at least one i with
+ C_i(Y) ⊂ N(w)
+EXACT, no approximate errors or cardinal exception. Select such i deterministically. This is a true universal whole-cofiber cut tied to SAME actual history, not separate donors.
+
+Normalize original genuine record sublaw; define Tag=(i,Y), Bit uniform selecting actual label X=w or X=z_i. Conditional on Tag, supports W (of w) and C (of z_i) are disjoint, and every actual cross pair RED because any allowed w is complete to the SAME frozen C_i(Y). True complete cut, including w self exclusion above. Aggregate physical prior ρ≤D m for polynomial D because original normalized record unary caps and finite arity. Conditional tag supports may be microscopic.
+
+## Exact original two-price invoice
+Let Φ(σ)=max_{u',v' globally feasible on original physical support} E_σ log(u'v') (as usual restriction with zeros via limiting extension if needed). For fixed Tag, fair prior σ=(σ_W+σ_C)/2 on disjoint complete pair, exact weighted rank separation gives
+ (Φ(σ_W)+Φ(σ_C))/2 − Φ(σ)=log 2.
+Indeed stable packets cannot meet both arms, stable prices combine without scaling across arms. Clique packets can join arbitrary clique witnesses across actual complete cut, so any feasible clique rank allocations r_W+r_C≤1, weighted log maximum at r_W=r_C=1/2, imposing precisely log2. Conversely scaled true conditional prices are feasible. Prices on unused labels may be zero then approached by a tiny feasible perturbation. Thus original price convexity for revealing Tag first yields
+ Δ:=E_Tag,Bit Φ(ρ_{Tag,Bit})−Φ(ρ)≥log2.
+No fictitious price comparison or nominal bits. Full original R35 global comparison (including full support) for each conditional label law σ gives sH(σ)+Φ(σ)≤η+ξ log y(σ). Original stationarity lower at parent (R69 CP13) gives sH(ρ)+Φ(ρ)≥η−ξ log p−ξ−s KL(ρ||m). Subtract/average:
+ log 2 ≤ Δ ≤ s I(X;Tag,Bit)+ξ E log(p y(ρ_{Tag,Bit}))+ξ+s KL(ρ||m).
+Hence, since y≤1 and KL≤log D, the explicit necessary bound log2≤s I + ξ log p +ξ+s logD. If known actual row leakage smaller, use exact expectation rather than log p. This avoids charging raw entropy of the potentially huge label tuple (only information on one actual selected endpoint and measured old radius matter). If both allowed lift orientations fail, apply to chosen orientation or complement; no proof of positive bill exceeding global budget in all regimes. If Q already twin-free with no universal role, no substitution needed.
+
+## Why this is not closure
+Even one genuine pure complete cut per frozen core history gives only constant log2 price gain; s I and/ or ξ logp may diverge in hard t logp regime. Cannot sum independent history invoices on the same label as if all survived jointly; need actual iterative channels or many simultaneously pure compatible banks with total old cost o(log #banks). Exact atom-power full face caps alone do not automatically bound I by o(1/s), e.g. role ages may leak. Dot3 R184 only supplies grade-selected conditional replay, not arbitrary blocked i or old-score shortcut. This is the first exact same-history pure no-lift certificate for arbitrary certified Q (after twin-free reduction), not full cyclic/relaxed-lift extraction.
