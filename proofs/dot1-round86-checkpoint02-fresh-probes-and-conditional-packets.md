@@ -1,0 +1,32 @@
+# DOT-1 R86 CHECKPOINT 02 — fresh-probe radius and original sublaw ledger; authentic conditional packet rank
+
+**PROVEN precise transfers and accounting; Strict Overlap OPEN.** Same R86 five HEADs CP01, R35 LOG only. Derived from actual R182.3 identity and R68 CP17, independently audited. No full common apex assumed.
+
+## 1. Localization on arbitrary old dominated subprobability
+Let exact original μ=m, actual source rπ≤m, 0<r≤1, any actual adaptive observation of SAME source X∼π. Terminal posteriors π_l. Add one residual tag distribution π_0=(m−rπ)/(1−r) (omit r=1). This combined actual channel has original marginal m, not newly chosen reference. Let Δ_j real sum of two price Jensen gaps at each internal source node, true child local fixed-prior trials; all nonnegative. By original R35 (2) on every terminal actual stock and residual (full tag omits eta), original activity cancels by barycenter, gains telescope. Thus
+r Σ_internal visit(j) Δ_j + η Pr(combined tag proper) ≤
+s[r E D(π_l||m)+(1−r)D(π_0||m)] + ξ[r E log(p y_l)+(1−r)log(p y_0)].
+We dropped nonnegative root D_price(π) and residual D_price(π_0), legitimate weakening. Since π_0≤m/(1−r), actual sparse radius≤1/[p(1−r)], and terminal prior density D_l=||π_l/m||∞ bounds D and radius, this gives
+**Σ visit Δ_j + η P_prop/r ≤ t[E log D_l+1]**,
+using (1−r)log1/(1−r)≤r. No label count, no separate reset at each stochastic history; actual atom age enters only measured terminal density/relative entropy and radius. This covers overlapping genuine source law, unlike CP17 disjoint actual partitions alone. For true higher-rank source one can retain D_price(π)≥0 as extra left debit. Use exact CP01 row leakage on combined channel for sharper radius.
+
+## 2. Independent fresh actual probe labels need no entropy-name charge
+At ANY actual root/history h, source X∼ρ_h, choose genuine physical probe b from actual β_h, independently of X conditional h. Observe a finite outcome i with any real physical stochastic kernel T(i|X,h,b), at most k_h possibilities each b (e.g. actual bit). Combined local channel K(b,i|z)=β_h(b)T(i|z,h,b). CP01 row envelope satisfies Λ_{b,i}≤β_h(b), hence L≤k_h. Also conditional I(X;b,i|h)=I(X;i|h,b)≤log k_h. Therefore incremental genuine price/radius ledger ≤s I+ξ log k_h (or measured stronger KL rebate), NO H(b) raw label cost. Can repeat genuine fresh independent probes conditional on old observed history, same actual source label X retained, with variable stopping; exact increments telescope and charge Σ visit mass times [s I_h+ξ log k_h]. For supplied fair disjoint cold binary repairs CPM R68 CP05 gives actual increment≥log2−Err, impossible indefinitely at actual root slack. This is valid for adaptive PROBE LAW chosen BEFORE observing current X; if probe chosen by e.g. actual adjacency to X, independence false. No theorem yet says true pinned strict failure permits enough such cold probe tests with adequate role mass.
+
+## 3. Economical real conditional Nash packets without old saturation assumption
+For source channel Z in §1 (full m combined or source + residual), choose each actual local fixed-prior Nash packet law on ν_Z, glue genuine packet J through SAME source actual label X with exact local posterior. CP05 exact original entropy identity yields
+D_price^w(Z) (relative to original old w) =
+I(X;Z|J)+ E D(P_X|J || w 1_J/w(J)) + E[-log w(J)]
+on full m combined. For nonfull source keep its actual global gain from original, or use local parent t and telescope. If actual required-sign cut on each cofiber cold, R178 / CP10 conditional rank replay with actual local t_Z and role I deterministic in X,Z gives
+I(I;J|Z) ≤ E Ψ(cold error)
+because replay remainder ZERO relative to immediate conditional Nash law. This does not pretend J is original saturated. Its aggregate original debt is paid by §1/CP01. If final true prior densities polynomial, aggregate old log price gain O_H(t log p)=o(log p), so except o(1) probability w(J)≥p^-C for any fixed sufficiently large C (Markov −log weight), and posterior log density with respect to w|J normalized≤C log p on 1−o(1) actual label/packet records (negative part KL bounded 1/e). This is a genuine old-rank lower and genuine same-packet co-membership receipt, but cap against original (m/w) not automatic. Cross-sign intrinsic information ≳H(m) (R85 CP07) still requires already supplied common pivot/incremental accounting. Most importantly, actual qx conditional posterior may have superpoly density and no measured cheap history; cannot invoke polynomial case blindly.
+
+## 4. Cross-only entropy ceiling: avoid counting same bank decomposition repeatedly
+Let fixed true partition B_i of actual root W, r_i=ρ(B_i), Φ_w(ρ)=max actual local log price expectation. For each B_i positive conditional define Φ_w^i. Define real interaction gap E_w(ρ)=Σ_i r_i Φ_w^i(ρ|i)−Φ_w(ρ). Then
+0≤E_w≤H(r).
+Restriction proves lower; genuine trial prices on B_i =r_i times local unit optima feasible on W since any actual w-compatible packet intersects each bank in an admissible packet. For arbitrary actual channel T, exact
+Δ_w = Σ_i r_i Δ_w^i(ρ|i,T)+E_w(ρ)−E_T E_w(ρ_T).
+Hence at ANY observation tree, telescope net cross-only term once; total cross-only net gain across both signs≤2 H(r)≤2log k, independently of subdivision resolution/time. The actual within-bank gains remain and may be large. This is a rigorous limit to claiming that a single interrole ordered trap (CP17) can be sliced arbitrarily deep to pay unlimited original rank gains: local cut gains beyond this must derive from WITHIN original banks or radius/slack. At literal uniform required-sign-empty bipartite cut, one old-price gap equals H(r) and opposite equals0, so binary gain consumes all interrole interaction. No transfer from interrole behavior to within-bank hardness.
+
+## 5. Current attack
+R85 CP09 fixed caps nearfull A-boundary row through x on each (q,b), mirror B. If we re-probe opposite marker independently conditional q BEFORE seeing actual a,y,x, ordinary y,x caps O(p^d)m let negative b-y,b-x guards cost O(p^{-1+d}) by original sparse rows, even if marker source density high (integrate fixed b against ordinary y/x). However x still not necessarily adjacent q or inside actual restored common W. Conditioning qx may be rare or zero; fresh-probe theorem does not pay it for free. Need actual target localization or cheap rank channel on its complement. Cross-only bound clarifies why simply refining already blocked marker orders cannot prove global contradiction. 
