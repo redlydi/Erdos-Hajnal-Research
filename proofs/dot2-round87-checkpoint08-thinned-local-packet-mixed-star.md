@@ -1,0 +1,25 @@
+# R87 CP08 — exact old packet income from local Nash thinning; mixed-star common apex with all faces
+
+**PROVEN.** Splitter lane + root audit. Stronger source-excluding star interface than R86 CP19 and R87 CP03 if donor-donor chords FREE (as original Astra strict-overlap J). Any fixed mixed-sign star on actual prescribed banks. Local packet sampler, true old u/v ranks and native tariffs, no independent-history resampling. Sync CP01; Dot-1 R101 e61fe338...; original R35 hereditary floor.
+
+Fix ONE actual history, q disjoint actual donor banks W_i with actual probabilities rho_i (arbitrarily tiny original widths), and one specified candidate apex bank disjoint from donors, actual probability tau<=B m on original labels, already satisfying all required fixed marker/guard signs. For arm i required sign red or blue, let w_i=u (red) or v (blue) original compatible price and a_i actual local log-optimal compatible price at rho_i (stable or clique respective). Define G_i=E_rho_i log(a_i/w_i)>=0. Choose K_i>=1, A_i=exp[-G_i-1/(e K_i)], r_i=A_i/2, zeta_i=r_i/2. Then there exists genuine joint star sublaw on SAME x and all actual donors y_i with mass at least
+   (prod_i A_i/2) * [1 - sum_i B exp(xi/t) ((1-r_i)/(1-zeta_i))^(1/t)]_+.
+Every arm sign literal, labels distinct, all prescribed marker constraints by actual banks. Generic full retained faces (x,y_S) capped by
+   tau_x prod_{i∈S} [ K_i rho_i(y_i)/(zeta_i max(w_i(x),w_i(y_i))) ],
+and donor-only faces by prod_{i∈S} K_i rho_i(y_i)/(zeta_i w_i(y_i)).
+In particular genuine per-arm native pair caps up to K_i/zeta_i; if input true conditional priors have old polynomial atom-power faces, the corresponding output faces inherit the stated numeric bounds. No donor-donor sign claimed.
+
+## Exact true packet income, no absolute old age assumption
+Let R_y=w_i(y)/a_i(y). First-order optimality gives E_rho R<=1 since original restricted w_i is feasible. A true local saturated packet J has a_i(J)=1 and inclusion P(y∈J)=rho_i(y)/a_i(y). Independently thin each INCLUDED label with probability min(1,K_i/R_y). This leaves a literal compatible packet J' with inclusion <=K_i rho_i(y)/w_i(y) and mean old rank E w_i(J')=E_rho min(R,K_i). Jensen plus log(z/K)_+<=z/(e K) for z>0 yields
+ E min(R,K_i) >= exp(E log R - E log(R/K_i)_+) >= exp(-G_i-1/(e K_i))=A_i.
+No old absolute packet saturation imposed, no price substitution. Since actual rank in [0,1], P(w_i(J')>=A_i/2)>=A_i/(2-A_i)>=A_i/2.
+
+Draw these q thinned true packets independently on their disjoint prescribed roles BEFORE drawing the SAME candidate x. Joint good packet probability >=prod A_i/2. Fix all good packets. For each arm define the actual incompatible-sign desired neighborhood inside J_i'. A bad candidate stock T_i where old compatible price of this neighborhood <=zeta_i w_i(x) has compatible rank <=(1-r_i)/(1-zeta_i): combine any real compatible set S⊂T_i with J_i' after deleting its actual forbidden contacts, total old debt <=zeta_i w_i(S). Stable red mirror clique blue; labels in disjoint banks exclude identity. Original hereditary rank floor gives m(T_i)<=exp(xi/t)[(1-r_i)/(1-zeta_i)]^(1/t). Thus one common x sampled via actual tau succeeds simultaneously outside the stated union-bound penalty. On success choose actual y_i from the respective true retained neighborhoods weighted by w_i. No separate x or separate history chosen. The construction is an actual joint sublaw.
+
+## Faces
+Condition on actual x. Pre-sampled packets across donor roles are independent; restrictions for all successes only lower mass. Given packet including y and qualifying neighborhood mass >=zeta_i w_i(x), conditional y choice <=min(1,w_i(y)/(zeta_i w_i(x))). Multiplying genuine inclusion cap K_i rho_i(y)/w_i(y) gives <=K_i rho_i(y)/(zeta_i max(w_i(y),w_i(x))). For retained donor face, multiply only those individual bounds conditional on the SAME x; omitted donor kernels sum<=1, and other restrictions cannot increase mass. If x omitted, sum actual tau and bound max>=w_i(y_i). Thus all face statements, not product of independent endpoint marginal laws.
+
+## Quantitative consequence (near-logarithmic gain threshold)
+Since [(1-r)/(1-r/2)]^(1/t)<=exp(-r/(2t)) and e^(xi/t)<=e, if each A_i>=8t log(4 e q B+2), the union-bound penalty <=1/4 and mass >=(3/4) prod A_i/2. Equivalently sufficient measured gain
+   G_i <= log(1/[8t log(4 e q B+2)]) - 1/(e K_i).
+When B is bounded (external apex bank near-full), this is log(1/t)-O_q(1), much larger than old constant entropy-width gate. For rho_i actual normalized old on proper wing width w_i, original (2) gives G_i<=G_total<=t log(1/w_i)+xi (drop favorable rank radius/activity/score). Hence absence of the true common star under bounded B requires at least one actual wing width < exp[-(log(1/t)-O_q(1))/t], not merely exp(-constant/t). If B arbitrary deep, threshold may become void. Candidate dominance, actual bank/guard history, and local gains must all be measured on same conditional physical carrier. Donor-donor mixed chords, high gain, and repeated conditioning of ancient cofibers remain open. This is not arbitrary induced H or full Cyclic Consistency.
