@@ -1,0 +1,18 @@
+# R79 CP14 — age-free drift bound on cyclic-incidence threshold cuts
+
+PROVED. CP11 Farkas alternating incidence cones; R70 exact two-sign common priors; Dot1 R94 CP06 native conductance, CP07 ordinary seam. All physical labels and old w prices.
+
+Let real disjoint X,Y have probability b_X,b_Y. Orient positive bits X→Y and negative bits Y→X. Suppose two actual signed subflows f_+,f_- have endpoint marginals bounded by b_X,b_Y, masses 1-delta_+,1-delta_-, and f_+(x,y)<=L b_X(x)b_Y(y)/max(u_x,u_y), f_-(x,y)<=L b_X(x)b_Y(y)/max(v_x,v_y), actual old prices u,v<=1; reverse orientation for - flow. Let L>=1. If this oriented complete bipartite graph is acyclic then
+ delta_++delta_- >= (E_{b_X}u+E_{b_Y}v)/(16L+2).
+In particular no acyclic orientation can carry nearfull native transports with total deficit below this age-sensitive, original-price threshold. No max-atom or comparable-age assumption.
+
+Proof choose a topological ordering of all physical vertices. Let t(z)=mass preceding plus half its own atom, total mass 2 over both shores. Every directed bit moves from smaller to larger t. For any source z and forward interval 0<t(y)-t(z)<=a, total target mass <=2a: first and last relevant positions fit between midpoints, and twice distance to last midpoint covers all intervening target atoms (the source half atom only helps). Set w_z=u_z on X sources, v_z on Y sources. Let a_z=w_z/(4L). Using literal tariff bound and denominator>=w_z, short arc mass out of z <=L b(z)(2a_z)/w_z=b(z)/2. Hence total price-free forward drift out of z is >=a_z(out(z)-b(z)/2), even if RHS negative. Sum over sources:
+ drift>= [E_X u+E_Y v]/(8L) - sum_z w_z deficit_out(z)/(4L)
+ >=[E_X u+E_Y v]/(8L) -(delta_++delta_-)/(4L).
+On the other hand drift=sum_z t(z)(in(z)-out(z)), and positive imbalance mass is at most total outgoing deficit Δ (since in<=b, out=b-deficit_out). With 0<=t<=2, drift<=2Δ. Rearrangement yields bound. 
+
+No alternating directed cycle iff red neighborhoods in Y are totally nested: incomparable rows yield a literal alternating four-cycle. Conversely nested rows preclude every directed cycle, because along each red forward then blue reverse two successive X rows have strictly decreasing Y-neighborhoods in inclusion. Thus the bound forces a literal alternating checkerboard if deficit small enough. If only no cycle known, nested-row median gives actual monochrome rectangle with each conditional prior mass>=1/2 minus the largest source atom: choose median row x0, either its red neighbor mass>=1/2 and upper rows complete to it, or complement>=1/2 and lower rows anticomplete. This is a true physical rank cut; CP05/CP13 old price can be applied where diffuse, but on ultranarrow banks both rank budgets can pay it.
+
+Application to CP11: if global cycle incidence Farkas potential has strict source-target threshold gap on actual X',Y', its induced bipartite tournament cannot contain alternating cycle (all such cycle incidence differences have strictly negative potential integral). Thus it has this nested structure and the displayed drift veto for actual normalized priors on those stocks. This is an age-free necessary deficit, but CP11 fixed support localization and simultaneous original caps cannot be assumed. Both sign flows nearfull at an arbitrary polynomial error p^-C may still not beat E_X u+E_Y v when tariffs superpolynomially small. A real OLD-price-scaled deficit guarantee on prescribed threshold stocks would close this particular dual obstruction; no such universal guarantee established.
+
+This gives a direct quantitative obstruction to a CP13-like asynchronous order, not a proof of arbitrary physical cyclic consistency or mixed chord closure.
