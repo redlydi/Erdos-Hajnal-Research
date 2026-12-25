@@ -1,0 +1,29 @@
+# DOT-1 R95 CP03 — overlapping-source original common-column Hall, no artificial target complement
+
+PROVEN measured extension of R35 Theorem 2, original LOG. Root derivation prompted by Hall lane age-adaptive core issue. Same R35 old prices and actual graphs. R93 CP04/05 boosted rank, R94 CP06 native conductance. Strict Overlap OPEN.
+
+## 1. Exact overlap invoice
+
+Let k≥1 fixed actual source probabilities σ_i, possibly overlapping each other AND target D0=V\F0. No condition source supports off target. Use actual native arcs between DISTINCT red-adjacent labels only; no self arcs. Define a_i=max_x σ_i(x)/u_x (measured original ratio; can be tiny even on ancient source tier). Assume σ_i≤D_i m for ordinary scale or measured support-specific source rank floor as stated below. Choose v∈(0,1/4), ell=v/2, R>1, e∈(0,1) with R e=e.g. sqrt R large, tune constants. Greedily reserve all actual x∈D0 whose d_i(x)=sum_{a∈N(x)} normalized unused σ_i(a)/max(u_a,u_x)≥v for every i. Assign ell m_x for each true source with endpoint probabilities proportional to those native tariffs. Exactly original R35 Theorem2 argument: nonnegative residual source rows because m_x/u_x≤1, each source mass≥1−ell, final arc cap σ_i m_x/max u (L=1). W reserved, common columns ell m_x. If W too small, every actual unused label belongs to some failed source E_i (choose one), literal partition of D0\W.
+
+Original source packet LP on residual normalized σ_i' with weighted incidence≤R σ_i' yields expected old weight κ_i, actual S_i={dual f≥1−e}, σ_i'(S_i)≥1−1/(Re), κ_i≥(1−e) α(S_i), exactly R35 dual (14). Pick genuine maximum old stable I⊂E_i. Combine source packet and I on actual physical graph. Old rank expected union equals κ_i+α(E_i) MINUS duplicate overlap rank (same physical label only counted once). Duplicate bill ≤R sum_{x∈I}σ_i'(x)≤R a_i α(E_i)/(1−ell). Delete cheaper old endpoint of each true RED conflict not already removed; expected loss≤R v α(E_i) (same-price d_i(x) by exact old LP cap). Thus
+  1≥κ_i+(1−R v−R a_i/(1−ell))α(E_i).
+No disjoint source/target requirement. Put c_i=R[v+a_i/(1−ell)]<1. Then
+  1−e^(−G_{E_i}) ≥ κ_i−c_i ≥(1−e)α(S_i)−c_i
+using actual G_{E_i}≥−ln α(E_i). This is same original-price failure receipt with explicit SELF-OVERLAP invoice. If actual normalized source σ_i'(S_i)≈1 and σ_i≤D_i m, m(S_i)≥(1−ell)(1−1/(Re))/D_i. Can use original CP04 amplified floor exp(c/lambda)p^-xi width^s only where actual atom ratio measured, or source-specific true rank lower bound from old price; no local reoptimization.
+
+The exact same global proper comparisons for partition E_i + complement F0∪W of old mass z yield
+ sum_i exp(-G_{E_i}/t) ≥ exp[-h_bin(z)/(1-z)].
+Hence if all actual source α(S_i)≥b and e,c_i=o(b), same original k-source success when liminf b/t>ln k. More general measured rank budgets and CP05 diffuse-debt upper usable directly. Crucially F0 may be EMPTY, D0=V. No artificial O(1/p) complement for marking source banks. Tiny physical source and target collisions explicitly paid, no nominal distinctness.
+
+## 2. Arbitrary precision on actual age tier and one-source cold width
+
+If σ_i supported on actual marker age tier L_i..2L_i and σ_i≤exp(B Zi)m, Zi=P+sL_i (or actual relation), then a_i≤K^-1 exp(B Zi-(1-s)L_i), extremely smaller than exp(-E Zi) for every fixed E. For finitely many comparable candidate tier scales this allows age-adaptive R=exp(C Z), v=exp(-C' Z), e exp(-C'' Z) so R a_i negligible. Source widths and derived ranks may be age-scale, not fixed p-polynomial. If some source is much coarser than global Z, cannot infer self-overlap bill small; exclude its actual heavy atom labels with separately paid original mass or use measured a_i. In particular q singleton source must be handled distinctly (one may exclude actual q with cost m_q, not entire marker bank). This removes one fixed polynomial complement obstruction of R79 age-adaptive precision, but not rank threshold b/t.
+
+For k=1 and D0=V, failure with residual E=V\W and κ≥b, c_i≤b/4 forces G_E≥b/2. Exact original proper-partition price yields (1-z)G_E≤t h_bin(z)−(1-z)η, z=m(W) (nontrivial W). Hence z≥c b/[t(1+ln_+(t/b))] or z constant when b>=t (solve h_bin(z)≤z(1+ln1/z), elementary). Thus actual single-source native target has width at *source rank scale*, no additional fixed F0 error. If b=exp(-O(P+sL)), resulting width is age-power for ordered continuation. But several sources may have disjoint large success stocks; cannot infer common positive columns when b/t tiny. This is not a proof of age-adaptive strict scalar or arbitrary ordered closure. It gives exact corrected original price accounting for allowing donor reservoirs to overlap candidate source banks, useful in attempts to avoid ancient precision versus fixed complement conflict.
+
+## 3. Ordered continuation / guard caveat
+
+R95 CP02 generic physical law under FIXED q and separate supply plus native seam has p^C all-face caps; if q source is aggregate and original marker ages L, same-price composed b↔x cap ≤poly β_b m_x/u_b ≤exp(O(P+sL))β_b m_x. Thus any required guard can be paid by actual ordinary precision exp(-E(P+sL)) on marker-side history, independent later donor ages. Can contemplate ordered continuation at this scale since previous marker atom ≥exp(-2L), but selection of new q core, uniform source rank and common receiver must stay actual. The present overlap theorem removes the need to forbid whole source banks from receiver; does not force age-scale shared columns in deep cold or preserve arbitrary marker pins. No unconditional proof.
+
+Audit: duplicate rank bound uses actual old stable set I and ORIGINAL weighted inclusion caps; native source row d_i is normalized residual exactly. Arc self excluded always. Independent source LP does not cause double-count if different sources used separately in actual partition costs, no aggregate sum of their stable ranks claimed.
