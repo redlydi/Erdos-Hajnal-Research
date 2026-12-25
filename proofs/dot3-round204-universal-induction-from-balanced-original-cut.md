@@ -1,0 +1,46 @@
+# DOT-3 R204 — Universal literal induced completion from repeatedly balanced original cut tests
+
+PROVEN explicit general-H finite composition theorem in the measured R199/R202 original-score regime. All three global barriers and general EH remain OPEN outside that regime. This is the first overnight synthesis after six-agent R203; no new six-worker launch. Synced Dot1 08890e18a9039176964d02d492171f9560f5a217, Dot2 c43453b6220523b0ede9be32c18bb6849b61f45c, Dot3 751e4ab520ab700d19c11f2fbd3e1985af3f09c1, Astra d4c0d12d4309d9b8499805876e1e39f4c3bd9d59, Grok 02608ab3b22116892de8d1c510f055d47477b3f9. Read R203 handoff, Dot1 R106 CP03, R50–51 and Astra final synthesis CP09–13. No R35 score transfer.
+
+A direct greedy actual-product embedding removes cyclic return, arbitrary strict-overlap profiles, and narrow-role reassembly as SEPARATE steps whenever a suitable original balanced literal-cut lower bound permits the successive real subbank widths. This avoids inferring global coupling from pair marginals. Pair-menu relative LP R201 alone is insufficient; here the full allowed relation mass is PROVED by repeated actual cut tests.
+
+## 1. General finite balanced-cut induction (old measure only)
+
+Let original probability m on finite graph, M=max atom. Let h>=2 and fixed complete signed pattern H on h roles. Disjoint real specified banks B_i come with genuine probabilities sigma_i<=D m, D>=1, and all actual external sign restrictions are already literal on each bank. No assumption of the target's decomposition, treewidth or chord pattern. Take
+  delta=1/(4h), 0<b<=1, beta=delta b/2, t0=1/(16D),
+  t_j=t0 (beta/2)^j  (j=0,...,h-1), t_min=t_(h-1).
+Assume M<=delta t_min/100. Suppose for ANY i≠j, and ANY actual A subset B_i, B subset B_j of masses in [delta t_l, delta t_l+M] for one l=0,...,h-2, their normalized old-m product probability of the required literal sign of H_ij is >=b. The assumption only tests exactly balanced small physical stocks at a finite list of widths, not every unbalanced conditional product before trimming.
+
+Then on these SAME original banks the full literal H relation has ordinary OLD product mass at least
+  d_H >= (3/4)^h prod_{j=0}^{h-1} t_j
+       = (3/4)^h t0^h (beta/2)^[h(h-1)/2].              (204.1)
+Under original independent reference product sigma_i its legal mass is at least 4^-h times the RHS. All vertices distinct and every required sign actual.
+
+Proof. Remove from each bank labels with sigma_i(x)<m_x/4; prior removal <=1/4, hence actual remaining m mass >=3/(4D). Round a true subset with mass in [t0,t0+M] by greedy adding actual labels; atom error allowed. All labels thereafter remain in the density-lower stock. Fix an order of the h roles. At stage l each unfinished bank is an actual subset of mass in [t_l,t_l+M] satisfying all required signs to the same already chosen distinct vertices. Current bank X and any future Y are disjoint. Call x in X bad for this future role if m(N_required(x) intersect Y)<beta t_l. If bad stock has mass >=delta t_l, choose actual A' within it with mass in [delta t_l,delta t_l+M], and actual B' inside Y of the same width range. This rounding is possible, since delta<1 and actual total bank width >=t_l. Each x in A' has required neighbor OLD mass in B' less than beta t_l, so normalized required product density on A',B' is <beta/delta=b/2. This contradicts the actual balanced-cut hypothesis. Thus bad old mass less than delta t_l per future role. Their union has mass <h delta t_l=t_l/4; good current choices have actual OLD mass >=3 t_l/4. For EVERY such x all next-bank real sign cells have old mass >=beta t_l. Deterministically round each to mass in [t_(l+1),t_(l+1)+M], since t_(l+1)=beta t_l/2 and M<=beta t_l/2 at these stages (from min-width condition). Their previously imposed signs remain literal. Continue. A good branch's actual product mass at each next choice is bounded below by the corresponding factor 3t_l/4 regardless of earlier choices, so recursive summation over true physical records gives (204.1). Equivalently a measure only on those branches is a sublaw of the original old product. Every accepted label satisfies sigma_i>=m/4, so the original supplied product also has the claimed lower bound. No replacement of fixed banks, no multiplication of unrelated marginals, and no new normalized optimizer. All proper and full caps on this actual product-restricted law follow by summation.
+
+The key is re-equalizing actual residual widths, not requiring a self-consistent density lower bound on every arbitrary unbalanced trim. If one merely used R199.4 after normalizing arbitrary delta-prior trims, its lower bound shrinks quadratically in delta and a naive fixed hierarchy of equal thresholds may fail. Here only the balanced original R199.2 is used.
+
+## 2. Concrete original R64 sufficient regime
+
+Use exact R199.1–2 and R188 with bound W on each original inverse rank price. Put
+  b=10^-6/W.
+Assume original c1,gamma>=1/2, theta>=2/3, epsilon<=.02, J0<=.1 (same actual R199 radius/loglog correction), and the numerical threshold
+  delta t_min >= sqrt M,
+  M<=delta t_min/100,
+  epsilon[log(1/(2delta t_min))+1]<=.42.                (204.2)
+For any actual A',B' in §1, their union width w lies between 2delta t_l and 2delta t_l+2M. Thus w<=min(c1,gamma)/2 (t0<=1/16, delta<=1/8), normalized old mass balance in [.45,.55], each mass>=sqrt M. Also epsilon(log(1/w)+1)<=.42 exactly by (204.2). R199.2 gives true unit-native mass >=10^-6 for the chosen literal. Its ordinary legal density >=10^-6/W by R188 on the same pair. Therefore full balanced-cut hypothesis holds uniformly for *every* actual tested intermediate stock, and §1 proves induced H. In an induced-H-free owner, having the h such disjoint genuine banks with these bounds in one actual history is impossible.
+
+Explicit cost: log(1/t_min)=log(16D)+(h-1)log(4/(delta b)).
+Thus the relevant strengthened entropy threshold is epsilon(log D+(h-1)log W+O_h(1))<=.42. For fixed h and D,W<=a^-A at the genuine R64 a=M^(3epsilon), (204.1) is a fixed age-power lower on old product. Atom rounding in (204.2) holds late for fixed exponents because M=a^(1/(3epsilon)). One can accept the actual full law and apply R185/188 to obtain all-orders usable widths, or directly use its actual induced H. If starting with an actual paid exterior history, repeat conditionally on that SAME history when the stated uniform inequalities and disjointness/guard signs hold; no original exterior role is changed. Positive conditional success mass on an age-power fraction of genuine histories yields age-power total law, with original face/denominator handling of R187. No claim that all histories satisfy these numerical conditions.
+
+## 3. High-cardinal alternative beyond separate moderate entropy
+
+If actual original bank labels satisfy n m_x>=R_i>0, all true tested subsets inherit that exact density. Let L_ij=min_{q in [.45,.55]}[q log R_i+(1-q)log R_j]. Replace the last condition of (204.2) by, for every i≠j,
+  epsilon[log(1/(2delta t_min))+1]-zeta(L_ij-1)<=.42.   (204.3)
+All other parameters unchanged. Then R202 §1 supplies the same constant native lower bound on every balanced tested intermediate cut. This can hold even with unbounded epsilon log D+epsilon log W if the appropriate HIGH cardinal rebates occur on every used pair's actual banks. Actual subset/conditioning never changes the assigned bank density. The low-cardinal two-bank residual of CP07–09 does not meet it. This is a genuine simultaneous arbitrary-h extension of R202, not an inference from independent nearfull flows.
+
+## 4. Audit and exact remaining general implication
+
+Greedy stock rounding, strict bad-row inequality, balanced cut conditions, branch mass integration, all literal foreign signs and old prior lower density checked directly. No new agents, Lean or full-optimizer existence claim. Does not conflict with Astra CP13 (strict increasing cyclic labels): such a model has real balanced cold rectangles for some sign at the tested scales, so local pair flow over full unaries is a weaker condition. Does not require a one-lap return of prescribed transports; instead constructs a fresh whole physical law inside the exact named banks. Strict Overlap jointly realized from same branch supports if the complete pattern is included; arbitrary cyclic chords tested one by one on the SAME retained vertices. No guarantee for arbitrary externally pinned prefix or incompatible overlapping role banks. Fresh disjoint named banks are the ordinary composition setting; if banks overlap, one must first prove disjoint eligible subbanks with enough actual mass (not assumed here).
+
+First open implication after R203 remains forcing this sequence of balanced true literal-cut receipts (or another full-law measure of the same strength) from the full original optimizer in the simultaneous superdeep low-cardinal regime; epsilon log W can itself diverge. R203's actual matching ensemble and near-saturated packets do not alone bound the normalized original balanced cut on all such trimmed banks. All three global barriers therefore remain OPEN despite this unified finite composition when the measured gate holds. No unconditional general exponent.
