@@ -43,3 +43,19 @@ $$
 Hence $(1-f)(a+\eta)\le s f+\xi\pi(F)$. Take singletons and average against m. By symmetry of closed neighborhoods $E_m\pi(N[i])=E_\pi m(N[i])\le q=1/p+M$. If $q<1$,
 $$E_m u+\eta\le t q/(1-q).$$
 In particular when $pM=o(1),p\to\infty,t\to0$, the mass above $1/p$ tends to zero by Markov. No stationary uniformity assumption is needed. This still gives no lower bound for the intersection of two donor neighborhoods.
+
+## 4. Stronger extraction without clipping
+
+On the core of §2 take $t<d<1$, either conflict price $r=w/R_C^w$ and any probability $\sigma\le D m_C$. A packet means a stable set for u or a clique for v. There is a random packet J with
+$$E[r_x1_{x\in J}]=c\sigma_x,\qquad c=(1-d)D^{-d}.$$
+Indeed the convex hull of weighted packet indicators is downward closed in the positive orthant by thinning. For any nonnegative f, put $B=\max_J\sum_J f_xr_x$. By the hereditary rank bound, $B\ge z(\sigma(f\ge z)/D)^d$. Integrating $\min(1,D(B/z)^{1/d})$ over positive z gives $BD^d/(1-d)$. Thus the desired point satisfies every separating inequality (negative coefficients can be dropped by downward closure).
+
+Draw independent packets for two such laws. Connect the two copies by conflicts including equality, vertex capacities r. Any vertex cover leaves a real compatible union of total weight at most one. By bipartite flow duality a flow of value at least $r(J_1)+r(J_2)-1$ exists. Average these flows. Unary loads are at most $c_i\sigma_i$, and each arc is bounded by
+$$c_1c_2\sigma_1(x)\sigma_2(y)/\max(r_x,r_y)$$
+by independence and the smaller endpoint capacity. Remove equality arcs. Since $r_x\ge m_C(x)^d$, the resulting literal native flow has value at least
+$$
+c_1+c_2-1-c_1c_2\min(D_1,D_2)\|m_C\|_\infty^{1-d}.
+$$
+For disjoint supports omit the last loss. Normalized r dominates w so these arcs obey the original price caps too. Thus disjoint banks with $d\log D_i=o(1)$ and $d=o(1)$ admit near-unit native flow for BOTH signs separately. This proves no common joint coupling for a cycle.
+
+Alternative scale: using radius at most one instead in §2 gives $P_C\ge e^{-\xi}p^{-\xi}m(C)^s$. The same minimization works for $s<d<1$ with $t$ replaced by s and the constant multiplied by $p^{-\xi}$. The retained mass may then be much smaller.
