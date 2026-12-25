@@ -1,0 +1,31 @@
+# R81 CP06 — All even lengths: one saturated missing word forces ordered parity
+
+Dependencies R81 CP04 e15c75f (odd proof; common saturation, SCC purity and aligned-block DAG), CP03 99d39836. Counter lane, independently verified in full by audit lane and reconstructed by root. Complete exact classification under ONE absence + adjacent saturation for every finite cycle length; not deriving saturation from original optimizer.
+
+Let h=2k≥4 and use CP04 notation: one requested word absent, all adjacent desired product density sums=1, true exact forward common unaries. Literal phase rectangles of each maximal-support SCC C of period h l; no cycles of off-diagonal literal arcs among aligned blocks on one seam. For aligned source and target phases i+h r,i+h s+1 write A_i(r,s). Simultaneous +h−2 shift gives A_{2j}(r,s)=A_0(r+j,s+j), and A_{2j+1}=A_1(r+j,s+j). Let A=A0,B=A1. Pivot complement in literal phase labels A_i(j,t)=1−A_{i−1}(t+h−1,j−1) and simultaneous shift to canonical seams give
+ A(r,s)=1−B(s+k−1,r+k−2),   B(r,s)=1−A(s+1,r).
+Both invariant under translation +(k−1). Put g=gcd(l,k−1). No offdiag arc within an orbit modulo g (its translates give directed block cycle). If g=1, A,B each diagonal only; complement forces l≤2, and l=1 contradicts absence of ring. If g>1 and l/g≥2, distinct r,s in any same orbit have A(r,s)=0, forcing B arc from orbit r to r−1 (k−1≡0 mod g, k−2≡−1). Translated bijections around all orbits produce actual aligned-block cycle, impossible. Remaining l=g divides k−1.
+
+## Compressed bipartite tournament when l divides k−1
+Transform each role phase index to z=r+floor(i/2). Even seams A(z,z′), odd seams B(z,z′−1)=1−A(z′,z), including closing seam since k−1=0 mod l. This is a fixed actual-label phase quotient bipartite tournament on E_r,O_r, forward E_r→O_t iff A(r,t)=1, otherwise O_t→E_r. Support E_r→O_r→E_{r+1} makes it strongly connected. Every directed closed walk of length h in this tournament lifts to literal desired ring using actual representatives in each DISTINCT role bank, repeated compressed label harmless. A directed4 exists (shortest cycle; if length≥6 a nonincident bipartite chord shortens). If k even, repeat 4 to length h, contradiction. If k odd, any directed6 contains a chord-produced directed4 sharing a vertex (chord from x0 to nonincident y1 in 6-cycle), so concatenate 6 and 4 repeated to length h. Thus no directed6.
+
+**No-6 structure proof.** Fix directed4 x0→y0→x1→y1→x0. For an extra x, row type=(A(x,y0),A(x,y1)); for y column type=(A(x0,y),A(x1,y)), ordered 00,01,10,11. Allowed x→y bit table rows:
+ [0,0,0,*]; [0,1,0,1]; [0,0,1,1]; [*,1,1,1].
+Each forbidden opposite entry closes one of four 6-cycles:
+ a=x0 y0 x1 y1 x y x0,
+ b=x0 y0 x1 y x y1 x0,
+ c=x0 y0 x y x1 y1 x0,
+ d=x0 y x y0 x1 y1 x0.
+Witness table for forbidden bits [c,a,c,*]; [c,b,c,b]; [a,a,d,d]; [*,b,d,d]. For extra x,y all distinct, each listed path is directly verified by its row/col bits and base4; base vertices already mixed types and consistent. Set U=(row11 x,col00 y) sends every possible cross arc to complement (no incoming). D=(row00,col11) receives every possible cross arc (no outgoing). Strong component containing base excludes U,D. Remaining mixed types give exact C4 blowup: same types have x→y, opposite y→x. In compressed internal tournament A(r,r)=1 pairs even/odd labels of same type; two indices in same type give mutual A(r,s)=A(s,r)=1, impossible by aligned-block DAG. Hence l≤2 and l=1 excluded, so l=2 for every original SCC.
+
+## Cross-SCC total order
+If k odd, l=2 divides k−1 for all C, so global compressed bipartite tournament on all SCC phase labels has no directed6. Each original SCC contributes directed4. Each strong component containing a base4 is C4 blowup by same table (restrict component); cannot merge two original SCCs, since each has both mixed types and same-type indices from distinct C give mutual offdiag A. Thus compressed SCCs exactly original ones. Condensation total order follows: each SCC contains both sides, some arc between any two, both directions would merge. All literal cross-level signs therefore forward uniform on every seam.
+
+If k even, fixed-seam shift by k−1 toggles both phase bits, A_E_CD and A_O_CD depend only on XOR e. Complement A_E_CD(e)=1−A_O_DC(e⊕1). DAG forbids reciprocal arcs on both parities; adding the two inequalities gives A_E_CD(e)+A_E_DC(e)=1. Different directions for e=0 and e=1 would form directed aligned-block4 C0→D0→C1→D1→C0, impossible. Hence same uniform SCC-pair direction on every even/odd seam, transitive by DAG. Within levels period2h gives exact balanced parity, full flip still inconsistent for even h.
+
+Together CP04/CP06: any saturated missing one orientation has exact ordered two-phase stack for arbitrary length h, no Hall-tight-cut exception. Every exact opposite-sign shared flow, if present, must likewise stay within level by monotonicity and equality of marginal level distributions. All d_i=Σ_{C<D}q_C q_D+1/2 Σ q_C²=1/2.
+
+## Simpler useful cutset inequality (no saturation needed)
+Remove ANY k′≥2 distinct desired seams I. Remaining bank paths disjoint (possibly singleton); draw exact desired Markov path independently on each component on real labels. Every omitted seam connects different components, so its endpoint law is exact b_i⊗b_j. Union bound gives true desired full ring law mass≥Σ_{i∈I} d_i−(k′−1), inherited full generic face caps from path laws. Thus missing word implies d_i+d_j≤1 for ALL distinct seams, even far apart. With adjacent deficit ≤ε, densities all within O(h ε) of 1/2 (odd by cycling recurrence, even by taking two same-parity seams and using cutset veto then adjacent lower bound). In original sparse setting two measured ordinarily dense blue seams suffice if their missing true product mass total<1, with no product regularity required.
+
+Non-saturated near equality gives CP03 approximate shared profile code; no theorem here forces saturation or approximate ordered purity in hard R35. Extra chords and arbitrary fixed histories still open.
