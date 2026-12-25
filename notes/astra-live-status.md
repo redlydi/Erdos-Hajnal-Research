@@ -1,7 +1,10 @@
 # Astra live status — PARTIAL
 
-General EH, overlap, width and cyclic consistency remain open in this run.
-R168 proves a conditional invoice bound. Next test actual partitions by optimizing each child's repair separately, including degenerate supports. Keep R35 separate.
+Proofs §§1–6 in proofs/astra-global-eh-final-synthesis.md. Original R35 joint Hessian, exponential tail, large physical core and tuple retention proved. No general EH.
+
+Current argument. For fixed h disjoint role banks, unaries ≤ p^O(1) m, p→∞ and t→0, apply §5 with d=√(ht). At cost p^−o(1) per step, repeat after every restriction below. Put k=h(h−1), δ=ε/(8(k+1)) for fixed ε>0. Whenever an unmarked literal has flow ≤p^−ε on any common history subevent of conditional mass ≥p^−δ, restrict to that subevent. Take the mincut and retain tags on its two surviving shores (union loss ≤p^−ε). Mark the literal. At most k steps, so final mass ≥p^(−kδ−o(1)), preserving the polynomial unary hypothesis at each step. Each marked raw capacity sum on final marginals is ≤p^(−ε+2kδ+o(1)) by conditioning. Independent final representatives therefore avoid all marked literals simultaneously by union bound, giving an actual quotient. Every unmarked literal has flow >p^−ε on every sufficiently large COMMON final subevent.
+
+Next test distinct, incompatible subevents and the missing C4 diagonal. Common apex, width outside retained tags, cyclic consistency and global EH open.
 
 ## Initial GitHub snapshot
 
