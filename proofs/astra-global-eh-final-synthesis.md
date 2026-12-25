@@ -33,3 +33,13 @@ Minimize $P_C/m(C)^d$ over nonempty subsets of T. Comparison with T and the prec
 **Consequence.** On any two disjoint banks inside C with any probability laws dominated by $m_C/a$ and $2(.97a)^d>1.05$, both literal native flows of Dot-3 R157 §2 exceed $g=.01/20000^2$. A cold flow would retain actual X,Y of at least .97 of their respective prior masses with $P_X+P_Y\le1.05P_C$, impossible. In detail the mincut loses at most g per side. R157 clipping with $\delta=.01,L=20000$ loses at most $2/(L\delta)=.01$ more per side. The two expected normalized conflict-price packets have total weight at most $1+L^2g/(1-g)^2$ by cheaper-endpoint deletion. The other price contributes at most one per bank. Divide by $(1-\delta)^2$ to obtain less than 1.05. Only the finite packet argument is used, with conflict price u for required edges and v for required nonedges. No LOGCARD score is transferred.
 
 This is simultaneous over all such banks in C, even if T is a prescribed Hall cell. It does not preserve two prescribed banks outside C.
+
+## 3. Averaging over deleted closed neighborhoods
+
+Orient u to stable sets of the sparse graph. Write $\pi_i=p m_i\theta_i$ for the activity probability. For a nonempty stable A put $F=N[A], f=m(F)<1, a=u(A)$. On its complement boost u by $1/(1-a)$ since every remaining stable packet can be joined to A. This is feasible and $a<1$ by positivity. Keep v. Average Grok (1) on the conditional law outside F, using its radius at most $1/(p(1-f))$ and the proper-support comparison:
+$$
+-\log(1-a)+\eta\le t\log(1/(1-f))+\xi(\pi(F)-f)/(1-f).
+$$
+Hence $(1-f)(a+\eta)\le s f+\xi\pi(F)$. Take singletons and average against m. By symmetry of closed neighborhoods $E_m\pi(N[i])=E_\pi m(N[i])\le q=1/p+M$. If $q<1$,
+$$E_m u+\eta\le t q/(1-q).$$
+In particular when $pM=o(1),p\to\infty,t\to0$, the mass above $1/p$ tends to zero by Markov. No stationary uniformity assumption is needed. This still gives no lower bound for the intersection of two donor neighborhoods.
