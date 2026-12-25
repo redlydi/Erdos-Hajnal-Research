@@ -1,0 +1,39 @@
+# DOT-1 R95 CP02 — exact blue ordinary companion and actual two-arm native continuation
+
+PROVEN measured reductions from R94 CP07. Hall/apex/entropy lanes, root strengthened blue reserve and checked all old generic projections. R35 original; Dot2 R79 CP14/15; R91 CP02/04, R93 CP06. No LOGCARD transfer.
+
+## 1. Exact same-row blue companion on trimmed weak-red seam
+
+Let P true normalized red law on actual disjoint X,Y, marginals sigma,tau ordinary (or merely true), rho=(sigma×tau)(red). Remove on each shore labels whose red product row exceeds sqrt(rho), losing ≤sqrt(rho) marginal on each. Remaining P' has mass g≥1−2sqrt(rho), unaries sigma',tau' exactly mass g. Normalize b_X=sigma'/g,b_Y=tau'/g. Since each unnormalized marginal dominated original, on retained labels true red product maximum row in both directions ≤epsilon=sqrt(rho)/g.
+
+The actual BLUE complement has an EXACT flow with same normalized marginals and ordinary point cap L b_X b_Y, L=(1−2epsilon)^−1 (epsilon<1/4). For any Hall cut S,T with h=b_X(S),k=b_Y(T), h+k>1, blue product≥hk−epsilon min(h,k)≥(1−2epsilon)hk because max(h,k)>1/2, and hk≥h+k−1. Multiply L and use exact finite capacitated Hall. This uses all actual pairs, no nominal completion. Multiply law by g for exact SAME trimmed unaries as true red P'. If rho is superpoly small per history (R94 CP07), loss tiny; average over actual histories with Markov trimming where needed, do not assume every y qualifies.
+
+Stronger actual two-sided ordinary reserve: start lower flow l=(1−2epsilon)b_X b_Y on each true blue pair. Remaining row/col mass r_x between 2epsilon b and 3epsilon b; total R between 2epsilon and 3epsilon. Normalized residual marginals ≤(3/2)b, so genuine blue red-max row≤1.5epsilon. Apply preceding flow argument to residual with cap factor ≤2 when epsilon small. Then final exact blue gamma satisfies on blue
+  (1−2epsilon) b_X b_Y <= gamma <= (1+C epsilon)b_X b_Y
+with e.g. C=14, zero on red. Explicit cap: residual term ≤3epsilon·2·(3/2)^2 b_X b_Y=13.5epsilon b_X b_Y. All normalizations actual. epsilon=0 exact product. Thus genuine ordinary companion almost product even if original positive flow arbitrarily ancient. This is sharper than nearfull non-exact blue product of CP01. Does not furnish ordinary positive seam nor red lower reserve, so Dot2 R79 CP09 all-seam two-sided hypotheses still missing. Markov composition through this blue law mixes endpoints but won't select missing RED closure with polynomial probability by itself.
+
+## 2. Reciprocal positive guard failure gives actual direct source columns
+
+Use CP06 R93 measured opposite-dark separate-sector situation. Genuine sectors G_A,G_B with own positive marker laws into each, actual lambda(x,z) on true red cross edges with unaries≤m and NATIVE point cap L m_xm_z/max(u_x,u_z), mass g≥p^-D. Genuine B marker conditional Q_z(b) from paid B flow:
+ Q_z(b)≤C beta_b/max(u_b,u_z), sum_z m_z Q_z(b)≤C beta_b (poly).
+Compose on true z:
+ N(b,x)=sum_z lambda(x,z) Q_z(b).
+Then N_b≤C beta_b, N_x≤m_x, and
+ N(b,x)≤C' beta_b m_x/max(u_b,u_x).
+Indeed one bound uses Q_z≤C beta_b/u_b, sum_z lambda≤m_x. Other uses lambda≤L m_xm_z/u_x and actual summed Q row. Max denominator from min of two valid bounds. No independence of unrelated histories or price change. If ACTUAL bx+ mass of N is polynomial, restrict to true direct positive edges, scale polynomial to original row β, retain actual X⊂G_A with genuine B column≥δ m_x and polynomial width (trim low columns; normalized source prior unchanged). Existing actual A columns on same X from CP06. Under same measured ordinary-dark guard/relative-width hypotheses R91 CP02/04 produces original full scalar J. Thus failed apex guard cannot be silently ignored: polynomial mass wrong bx+ gives genuine alternate supply criterion. In aggregate R82 q-core, use that existing theorem's true q-kernel and final ordinary marker receipts; need relative row sparsity measured on retained X (depth after mass). No automatic preservation if X arbitrarily narrow.
+
+## 3. Native physical continuation branch, explicit original planting and generic faces
+
+Work first on ORIGINAL q-conditional law: q drawn from original D' prior; markers α_q,β_q actual positive conditional priors (uniformly polynomial ordinary relative m), actual good opposite-dark G_A,G_B⊂N(q)∩D for polynomial mass of q histories. Suppose actual separate source laws and native red lambda as §2 are present there with uniform exponents, both ordinary marker row errors sufficiently small AFTER g/receipt exponents. This is a MEASURED input, not derived universally. If polynomial bx+ mass, §2 gives J under stated receiver margin. Otherwise discard actual bx+ loss, and retain true bx− on bulk.
+
+Choose joint native two-arm law conditioned on each such SAME actual q:
+ P(a,b,x,y,z|q)=lambda(x,z) Q_z(b) Gamma_A(a,y|x),
+Gamma_A actual own A arm CP06 with ax−,ay+,xy+, Gamma singleton marginals ≤poly α_a,poly m_y, retained pair≤poly α_a m_y/u_y. Q_z(b) gives bz+, lambda xz+. Remove actual az+ error from Gamma_a≤poly α and z ordinary-dark; remove by+ from Gamma_y≤poly m_y and measured trimmed b row. All signs now canonical: a,b see q by ORIGINAL CONDITIONAL prior, qx+ by actual bank, all required private positives and cross-negatives true. No donor internal chord imposed. Polynomial mass if measured native seam and errors as above. Distinct by actual words and bank roles, q separate.
+
+Original (q,a,b) marginal DOMINATED by fixed polynomial times exact original planted q,α_q,β_q law: integrate x,y using Γ_a bound and lambda_z≤m_z, then summed Q_z row. Thus marker pair law dominated original R even after selection, though (a,b,x) ordinary cap may fail. ALL nonempty actual faces have fixed original atom-power cap p^C prod m_i^(1-s): retained b costs Q_z(b)≤C β_b/u_b independent of z, omitted b kernel sums1. Retained a,y costs Γ pair ≤C α_a m_y/u_y or either ordinary singleton, omitted both sum1 (integrate conditional before hidden x). Actual retained x,z pair costs native tariff assign to x only; if one omitted λ unary≤m. Retained q original prior ordinary mu_D', omitted q integrates with uniform cap. All inverses charged to distinct RETAINED roles only (b,y,x), by original floor, no duplicated tariff. More precisely some distinguished ordinary factors persist, but full ordinary triple (a,b,x) not claimed. R35 §9 ordered cutoff continuation requires polynomial mass and such all-face atom-power bounds; thus this is a genuine physical STRICT OVERLAP continuation in the measured FIXED-q separate-supply + cross-native regime, even if scalar J superpoly. Not full original J theorem, not arbitrary preassigned fixed histories.
+
+If instead work on aggregate R82 receiver W with actual q-kernel K(q|x), above all-face generic proof still works (retained q factor ≤poly m_q/u_q, omitted integrates). But q-a/q-b actual guards MUST be paid. qa+ via Γ_a ordinary α and original core uniform average condition; qb+ may fail because b,x cap native, cannot multiply its tiny wrong q-b average by ordinary bound. All-face generic or actual marker pair dominated R does NOT fix this. Conditional on y in CP07, q and b both have ordinary unaries (q kernel native plus q row≤poly m; Γ_y ordinary poly m) so independent SAME-y redraw of q can pay q-b ordinary error, but must retain q'x+—another microscopic ordinary seam, not assumed. Thus aggregate fixed-history guard repair remains real.
+
+## Status
+
+New exact blue companion and positive-guard alternate remove some false branch assumptions. They do not prove ordinary weak native red density or universal actual q-safe joint separate supplies; no general Strict Overlap closure.
