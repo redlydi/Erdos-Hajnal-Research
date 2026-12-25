@@ -1,0 +1,25 @@
+# R76 CP12 — overlap-safe residual modules and actual random quotient radius
+
+Original R35, R75 CP02 exact modular factorization and CP07 approximate contraction, R76 CP10/11 compulsory foreign debit. Dot1 317e0982, Dot3 698046a2, Astra d4c0d12, Grok 02608ab. Counter/Audit contributions. No hypothetical quotient edit.
+
+## Exact overlapping module atlas, common actual deletion
+Let B be one genuine deleted exterior set of old mass f, U=V\B. Suppose actual modules M_i of G[U] (every outside-in-U vertex is uniform on the module) each of old mass between K0 L M and 1/p, where M=max old atom, L sufficiently large constant, K0>1, 2LM<=1/p. No disjointness assumption. Remove contained modules by taking inclusion maximal family. The union is unchanged.
+
+Partition these modules into intersection-connected components. Distinct components are disjoint. In a one-module component keep that entire module. For a component with at least two modules, start with overlapping A,D, neither contains the other. The three nonempty regions A\D, A cap D, D\A are each actual modules, their union a module, and all cross pairs of the three regions have one common true bit. Direct module axiom: any outside vertex uniform to each set which contains a shared intersection label; for the three regions, uniformity of A seen from D\A and of D seen from A\D forces the identical interregion bit.
+
+Grow in any intersection-connected order. If new C is contained in the union, ignore it. Otherwise C intersects the union and cannot contain it by inclusion maximality of supplied M_i. Thus their difference C\union is an actual module and new union also a module. Cross sign to old union uniform (old union module), and equals the current common interpiece sign: choose y in old union\C and z in old union cap C from different old pieces, which is possible because there are >=2 nonempty old pieces and both sides of the split nonempty. C module gives sign from y to new difference equals yz; old union module gives same bit to all old pieces. Each new piece has mass<=1/p.
+
+Thus each connected component partitions into actual modules with common uniform interpiece bit. Any union of its pieces is again actual module on U. Keep large pieces mass>=LM, group smaller ones greedily into unions of mass in [LM,2LM), lose at most LM per component. Every retained module has q<=1/p and normalized largest atom<=1/L, uniformly diffuse. Total retained mass Q>= (1-1/K0)m(union M_i) because each component contains a supplied module of mass>=K0 LM. Uncovered labels become singleton modules. R75 CP02 exact quotient factorization on SAME U then gives
+ c_H xi Q <= s f + xi pi(B) - (1-f)eta,
+hence Q<=C_H f[1+lambda+(1+lambda)log(1/f)].
+No #modules, overlap multiplicity, atom-age or per-module price cost. This rules out a broad actual family of overlapping diffuse relative modules if a SINGLE tiny original B makes them all real modules. It does NOT allow different B for independently sampled histories.
+
+## Random actual representatives: simultaneous radius estimate
+For ANY disjoint actual partition C_i of U, with masses q_i<=q_max, choose independent z_i~m_{C_i} (singleton deterministic), use ACTUAL quotient edge z_i z_j. Conditional on physical z_i, row mass S_i=sum_{j!=i} q_j 1_{z_i z_j red} has mean <=1/p by old max red row, variance <=q_max/p. Consequently
+ E sum_{i:S_i>1/p+r} q_i <= q_max/(p r^2).
+Delete those bad WHOLE cells; every surviving true quotient row shrinks. Surviving regularized quotient radius <=max(1/p+r,q_max)/(1-f_new). If q_max<=1/p, this is (1/p+r)/(1-f_new). The calculation uses no union bound over the (possibly astronomically many) cells. If a nonnegative expected literal mismatch invoice E_loss also bounded, joint Markov yields one actual representative choice with added deletion <=4 q_max/(p r^2) and invoice <=4 E_loss. Such invoices must be calculated for chosen physical labels, not nominal edges.
+
+For reference, on one chosen literal quotient with floor gamma old rep prices b_i and conditional local floor prices a_i(x), true quotient packet selection prob <=q_i/(w b_i) (w=remaining old mass) and actual local packet inclusion <=m_x/(q_i a_i(x)). Using independent local packets conditional on chosen quotient witness, wrong cross-pair deletion cost in sign c <= gamma^-2 Delta_ij^c min(1,q_i/(w b_i),q_j/(w b_j))/(q_i q_j), where Delta_ij^c=sum_actual wrong m_xm_y/max(old w_x,old w_y). Mixing gamma old baseline once bounds log repair by a further gamma^-1. Exact pure cells cost zero. As proved by actual CP07 packet cleaning, all errors charged before comparing the actual proper quotient. This gives another route when q_max tiny, not a row purity inference.
+
+## What remains
+These results remove overlap of actual modules on the same retained carrier and an independent quotient radius obstacle. CP01/R75 CP13 supply only relative modules on context-dependent guard cofibers. CP11 proves genuine foreign splitters exist when a cell is diffuse, so an atlas must either cover these same exterior labels, or pay their true error invoice. No universal extraction of this common actual deletion/partition has yet been obtained.
