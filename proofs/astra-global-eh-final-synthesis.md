@@ -118,3 +118,27 @@ For arbitrary polynomial domination run §7 also testing caps with price $c_i=\m
 Remaining step. For narrow roles decide whether the loss of tree steps can actually happen after the simultaneous §5 minimization, and distinguish loss of transport from failure of full R35 optimality. For broad roles the availability of the right tree and the treatment of cyclic demands remain open.
 
 Research inputs (snapshot): Dot1 25959c0695e9629d0d63e0ba7841588c6ee2fe3a, Dot2 c55babbb21dccf959f87891b66cedc0208049362, Dot3 7484cb34575b7d2bb9fa19a239328b3cbdad8df4, Grok 02608ab3b22116892de8d1c510f055d47477b3f9.
+
+
+## 10. Checkpoint 11. A test family for both gluing questions
+
+Here we isolate the strength of the rank hypotheses in §§2,5,7 and the stochastic payment inequality Dot3 R170 (170.2). This construction does **not** assume the stationarity equation or the proper-support score test.
+
+Let Q be a large integer, $d=(\log Q)^{-1/2}$, $N=\lceil\exp((\log Q)^3)\rceil$, $\rho=Q^{-12}$. There is a graph B on $n\ge N^{.89}$ vertices, of maximum degree at most $3\rho n$, average degree at least $\rho n/3$, with $\alpha(B)\ge Q^{12}/4$, $\omega(B)\le 4\log N$, and for every nonempty S inside B
+$$
+\frac{\alpha(S)\omega(S)}{\alpha(B)\omega(B)}\ge (|S|/n)^{2d}.
+$$
+
+Proof. In the independent random graph of density $\rho$, with probability tending to one the independence and clique numbers are at most $4\rho^{-1}\log N$ and $4\log N$ respectively (union bound $N^r$ times $(1-\rho)^{\binom r2}$ or $\rho^{\binom r2}$ at the first violating integer). Every set U of size at least $N^{.8}$ has average degree at least $\rho |U|/3$ by the binomial lower tail and a union bound over $2^N$ choices. Fewer than $\lceil N^{.4}\rceil$ vertices of any such U have degree in U above $2\rho |U|$. Indeed for T of that exceptional size the degree sum counts internal edges twice. Subtract at most $|T|^2=o(\rho |U||T|)$ to get at least $1.5\rho |U||T|$ crossing edges. The upper tail $\exp(-\Omega(\rho N^{1.2}))$ beats $4^N$ choices.
+
+Minimize $\alpha(C)\omega(C)/|C|^d$ over nonempty subsets. Comparison with the whole graph gives $|C|\ge N(16\rho^{-1}\log^2 N)^{-1/d}\ge N^{.9}$. Delete exceptional vertices to obtain B, losing fraction $\eta\le 2N^{-.5}$. The degree bounds follow, as does the independence bound by greedy selection. For $x=|S|/n$ the rank quotient is at least $[(1-\eta)x]^d$ by minimality and monotonicity. For $x\le1-\eta$ this suffices. Otherwise the quotient exceeds $1-1/(\alpha(B)\omega(B))$ by the above upper bounds and hence equals one by integrality.
+
+Use four copies with uniform conditional measures and masses $a_0=1-3Q^{-16}$ and $a_1=a_2=a_3=Q^{-16}$. Keep bank 0 isolated from the rest and allow **arbitrary** interbank relations on 1,2,3. Set $Z=\sum_i a_i^d$, and on bank i use constant prices
+$$u_i=a_i^d/(Z\alpha(B)),\qquad v_i=a_i^d/(Z\omega(B)).$$
+Both are feasible by summing the separate packet bounds. The reciprocal maximum open mass is $p=\Theta(Q^{12})$ by the degree estimates and small satellite masses; atoms are smaller. With $t=4d,\xi=2d,s=2d$ we have on every actual nonempty stock W
+$$P_W\ge Z^{-2}\max_i m(W\cap B_i)^{2d}\ge Z^{-2}4^{-2d}m(W)^{2d}.$$
+To obtain the precise §2 constant, improve the maximum bound as follows: if $m(W)\le1/4$ this already gives $Z^{-2}m(W)^{4d}$. Otherwise the central term gives $Z^{-2}(1-12Q^{-16})^{2d}m(W)^{2d}$. Both suffice since $Z=1+o(d)$. Thus $P_W\ge e^{-\xi}m(W)^t$, so the R170 ledger applies with these parameters, also for overlapping histories. The relative floor on each bank is exact as above. The prices need not saturate globally; rescaling each by the reciprocal of its global rank only increases the floor and changes either price by a factor $1+o(1)$ since bank 0 alone has each rank $1-o(1)$.
+
+Next impose incompatible satellite demands. The point of this family is to test the full simultaneous rank extraction in §7. It supplies no R35 score comparison and no fixed forbidden graph for the host.
+
+Research inputs (snapshot): Dot1 25959c0695e9629d0d63e0ba7841588c6ee2fe3a, Dot2 c55babbb21dccf959f87891b66cedc0208049362, Dot3 7484cb34575b7d2bb9fa19a239328b3cbdad8df4, Grok 02608ab3b22116892de8d1c510f055d47477b3f9.
