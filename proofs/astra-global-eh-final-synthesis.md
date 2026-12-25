@@ -59,3 +59,20 @@ $$
 For disjoint supports omit the last loss. Normalized r dominates w so these arcs obey the original price caps too. Thus disjoint banks with $d\log D_i=o(1)$ and $d=o(1)$ admit near-unit native flow for BOTH signs separately. This proves no common joint coupling for a cycle.
 
 Alternative scale: using radius at most one instead in §2 gives $P_C\ge e^{-\xi}p^{-\xi}m(C)^s$. The same minimization works for $s<d<1$ with $t$ replaced by s and the constant multiplied by $p^{-\xi}$. The retained mass may then be much smaller.
+
+## 5. Retain all roles on the same histories
+
+For an actual probability f on h-tuples with unaries at most $D m$, choose $ht<d<1$. Minimize
+$\prod_j P_{B_j(I)}/f(I)^d$ over positive-mass subsets of histories, with $B_j$ the actual projection. Put $b=f(I)$. Each projection has mass at least $b/D$. By §2 and comparison with all histories,
+$$ b\ge(e^{-\xi}D^{-t})^{h/(d-ht)}.$$
+For every positive conditional marginal subset S of role j, restrict I to that event. Other ranks cannot increase. Minimality yields $P_S/P_{B_j}\ge f_j(S\mid I)^d$ for S inside that projection. Hence §4 gives simultaneous internal packet laws with coefficient $1-d$ for every role. For disjoint roles j,k normalize by the union rank R of the conflict price. The expected packet weights are $(1-d)R_j/R,(1-d)R_k/R$. The same flow proof gives at least $(1-d)(R_j+R_k)/R-1$, with the same normalized arc caps since the incidence coefficients only decrease. Coldness therefore forces approximate rank addition, not an automatic contradiction. The flows are rematchings and need not preserve all original tuple bits.
+
+## 6. Exponential price tails
+
+For a set T of mass w the conditional trial at unchanged prices gives by (1) and the proper-support comparison
+$\pi(T)\le\phi(w)=w[1+(t/\xi)\log(1/w)]$, with endpoint values by continuity. For S of mass a put $g(j)=m(N[j]\cap S)/q$, q as in §3. Then $0\le g\le1$ and $z=E_m g\le a$. By layer cake and concavity, $E_\pi g\le\phi(z)$. Sum the singleton inequality in §3 over S:
+$$
+(1-q)\int_S(u+\eta)\,dm\le q(sz+\xi\phi(z))
+=qt z(1+\log(1/z))\le qt a(1+\log(1/a)).
+$$
+The final function is increasing even though $\phi$ need not be. Thus $m\{u\ge x\}\le\exp(1-(1-q)(x+\eta)/(qt))$ for $x\ge0$. Layer cake on $[0,D]$ for any density bounded by D and the same concavity give $E_\sigma(u+\eta)\le qt(1+\log D)/(1-q)$.
