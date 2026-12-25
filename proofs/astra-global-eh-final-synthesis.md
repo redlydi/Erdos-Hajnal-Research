@@ -16,3 +16,20 @@ $$
 Indeed vary the prior to $m(1+tz)$ and each w to $w(1+t\Pi_w z)$. Both signs of small t are feasible by finiteness and tight equalities. Every active row scales by $1+t\langle b,z\rangle$, and inactive constraints stay slack. The entropy second derivative is $-\|z\|^2$. The log price contribution for $f=\Pi_w z$ is $2\langle z,f\rangle-\|f\|^2=\|f\|^2$. The negative log radius contributes the remaining square. Local maximality gives the inequality.
 
 In particular $b\perp B$ is centered, so $\|b\|^2\le s/\xi$. This is a signed affine approximation to regular coverage. If $s<1$, then $\dim T_w\le\dim B$ since price-only first variation makes all of $T_w$ centered and its intersection with $B^\perp$ must vanish. Exact regular coverage and rigid tight packets can still pass both tests. Polynomial upper bounds on perturbation cost and inverse-polynomial lower bounds on rate alone cannot give Grok (2.3) without comparing their ratio to $s/\xi$.
+
+## 2. Physical extraction on any prescribed R35 shore
+
+Let $U_C=\alpha_u(C), V_C=\omega_v(C), P_C=U_C V_C$. Assume original R35 stationarity (Grok r3-02 (1)), proper-support comparison, maximum sparse open mass $1/p$, and $M=\max m_i\le1/p$. Put $t=s+\xi$. For every nonempty C,
+$$P_C\ge e^{-\xi}m(C)^t.$$
+Indeed average stationarity on the conditional law, use nonnegative activity, and compare the trial with prices normalized by both ranks and radius at most $1/(p m(C))$ on a proper support. On V both prices saturate by scaling.
+
+**Theorem.** For any nonempty actual T and $d>t$, there is an actual $C\subseteq T$ with
+$$
+m(C)/m(T)\ge [e^{-\xi}m(T)^t/P_T]^{1/(d-t)},\qquad
+P_D/P_C\ge [m(D)/m(C)]^d\quad(\varnothing\ne D\subseteq C).
+$$
+Minimize $P_C/m(C)^d$ over nonempty subsets of T. Comparison with T and the preceding floor give the size bound. Both individual rank ratios dominate the same power since neither exceeds one. In particular $d=2t$ gives $m(C)\ge e^{-1}m(T)^2$.
+
+**Consequence.** On any two disjoint banks inside C with any probability laws dominated by $m_C/a$ and $2(.97a)^d>1.05$, both literal native flows of Dot-3 R157 §2 exceed $g=.01/20000^2$. A cold flow would retain actual X,Y of at least .97 of their respective prior masses with $P_X+P_Y\le1.05P_C$, impossible. In detail the mincut loses at most g per side. R157 clipping with $\delta=.01,L=20000$ loses at most $2/(L\delta)=.01$ more per side. The two expected normalized conflict-price packets have total weight at most $1+L^2g/(1-g)^2$ by cheaper-endpoint deletion. The other price contributes at most one per bank. Divide by $(1-\delta)^2$ to obtain less than 1.05. Only the finite packet argument is used, with conflict price u for required edges and v for required nonedges. No LOGCARD score is transferred.
+
+This is simultaneous over all such banks in C, even if T is a prescribed Hall cell. It does not preserve two prescribed banks outside C.
