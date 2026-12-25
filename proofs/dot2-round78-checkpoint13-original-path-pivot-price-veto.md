@@ -1,0 +1,28 @@
+# R78 CP13 — Original R35 nonlinear path-pivot veto and alternating-cycle entropy invoice
+
+Rank/counter/audit directions. Dependencies R35 (Astra 56fa40b §1 eqs 1–3), CP07 R78, R73 CP15 actual path kernels, Dot1 e62e14b, Dot3 189039e. No new optimizer.
+
+Fix a cycle of disjoint original physical banks and normalized actual seam laws P_i having EXACT common role priors b_i. Assume each law is confined to the required literal sign. Write I_i=D(P_i||b_i⊗b_{i+1}), D_i=D(b_i||m), w_i=u for edge, v for nonedge. If unnormalized native seam had mass beta_i and point cap p^{A_i}m_xm_y/max(w_i(x),w_i(y)), then
+I_i <= A_i log p+log(1/beta_i)+min(E_{b_i} log(1/w_i),E_{b_{i+1}} log(1/w_i))−D_i−D_{i+1}.
+This is the actual KL chain rule; conditional narrow-bank divergence subtracts from, rather than adds to, age tariff.
+
+If no physical cycle exists, deleting seam i and gluing the TRUE stationary remaining path yields opposite-sign endpoint law O_i with marginals b_i,b_{i+1}; information J_i<=min_{j≠i} I_j by the Markov data processing at every seam on that path. The endpoint supports of P_i,O_i disjoint. Since for any law supported on E its divergence to the common product is at least log(1/product(E)), obtain e^{-I_i}+e^{-J_i}<=1. Thus I_i+min_{j≠i}I_j>=2log2, and actual wrong-sign product q_i>=exp(-I_j) for every j≠i. Summing cyclic choices j=i+1 gives sum -log q_i<=sum I_i. For an even alternating cycle, the elementary min≤half-sum inequality yields
+sum I_i <= sum_i(A_i log p+log(1/beta_i)) + (1/2)sum_i E_bi log(1/(uv)) −2sum_i D_i
+<= sum_i(A_i log p+log(1/beta_i))+(s/2)sum_i E_bi log(1/m)+(h/2)xi(log p+1)−2sum_i D_i.
+If this explicit bound is strictly below h log2 OR sum -log q_i, actual cycle forced on same fixed banks. Also any two seam-specific former upper bounds summing to <2log2 suffice. If each role has at least one adjacent seam upper bound <log2, then h>=4 implies >=2 such seams. No universal smallness at arbitrary atom age.
+
+## Strong nonlinear veto on literal conditional endpoint stocks
+Fix any true interior pivot z of the path obtained by dropping a closing seam, and let rho_L(.|z),rho_R(.|z) be its TRUE conditional endpoint priors under Markov path glue. Halves are conditionally independent by construction, both original endpoint banks fixed. If no required cycle, supports A_z,D_z form an exactly all-opposite cut. For wrong nonedge use stable price; for wrong edge clique price. Let g_A,g_D be maximal old-price log gains in this one sign on their respective conditional priors (not merely rooted). For every tau in (0,1), feasible prices on union obtained by multiplying each individually normalized optimum by tau or 1−tau give witness budget one, because witnesses of this sign unite across the exact pure cut. Equivalently, optimized gain on the union of the two priors is at MOST tau g_A+(1−tau)g_D−h_bin(tau) in the restricted sign, and this value is exact: any feasible price union has two maximum ranks a,b with a+b<=1, normalize within sides, optimize tau log a+(1−tau)log b. Original old prices are feasible on union, so the exact gain is >=0. Therefore e^{-g_A}+e^{-g_D}<=1. R35(2) gives g_A<=B_A(rho_L), g_D<=B_D(rho_R) with the actual old comparison price, including active/reference and radius terms. Hence
+e^{-B_A(z)}+e^{-B_D(z)}<=1 for every actual pivot.
+Average by original actual pivot prior b_z: convexity gives e^{-E B_A}+e^{-E B_D}<=1. Any strict violation proves an original-support contradiction without separate local owner normalization.
+
+For a three-role path with pivot z touching both endpoints, the absolute native seam cap above cancels *all endpoint ages* inside the KL price:
+E_z D(rho_L||m)=D_L+I(L;z)<=A_L log p+log(1/beta_L)+E_bz log(1/w_L(z))−D_z,
+and similarly for right. Thus E B_A is bounded by s times this true expression plus xi[log p+E log y_A]+xi[1−p E theta_L]−eta, and likewise for B_D (proper original stocks). If the two path signs differ, sum of pivot price logs <=s E age_z+xi(log p+1). The old eta and active terms can only improve the displayed upper bounds. This yields a quantitative strict original-price veto in every regime where the two exponential upper bounds sum >1. For longer paths the entropy cancellation does not directly apply to a nonadjacent endpoint (there may be a different endpoint divergence); never substitute the adjacent bank's KL for it.
+
+## Direct per-pivot support-width veto on paths of arbitrary length
+Instead assume every path seam has relative cap L b_i(x)b_j(y)/max(w_i(x),w_i(y)), and each endpoint b_end<=D m. The literal Markov path conditional endpoint density given actual pivot z is <= LD m_x/w_first(z), using the first outgoing actual kernel and exact propagation of its next-role prior to the endpoint. Thus each endpoint support has original mass >=w_first(z)/(LD). On a pure wrong cut, compatible old homogeneous rank sum <=1. R35(3) with y_T<=1 gives rank >=K mass^s; the other useful form uses y_T<=1/(p mass), hence rank >= exp(-xi)mass^t. Consequently
+w_left(z)^t+w_right(z)^t<=exp(xi)(LD)^t
+for EVERY actual pivot in the path. For mixed-sign pivot, AM-GM implies u_zv_z<=(LD)^2 exp(-2(log2-xi)/t); together with hard floor K m_z^s this forces
+s log(1/m_z)>=2(log2-xi)/t−log(1/K)−2log(LD).
+For equal path signs both old prices same and analogous one-price bound. Thus an actual non-ultraancient mixed pivot can force a missing long cycle at fixed proposed banks; all sign checks are on independent actual path halves given THAT z. The hard regime of all such pivots ultraancient, or non-poly endpoint reference D/relative native L, survives. No universal score violation claimed.
