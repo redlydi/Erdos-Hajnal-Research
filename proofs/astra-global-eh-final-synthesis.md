@@ -142,3 +142,14 @@ To obtain the precise §2 constant, improve the maximum bound as follows: if $m(
 Next impose incompatible satellite demands. The point of this family is to test the full simultaneous rank extraction in §7. It supplies no R35 score comparison and no fixed forbidden graph for the host.
 
 Research inputs (snapshot): Dot1 25959c0695e9629d0d63e0ba7841588c6ee2fe3a, Dot2 c55babbb21dccf959f87891b66cedc0208049362, Dot3 7484cb34575b7d2bb9fa19a239328b3cbdad8df4, Grok 02608ab3b22116892de8d1c510f055d47477b3f9.
+
+
+## 11. Checkpoint 12. Failure for a native path with a marked chord
+
+Use §10 and the same equitable partition of each satellite into $r=Q^4$ label classes. Between 1 and 2, and 2 and 3, put edges exactly on equal labels. Between 1 and 3 put edges exactly on different labels. There is no transversal triangle. Use the uniform law on identical vertex indices in all three satellites. Its unaries have polynomial domination, and the unary order type is constant.
+
+Run the original §7 with $h=3,\epsilon=1/10$. For a subset of histories of relative mass x the product of the three projection rank ratios is at least $x^{6d}$ by §10. Since $6d<\sqrt{ht}$ eventually, §5 uniquely retains the whole law. This remains true after the cut below. For any common event of mass at least $p^{-\delta}$ the three conditional label distributions agree, each cell mass at most $2p^\delta/r$. On equal labels couple conditionally independently within each cell of mass at least the common edge price u. The density is the reciprocal cell mass, so the two path edges carry flow at least $1-ru=1-o(1)$. For different labels the independent product restricted to that relation gives flow at least $1-2p^\delta/r$ for either price. Thus only the 13 nonedge can be marked. Its full raw sum is at most $2/(r v)=Q^{-4+o(1)}<p^{-\epsilon}$ because $v=Q^{-o(1)}$ on satellites. On the full event each 13 nonedge row and column has raw load strictly below its unary mass, so keeping the whole rectangle minimizes the cut (discarding any endpoint costs more than its incident capacity). This is a legal run retaining all histories. In fact no restriction could create a transversal triangle.
+
+Thus §7 without its price condition fails even with exact local extraction, the global §2 floor, and the stochastic ledger. The common-price tree steps of §9 have raw sum at most $2/(rv)$ and are genuinely lost. This is a prescribed-bank counterexample only. In particular it cannot be used to claim failure under full R35. Next test cyclic demands without any marked literal.
+
+Research inputs (snapshot): Dot1 25959c0695e9629d0d63e0ba7841588c6ee2fe3a, Dot2 c55babbb21dccf959f87891b66cedc0208049362, Dot3 7484cb34575b7d2bb9fa19a239328b3cbdad8df4, Grok 02608ab3b22116892de8d1c510f055d47477b3f9.
