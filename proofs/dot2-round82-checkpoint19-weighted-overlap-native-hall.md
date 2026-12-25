@@ -1,0 +1,15 @@
+# R82 CP19 — polynomial native Hall for arbitrary overlap of old-conditional stocks
+
+Status: PROVEN reduction, eliminates multiplicity restriction CP18. R35 LOG only. Dependencies CP12 93017344eab6cd5e2896525cbca160c4941e55ea and CP18 00e0abcfb672171cacea8140b6119ac8ebe16810. This is a genuine common physical tester and two opposite native wings in each original stock, not an arbitrary prescribed receiving stock.
+
+Keep ALL CP18 hypotheses EXCEPT any bound on the number of stocks containing a label. Put r_i=m(A_i), nu_i=m_Ai and sum q_i nu_i<=m. Necessarily pointwise
+
+sum_{i:x in A_i} q_i/r_i <=1.
+
+For Q=sum q_i>=p^-D choose theta=Q/100. Select each tag independently with its own probability theta_i=theta q_i/r_i, omitting zero demands. This is <=theta. Put B={actual labels in >=2 selected stocks}. The expected multiplicity at any actual x is <=theta, so Pr(x in B)<=theta²/2 by summing independent pair probabilities. Consequently E sigma(B)<=theta² sigma(V)/2. Conditional on selection of tag i, expected nu_i(B)<=theta by the union bound of all OTHER tags at each label of A_i. Delete B everywhere; all residual stocks now literally disjoint. Retain those of old mass >=r_i/2. Their expected total old mass is >=sum_i theta_i r_i(1-3theta)=theta Q(1-3theta), using Markov and the integrated conditional deletion bound. Strong diffuse margin after constant-relative trim is the same as CP18.
+
+Apply CP12 with delta_H=theta Q/100, row factor 1-delta0 (delta0<=1/10) and the polynomial native significance and true deletion constants of CP18. Use common dummy formulation so total row deficit beyond row factor is <=delta_H. Remove actual testers in B, costing at most sigma(B). Each returned tester outside residual stock and B is genuinely outside the original A_i; both actual native wings in original stock have significance >=epsilon r_i/4. Average laws over selection. Unlike CP18 NO additional row scaling is necessary: total tag i mass <=theta_i r_i=theta q_i<=q_i, and in fact arc(i,y)<=theta_i sigma_y. Receiver<=sigma. Total mass >=(1-delta0)theta Q(1-3theta)-delta_H-theta² sigma(V)/2>=c Q² for an absolute c>0 in late hard parameters. Attach two real opposite-sign donor laws as CP18 with cap <=8p^(2D')/(K epsilon)m_x^(1-(2g+1)s), independent of receiving age and overlap multiplicity.
+
+The huge number of overlapping stocks introduces no multiplicity or atom-floor loss: selection is proportional to the actual source demand/physical mass, not uniformly by tag. Every tag and donor bank in the averaged law is the original one; B is only a sampled proof trimming.
+
+Limits: source priors must be old conditionals (or controlled lower-density variants with a measured pointwise membership bound, not asserted here). For joint history faces the displayed tag-tester bound must be integrated against the actual histories with their own caps; no tensorization of unmatched conditional laws. Tester may be foreign to the next prescribed bank. The remaining global cyclic placement gap is therefore not closed.
