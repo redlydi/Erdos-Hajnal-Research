@@ -1,0 +1,20 @@
+# DOT-1 R86 CHECKPOINT 10 — ordinary-dominated guarded nearactive centers (full original variational comparison)
+
+**PROVEN. Concrete active-center cap obstacle removed; Strict Overlap OPEN.** Same R86 five input heads CP01, true R35. Final rank-lane minimax improvement over CP09 and independent analytic audit by coordinator. Hard M and original active tail used; not a new local hard owner.
+
+## 1. Capped genuine row law from original full/proper tests
+Base physical row distribution ̄m assigns m_z/2 to each of two actual row types at each z (open original sparse N(z), atom {z}). Fix L≥8, admissible mixtures γ_r≤L ̄m_r, sum1. For ANY actual probability ρ≤2m, let q its top-1/L row response quantile (scores Eρ r). Strictly higher rows have base mass ≤1/L, their actual centers S have m(S)≤2/L, h=ρ(S)≤4/L. Capped maximum row average ≥q by threshold selection/ties. On W=V\\S remaining actual row response at ρ_W≤q/(1−h); use actual original proper score (or full if S empty) linearized exactly as CP09:
+pEρ θ−p q≤λ D(ρ||m)+pEρ(θ1_S)+λ[m(S)/e+h].
+Indeed (1−h)D(ρ_W||m)≤D(ρ||m)+m(S)/e+h by summing −a log a and −(1−h)log(1−h); drop favorable proper η. R65 upper activity tail and ρ≤2m bound extras by E=C(1+ln L)/L (λ≤1). Since cap-max ≥q, minimax (finite compact convex and entropy concavity) yields ONE actual θ_L from capped row law, such that EVERY ρ≤2m obeys
+Eρ d≤λ D(ρ||m)+E, d=p(θ−θ_L).
+At ρ=m, 0≤Ed≤E (old sparse row degrees≤1/p). Let P={d>0}, w=m(P). Test actual ρ=m[1+a(1_P−w)] for 0<a≤1, density≤2, KL≤a², Eρ d≥a E d_+ (because Ed≥0). Hence E d_+≤λ a+E/a; choose a=min(1,√(E/λ)). Then E|d|≤4(√(λE)+E) (constant safe). Also original mean degree deficit E_m d≤E. For L=p^ℓ, this is a fixed inverse-power coverage discrepancy.
+
+## 2. Put new centers INSIDE actual guarded D AND give ordinary marginal cap
+Prune all genuine row types of actual ambient degree below (1−ε)/p (including atom types once M tiny), lost probability≤E/ε by average true degree deficit. Center marginal of capped γ≤L m, hence prune D^c, all actual fixed negative guard neighborhoods at a,b and any finite pins, lost mass≤L[m(D^c)+k/p+kM], p-small if ℓ<min(c,1). Renormalize on remaining actual center set: ordinary cap≤2L m, all actual near-max-degree centers in SAME D and true negative guards, old pθ L1 discrepancy p-small (change by ≤2 discarded mass because every row original m degree≤1/p). This strengthens CP09: not merely an arbitrary guarded row mixture but one with explicit fixed ordinary center density. No old λ_act(D^c) assumption. 
+
+For guarded θ_{L,h} let X_h={y:pθ_{L,h}(y)≥a0}, a0=p^-d0 sufficiently slow fixed power vs ℓ. Exceptional F_h contained in F0={pθ<2a0} (ordinary f0≤Oλ, π_act(F0)≤2a0 f0) plus L1 discrepancy event of polynomial tiny original mass (π_act upper via R65). Then exact complement old gain G(X_h)≤[s m(F_h)+ξπ_act(F_h)]/(1−m(F_h))=O(sλ)+p^-Ω with explicit residual retained if s ultratiny. CP08 truncated true Nash packet law on X_h yields nearfull old rank and ordinary incidence≤2μ_Xh. R79 can serve original ordinary donor source onto this exact X_h at actual source rank income≫its deficit. On each actual served y∈X_h, condition true capped center law on r~y, giving genuine center in D, prescribed negative guards, near-max-degree and ordinary cap (2 L p/a0) m_r. No tiny original active mixture weights needed. This removes old guarded active CENTER ordinary-cap barrier with full original proper comparisons; works on each actual h, but selected y may have different histories and no single common r for all arms guaranteed.
+
+## 3. Strongest remaining implication
+Need from true original marker/donor law show both private donors and common q admit one joint actual guarded nearactive center, or force original rank contradiction. Availability of guarded nearactive candidates, ordinary caps, superpoly boundary service and receiver rank mean alone cannot glue conditional arms. A conditioned positive guard q needs actual physical adjacency and history; the new law only enforces specified negative guards by pruning. No fake solution announced.
+
+See final handoff for R87 exact dependencies. 
