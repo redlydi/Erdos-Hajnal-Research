@@ -1,0 +1,34 @@
+# DOT-1 R94 CP07 — same-y ordinary bridge, exact weak-edge residual and packet entropy test
+
+PROVEN measured application to opposite-dark CP06 R93; entropy/Hall lanes, root checked. Source baseline same as CP06 R94. No false ordinary-native transfer. This is a new J route avoiding required original sampled cross triangle, still conditional on measured ordinary product seam success.
+
+## 1. One ordinary seam pays BOTH ends of a genuine actual stationary path
+
+For any actual Markov path with exact contiguous marginals b_i, if one true seam joint P_i(x,y)≤B b_i(x)b_{i+1}(y), then actual path endpoint joint ≤B b_start b_end. Proof freeze that seam; reverse prefix conditional and forward suffix conditional are true probability kernels with respective original endpoint marginals. Bound seam by the product, integrate actual kernels, obtain product. Works for sublaws with measured common normalization; no cumulative inverse prices. To USE it, every path edge must be genuine and preserve required signs—an internal ordinary receiver refresh cannot be inserted if it destroys direct old marker-donor edge. This makes precise obstruction of an all-native cold positive path.
+
+## 2. Reroot on SAME actual A-private donor y (ordinary bridge)
+
+Use CP06 R93 measured true opposite-dark sectors G_A,G_B and good own-arm laws. Actual lambda(x,z) red cross sublaw unaries≤m, actual B conditional Q_z(b) from source supply, original own A donor marginal Gamma(y|x)≤poly m_y, supported on actual xy+, y∈G_A. Define actual P(b,z,x,y)=lambda(x,z)Q_z(b)Gamma(y|x), signed path b-z-x-y (each consecutive red, no assertion others yet). Then
+ P_{b,z,y}≤poly beta_b m_z m_y/u_z,
+ P_{b,y}≤poly beta_b m_y,
+ P_{x,y}≤poly m_x m_y, P_{z,y}≤poly m_z m_y,
+ P_{b,z}≤poly beta_b m_z/u_z, P_b≤poly beta_b.
+These follow directly by summing lambda and uniform ordinary Gamma_y: actual unaries lambda_x,lambda_z≤m; B column law Q_z and row law exactly as CP06. NO native factor charged to y. Trim actual y labels with P_y<epsilon m_y, loss≤epsilon fixed deep poly. On each retained true y, both conditional sigma_y(x)=P(x|y) and tau_y(z)=P(z|y) are ordinary <=poly/epsilon m. P(b,z|y)≤poly/epsilon beta_b m_z/u_z. All x in G_A (good fresh own arm), all z in G_B; actual xy+ preserved.
+
+Draw true same-y law F(b,z,x',y)=P_y P(b,z|y) sigma_y(x') (P_y submeasure after trim). This exact product of real half histories on SAME y gives
+ F_{b,x'}≤poly beta_b m_x', F_{b,z,x'}≤poly beta_b m_z m_x'/u_z.
+Indeed sigma_y≤poly m and P_b,P_bz paid. If mass F with actual x'z+≥p^-D, retain true red condition, attach fresh Gamma(a,y'|x') in true G_A. This gives EXACT original triple (a,b,x') ordinary and both private donor receipts, as CP06. Reject true bx',by',az positive using measured small actual rows tau and fresh ordinary caps, then append true q kernel with measured guard precision; same argument CP06 gives original E_R J≥p^-J0. No need original red triangle yz or ordinary crossflow λ. Repeated actual role collisions only those not already excluded by disjoint sectors/signs (old y can be discarded); new y' distinct x' by true red, markers disjoint, q in separate original core. Precision chosen after measured success exponents, no unproved preservation under trimming.
+
+If this branch fails, the averaged true ordinary product red mass E_{retained y} (sigma_y×tau_y)(red) is superpolynomial small along failure subsequence. It is NOT identically zero: original actual conditional P(x,z|y) has literal positive edges, has BOTH genuine ordinary conditional unaries and support⊂supp sigma_y×supp tau_y. Thus each history alive includes at least one actual red pair. Exact pure-cut veto cannot be used just from small ordinary product; native price-area may remain large at ancient prices. This recasts difficult CP06 blue regime as precisely weak positive joint law with ordinary unaries but ultrathin ordinary product capacity on SAME actual y cofibers. CP02 legal block replay does not add arbitrary new cross signs. Original J gap now explicit, no unproved conditional independence in initial law.
+
+## 3. Double redraw alternate and exact diagnostic
+
+Given genuine same-x/z ordinary own donor kernels on both sectors, draw y~Gamma_A(.|x), w~Gamma_B(.|z) independently GIVEN actual lambda(x,z). Then joint y,w ≤poly m_y m_w regardless old xz tariff; if real red mass polynomial, a fresh ordinary cross seam exists (append fresh legal arms with their paid caps as CP06). If one-sided triangles yz,xw and double red yw rare, actual four-record y-x-z-w is induced path after rejecting those measured bits (no claim whole graph induced-path-free or H proved). Conditional endpoint supports needn't be entirely pure.
+
+For an arbitrary actual cross RED law P on A×B with true endpoint priors sigma_A,sigma_B, use true locally optimized clique prices v_loc on each and their exact matched Nash clique packet laws. Given endpoints draw each actual clique packet conditioned containing its endpoint. Under product endpoint reference, packet pair independent and conditional labels are local saturated clique price probabilities. Let I,J actual chosen packets and d_IJ=sum_{y∈I,z∈J,yz+} v_loc,A(y) v_loc,B(z). KL chain gives
+ I_P(X;Z)=D(P||sigma_A sigma_B) >= E_{actual packet pair} log(1/d_IJ).
+Proof joint extension uses same actual conditional packet channels for P and product reference; chain by packets and apply support mass bound to true cross-red labels. E d_IJ is actual double-refresh red probability under local clique packet kernels, marginal exactly sigma_A,sigma_B. They are true red or identity but their conditionals can be ancient: SMALL ordinary redraw red mass is NOT bound on this quantity. If actual support-wide cross-red relation meets any actual clique-pair rectangle in at most one pair, obtain
+ E log1/v_loc,A+E log1/v_loc,B ≤ I(P) ≤ log T+min(E log1/u_A,E log1/u_B)
+under actual relative native cap T. Mirror cross-blue with stable packets. If both literal support obstructions and both native caps actually hold, add to bound total old price logs by twice(log multipliers+all local old gains), a measurable two-rank veto. In fact exact red strong support obstruction alone (no two red pairs with equal-or-red coordinates) forces each red neighborhood within A stable, excluded for polynomial ordinary priors and paid native cross mass by CP06 R94 stable-inventory estimate. This emphasizes need for robust packet/ordinary control, not exact impossible pure pattern. No mirror-blue obstruction implied by strict failure.
+
+Next exact goal: exclude same-y microscopic ordinary red product with actual ordinary-unary native positive conditional law (or force actual red double redraw), or derive genuine exterior relative bag from its failure. Not solved by safe within-history replay or low ordinary density alone. Strict Overlap OPEN.
