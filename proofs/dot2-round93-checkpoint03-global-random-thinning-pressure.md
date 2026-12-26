@@ -1,0 +1,37 @@
+# R93 CP03 — Original global thinning pressure on near-tight compatible witnesses
+
+**PARTIAL, new globally admissible bypass target, not a proof of arbitrary H.** Inputs R93 CP01 07a6be48778b29e60d5c71a66798146948f659ba and CP02 a6139e16db966de3fb3a00442a65ef20622c3399, actual R35 LOG, R23 weighted omission tariff, R234 ab7006314e25ff56f69c9746d19413ce9a631f94, Dot1 R110 86351c87450f861ee3e13ee10ce2684764b65f58. This attack bypasses physical-cycle histories entirely IF a genuine maximal-witness trace entropy bound can be derived. It is not inferred from ordinary graph neighborhood complexity.
+
+## 1. Uniform small discrepancy of actual neighborhood rows on a usable age grade
+
+Let U be any true grade of original atoms in (a/2,a], a<=M, of original mass b=m(U)>=a^(B s) for fixed B. Fix one of the two OLD compatible prices w=u or v with w_x<=omega on U. All probabilities in the random thinning are independent on actual physical labels U, none outside: multiply both prior and ONE old price by r_x=2 or 0 with equal probability on U, and by 1 outside. Write R=retained true support, g=sum_x m_x r_x. Actual full original row sum changes by Delta_row=sum_{x in row cap U} m_x(r_x-1).
+
+The original graph's open neighborhood trace family on U has VC dimension d<=C a^(-q s) K^(-q)+C for fixed q and C, by the following direct argument. If a shattered set D contains an actual copy of F=H-v in a suitably stabilized minimal-order absent H and at least L=ceil(log_2(|F|+1)) other labels, some open-row center realizes the required signs to that copy and is not one of its labels: choose its extra L bits different from the at most |F| patterns of those centers. This would give H, impossible. Therefore sufficiently large shattered D omits F, an omission-certified smaller type; its old product tariff and each m_x>a/2 imply the bound, allowing a fixed finite correction for small D. If H-v certificates are not available, invoke this ONLY when they have been selected in advance in the stabilized class; no general EH assumption. Taking complements plus single-atom rows, and adding U itself and a weighted active mixture, does not invalidate the uniform discrepancy estimate. By the elementary Sauer bound the number of row traces is at most 2 sum_{j<=d} binom(|U|,j)+|U|+O(1), with log<=O(d log(1/a)) (bound d by |U| if necessary). The number of actual labels in U is <=2/a. Hoeffding, sum of squared m_x in each trace <=a b, gives with probability tending to one
+ e_m := max(|g-1|, max_row |Delta_row|) <= C' sqrt(a b (d+1) log(1/a)).
+The same bound for the old active mixture follows by convex averaging of actual active rows. In the hard normalization, p e_m/b=o(1) since b>=a^(B s), d<=a^(-O(s)) p^O(xi), a<=M<=p^(-(1-o(1))/s). In the bound d the factor K^-q=p^(q xi)e^(q xi) is itself <=a^-o(1). Constants fixed before the hard owner.
+
+## 2. The exact full-score perturbation and trace condition
+
+Only maximal physical compatible witnesses I of the chosen sign in the actual original G need be checked (every true compatible subset extends to a maximal one, all perturbed weights nonnegative). Write D=I cap U and let d_D=min_{I with this trace}(1-w(I))>=0; V_D=sum_{x in D}w_x²<=omega since original w(I)<=1. Empty trace needs no test. The changed total raw w-rank of I is at most
+ 1-d_D+sum_{x in D}w_x(r_x-1).
+For any E>0, the probability of some rank exceeding 1+E is at most
+ sum_{nonempty maximal traces D} exp(-(d_D+E)^2/(2V_D)).
+This is weighted Hoeffding for independent signs; slack is actual global old witness slack, not local reoptimized slack. In particular if log(2N_trace)=o(b²/omega), choose E=o(b) making the sum o(1). The more precise displayed condition with E=o(b) is enough even if there are many far-from-tight witnesses.
+
+On the simultaneous high-probability event, define on the TRUE R
+ rho_x=m_x r_x/g,   w'_x=w_x r_x/(1+E),
+and keep the opposite old compatible price unchanged on R. These are genuinely feasible rank weights on the actual induced support: extensions to original maximal witnesses checked above. For true sparse open radius on R, y_R<= (1/p+e_m)/g by old row discrepancy (atom max included), and original active mixture p E_rho theta differs from 1 by O(p e_m). The exact original Euler comparison gives
+ L(R,rho;w',other_old)-eta
+ >= (1-s)rho(U cap R)log 2 - log(1+E) + t log g
+       - xi log(1+p e_m) + xi(p E_rho theta-1).
+This follows directly from D(rho||m)=rho(U cap R)log2-log g, log-price change=rho(U cap R)log2-log(1+E), and the actual radius bound. Since rho(U cap R)=b+O(e_m), E=o(b) and p e_m=o(b), the right is (1-s)b log2-o(b)>0. It is a real contradiction of the original full/proper comparison, no assumption of a new positive local owner. R may be proper or full; either comparison forbids a score exceeding eta. Thus **each usable age-price grade in a hypothetical hard owner necessarily fails the low-entropy near-tight maximal-trace condition for BOTH choices of old price**. In the simple unweighted count form, log(2 N_trace) cannot be o(b²/omega) along a hard sequence. More quantitatively any proposed E=epsilon b with epsilon sufficiently small fixed and p e_m=o(b) must have failure probability bounded away from zero in rank tests. This is a true global optimization obstruction, not pair marginals.
+
+## 3. Why the standard VC bound does not yet close this route
+
+The graph neighborhood rows and maximal compatible-witness traces are DIFFERENT set systems. A matching graph already has very small graph-neighborhood VC dimension and exponentially many maximal stable sets. A shattered set for maximal stable witness traces must itself be stable; for each omitted x while all other selected anchors are included, maximality produces a private neighboring blocker. These conditions do not force arbitrary mixed sign incidence across blockers or across several anchor packets. For a general forbidden prime H the private-corona finite lift can stay within a proper hereditary class; CP01's special near-twin predicate cannot reach all prime graphs. A proof that actual near-tight maximal witnesses admit the weighted slack-entropy bound above, or that its simultaneous failure for both old signs forces the forbidden H / a genuine global rank contradiction, is still needed. The ordinary row VC bound alone cannot be substituted into the price union bound.
+
+## 4. Audit corrections / scope
+
+CP02 exact radius shield, tangent cone and old-channel residual independently checked PASS. In CP02 §3 to make a *relative multiplier* direction on role colors centered, original w-ranks must balance for every active old witness. If only auxiliary a-ranks balance exactly for all active old witnesses, an ADDITIVE price direction k_x=a_x f_i on actual color C_i, zero outside T, with sum_i pi_i f_i=0, has zero constraint derivative on all tight witnesses (including packets disjoint T); then the original matched KKT law gives E_m(k/w)=0. This does not hold if merely the sampled matched packets balance while other tight constraints do not. Finite inactive old slack permits a sufficiently small perturbation only after checking all active constraints. No such tangent is forced under general R234.
+
+Audit of row discrepancy, actual score formula and witness-entropy criterion coordinator checked; independent audit requested. No universal closure; this is a genuinely full-original variational route to investigate instead of refinements of cyclic pair marginals.
