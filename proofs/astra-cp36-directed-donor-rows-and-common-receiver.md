@@ -68,9 +68,9 @@ For direct positions replace $B_i$ by the **indicator of any contact** in this e
 For every direct position remove from $T_i$ every label meeting the packet. This costs at most $p^{-L}$ **both** in old mass and in actual $J$ weight. The remaining cut is exactly anticomplete to $I_i$. At each indirect position remove all $z$ with $B_i(z)\ge p^{-L/2}$ at cost at most $p^{-L/2}$ in both measures. At every remaining $z$ only cheaper contacts can occur and their **total** old price is below $p^{-L/2}u_z$. Denote the retained sets by $T_i'$.
 
 There is a useful exact repair on the selected common receiver. For an indirect arm delete from $I_i$ **all** neighbors of $J\cap T_i'$. Their combined price is at most
-$
+$$
  \sum_{z\in J\cap T_i'}p^{-L/2}u_z\le p^{-L/2}.
-$
+$$
 The same repair works for any specified stable receiver in $T_i'$, with deletions depending on that receiver. Let $I_i'$ be the repaired packet for the one common $J$, unchanged on direct positions. Then $I_i'$ is literally anticomplete to $J\cap T_i'$ in all three cases.
 
 Match each actual $I_i'$ into the one $J$ by closed positive contacts using capacities $u$ on both sides. For a subset $R\subseteq I_i'$ the stable union of $R$ with $J\setminus N[R]$ proves Hall. There is no delivery into $J\cap T_i'$ by the exact repair. There is no equality in these cuts since the domains are disjoint. The three matchings are separate, so their unscaled total capacity at one receiver need not be $u_z$. They can actually be charged together as follows.
@@ -79,9 +79,29 @@ Delete all deliveries outside $Y\setminus W$, and all deliveries into any of the
 
 This produces one original simultaneous receiver with explicit positive masses from all three sources, and at most two of the three colors delivered to any one label. It does not convert the split receiver into a common apex. The result on direct positions is exact anticompleteness after small physical deletions. For indirect markers exact anticompleteness is obtained on the common stable receiver, with only the cheaper-contact estimate on the whole retained stock. (36.2) is exact at the middle position.
 
-## 4. Audit and first gap
+## 4. Uniformity over receiver laws and an actual marginal bound
 
-The two Paley-13 experiments of R35 §7 give neighbor counts $(110,101,021)$ and $(101,200,110)$ in the three columns, hence zero $J$ in both. The regular bipartite R106 CP03 graphs with $(K,a)=(6,6),(8,8)$ have zero $J$ on all 36 and 64 prescribed pairs respectively. Neither is used as a hard optimizer. Exact rational checks on all 1,024 graphs on five labels, three mass vectors, three source labels and two receiver labels verified the directed allocation bounds on 6,144 processed rows and the elementary packet contact inequality on 5,148 packet/column cases. These checks do not prove the asymptotic assertion.
+The packets and the exceptional **vertex sets** can be fixed before choosing the receiver law. To see this, in §3 use just the $m$ term in the cost. The same probability estimate fixes the three $I_i$ and $T_i'$ with the stated mass errors. Define
+$
+ D_*=(V\setminus Y)\cup W\cup\bigcup_i(E_i\setminus T_i').
+$
+Here $D_*$ denotes an exceptional set, unrelated to the width exponent of R35. Its mass is $O(p^{-c'}+p^{-L/2})$. Now take **any** saturated stable receiver $J$, without sampling it first. The repair for that $J$ and all the Hall matches above give, before division by two, retained weight at least
+$
+ u(I_i)-p^{-L/2}-u(J\cap D_*)
+$
+for each arm. This uses only the single combined exceptional set. In particular for every original matched law of $J$ the mean $u(J\cap D_*)$ is exactly $m(D_*)$. The source packets and the exceptional set are independent of which such law is used. The repaired subpackets may depend on $J$.
+
+Averaging the halved deliveries gives enough capacities for **one** measure $F(i,a,z)$ of actual positive source-to-receiver edges with
+$
+ \sum_{i,a} F(i,a,z)\le m_z,\qquad
+ \sum_z F(i,a,z)\le\tfrac12 u_a 1_{a\in I_i},\qquad
+ \sum_{a,z} F(i,a,z)\ge \tfrac12\big(u(I_i)-p^{-L/2}-m(D_*)\big).
+$
+All deliveries into each retained failed class exclude its assigned color. This also shows precisely why the receiver law cannot be used directly for the required scalar: at the chosen sources the bound is in old packet prices and the common marginal on $z$ is only an upper bound. It gives no event with all three marks at the same $z$.
+
+## 5. Audit and first gap
+
+The two Paley-13 experiments of R35 §7 give neighbor counts $(110,101,021)$ and $(101,200,110)$ in the three columns, hence zero $J$ in both. The regular bipartite R106 CP03 graphs with $(K,a)=(6,6),(8,8)$ have zero $J$ on all 36 and 64 prescribed pairs respectively. Neither is used as a hard optimizer. Exact rational checks on all 1,024 graphs on five labels, three mass vectors, three source labels and two receiver labels verified the directed allocation bounds on 6,144 processed rows and the elementary packet contact inequality on 5,148 packet/column cases. A further 56,075 exact cases on the same graph list verified all subset Hall inequalities for each tested saturated receiver and the integral deletion estimate for the cheaper contacts at threshold $1/2$. These checks do not prove the asymptotic assertion.
 
 The missing step is to exclude the simultaneous cold classes even when the real source ranks are small, or obtain other contacts in the actual cells. In particular the existence of one common saturated receiver **set** never implies that one of its members has all three incoming colors. The checks are reproduced in the appended script. No unconditional lower bound on $E_{R_{\rm orig}}J$ has been proved.
 
@@ -180,4 +200,33 @@ paley()
 prime(6,6)
 prime(8,8)
 checks()
+def receiver_test():
+    n=5
+    pairs=list(combinations(range(n),2))
+    count=0
+    for mask in range(1<<len(pairs)):
+        N=[set() for _ in range(n)]
+        for t,(i,j) in enumerate(pairs):
+            if (mask>>t)&1:
+                N[i].add(j); N[j].add(i)
+        def subs(S):
+            for l in range(len(S)+1):
+                for C in combinations(sorted(S),l):
+                    yield set(C)
+        stable=[J for J in subs(range(n)) if all(j not in N[i] for i,j in combinations(J,2))]
+        for w in ([1,1,1,1,1],[1,2,4,8,16],[1,1,2,3,5]):
+            wt=lambda C:sum(w[i] for i in C)
+            rank=max(map(wt,stable))
+            for J in stable:
+                if wt(J)!=rank: continue
+                for I in stable:
+                    for R in subs(I):
+                        assert wt(R)<=wt(J.intersection(R.union(*(N[j] for j in R))))
+                    good={z for z in J-I if 2*sum(min(w[a],w[z]) for a in I&N[z])<w[z]}
+                    removed=I.intersection(set().union(*(N[z] for z in good)))
+                    assert 2*wt(removed)<=wt(good)
+                    assert not any(N[z]&(I-removed) for z in good)
+                    count+=1
+    print(count,'receiver cases')
+receiver_test()
 ```
