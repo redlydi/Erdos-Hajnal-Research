@@ -82,21 +82,21 @@ This produces one original simultaneous receiver with explicit positive masses f
 ## 4. Uniformity over receiver laws and an actual marginal bound
 
 The packets and the exceptional **vertex sets** can be fixed before choosing the receiver law. To see this, in §3 use just the $m$ term in the cost. The same probability estimate fixes the three $I_i$ and $T_i'$ with the stated mass errors. Define
-$
+$$
  D_*=(V\setminus Y)\cup W\cup\bigcup_i(E_i\setminus T_i').
-$
+$$
 Here $D_*$ denotes an exceptional set, unrelated to the width exponent of R35. Its mass is $O(p^{-c'}+p^{-L/2})$. Now take **any** saturated stable receiver $J$, without sampling it first. The repair for that $J$ and all the Hall matches above give, before division by two, retained weight at least
-$
+$$
  u(I_i)-p^{-L/2}-u(J\cap D_*)
-$
+$$
 for each arm. This uses only the single combined exceptional set. In particular for every original matched law of $J$ the mean $u(J\cap D_*)$ is exactly $m(D_*)$. The source packets and the exceptional set are independent of which such law is used. The repaired subpackets may depend on $J$.
 
 Averaging the halved deliveries gives enough capacities for **one** measure $F(i,a,z)$ of actual positive source-to-receiver edges with
-$
+$$
  \sum_{i,a} F(i,a,z)\le m_z,\qquad
  \sum_z F(i,a,z)\le\tfrac12 u_a 1_{a\in I_i},\qquad
  \sum_{a,z} F(i,a,z)\ge \tfrac12\big(u(I_i)-p^{-L/2}-m(D_*)\big).
-$
+$$
 All deliveries into each retained failed class exclude its assigned color. This also shows precisely why the receiver law cannot be used directly for the required scalar: at the chosen sources the bound is in old packet prices and the common marginal on $z$ is only an upper bound. It gives no event with all three marks at the same $z$.
 
 ## 5. Audit and first gap
