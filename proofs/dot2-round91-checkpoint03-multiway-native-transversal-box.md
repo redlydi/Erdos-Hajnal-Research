@@ -1,0 +1,28 @@
+# R91 CP03 — arbitrary multiway relation: global-max-native area forces all-transversal motif box
+
+Generalizes CP01 from two-shore red join to any fixed r-ary allowed relation R on disjoint actual banks B_1,...,B_r, including arbitrary specified mixed cyclic signs. F_i independently omission-certified motifs of f_i≥1 labels; on actual F_i-free stock T, ∑_T(uv)^b≤1 with fixed b for all roles. Original hard floor and subprior ψ exactly as CP01 (∑ψ≤1, ψ≤p^C K0^-1 m^{1−s}, s'=s/(1−s), K'=p^{-o(1)}, max ψ^(s')≤p^{-1+o(1)}). For each role choose an old price w_i=u or v (or any positive function ≥K'ψ^s'). Let q≥0 fixed. Suppose
+N=∑_{x∈R} ∏_i ψ_{x_i}/(max_i w_i(x_i))^q ≥ p^-D.
+Then there is a literal law mass≥1−o(1) on an F_i-copy in each actual B_i, every choice of ONE label from each copy belonging to R, and every nonempty labelled face bounded by ∏ψ_z^{1−B s'} for fixed B depending only r,f_i,b,q,D,C. Distinctness follows internal induced motifs and disjoint banks. Relation need not itself have product decomposition. This is a new scalar sufficient condition, not derivation of N>0 from pairwise native flows.
+
+## Deterministic weighted hypergraph DRC
+
+Take actual labels of weights z≥0, total≤2, max z≤δ0, with uv≥K'z^{1/B}, B≥2b. If R has no all-transversal F-box, its ordinary weighted area E_R=∑_{R}∏ z is ≤C_r K'^{-A_r} δ0^{e_r}. Fixed constants e_r>0,A_r,C_r independent of B≥2b and finite stock; prove by induction.
+
+For r=1 equivalent restricted stock is F_1-free, weight≤K'^−b δ0^{1−b/B}≤K'^−b δ0^1/2. For r≥2 partition R tuples by largest actual z role (ties designated) and dyadic bin δ/2<z≤δ there. In estimating a bin we enlarge to all R tuples with that role j in bin, all others z≤δ. Let E be their ordinary area. For candidate f_j-set S in bin, form actual common relation R_S on other roles: tuples that belong to R for every y∈S. Call S bad if common area≤A=C_{r−1}K'^{-A_{r−1}}δ^{e_{r−1}} (take max constants over subsets). If S is induced F_j and not bad, induction says R_S contains a full motif box on remaining shores; combining yields prohibited all-transversal box.
+
+Choose h≥1+ceil(f_j/e_{r−1}) independent other-shore tuples, each coordinate sampled with z/2 and cemetery. Actual common j labels (legal with every sampled tuple) have expected total z≥2^{-O(rh)} E^h by Jensen (j total≤2). Every bad f_j-set survives with probability≤(A/2^{r−1})^h (use the valid loose estimate if >1); bin has at most 4/δ vertices. Delete one actual label per surviving bad set, expected total deleted weight≤δ(4/δ)^{f_j}(A/2^{r−1})^h. Residual must be F_j-free, hence total≤K'^−b δ^{1−b/B}. Consequently
+E^h≤C[K'^−b δ^{1−b/B}+ K'^{-h A_{r−1}} δ^{1−f_j+h e_{r−1}}].
+Both powers ≥1/2. Therefore E≤C'_r K'^{-A'_r} δ^{e'_r}, e'_r=min_j 1/(2h_j)>0. Sum geometric δ bins over r max roles to obtain the asserted E_R, and retain the individual bin bound. This is actual weighted DRC on a hypergraph of legal real graph tuples; no editing of original signs. It uses no independence of actual relation beyond explicit auxiliary draws.
+
+## Sampling and LP
+
+Independently keep each physical label with probability r_x=ψ_x^{1−B s'}, assign retained z_x=ψ_x^{B s'}. Total z≤2 with probability 1−o as CP01. Let N_S use z on actual samples in place of ψ. For covariance set a_tuple=(K')^q∏ψ_i/(max w_i)^q on real legal tuples; for each nonempty coordinate subset J the marginal A_J(x_J)≤∏_{i∈J}ψ_i^{1−q s'}, since denominator≥K'^q ψ_i^{q s'} for each such i and the product bound is looser (ψ≤1). Shared coordinate subset expansion of Bernoulli covariance gives
+Var((K')^q N_S)≤∑_{J≠∅}∑_{x_J} A_J(x_J)^2 / ∏_{i∈J} r_{x_i}
+≤(K')^q N ∑_{J≠∅} (M')^{|J|(B−q)s'}.
+To justify first inequality, expand product of (1+Var I/r) on exact coincident coordinates; for each nonempty chosen shared subset, sum all tuple pairs agreeing there. Thus with B−q>D+2, relative variance=o(1), so N_S≥N/2 w.h.p.
+
+If sample lacks box, use deterministic individual bin bound above; max price factor on bin≤K'^{-q}(δ/2)^(-q/B). Dyadic sum gives N_S≤O(K'^{-(A_r+q)}) (M')^{(B e_r−q)s'}, which is o(p^-D) when B e_r>q+D+2. For r=1 the analogous sum uses direct F-free mass in bins. Choose B fixed satisfying these inequalities before s small. Contradiction. Thus sample contains genuine box w.h.p. The exact same all-face LP dual argument as CP01: a feasible nonnegative dual assigns covering prices to every labelled face, including empty; a sampled box forces total price of all fully sampled faces≥1, expectation equals objective, so primal optimum≥1−o. The old face caps follow from ψ upper and s' definition. No full reference measure P or equal ages assumed.
+
+## Boundary and relation to R232
+
+Dot3 R232 9111aa76e89b1428e24a0c0e249f811fc6a4493f (full proof read) substitutes every role of an existing law with all-role reference caps via coarsest-first order. CP03 instead starts from a scalar GLOBAL-MAX tariff on legal tuples, not an already existing normalized posterior master; boxes retain actual relation on every transversal. Multiple arbitrary edge-wise price denominators cannot be replaced by this max without proof: many ultra-old coordinates may hide a cold coarse coordinate. Pairwise capacities do not imply N≥poly for R with all required signs (indeed R may empty). First original-optimizer step: produce polynomial N from the same-history physical arm laws or contradict full original score. General fixed-H closure not proved.
