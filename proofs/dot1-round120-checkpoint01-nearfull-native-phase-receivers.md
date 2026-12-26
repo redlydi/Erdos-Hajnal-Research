@@ -1,0 +1,33 @@
+# R120 CP01 — nearfull actual phase receivers, exact native caps and deletion tariff
+PARTIAL. R35 LOG only. Parent a6a160b348ab8a32c3a08c13ac4bc0afb1cad88a; Astra2/Astra3 02ce0183f246ba74b93d9f56b556154a358b43a2 (direct integral and simultaneous partition); Dot3 R244 20595a53b3894e9814c02f0b6e3ed2fbb9898e39 (capped packet trace entropy); Dot2 R102 CP04 d21c5cbf9fda79702e9fc83d11cb46243e0bc439 (saturated packet obstruction); Astra1 5fc24a5cfca968db4c0cf05554d88ad79b26578a; Grok 02608ab3b22116892de8d1c510f055d47477b3f9. Independent audit of Astra2 direct estimate passed. This does not claim that a nearfull receiver is an ordinary-visible donor.
+
+## 1. Exact cap-one packet on a proper physical stock
+
+Write w=m(T), rho=m_T, and let G_T^r be the original one-sign multiplicative price gain in R35 (2), r=u or v. By R35 (6) on one restriction, there is a mixture of actual compatible packets with occurrence-weight marginal h_y=r_y Pr(y in K), subprobability, D(rho||h)=G_T^r. Both gains are nonnegative and their sum is at most B_T(rho). Complete h by a cemetery atom; Pinsker on the completed probabilities gives sum_y min(h_y,rho_y)>=1-sqrt(G_T^r/2). Independently delete physical packet members with retention min(1,rho_y/h_y), defining it arbitrarily if h_y=0. The resulting packets K are actual compatible subsets of T, satisfy
+r_y Pr(y in K)<=rho_y, E r(K)>=1-e_T, e_T=sqrt(G_T^r/2).
+No packet-size lower bound or conditioning on the age of an atom. For a proper nonempty T, B_T(m_T)<=t ln(1/w)+xi, since p y_T<=1/w and the activity term is bounded above by xi. Thus e_T=o(1) for t ln(1/w)=o(1). For T=V the exact KKT packet is available.
+
+## 2. Capped trace transport into a non-saturated packet
+
+Fix an actual compatible K of weight <=1 for one sign r. Introduce a dummy column of weight delta=1-r(K), reachable from EVERY source, only for this proof. Real columns z in K are reachable precisely along the closed conflict sign. For any actual compatible subset S on a source support X, append S to K outside its actual closed trace, obtaining r(S)<=r(trace_K(S))+delta. The max-flow Hall criterion on these columns gives all demanded rows r_x for every such S. Row cap after division by r_x is min(1,r_z/r_x), also for dummy. The proof of R244 (244.2)-(244.3) at k=0 applies literally to this finite auxiliary column set: minimize D(nu||R) over probability row routings with those caps, where R is the probability of old packet weights and dummy delta. The linear first-order row test followed by weighted AM-GM constructs feasible prices ON THE ACTUAL X, because the Hall transport for every actual compatible set has column totals <=R. No dummy added to G and no rank weight moved to a fictitious graph. R35 (2) with the other old price normalized or unchanged gives D(nu||R)<=B_X(rho) (use the full-support convention when X=V). In particular at rho=m, X=V, nu=R exactly. For general actual conditional stock X, Pinsker gives dummy probability <=delta+sqrt(B_X(rho)/2). Dropping dummy and the real diagonal loses at most that quantity plus the actual probability of source = real target.
+
+Average this procedure over the cap-one packets from section 1, independent of the source. It gives a real conflict sublaw from rho on X to T, with
+F(x,y)<=rho_x m_T(y)/max(r_x,r_y), F_X<=rho,
+mass >=1-e_T-sqrt(B_X(rho)/2)-K_floor^{-1} M^{1-s}/m(T).
+Here K_floor=e^{-xi}p^{-xi}; diagonal bound follows from packet inclusion <=m_y/(m(T)r_y) and point floor r_y>=K_floor m_y^s. For X=V, target marginal after loss is <=m_T exactly, with no B_X term. For general X target unary domination need not hold; the displayed pair cap still holds without qualification. This distinguishes the actual prior from a surrogate.
+
+## 3. One common center into every broad phase, both signs
+
+Take an actual center stock X with conditional rho=m_X, and finitely many actual target phase stocks T_j with t ln(1/m(T_j))=o(1), same for X. Prescribe either sign for each arm. Independently sample the actual cap-one packets for all arms before conditioning on x. Use the row routings above, condition on the SAME x, and delete records with dummy or diagonal in any arm. The union bound, not independence of success events, gives a single real common-center law of mass at least 1-sum_j[e_Tj+sqrt(B_X(rho)/2)+K_floor^{-1}M^{1-s}/m(T_j)]=1-o(1). Full record cap is
+rho_x product_j [m_Tj(y_j)/max(r_j(x),r_j(y_j))].
+Any projection retaining center and an arbitrary subset of arms has the corresponding product cap by row sums <=1. Disjoint phase banks give distinct endpoints; two opposite-sign arms in the same bank also have distinct endpoints after eliminating the diagonal, but repeated same-sign banks do not automatically. No foreign edges or chords are asserted. In particular every broad source phase can send simultaneous almostfull actual native contacts to EVERY broad receiving phase in Astra2's dark cover, even when K_floor is much smaller than t. This removes the old flat-income obstruction for those broad receiving cells. It does NOT send to the possibly much narrower planted A,B,U, nor give their ordinary visibility. A native intersection can concentrate on arbitrarily ancient y.
+
+## 4. Improved exact original deletion invoice
+From B_D(m_D)>=0 on any actual nonempty proper D, d=m(D), and y_D<=1/(pd), obtain
+xi pi(D)<= t d ln(1/d)+xi d-eta d.
+Hence the true original bill satisfies
+B(D)=s d+xi pi(D)<=t d(1+ln(1/d))-eta d,
+also <=(s+xi p)d. In particular the union of closed red neighborhoods of k fixed actual guard vertices, of mass <=k(1/p+M)<1, has bill O(t k ln p/p) for fixed k, with NO condition on the age or prior of the guards. The same bound for mean random deletion mass follows by concavity of d ln(1/d). For a tiny actual exceptional remainder, pi(remainder)=o(1) as well. This improves the trivial activity upper bound but does not turn an arbitrary native deletion into an ordinary one.
+
+## First unpaid implication
+Astra2's (4) excludes ordinary-visible same-band returns, and (6),(7) constrain all old stable packets. The nearfull phase receivers above imply a real native return from a shared center into each broad phase, but the center-to-donor cap multiplies the donor-to-marker cap and can introduce a second 1/u_y. No ordinary private marker receipt (or original q-root) follows by cancelling it. Dot2 R102 CP04 rules out same-sign multi-contact gluing from saturated packet laws alone. Next attack: combine actual profile ordering with the row-native masked Hall obstruction in R244 on a shared phase receiver, or derive an original rank contradiction from the remaining low-ordinary/high-native cells. Strict Overlap and EH remain OPEN.
