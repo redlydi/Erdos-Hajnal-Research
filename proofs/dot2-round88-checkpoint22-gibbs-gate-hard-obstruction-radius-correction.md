@@ -1,6 +1,6 @@
 # R88 CP22 — Hard-window obstruction to the bare Gibbs gate and its exact radius correction
 
-**PARTIAL, important correction of synthesis (CP10 itself remains a valid conditional theorem).** Original R35 (56fa40b), R88 CP08,10,12 and stabilized finite-lift CP19. Let τ=(uv)^(1/s), Q=s^(−κ/s), P=log p, t=s+ξ. On the surviving hard sequence P≥c logQ with fixed c>0 and original u≤2/p, note τ_x≤(2/p)^(1/s), τ(U)≥K^(1/s)m(U) from original singleton floor. For any fixed β<1 and actual U with m(U)≥p^(−β/s) this last estimate alone is NOT enough for a β coefficient in the exponent if interpreted literally: τ(U)≥K^(1/s) p^(−β/s), so
+**PARTIAL, important correction of synthesis (CP10 itself remains a valid conditional theorem).** Original R35 (56fa40b), R88 CP08,10,12 and stabilized finite-lift CP19. Let τ=(uv)^(1/s), Q=s^(−κ/s), P=log p, t=s+ξ. On the surviving hard sequence P≥c logQ with fixed c>0 and original u≤2/p, note τ_x≤(2/p)^(1/s), τ(U)≥K^(1/s)m(U) from original singleton floor. For any fixed β<1 and actual U with m(U)≥p^(−β/s) τ(U)≥K^(1/s) p^(−β/s), so
  max τ_x/τ(U) ≤[2e^ξ p^(−1+ξ+β)]^(1/s) ≤p^(−(1−β−o(1))/s).
 This beats CP10's Q^(−C_H(1+ξ/s)) since s+ξ→0. Thus S(U)=α_u(U)ω_v(U)/τ(U)^s>Q^ξ for all these original moderately ancient stocks, without separately assuming diffuseness. In particular S(V)=1/τ(V)^s>Q^ξ.
 
