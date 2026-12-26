@@ -1,0 +1,31 @@
+# R97 CP05 — polynomial ordinary abundance for every independently EH-certified motif
+
+**PROVED from the original hereditary radius bound.** No assumption of ordinary abundance, comparable atom ages, conditional independence of selected physical motifs, or rank-proxy replacement. This applies to every proper induced subgraph of a cardinal-minimal counterexample H by the usual minimality argument, and to any independently certified finite family of allowed completions. It is not a proof for H itself.
+
+## Setting and theorem
+Use R35 (3), M<=p^{-(1-o(1))/s}, s,lambda->0. Fix D0>=0 and a physical S with m(S)>=p^{-D0}, with prior mu=m|S/m(S). Suppose a fixed legal pattern F on h distinct ordered roles has an omission-class EH certificate: every actual F-omitting induced set of n vertices has either a stable set or a clique of cardinality >=c n^delta, with c,delta>0 fixed. The same holds for a fixed family of signed completions if its simultaneous omission has such a certificate. There is a fixed C=C(D0,h,delta,c) such that the probability that h independent labels from mu form an actual legal F tuple is >=p^{-C}, uniformly over all such S for sufficiently large p.
+
+## Actual weighted fingerprint construction
+Choose fixed k>3/delta and D>2k+2. Set b0=p^{-D}. On any current physical T subset S with mu(T)>=b0, m(T)>=p^{-(D+D0)}. R35 (3) and the hard maximum atom bound imply, for either prescribed sign, that some vertex has actual open degree within T (measured in mu) at least
+ (ep)^{-1} m(T)^lambda mu(T) >= gamma mu(T),
+where gamma=(ep)^-1 p^{-(D+D0)lambda}. The maximal ATOM cannot supply the radius lower bound, since m(T)>=a fixed power of p and s->0.
+
+Fix a total order for ties. For any actual set I independent in that sign, start with T=S. Repeatedly inspect the maximal same-sign degree vertex of T. If not in I, delete it (a skip). If in I, record it as a seed and remove it AND all its actual same-sign neighbors in T. Stop immediately as soon as mu(T)<b0, including in the middle of skips, or T empty. No member of I other than a recorded seed is deleted: previous skips were not in I and actual neighbors cannot belong to I. Thus I is contained in the seed set union the final T.
+
+Moreover the ordered seed list uniquely determines the final T. Reconstruct the run, skipping deterministic max-degree labels until the next listed seed occurs; after the last seed skip until the threshold. For lists which cannot occur assign the empty container; this makes a deterministic mapping on all candidate lists. If one hit begins from stock of mass b>=b0, either previous skips already reduce its mass by at least b/2, or its hit has degree >=gamma b/2. Thus each completed hit reduces the mass relative to the stock just after the previous hit by at least gamma/2. The number of seeds is bounded by
+ t0=ceil(2 D log p/gamma)+2=p^{1+o(1)}
+for fixed D,D0. This bound is independent of the actual number of vertices or minimum atom age. The same procedure in the opposite sign handles cliques.
+
+## Random sampling and counting
+Take n=ceil(p^k) IID labels from mu. With probability 1-o(1) they are pairwise distinct since binom(n,2) max mu_x <= n^2 p^{D0} M=o(1). Put r=floor(c n^delta/2); then r>=p^{k delta-o(1)} and r/t0->infty. For a homogeneous subset of r sample labels, its fingerprint is an ordered list of at most t0 *distinct sample indices*. Condition on the sampled labels at these indices. The reconstructed container is a deterministic subset of mu-mass <b0. All other sample indices remain independent with original prior mu; at least r-t0 of those labels must belong to this container. Therefore, union bounding over lists and selected remaining sample indices (and both signs), the probability of a homogeneous r-set among distinct labels is at most
+ 2(n+1)^{t0+1} n^r b0^{r-t0}.
+Its logarithm is bounded above by [k(t0+1+r)-D(r-t0)+o(r)]log p+log 2, which tends to -infinity since D>2k+2 and t0=o(r). Both repeated labels and large homogeneous sets thus fail with probability tending to zero. This argument imposes no independence on any final selected motif; only the initial IID sample is independent.
+
+By the certified EH omission property, the actual sample contains a legal F tuple with probability 1-o(1). Union bound over at most n^h ordered distinct sample indices shows that the original product probability of one such F tuple is >=(1-o(1))/n^h>=p^{-kh-1}. This proves the theorem.
+
+## Implication for original research and precise limitation
+This eliminates the need for AP-only motif receipts on polynomial stocks when the omission family is independently EH-certified. In a cardinal-minimal absent H program every strictly smaller pattern is certified, so its physical occurrence measure is genuinely ordinary-polynomial and can be coupled by CP02/04 without a hidden atom-age loss. It also supplies DP-free ordinary abundance of a fixed certified omission family, e.g. Dot1's free canonical-completion family after its separate structural proof. To get a rooted law one can use the same sample: the physically bad designated roots have no F among themselves and hence are at most (2r/c)^{1/delta}; making the seed sample larger than this bound by a fixed power yields near-full source coverage. This latter observation is not used to assert a colored/pinned extension.
+
+Neither minimality nor the fingerprint bound supplies the omission theorem for H. In particular a pair- or tuple-root failure relation is not a vertex subset to which the EH certificate applies. Increasing k with s to attempt an original-score contradiction is not covered by the fixed-k proof: the fingerprint exponent becomes 1+(D+D0)lambda, not 1+O(sD). It cannot force rank descent just from the two-radius floor when lambda=s/xi≫s. No cyclic claim follows from merely having all proper motifs at ordinary density.
+
+Dependencies: R35 (3); R97 CP02 144a6c42ca1992c94665c21766704a52a807dd35, CP04 121c2b0230a10a43007e9de528035fa45dceb6c0; Dot3 R238 49640e411c9b9f267e455199e4bf3e39efe1c6ca uses a different original atom-power root omission law; Dot1 R113/R114 94121133b29df8042bb91bc910d38487a8009866. Direct proof checked by coordinator; awaiting independent lane confirmation of fingerprint encoding and union bound.
