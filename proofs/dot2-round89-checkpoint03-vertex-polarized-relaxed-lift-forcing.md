@@ -5,7 +5,7 @@
 ## 1. Vertex-polarized negative lift
 Given index graph Q, take anchor a_i, helper y_i for every i, apex x with xa_i−,xy_i+. Keep anchor bits a_i a_j=ij. For EVERY i assign arbitrary independent polarity flag q_i∈{0,1} at this lift stage. Require for j≠i:
  y_i a_j = (ij) XOR q_i.
-Same-index and helper-helper bits free. In particular ordinary q_i=0 and fully anti q_i=1 are included. Claim: for each fixed H (order≥3) and vertex v, there is a fixed starting graph Q_0 with EH whenever all proper induced subgraphs of H have EH, and finite N, such that EVERY sequence of N vertex-polarized lifts from Q_0 contains H.
+Same-index and helper-helper bits free. In particular ordinary q_i=0 and fully anti q_i=1 are included. Claim: for each fixed H (order≥3) and vertex v, there is a fixed starting graph Q_0 with EH whenever every graph of smaller order than H has EH (in particular when H is a minimum-order failing graph), and finite N, such that EVERY sequence of N vertex-polarized lifts from Q_0 contains H.
 
 Proof. Write F=H−v with desired v-neighbor bit r_i on its labeled vertices. Write F^sw for F with the cut between r=0 and r=1 toggled; this is order |H|−1 and has known EH under the minimal failing H assumption. L=F ⊔ F^sw has EH by substitution. Let Q_0 be a sufficiently large fixed lexicographic power of L.
 
