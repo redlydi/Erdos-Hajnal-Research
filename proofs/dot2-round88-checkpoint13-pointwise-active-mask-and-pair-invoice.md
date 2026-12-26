@@ -1,0 +1,22 @@
+# R88 CP13 — Pointwise original active-mask score and real pair-invoice quotient prices
+
+PROVEN two complementary actual quotient comparisons. CP11 (489f306), CP04, full original R35 stationarity, R228 finite prices. No random radius/entropy assumption and not a universal contradiction.
+
+## 1. Pointwise original active invoice for ANY literal survivor mask
+Fix any actual representative assignment of a partition into ≥2 proper cells, at least one nonsingleton; choose any surviving index subset S with g=Σ_{i∈S}c_i>0. Let π_i=Σ_{x∈C_i}p m_xθ_x (original Euler activity mass). Let h_i=E_{m_Ci}[−log(a_x b_x)] from actual independent-set inclusion laws on E_+,E_- restricted to survivor cells. Construct quotient prices A_i,B_i exactly as CP11 on their literal representatives. Let D≥max of surviving c_i and their actual sparse open row sums under unnormalized c on S. Then
+ Σ_{i∈S}c_i h_i ≥ gη + ξ(Σ_{i∈S}π_i−g)+ξΣ_{i∈S} c_i log(1/y_i)−ξg log(pD)+t g log g.
+Proof: CP11 physical feasibility. On each proper cell, local score comparison and original Euler identity give
+ log(A_iB_i)−s log c_i ≥ E_{m_Ci}[s log(1/m_x)+log(uv)]−ξlog y_i−h_i
+ =η−ξ log p+ξ(π_i/c_i−1)−ξlog y_i−h_i.
+On actual Q[S] (proper support), prior c_i/g has original maximum radius≤D/g, and feasible prices A_i,B_i. Multiply zero-score upper by g, insert above lower for log prices; combine entropy term via s g log g and radius via ξ g log g. Rearrangement gives formula. No expectation; arbitrary pinned or history-selected actual masks allowed, with their true activity and radius invoice, including g tiny. No favorable sign of RHS assumed.
+
+## 2. Actual pair-defect allocation: no blanket exterior dilution
+Choose in every real cell C_i an actual old stable packet law I_i of expected old rank A_i^0 and a separate actual old clique packet law J_i of expected old rank B_i^0. Singleton exterior can be deterministic singleton packets. Let e^u_ij=E Σ_{x∈I_i,y∈I_j,true red}min(u_x,u_y), using independent real cell packet choices; similarly e^v_ij for clique packets' true blue conflicts. For literal reps, choose arbitrary nonnegative asymmetric shares τ_ij+τ_ji=1 for each unordered pair. Define h_i^u=Σ_{j:r_ir_j blue}τ_ij e^u_ij, z_i^u=(A_i^0−h_i^u)_+, and symmetrically z_i^v=(B_i^0−h_i^v)_+ counting quotient red pairs.
+
+These are nonnegative feasible prices on same real induced Q. For any actual Q-stable set of indices, retain only positive z^u cells, independently sample those packets and delete cheaper endpoint of every actual red conflict between the packets. Surviving real union stable. Expected rank≥Σ A_i^0−Σ_{unordered pairs in this index set}e^u_ij ≥ Σ (A_i^0−h_i^u)=Σ z_i^u. Thus ≤1. Clique mirror. Invoices for two singleton exterior cells are exactly zero if reps compatible, since their real signs equal quotient bits; no blanket factor paid on all exterior labels. Shares may depend on the representative assignment; prove feasible separately for each. Blend with original restricted positive prices as needed (one common blend per sign suffices), obtaining actual positive z' with all feasibility and signs.
+
+Apply CP04 inverse-survival construction for random reps. Here prices depend on full actual assignment, so DO NOT replace expected log by deterministic point lower. Write Δ_i=log(z'^u_i z'^v_i/(u_{r_i}v_{r_i})). Inverse weighting gives exact old baseline EΣ q'_i log(u_r v_r)=Σ m log(uv); thus proper-score comparison gives
+ η + EΣ_i q'_i Δ_i ≤ s H_* + ξ log(pD)−t log e0
+(using E[g logg]≥0), with H_* actual conditional entropy removed. This is exact test with measured expectation. For negative parts use q'_i≤c_i/e0; positive receipt must be measured on same good reps, not presumed independent. Either choose deterministic price floors (CP04) or optimize actual allocation/expected receipts here. All physical conflict costs deduplicated by deleting cheaper endpoints; each unordered pair budget allocated once. This can improve CP04 blanket exterior mixture when true incident mask bills small. Full no-cycle data have not been shown to force such bills small.
+
+R88 ancient lane proved pointwise active inequality; rank lane proved pair allocation; root verified exact original formula, zero clipping, actual feasible rank witnesses and inverse weighting. No conclusion of arbitrary marked placement or full EH.
