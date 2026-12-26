@@ -1,0 +1,15 @@
+# R91 CP02 — linear old-score to actual fixed-bank native Hall gate
+
+Strengthens R90 CP26 and CP15. Let X,Y prescribed disjoint actual banks, compatible sign w (u or v), opposite cross sign required. Global original feasible rank_w(V)=1. Let ν on actual Y, local log-optimal compatible price a at ν, with actual saturated packets I_Y sampled so Pr(y∈I)=ν_y/a_y. This auxiliary comparison is always on original G[Y]. Define R_y=w_y/a_y, G_old=Eν log(a/w). By old rank feasibility Eν R=E w(I)≤1 and G_old≥0. Let J on X be genuine old compatible packet law with E[w_x1_{x∈J}]=b σ_x, where σ is probability and b>0. Draw J,I independently before choosing Hall, retain actual labels.
+
+Fix L0>1, c≤1/L0, c0=1−(1+log L0)/L0>0. For every J,I match X-source capacities c w_x into Y-donor capacities a_y along actual incompatible open edges. Let d(J,I) be Hall deficit, d=max_{T⊂J}(c w(T)−a(I∩N_incomp(T)))_+. Old compatible union T∪(I without its incompatible neighbors) has old rank≤1. For bad ratio R_y>L0 put β_I=∑_{y∈I:R_y>L0}w_y. Thus deleted old rank≤L0 a(I∩N(T))+β_I. For maximizing positive cut T,
+1≥w(I)+(1−c L0)w(T)+L0 d−β_I≥w(I)+d/c−β_I,
+where w(T)≥d/c. Consequently d≤c(1−w(I)+β_I), also true for zero deficit.
+
+Let β=Eβ_I=Eν[R1_{R>L0}]. Since R−1−log R≥0 and on R>L0 it is at least c0 R (ratio monotone), β≤[G_old−(1−Eν R)]/c0. Average the exact max-flow deficiency:
+E d≤c[(1−E R)+β]≤c G_old/c0.
+This linear cancellation avoids any Pinsker square root. Average real matches, divide by cb. Result F on actual required sign has row≤σ, column≤ν/(cb), point
+F(x,y)≤σ_x ν_y/max(c w_x,a_y)
+by independent packet inclusions and true endpoint capacities. Mass≥1−G_old/(c0 b). Remove donor rows with a_y<w_y/L1; ν bad mass≤1/L1, transferred bad mass≤1/(cb L1). Remaining F point≤max(1/c,L1) σ_x ν_y/max(w_x,w_y); row/col still valid. Choose L0=p^ε,c=1/L0, and L1≫1/(cb) polynomial when b≥p^{-O(1)}. For a required relative mass 1−δ, sufficient is G_old≤(1−η)c0 b with η>δ or G_old≤δ c0 b for nearfull, together with the explicit bad-column cost. Exact formula, rather than a qualitative margin, is the operative certificate.
+
+Original R35 comparison (2) on true Y gives G_old≤B_Y(ν) (one price only; other old held fixed), with original reference radius and activity. No assumption of feasible global auxiliary extension k. Thus B_Y(ν)≪b forces actual fixed-Y native return. Conversely if no native return of positive mass, the OLD one-price gain budget must be at least (1−o)b on this receiver under stated polynomial parameters. For several source arms one may share actual I but summed columns must be scaled by the number of sources; no inference of common label. Source b potentially p^{-o}≪t, and arbitrary ultra-ancient ν not necessarily bounded old B, so the exact universal missing step remains: force gain budget smaller than b (or new original-score contradiction) on a common prescribed Y/H-history. No rank replacement and no new reference optimum. Lane independent audit requested.
