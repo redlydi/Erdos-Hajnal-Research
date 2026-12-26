@@ -1,0 +1,30 @@
+# R89 final handoff — PARTIAL / OPEN
+Original R35 LOG only. General EH and arbitrary prescribed Cyclic Consistency are NOT proved. Six real Astra MAX research lanes reused. Independent mathematical review passed key CP03 (with minimal-obstruction correction), CP05–13, CP18/19, CP20A and CP23 forward counterexample; CP21/22 full constant audit pending. Remaining checkpoints checked by coordinator; no blanket claim all are independently verified.
+
+## Main new advances
+- CP01 65961c5 actual distinct helper ordered mismatches, same x.
+- CP02 2b27390 one symmetric original Nash payer law for every history, actual saturated packet before averaging, physical conflict triple.
+- CP03 2422cf7 + correction 5fbfd39 vertex-dependent polarized relaxed lift forcing; minimal bad target requirement and preselect stabilized class BEFORE optimization.
+- CP04 8014622 physical two-sided minority code on actual common-root rows.
+- CP05 87586fd & CP06 933f2b5 original optimizer nearfull switches BOTH signs, growing common-pivot stars with guard equality and distinct labels; not prescribed cross-arm chords.
+- CP07 7c75c4e fixed rare source A and ordinary diffuse foreign pivot.
+- CP08 d1b9eab free-marker three-wing decoder or code-price reentry independent of number of probes; history-preserving, not pinned pair.
+- CP09 bf785d6 arbitrary ancient atom-power supplied history with both opposite private wings, same physical pair. Local radius proof clarified CP11.
+- CP10 da42e48, **CP11 35c832d, CP12 2857317** nearfull simultaneous true opposite wing old ranks > (1−√s) times their source old prices, both signs; age-ordered stable repair removes N factor, independently audited O(√s) loss. CP12 common physical comparator cut under fixed-bank no-return. **Priority to Dot1:** this is old-price reserve on both actual wings of same chosen pair, with arbitrary original atom-power history; common apex still unpaid.
+- CP13 4b6e55f true same-root ternary conflict law with all polynomial record-face caps (in diffuse CP25 sample regime), plus ancient packing.
+- CP14 86c0c59 exact ordinary-density ordering from fixed failed seam, physical component rigidity, measurable mixing debt.
+- CP15 46044d7 same saturated old payer packet for simultaneous tags, genuine shared payer when total absolute gains exceed threshold.
+- CP16 d702371 literal P3 expansion t² log p sector; exact histogram alignment when same-history high flat packet incomes available.
+- CP17 053c295 near-unit RELATIVE original-price receipt per CP11 source using actual replacement packet consisting of alternate + private stable packet. Foreign payer, duplicate alternate, and small absolute gain are explicitly unpaid.
+- CP18 dde0d3d robust helper-list reverse selector and sandwich; CP19 eb09c5c actual arbitrary ordered sequence of prescribed internal motifs via DRC; all forward mismatch comparisons true on same apex. Can restrict DRC graph to one actual anchor-color before extraction for each split, but which color not prescribed. No arbitrary fixed-bank interaction.
+- CP20 dfb3eef moving-reorder directional lift obstruction (C5-free permutation graphs), proper faces not enough to upgrade arbitrary provided history.
+- CP21 198d37d robust true private-P3 capacity into arbitrary broad target for A t² log p≤(1−δ)log(1/t), small q relative q^t (broad q use R104 separately). Source extra 1/u_w tariff; packet-income constants need independent full audit. CP22 68bafea common target physical x for finite fixed source arms in same sector via residual packing and same-x conditioning; does not force assigned narrow donor banks or cross-arm chords.
+- CP23 40c6b45 fixed H ordinal-block obstruction; even both directions XOR can preserve an appropriate fixed prime H forever. Correct scope: purely qualitative composition not original R35.
+
+## Six lane synthesis
+Descent: polarized finite-lift strengthening, ternary law, moving-order obstruction. Glue: robust multi-block DRC and physical comparator decoder. Rank: original fixed-source switches, age-ordered private rank and genuine relative receipt. Ancient: one compatible old payer packet, arbitrary age restriction, weak-labeled support obstruction/random-color common-root diagnostics. Order: monotone seam and t²-sector target capacity. Audit: independent proof review of age-ordered repair, variance local correction, DRC, countermodels and proper face caps; emphasized original one-source vs assigned second-bank limits.
+
+## First unpaid transition and next round
+Given CP11 true near-unit relative private ranks and CP17 old payer law, force a common physical target on already assigned banks and guards with full native projected caps, or pay its absence by a STRICT full-original objective gain in the unrestricted hard regime. CP15 needs *absolute* gains near 1, whereas CP17 proves g≈u_a. Duplicate alternate debit can absorb the entire gain; eliminate it by an actual different packet or quantify active constraint distinction, never divide by u_a while claiming receiver cap. CP19–23 together show a combinatorial ordinal-sum route alone cannot force general H, even with both signs. Seek nonconstant physical cross patterns or actual rank variation using CP11 on the exact receiver history. CP21/22 are useful only in the t²P window, not all sP; first audit their packet constants and cap propagation. No arbitrary pairwise→global gluing, no R64 LOGCARD transfer.
+
+Sources at beginning: Dot1 94e396286afa0f507d3a7b4e790cef273c380003, Dot3 9f86e7410a08e508017720793b19bf7d1e388b55 R230, Astra 04841135b85e3d30b7fc27707c804a6edf9ea4eb CP34, Grok 02608ab3b22116892de8d1c510f055d47477b3f9. End synchronized Dot1 e9781c409b2757d16f7cb5d6352a5bb816066d44 R107 CP07 read full proof: rooted checker and protected rank reservoir; independent actual role projection retained but its O(t) old rank bound not contradictory in hard regime. Other three unchanged. Dot1 can use CP11/12/17; Dot3 can use CP08/09/11 old history reentry (no transfer of LOGCARD assertions). Published only to own branch; cross-team handoff via repository.
