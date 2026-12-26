@@ -1,0 +1,17 @@
+# R88 CP14 — Diffuse rank shelves force a divergent actual two-rank repair debt
+
+PROVEN in original R35 and stabilized finite-age setup. Integrates CP05/08 strengthened actual rank floor and CP13 real pair invoices with CP04 unbiased radius. Does not suppose rank maxima have ordinary diffuse marginal distributions. Partial: need a bound on these same actual bills from cyclic incompatibility.
+
+Take any real proper-cell partition with at least one contraction. Use actual maximum stable/clique packets in every cell, ranks a_i,b_i; CP13 defines genuine pairwise conflict allocations h^u_i,h^v_i and feasible z=(a−h)_+ on actual reps. Fix δ∈(0,1). Blend with old rep prices. Define deterministic-on-representative U_i=(1−δ)u_r+δ a_i, V_i=(1−δ)v_r+δ b_i. Write
+ J_i(R)=min(1,h_i^u/a_i) log[U_i/((1−δ)u_r)] + min(1,h_i^v/b_i) log[V_i/((1−δ)v_r)].
+This is nonnegative true log-price repair bill on this rep choice. Indeed actual blended price is U_i−δ min(h_i^u,a_i); concavity of log along mixture of U_i and (1−δ)u_r gives log actual≥log U_i−min(1,h_i^u/a_i) log[U_i/((1−δ)u_r)], and analog v. Feasibility CP13. Therefore exact CP04 inverse-survival, with e0,D radius parameters, yields
+ η + Σ_i c_i {E_{r_i} log[U_iV_i/(u_r v_r)]−sH(m_Ci)}
+ ≤ I_radius + e0^−1 E_R Σ_i c_i J_i(R),
+ I_radius=ξ log(pD)−t log e0.
+Proof: CP13 expected relative-price inequality; the positive ideal receipt depends ONLY on actual representative label, so inverse survival restores it exactly in average; real nonnegative bill weighted by q'_i≤c_i/e0. No repeated conflict invoice, no omitted exterior charge.
+
+Suppose contracted cells cover mass A, singleton exterior rest, and each contracted cell satisfies CP05/08 pressure-independent original relative atom threshold and resulting a_i b_i≥K Q^ξ c_i^s, Q=s^(−κ/s). Then in each contracted cell U_iV_i≥δ² a_i b_i. Euler gives exactly E[log uv−s log m]=log K+η+ξπ_i/c_i, with π_i original activity. Also H(m_Ci)=log c_i−E log m. Therefore its ideal receipt less entropy is ≥ξ logQ+2logδ−η−ξπ_i/c_i. Singleton exterior ideal receipt and entropy zero. Consequently
+ **e0^−1 E Σ c_i J_i ≥ (1−A)η + A ξ logQ−ξπ(covered)+2A logδ−I_radius.**
+For full diffuse cover with cmax≤2/p, take fixed δ=1/2, D=2/p or CP04 variance improvement. Right-hand side≥ξ log Q−ξ−O(1)→∞, because ξ/s→∞. Thus every such measured diffuse partition must incur diverging original log-rank repair debt, even in global hard sP≫log(1/s). This is not a sum of unrelated local gains: actual same-cell rank witnesses, literal quotient, one allocation per conflict, exact restoration of baseline + ideal receipts, original objective.
+
+Such physical full partitions exist in the hard subregime P≫log Q under original M bound: greedily group labels into mass between 1/(2p) and 1/p, merging final remainder with one group (max<2/p), relative max atom≤2pM (negligible), which meets CP08's threshold Q^−C_H(1+ξ/s) late. This only forces debt on those partitions. Absence of the requested cycle has not yet been shown to produce a partition with smaller measured J_i; arbitrary small native error areas do not immediately imply small weighted log debt, especially with ancient representative prices. Need same-partition charge control or a direct cyclic law. R88 rank lane supplied inequality; root independently checked Euler cancellation, convex blend, full/partial-cover cases and relative atom condition. No use of LOGCARD/R219.
