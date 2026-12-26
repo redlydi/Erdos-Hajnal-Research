@@ -1,0 +1,87 @@
+# R246 — heterogeneous-stock pooled BALANCED splitter capacity via sequential exact entropy repair
+
+**PROVEN scoped theorem (independent analytic audit PASS):** BOTH the common age band restriction and within-stock age-comparability restriction in Dot2 R104 CP06 are removable. One common physical deletion ledger suffices for arbitrarily heterogeneous recorded stocks, with true balanced splitters and conditional-entry and common donor unary capacities. The key is to compare successive fixed-prior entropy optima on genuine induced representative graphs, NOT to transfer a local optimizer to R35. **PARTIAL** for Narrow-role Width, because an arbitrary required mixed sign across several simultaneously pinned cells is not just one balanced split in each. Three barriers and general EH remain OPEN.
+
+Start Dot3 R245 5bcf6c68f1e630b9ef90ea638882961dc115b860. Read Dot2 R104 CP01–06 through 3222937644d8304ad9e7b71a2ed322cfa533ac0c (especially CP05 entropy repair and CP06 common-grade pooling), Dot1 R121 CP01–04 + final 725c1575f8e870218a3f678e5d698f872a257af0 (exact stationary private flow), Astra3 III ed0ba78247ef33adc106ef43a4b8f66c588814ae (conditional third spoke); Astra2 02ce0183f246ba74b93d9f56b556154a358b43a2, Astra1 5fc24a5cfca968db4c0cf05554d88ad79b26578a; Grok 02608ab3b22116892de8d1c510f055d47477b3f9. Original Astra R35 56fa40b5868f6d734115c2f08eca4e3cd4695d16 only; use Dot2 R101 CP02 uniform local entropy invoice (101.2).
+
+## 1. The theorem
+
+Original m,u,v,p,s,xi,t,eta, K_floor, max atom M of R35. Work along p→∞, s,xi,s/xi→0, M<=p^{-(1-o(1))/s}. No assumption on s ln p or inverse xi. For finite record law Γ_h≥0, W=sum Γ_h<=1, take ANY actual stocks S_h with
+ b_h=m(S_h)∈(0,1/(4p)], max_{x∈S_h}m_x<=b_h/8,
+ sum_h Γ_h 1_{x∈S_h}/b_h <= L0.
+Frozen guards lie outside S_h with actual constant adjacency bit to all S_h. Fix E>=1 and put
+ κ_h=ω_h=xi^(4/3)b_h^E.
+Choose any actual original-price quantile λ_h>0 satisfying
+ m{x∈S_h:min(u_x,v_x)<λ_h}<=κ_h b_h.
+Always possible (choose the minimum; any better quantile is allowed). Take λ_h<=1, and define
+ ε_h=λ_h κ_h^3 b_h^3 = λ_h xi^4 b_h^(3E+3).                           (246.1)
+A donor y is eligible for h if outside S_h and the guards, and BOTH bit cells on S_h have mass >=ε_h b_h. There is one true nonnegative law P(h,y) on eligible pairs with
+ P_H(h)<=Γ_h, P_Y(y)<=L2 m_y, P(h,y)<=L1 Γ_h m_y/b_h,
+ W-|P|<=e0 W,                                                         (246.2)
+where e0∈(0,1) and it suffices for late parameters to take
+ c=c0/[10^5 p max(1,L0)], c0=1/25,
+ L1>=10^5 p/c0, L2>=10^5 p/(c0 c e0).
+Constants independent of #histories, minimum Γ mass, max absolute age, between-stock OR within-stock age ratio, and minimum λ_h. The parameter ε_h may be extraordinarily tiny; we do NOT claim a uniform fixed power of p when the actual λ_h and b_h are that tiny.
+
+**CP06 grade specialization.** If original S_h has atoms in [a_h^J,a_h], with z_h=a_h^s and b_h>=z_h^B0 for fixed J,B0, then choose λ_h=K_floor z_h^J. The max atom condition holds uniformly late because a_h/b_h<=z_h^(1/s-B0)=o(1). Since K_floor>=z_h² late, ε_h>=xi^4 z_h^(J+2+B0(3E+3)). Thus, by enlarging the fixed exponent (weaker balancing threshold broadens the eligible set), this recovers CP06's **original xi^4 threshold**, now across arbitrary different grades, and indeed the theorem is stronger, covering genuinely noncomparable atoms within each stock. If s ln p>=1, xi>=1/ln p late, its xi^4 factor may be absorbed into an extra fixed power of z_h<=p^-1/2. This does not claim polynomial in 1/xi necessary for the L1,L2 capacities.
+
+## 2. A sequential single-module comparison (arbitrary current probability)
+
+Let U be an ACTUAL induced graph of the original V with current pushed probability ρ. Its labels may include representatives of earlier disjoint original stocks. Let hat w be the optimized fixed-prior feasible weight for one rank on U (stable or clique). This is only an intermediate entropy minimizer. Original w=u or v restricted to U is feasible, hence KKT gives E_ρ(w/hat w)<=1. We do NOT assert an Euler condition or original point floor for hat w.
+
+Let B⊂U consist of untouched original labels, β=ρ(B)=m(B)/z_U with z_U the common original mass after physical deletion, and choose actual r∈B. All cross bits to B are edited in an auxiliary G' to equal the r bit; no other edges change. Its quotient Q is ACTUAL G[({r}∪(U\B))], with true pushed probability. Optimized negative log-price cost D'_w on G' factorizes exactly:
+ D'_w = D_w(Q,ρ_Q)+β D_w(B,ρ_B).
+Indeed feasible product weights tilde w_x=w_Q(B) w_B(x) on module B and w_Q on the outside suffice. Conversely any feasible weights on G' give quotient weight equal to their compatible maximum on B and normalized inside weights, all feasible. Optimize the two independent terms. The two fixed-prior matched packet laws give an optimal G' matched packet J': sample actual quotient witness, and when it includes B sample independent local matched B witness. Conditional X∣J' has law tilde w on J', unconditional X~ρ. D'_w=H(X|J'). For cross pair x∈B,y outside,
+ Pr(x,y∈J')<=ρ_xρ_y/(β tilde w_x tilde w_y),
+by bounding quotient co-inclusion by inclusion of y and using w_Q(B)<=1.
+
+Trim inside B the original-price quantile-bad rows min(u_x,v_x)<λ_i; since B⊂S_i, m(B)>=b_i/4 and the prior on B is untouched, their ρ-mass <=4κ_i β. Trim also the bad current rows hat w_x<κ β w_x; their ρ-mass <=κβ by the above global KKT. Also trim local bad rows w_B(x)<ω hat w_x/α_hat(B) (for clique use the corresponding clique maximum); their conditional ρ_B-mass <=ω by local KKT against this feasible normalized current weight. These are **packet deletions**, not new physical graph deletions. Since w_Q(B)>=β by quotient matched law, on good inside labels tilde w_x>=κ ω β² w_x>=κ ω β² λ_i. Delete all bad inside labels from J', and for every ACTUAL wrong cross sign under G[U] delete the cheaper TILDE-price endpoint, counting duplicate costs only as an upper bound. Let e=Pr(X deleted). The surviving witness is real compatible in G[U]. The pair cap gives
+ e <= (4κ_i+κ+ω)β + 1/(κω β³) sum_wrong good x∈B,y∉B ρ_xρ_y/w_x.               (246.3)
+Note the third factor of β in denominator: current-price trim is additional. The cheaper endpoint may lie far outside B, including an extremely ancient previously contracted rep, so DO NOT replace min by inside price; the pair bound leads to max in the denominator, then use the good inside lower bound. No price lower bound for any exterior current atom necessary.
+
+Entropy repair, now to CURRENT optimum. Let q_x=Pr(X=x and deleted)<=ρ_x, sum q=e. For deleted X, draw its CURRENT original-G[U] matched packet conditional on X (from hat w). The conditional entropy contribution is at least sum q_x ln(1/hat w_x)−e D(q/e||ρ)≥sum q ln(1/hat w)−e ln(1/e). This follows from relative entropy chain for the actual matched packet channel (conditional KL≤joint KL) and its conditional law hat w on a saturated packet. In J', conditional deleted entropy times e is at most sum q ln(1/tilde w) by log-sum, using the matched tilde conditional weights. On retained X, replacing J' by its surviving compatible witness loses no conditional entropy given retention. Pay binary event entropy; since D_w(U,ρ) is maximal conditional entropy over actual compatible witnesses (matched-law variational equality, or log-sum), get
+ D'_w−D_w(U,ρ) <= h_bin(e)+e ln(1/e)+sum_x q_x ln(hat w_x/tilde w_x).
+On the outside, current hat w restricted to genuine Q representatives is feasible, so quotient KKT gives sum_out ρ_x hat w_x/tilde w_x<=1. Inside B, normalized local feasibility hat w/α_hat(B), factor w_Q(B)>=β and local KKT give sum_in ρ_x hat w_x/tilde w_x<=1 as well. If e_in,e_out are actual deleted masses, Jensen bounds the last sum by e_in ln(1/e_in)+e_out ln(1/e_out)<=e ln(2/e). Consequently
+ D'_w−D_w(U,ρ) <= O(e ln(2/e)).                                        (246.4)
+There is NO G_w price gap to the old original optimizer: here the baseline hat w is exactly the optimum on the CURRENT actual graph at the CURRENT pushed probability. Original w is used solely as a feasible lower-price comparison in (246.3), which is paid by the separate mass κβ. The two rank computations are independent but use one actual current support and one true contraction. (246.4) is one-module entropy repair; it has NO factor log(number of previous or future modules).
+
+## 3. Sequential repair on one common deleted carrier
+
+Suppose after one actual deletion D of mass d<1/2 we have disjoint actual B_i⊂V\D, each from its original stock S_i without changing its grade. Let b_i=m(S_i), β_i=m(B_i)/(1-d), m(B_i)>=b_i/4, chosen r_i∈B_i. Every actual surviving label outside B_i was originally outside S_i (except labels physically deleted), and its minority bit within S_i has mass <ε_i b_i, with r_i matching that majority. This includes reps of all other modules, and frozen guards (constant). Thus for every such y, mismatch mass of x∈B_i <=ε_i b_i<=4ε_i m(B_i).
+
+Starting U=V\D, ρ=m_U, sequentially contract B_i to r_i in ANY order, re-evaluating the fixed-prior rank ENTROPY optimum as an auxiliary measurement on each genuine induced quotient. At step i, outside labels may be earlier reps with pushed probabilities but remain genuine old labels and the minority hypothesis just stated holds for EACH. B_i's probability and all original atoms inside are unchanged until its step. Thus ordinary wrong pair area under current ρ bounded by 4ε_i β_i. Original good inside prices are at least λ_i by the quantile condition. Apply (246.3) with κ=ω=κ_i=xi^(4/3)b_i^E, ε_i=λ_i κ_i³ b_i³:
+ e_i <=6 κ_i β_i + 4ε_i/(κ_i² λ_i β_i²)
+     <=(6+256)κ_i β_i.
+Here β_i>=b_i/4; all constants uniform even if λ_i supertiny because its reciprocal cancels EXACTLY. Bound works for both signs. e_i ln(2/e_i)=o(xi β_i) UNIFORMLY in i: use monotonicity of e ln(2/e) for small e, bound ln(1/β_i)<=ln(4/b_i), xi^(1/3) ln(1/xi)→0 and b_i^E ln(1/b_i)→0 as b_i<=1/(4p). No summation of a uniform error per module; errors are proportional to actual β_i.
+
+The numerator of the optimized score is sH(ρ)−D_u−D_v. By exact Shannon chain H(ρ)=H(ρ_Q)+β_i H(ρ_Bi) and the true quotient factorization plus (246.4), each step improves this numerator by at least
+ β_i [D_u(B_i,m_Bi)+D_v(B_i,m_Bi)−s H(m_Bi)]−o(xi β_i)
+ >=(c0/3)xi β_i
+late, by R101 CP02 (101.2), since max_{x∈B_i}m_x/m(B_i)<=1/2 by the original max atom bound and actual retained mass. It is the local invoice in the original actual graph B_i; its local prior is unchanged. This is a telescoping inequality between actual fixed-prior entropy optimum VALUES on genuine induced graphs. No transfer of weights or global optimization between two owners. The intermediate proper graphs need not have positive objective.
+
+Let Btot=sum m(B_i). Starting U=V\D, original sparse-sign max row under m_U at most 1/[p(1-d)], and largest atom similarly. Each true contraction increases the open row of any other label by at most 4ε_i β_i, because changing the physical B_i row replaces at most that minority mass. Its representative row to exterior is already the actual row; dropping internal neighbors only decreases it. Final atom max<=1/[p(1-d)] since m(B_i)<=1/(4p). Thus actual final sparse radius <=(1/p+4∑ ε_i m(B_i))/(1-d). The starting entropy numerator at actual U with ORIGINAL feasible prices, combined with radius upper 1/[p(1-d)], gives score baseline times (1-d) >=(1-d)η−(s m(D)+xi π(D)), by R35 Euler and (1-d) ln(1-d)>=-d. Optimized entropy on U is no worse. Final radius excess penalty times (1-d) at most 4xi p∑ ε_i m(B_i)=o(xi Btot) uniformly. If Btot>0 final Q is an actual proper induced graph (every retained module has at least two labels). Its ORIGINAL comparison with pushed prior and actual feasible optimizing final prices gives score<=0, hence
+ (c0/4) xi Btot <= (s+xi p)d.                                         (246.5)
+This uses only ONE original physical deletion bill; no common saturated label is paid again for another age band, and no global comparison is made on any edited graph.
+
+## 4. Pool arbitrary grades in one physical selection
+
+Take maximum finite transport in (246.2); write δ_h residual row deficit, δ=sum δ_h. Every eligible donor for a residual row belongs to common saturated donor set D0 (mass<=W/L2), or that row's local saturated entry set D_h (mass<=b_h/L1, by its actual row capacity). Unused forbidden guards cause no difficulty since their bits are constant. Select records independently with probability c δ_h/b_h<=1/2, legitimate by normalized membership bound. Expected sum selected b_h=cδ. If O denotes sum pairwise actual overlaps of their S_h, E O<=c²L0δ/2, by the membership bound. Delete D0 and all selected local D_h, cost d0 with E d0<=W/L2+cδ/L1, and all overlaps, cost<=O. Sum selected stock masses lost at most 2O+d0 (multiplicity k<=2 binom(k,2) on overlaps). Discard any stock losing more than half, remaining disjoint R_i have mass>=b_i/2 and sum>=sum selected b−6O−3d0. Every actual surviving exterior label to R_i was outside its original S_i and has minority on S_i <ε_i b_i.
+
+Independently choose r_i with m|R_i. Delete every exterior label for which ANY r_i is minority relative to the original S_i. Expected extra deletion d1 given stocks <=2∑_i ε_i. This includes other stocks' labels if necessary. Discard a stock losing more than half of R_i, additional total loss<=3d1 since disjoint. Also discard stock if its own chosen rep is deleted by another selected rep: conditional on r_i, the probability of such deletion by r_j is <=2ε_j. Hence expected loss of mass from these discards <=2∑_j ε_j ∑_i m(R_i)<=2∑_j ε_j. Discarded stocks' undeleted labels stay exterior. Any retained B_i contains r_i and has m(B_i)>=b_i/4. Because all removals were one common physical deletion, surviving exterior y is outside original S_i and each retained rep is majority for that y even after other contractions. The variable thresholds cause NO problem: set q=max_h ε_h/b_h<=xi^4 (4p)^(-(3E+2))=o(1/p), E∑_i ε_i<=cδ q. This replaces CP06's common band count.
+
+Write actual total d<=d0+O+d1. Set Btot=0 when d>=1/2 (discarded expectation at most 2 E d, since mass<=1). Safe bounds (constants rounded up):
+ E d <= W/L2 +cδ/L1+c² L0δ/2+2cδ q,
+ E Btot >= cδ−30[W/L2+cδ/L1+c² L0δ+cδ q].
+On every realization (246.5) holds, trivially if Btot=0. Average, s+xi p<=2xi p late:
+ cδ <=30[W/L2+cδ/L1+c² L0δ+cδ q]
+        +(8p/c0)[W/L2+cδ/L1+c² L0δ/2+2cδ q].
+Our chosen c,L1 and q=o(1/p) absorb all δ terms into at most cδ/2 eventually. Hence δ<=20 p W/(c0 c L2) <=e0 W with the stated L2. QED.
+
+## 5. Handoff and limits
+
+This removes BOTH the common-age and within-stock comparability restrictions in R104 CP06 §3–5: the simultaneous edit had entropy error e log((N+1)/e), difficult if ancient grades of the modules span arbitrarily many orders. Our sequential true quotient repair charges each one-module entropy difference against its CURRENT optimum, using one additional current-vs-original price trim (κβ). The independent audit's additional original-price quantile trim even removes the need to select a comparable-age band before this comparison. It incurs no index-count term and the increments telescope, while all real vertex deletions happen ONCE before the sequential entropy calculation. Pushing prior onto actual reps never asserts that this is another R35 minimizer. KKT is invoked on finite fixed-prior rank optimization only; its score is nowhere assumed positive until the final contradiction. No fictitious graph is tested by R35.
+
+Combine with CP04 actual conditional level stocks from R245: those stocks already satisfy normalized membership ceiling via a supplied common donor unary cap. Histories may have unlimited separate age scales; this result can route their BALANCED (not just nonconstant) splitters in one pooled sublaw, with no minimum history mass. A chosen splitter can still be older/younger than the retained stock and its two cells may have different ancient grades; summing omitted source ages and arbitrary externally pinned full caps needs separate work. Above all, a donor splitting each S_h separately need not give simultaneous signed choices for several S_h at the SAME original h. The missing mixed-word native capacity and pinned cyclic return do not follow from these balanced splitters. This is one significant width operation, not a proof of universal Narrow-role Width.
+
+Independent analytic audit PASS by a genuine GPT-6.2 Astra MAX research worker. The worker checked quotient factorization, current-price and local KKT trimming, entropy repair, simultaneous stock-overlap and representative deletion, and final absolute radius estimate; also improved the original xi^6 tentative threshold to xi^4 and supplied the heterogeneous-stock original-price quantile refinement incorporated in §§1–3. The audit explicitly does NOT infer arbitrary required-sign placement. No Lean. 
+FIRST OPEN IMPLICATION: infer from full original optimizer and a specified incompatible mixed pattern the pooled actual simultaneous required-sign placement (or a strictly positive original-score gain), rather than merely balanced splitters on individual stocks. General EH OPEN.
