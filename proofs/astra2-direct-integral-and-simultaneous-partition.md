@@ -120,15 +120,79 @@ $$
 $$
 Sum over pieces for the desired union bound. Finally intersect the trims with the CP39 final residual trims, losing at most $2\rho$ more per bank. Each cold row at termination has residual tariff below $\rho$, subsequent residuals only decrease, and the final trim keeps at least half the original density pointwise. This proves (2) and the total trim costs, and completes (3).
 
+## Full original ranks after one more trim
+
+There is a stronger way to charge the reverse bound than testing flat packets. Set $\delta=p^{-d}$. For a marker side put $Z_i=\bigcup_T Z(T)$ over the pieces of $E_i$. Choose **one true maximizing stable set** $I_i$ in $S_i$ of weight $a_i=\alpha_u(S_i)$. Put $f_y=u(I_i\cap N(y))$. By interchanging the two sums in the reverse estimate,
+$$
+ \sum_{y\in Z_i}m_y f_y/u_y
+ =\sum_{a\in I_i}u_a n(a,Z_i)\le p^{-29d}a_i.
+$$
+Remove from $Z_i$ the labels with $f_y>\delta u_y$, losing mass at most $p^{-28d}$. Call the result $V_i$. For **every** stable $J\subseteq V_i$, the actual union $J\cup(I_i\setminus N(J))$ is stable and has weight at least $(1-\delta)u(J)+a_i$. Consequently
+$$
+                 (1-\delta)\alpha_u(V_i)+a_i\le1.               \tag{6}
+$$
+This uses the fixed maximizer on the source, so no union over maximizers is needed. It gives a bound for all stable sets of the enlarged receiving region at once.
+
+For the root direction set $V_Q=E_Q$. Use a maximum stable $I$ in $V_Q$ and put $g_q=u(I\cap N(q))$. Now (2) gives
+$$
+ \sum_{q\in U'}\sigma_q g_q/u_q\le 2\rho u(I).
+$$
+Remove from $U'$ those $q$ with $g_q>\delta u_q$, losing at most $2p^{-3d}$ of $\sigma$. Write $S_Q$ for what remains and $a_Q=\alpha_u(S_Q)$. Appending the part of $I$ compatible with each stable set on $S_Q$ gives
+$$
+                  \alpha_u(V_Q)+(1-\delta)a_Q\le1.              \tag{7}
+$$
+Thus the three actual sets $V_i$ cover all but $O(p^{-1/5}+p^{-c}+p^{-1})$ original mass. They may overlap. All three source ranks satisfy $a_i\ge K m(S_i)^s=p^{-o(1)}$. In particular **each** saturated stable packet $J$ spends at least $1-\alpha_u(V_i)$ of its weight outside $V_i$ for every $i$. These are simultaneous inequalities on the very same packet. The three expenses need not be disjoint.
+
+## Optimizing the LOG comparison over the actual cover
+
+Ignore empty $V_i$. For each nonempty one use
+$$
+ L_i^*=-\log[\alpha_u(V_i)\omega_v(V_i)],\qquad
+ L_i^*\ge
+ \begin{cases}
+ -\log((1-a_i)/(1-\delta))-\log\omega_v(V_i) & i=A,B,\\
+ -\log(1-(1-\delta)a_Q)-\log\omega_v(V_Q) & i=Q .
+ \end{cases}                                                       \tag{8}
+$$
+For every nonempty $V_i$ the two restrictions of the original prices divided by the respective ranks are feasible. Use the actual Euler mixture $\theta$ of R35 (1). For every probability $\nu$ on $V_i$, including ones on smaller supports, the original proper-support comparison requires
+$$
+ \eta+L_i^*+\xi(p\mathbb E_\nu\theta-1)
+ \ \le\ sD(\nu\Vert m)+\xi\log(p y_{\operatorname{supp}\nu}(\nu)).
+                                                                    \tag{9}
+$$
+Indeed evaluate the score with these divided prices, including the $sH(\nu)$ term. The support is proper since it lies in $Y$. In particular no width assumption on $\nu$ has been used in (9).
+
+Two ways of testing the same comparison are useful. First, for each $b>0$ there must exist a single convex mixture $R_i$ of the actual sparse open rows centered in $V_i$ and the singleton rows there such that
+$$
+ \sum_{y\in V_i} m_y
+ \exp\left(\frac{\eta+L_i^*-\xi\log b+
+                 \xi p(\theta_y-R_i(y)/b)}{s}\right)\le1 .        \tag{10}
+$$
+For the proof use $z=p\max_R\mathbb E_\nu R$, an upper bound for $p y_{\operatorname{supp}\nu}(\nu)$, and $\log z\le\log b+z/b-1$ in (9). The resulting maximum over $\nu$ of the minimum over row mixtures of
+$$
+ \eta+L_i^*-\xi\log b+\xi p\mathbb E_\nu(\theta-R/b)-sD(\nu\Vert m)
+$$
+is nonpositive. Both simplexes are compact, the expression is continuous, concave in $\nu$ and affine in $R$. Finite-dimensional minimax interchanges the extrema. Maximizing over $\nu$ now gives $s$ times the logarithm in (10), by normalizing the displayed summands. In particular failure of (10) at one $b$ gives a strictly profitable proper-support LOG test. The mixture may depend on $i,b$.
+
+Second, put $V_* = V\setminus\bigcup_i V_i$. Split the original mass by any fractions $\lambda_i(y)$ summing to one at each label and supported on its available sets, including $*$ on the remainder. Put $w_i=\int\lambda_i\,dm$, $\nu_i(y)=m_y\lambda_i(y)/w_i$, omitting zero weights. Use $L_*^*=0$. Summing (9) with these weights cancels the activity term exactly. If there is a remainder, it is proper because the cover has mass $1-o(1)$. We obtain the simultaneous restriction
+$$
+ \eta+\sum_i w_iL_i^*
+ \le s\left[H(w)-\sum_y m_y H(\lambda(y))\right]
+    +\xi\sum_i w_i\log\!\left(p y_{\operatorname{supp}\nu_i}(\nu_i)\right).
+                                                                    \tag{11}
+$$
+This holds for every splitting, with both prices and all radius costs. For example $p y_i\le1/w_i$ gives the weaker upper bound $tH(w)$. The entropy rebate and the actual radii can improve that bound. The proof uses a weighted average of actual proper-support scores. Strict violation guarantees a profitable support, without claiming that separately normalized prices on overlapping regions can be pasted together on $V$.
+
 ## Audit of the remaining inference
 
-For a fixed actual stable set $I\subset E_i$, (2) gives $\tau_i(S_i\cap N(I))\le2\rho u(I)$. Independently, for any actual stable set on $S_i$, (3) allows a merger with a flat packet on $E_i$ by deleting hit markers. If $w_i=m(E_i)\ge p^{-1/4}$, this gives
+For a fixed actual stable set $I\subset E_i$, (2) also gives $\tau_i(S_i\cap N(I))\le2\rho u(I)$. This is a prior bound. One cannot charge an arbitrary maximizing set on the marker bank at this prior without a further argument. Equations (6) and (7) instead use the opposite orientation of each available bound and one actual trim.
+
+The numerical sizes alone do not contradict (10) and (11). To check the sign and scale, take just the scalar data $\xi=1/n$, $s=1/n^2$, $\log p=n^4$, $\eta=K$, $a_i=2K$, $\alpha_u(V_i)=1-2K$, $\omega_v(V_i)=1$. Take three disjoint equal masses $w=(1-p^{-1/2})/3$ and remainder $p^{-1/2}$. Put $p\theta=1$, $pR_i=1/w$ throughout each corresponding cell, and $p y_i=1/w_i$ for each conditional distribution. These numbers meet (6) and (7). For (10) the tightest right side of
 $$
- \alpha_u(S_i)\left(1-\gamma_{E_i}p^{-29d}/w_i\right)
-       +\gamma_{E_i}\le1 .
+ \eta+L_i^*\le s\log(1/w)+\xi(\log b+1/(wb)-1)
 $$
-The same conclusion holds with the covered union of $Z(T)$ in place of $E_i$ and its corresponding mass and packet. The two directions have different normalizations. In particular (3) does not bound the weight of the neighbors of $a$ in an arbitrary maximizing stable set on $E_i$.
+occurs at $b=1/w$ and equals $t\log(1/w)$. This exceeds $K-\log(1-2K)$ for large $n$. The only splitting in (11) gives upper bound $tH(w_A,w_B,w_Q,w_*)$, again sufficient. This checks only scalar inequalities. It supplies neither an actual row mixture nor an R35 graph, and cannot disprove the theorem.
 
 One can make $d$ as large as any fixed constant before choosing the rectangle. The rectangle and the partition can change with $d$. In (4) the donor must see at most $p^{1/32}r_j$ of the other prior. The restriction is essential to the cross-sign calculation. A vertex outside this region may carry the entire available return. Also, even a very small ordinary return into $T$ need not control a native return there. The hypotheses do not give a polynomial lower bound for $u_y$.
 
-A sufficient missing implication for full closure is that the original proper-support comparisons for all priors and both prices exclude this simultaneous partition for at least one such rectangle and a fixed $d$ on every putative failure sequence. Alternatively one could use the donors omitted from (4) to obtain the numerical bound. The packet inequality above alone does not exclude the partition when $\gamma_{E_i}$ and the source rank are small. The proof therefore closes the two-visible-center case at arbitrary depth and constrains all remaining centers, but leaves the general theorem open.
+A sufficient missing implication for full closure is that the original proper-support comparisons for all priors and both prices exclude this simultaneous partition for at least one such rectangle and a fixed $d$ on every putative failure sequence. Alternatively one could use the donors omitted from (4) to obtain the numerical bound. The remaining issue is to use the physical incidences, beyond the scalar sizes, to force a violation of the original optimizer or a successful law at low income. The proof therefore closes the two-visible-center case at arbitrary depth and constrains all remaining centers, but leaves the general theorem open.
