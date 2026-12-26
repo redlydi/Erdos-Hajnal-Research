@@ -1,0 +1,21 @@
+# R88 CP09 — Exact physical ambiguity hull and rank-capped trace codes
+
+PROVEN for actual marked cut and stabilized unliftable T; extension of CP07 (c17cfc0), not a full closure. All weights and bits original.
+
+Fix actual x,A⊂V\N[x],D⊂N(x), donor prior ν, and any finite probes A'⊂A. Let e_a=Bayes error predicting trace bit at a from all other coordinates of A'. For every nonnegative vector f on A', the weighted one-inclusion/layer-cake proof of CP07, now with arbitrary weights f_a instead of β_a, yields
+ Σ f_a e_a ≤ max_{S shattered by actual D traces on A'} Σ_{a∈S} f_a.
+Every shattered S is actual T-free by distinct cube edge SDR (CP07 correction). Since shattered-set family is downward closed, its incidence convex hull is downward closed: thinning independently gives any coordinatewise smaller vector. Separation of a point from this hull can take nonnegative separating coefficients (truncate negatives, use downward closure). Thus e belongs to this exact hull: there is ONE actual probability law on physical shattered, hence T-free, S⊂A' with inclusion probabilities exactly e_a. This is a joint rank certificate, not separate achievable coordinates. All weighted rank/price tests valid for every actual such S can be averaged against this one law. In particular for every atom-power dominated ρ≤p^C m^(1−gs), old w=min(u,v),
+ Σ (ρ_a/w_a) e_a ≤ max_{S T-free} Σ ρ_a/w_a
+ ≤p^C K^(−b−1) M^(1−(g+b+1)s).
+Proof of last: β_a=(uv)^b≥K^b m_a^(bs), w_a≥K m_a^s, hence (ρ_a/w_a)/β_a≤p^C K^(−b−1) M^(1−(g+b+1)s), and sum β over T-free S≤1. This bound is superpolynomial uniformly for hard original atoms. It is an error given ALL other probes, not unconditional prediction. Uniform random probe inclusion r yields expected full native residual ≤this bound/r by same deletion independence as CP07. This is another tiny-mass probe implementation; arbitrary per-coordinate cost can instead optimize using the exact hull.
+
+## Lossless guarded trace code
+Let F be the actual finite family of distinct binary traces on A (viewed as sets). Standard coordinate downshift: at coordinate a, replace each word E containing a by E\{a} if the latter not present, otherwise keep it. This is an injective bijection from old to shifted family, each image subset of original word. Every shattered set of shifted family was shattered before: when tested coordinate absent, projected trace sets unchanged; when present, for each pattern containing a its shifted witness could only have kept a if both original variants existed, giving both bits. Repeated shifts to a downward-closed family terminate because strict shifts decrease total size over words. Every resulting member S is shattered in final downward family (all subsets present), consequently in original F. Composing bijections gives an injection E→S_E⊂E with S_E actual T-free and shattered. No nominal labels.
+
+For each actual donor y with trace E=N(y)∩A, all S_E have actual nonedges to x and edges to y. Joining x with a maximum stable witness in S_E shows α_u(S_E)≤1−u_x; joining y with a maximum clique witness shows ω_v(S_E)≤1−v_y. These are simultaneous genuine bounds on SAME S_E (different witnesses allowed only within their proper sign). Apply weighted omission to old prices rescaled by these actual rank bounds to obtain
+ Σ_{a∈S_E}(u_av_a)^b ≤ [(1−u_x)(1−v_y)]^b.
+If a factor zero, literal feasibility forces empty S_E, and inequality holds. Thus entire actual donor trace can be losslessly represented by a true T-free positive-contact code with guarded original price ceilings.
+
+Limits: injection is of traces, not necessarily individual y. Code entropy may be enormous; no bound on number of distinct codes from weighted β alone because individual β tiny. The ambiguity hull likewise gives no bound on entropy of the complete trace (all leave-one-out errors may vanish). No nontrivial resampling or pinned joint cyclic return follows. This is a strictly stronger physical certificate to combine with original multi-shore price tests; first gap is turning these guarded hulls into a positive measured original variation or a compatible foreign-cell replay.
+
+Independent descent lane supplied both observations; root checked convex separation, actual weighted omission after price rescaling, coordinate shifts and all guards.
