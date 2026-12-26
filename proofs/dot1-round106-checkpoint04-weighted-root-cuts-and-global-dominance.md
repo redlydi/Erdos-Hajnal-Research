@@ -1,0 +1,38 @@
+# DOT-1 R106 CP04 — Exact weighted root cuts and original-price variation
+
+PARTIAL. R106 work preserved after the six actual research lanes reached their preview limit. No claim of overnight solved rounds. Current sync: Dot1 08890e18a9039176964d02d492171f9560f5a217; Dot2 c43453b6220523b0ede9be32c18bb6849b61f45c; Dot3 8badba58b6ea0a0930b462368dc73e6643b72ccf R228; Astra 1f83195378b51d439f1b0d241b1477d03570ff45 CP29; Grok 02608ab3b22116892de8d1c510f055d47477b3f9.
+
+## 1. Exact root sink polymatroid
+
+Use actual eligible original root network, row ceilings sigma_q, arc ceilings c_qx on actual qx+ arcs, columns m_x. For real E let R(E) be maximum flow into E. Then the possible sink marginal vectors are exactly z>=0 satisfying z(E)<=R(E) for all E. Necessity follows by restricting a flow. Sufficiency follows from finite mincuts: for any retained source side S and sink complement E, the necessary inequality z(E)<=sigma(Q\S)+c(S,E) follows from the actual R(E) bound; singleton inequalities enforce column caps. Define F(E)=sum_q min(sigma_q,sum_{x in E}c_qx). This is submodular as a nonnegative sum of capped modular functions. Actual mincut gives R(E)=min_{T subset E}[F(T)+m(E\T)]. This truncation is submodular, by applying submodularity to minimizing T1,T2 and their union/intersection; the modular terms cancel. R is monotone, R(empty)=0.
+
+For ANY nonnegative reward f(x) depending ONLY on sink, order labels by decreasing f_i, let E_j be first j labels, and z_j=R(E_j)-R(E_{j-1}). Diminishing returns shows z(E)<=R(E) for every E by telescoping in the same order within E. Hence a single actual feasible root flow implements z. Its reward achieves exactly
+ max_Gamma sum_x f(x)Gamma_X(x) = integral_0^infty R({x:f(x)>=l}) dl.
+The upper bound follows by layer cake for every feasible flow. Thus all nested thresholds can be paid by one physical flow; no independence or separate root law per threshold. For general history-dependent reward c_(q,x) from (106.5), this sink-only identity is NOT applicable unless actual q dependence is removed or bounded by a sink-only lower reward. The arc-cost LP in CP03 remains exact.
+
+## 2. A weighted cold root cut implies a true original log-rank invoice
+
+For f(x)>=0, let A=sum m_x f(x)>0, rho_x=m_x f(x)/A. Suppose root arc caps K sigma_q m_x/max(u_q,u_x) on actual positive arcs, with disjoint source/target banks, sigma probability with fixed polynomial density against m. Let L0 be the optimum weighted root flow. Dual nonnegative f_q,g_x,k_qx obey f_q+g_x+k_qx>=f(x), objective L0. For 0<d<1/16 discard q with f_q>d A (sigma loss <=L0/(d A)). Discard x with f(x)<sqrt(d) A (rho loss <=sqrt(d)) or g_x>d f(x) (rho loss<=L0/(d A)). On actual retained S,T, k_qx>=(1-sqrt(d)-d)f(x), so
+ sum_{q in S,x in T,qx+} sigma_q rho_x/max(u_q,u_x)
+ <= L0/[K A(1-sqrt(d)-d)].
+Normalize the retained priors sigma',rho', explicitly dividing by their retained masses; denote resulting native area E. Old flat stable packet on S has weighted incidence c_Q sigma', with c_Q>=(1-t)e^-xi p^-O(t) by original R35 hereditary floor (provided retained source mass bounded below). On actual T optimize stable prices at rho', denote log gain G_s over old u. Matched local witness law has old weighted incidence rho'_x r_x with r_x=u_x/u'_x, E r<=1. Thinning at R>=1 yields incidence <=R rho' and expected old rank >=exp(-G_s-1/(eR)), since log_+(r/R)<=r/(eR). Independently combine the two actual stable packets, deleting cheaper old endpoints of true conflicts. Disjoint banks ensure
+ 1>=c_Q+exp(-G_s-1/(eR))-c_Q R E.
+Consequently original proper comparison (2) forces
+ B_T(rho') >= G_s >= -ln(1-c_Q+c_Q R E)-1/(eR)
+ whenever the logarithm is defined (otherwise the preceding inequality already contradicts feasibility). This works for arbitrarily ancient target priors, without a lower bound on ordinary target width. For superpolynomially cold L0/A choose fixed sufficiently deep polynomial R and small d; the explicit trims and native debit are negligible, giving B_T(rho')>=(1-o(1))c_Q. The budget is still actual s KL + xi max-row radius + active component - eta, and has NOT been shown to be smaller than c_Q for arbitrary separator rewards. This pays the bias only in a measured sector, not universally.
+
+## 3. Global original two-rank dominance test
+
+Let A,B be disjoint actual banks, old flat stable witness on B with expected weighted incidence b0 beta_b, and old flat clique witness on A with expected weighted incidence c0 alpha_a. In the stable sign take any feasible stable price k on A. For each actual stable I meeting A, with probability k_a for each a in I cap A choose that a, replace I cap B by the independent B packet and delete cheaper endpoints of all actual conflicts, deduplicating. Probabilities sum <=1. For z outside A union B put kappa_z=max_{J subset A\N[z] stable} k(J). Selection probability whenever z is present <=kappa_z. Thus a feasible OLD global price direction has increments
+ k^u_a=b0 k_a -b0 u_a sum_{b~a} beta_b/max(u_a,u_b) on A,
+ k^u_b=-u_b on B,
+ k^u_z=-b0 u_z kappa_z sum_{b~z} beta_b/max(u_z,u_b) outside.
+Indeed expected appended rank is b0 k(I cap A), deleted old B rank at most u(I cap B), and each remaining conflict expected deletion bounded by the stated source/exterior debits. Since the expected repaired stable rank <=1, u+delta k^u is feasible for every sufficiently small delta in (0,1], with positivity retained. If I avoids A all increments nonpositive. Dual clique operation: choose feasible clique price l on B, append the A clique packet, shrink A; use kappa'_z=max_{J subset B cap N(z) clique} l(J), conflict invoices on actual nonedges with max(v endpoints), and increment c0 l_b on B before conflict debit. Both variations simultaneous on same G,m, with radius and entropy unchanged.
+
+Fixed-prior log optimality implies the sum of the two exact derivatives <=0. In particular with k=u/alpha(A), l=v/omega(B), source receipts b0 m(A)/alpha(A)+c0 m(B)/omega(B) must not exceed m(A)+m(B) plus the two actual cross native bills and the two exterior bills weighted by kappa_z,kappa'_z. This improves the existential defect mask by actual compatible-rank probability. On local trace dominance S_h these exterior charges vanish on the corresponding ordered compatible vertices; elsewhere all paid. No proof that R203 smoothed bias enforces small GLOBAL exterior bills. Local ordering does not license deleting the rest of the owner.
+
+## 4. External progress and exact first gap
+
+Astra CP29 now supplies simultaneous guarded real paths to almost every endpoint on original R35, length O(1+log(log p)/log(1/t)), by forward/reverse symmetric native expansion and actual excluded labels. This also preserves literal root and markers for ordinary broad private banks. It does NOT turn such paths into the prescribed direct edges; earlier prime-H degree-2 graft obstruction applies to arbitrary subdivisions. Dot3 R228 gives new opposite-rank Nash-conjugate coverage cancellation on actual representatives and same-price quotient, algebraic finite theorem; its full score comparison is R219 ENERGY, not R35 LOG, and favorable real partition is still unforced. No blanket optimizer transfer.
+
+First remaining implication: from full R35 obtain the joint support inequalities (106.5) on original qx arcs with fixed polynomial g and b<=g²/(32L), or a strict original score gain. Sink-reward mincuts and weighted log-rank invoices above expose precisely the rank/entropy payment encountered by a cold separator. Neither direct contacts nor the necessary small bias have yet been forced. Strict Overlap, Cyclic Consistency, NRW, general EH remain OPEN. No further agents launched after limit.

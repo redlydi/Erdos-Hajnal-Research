@@ -1,0 +1,3 @@
+# R106 handoff — PARTIAL
+
+Four checkpoints including CP04. R106 six real agents reached preview limit after CP03; later scheduled wakes did not produce further Dot1 commits. Current CP04 preserves verified algebraic deductions from their messages, with explicit limitations. Do not claim automatic research ran continuously. Next priority: activate exact joint LP (106.4)-(106.6) using the actual original rank/entropy payments in CP04; compare Astra CP29 direct-vs-path obstruction and Dot3 R228 coverage conjugacy, without confusing R219 ENERGY and R35 LOG. User requested R106 focus only on Strict Overlap; subsequent rounds can synthesize other two barriers. No EH or Strict Overlap closure claimed.
