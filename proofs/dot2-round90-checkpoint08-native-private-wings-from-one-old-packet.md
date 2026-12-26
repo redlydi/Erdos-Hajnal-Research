@@ -1,0 +1,24 @@
+# R90 CP08 — True native private-wing arc caps on one explicitly generated common source pair
+Proved (ancient lane; coordinator checked original Hall, sparse error and flat rank lemma). This is not R231's preassigned microscopic source-pair product: it constructs a new pair law on the actual specified source bank/prior. No claim arbitrary exogenous marker-pair law or prescribed narrow witness bank.
+
+## 1. Genuine old saturated packet matching
+Fix any actual stable packet J, θ=u(J)>0. For every original saturated stable I, consider fractional matching from J (row cap u_x) into I (col cap u_z), arcs exactly literal closed incompatibility xz red or x=z. For every S⊂J, its neighbor stock I∩N[S] has weight≥u(S), because deleting it and appending true stable S to old saturated I gives actual stable union. Hence weighted Hall saturates every source row. Average these genuine matchings over one original saturated Nash I. Obtain M_J(x,z) with row u_x, column≤m_z, and literal actual arc bound
+ M_J(x,z)≤min(u_x,u_z)P(z∈I)=u_x m_z/max(u_x,u_z).
+No assumption independent packet endpoints.
+
+## 2. Two distinct actual private wings on SAME stable source pair
+Conditional on THIS SAME J, sample independently two entire records (x,z),(r,y) from M_J/θ. Source x,r in actual stable J. Own arcs closed red, equality error total≤2m(J)/θ. Original (3) implies every actual stable J has negligible ordinary mass: y_J(m_J)=M_J/m(J)≤M/m(J) (red max0), so y_J≥(ep)^−1 m(J)^λ gives m(J)≤(ep M)^{1/(1+λ)}=p^−ω(1). Since the two records are independent conditional on J, and z,y conditional marginal≤m/θ, each unwanted opposite red cross (xy or rz) costs ≤1/(pθ), using actual sparse original row bound, regardless source prior. Retain true own positive and both cross negative. On retained quadruple all labels distinct: x=r would contradict the opposite edge test, z=y similarly, equal own edges removed, x=y or r=z impossible since a donor seeing one stable anchor cannot equal the other stable anchor. Thus actual opposed private wings, same physical x,r, with mass≥1−2/(pθ)−2m(J)/θ. The raw conditional source law is u_xu_r/θ² on J×J. Full sublaw point bound conditional on J is that source law times
+ m_z m_y/[max(u_x,u_z)max(u_r,u_y)].
+This bound persists after mixing over J because RHS factor independent of J. Other projected caps follow by ignoring tests. Witness marginals each ≤m/θ raw.
+
+## 3. Arbitrary measured source prior in moderate-ancient range
+Let ρ be probability on actual prescribed A, with flat true old stable packet law π on A satisfying E_π[u_x 1_{x∈J}]=bρ_x, b>0. Draw J with size bias θ/b (E θ=b), then two records as above; raw source pair law
+ F_A(x,r)=b^-1 E_π[u_xu_r 1_{x,r∈J}/θ].
+Each source unary exactly ρ. Truncate θ<T, costing at most T/b. For p^-1≪T≪b all errors negligible and receiver marginals ≤m/T. Native full joint cap relative to source pair F_A exactly as section 2, no extra polynomial point factor. Same signs literal, no reroot. If b polynomial and T polynomial, scale once by T to impose original ordinary receiver cap m at still polynomial mass. Full arc law therefore has bona fide source ρ-native max-price cap and receiver m cap after explicit scaling, not R231 old-price tariff.
+
+For instance if ρ≤p^{β/s} m for fixed β<1 (moderately ancient possibly superpolynomial ordinary density), b≥(1−s)K p^-β works. Proof from old hereditary stable floor α_u(S)≥K m(S)^s: for every nonnegative f with ρ·f=1,
+ max_J Σ u_x f_x≥K p^-β sup_{t>0}t ρ{f≥t}^s≥(1−s)K p^-β,
+since if A0=sup t·tail^s, ∫tail≤A0/(1−s). By separation of the actual downward compatible incidence hull, bρ belongs to it; thin inclusions to get exact incidence. Choose T=p^{-(1+β)/2} (ξ=o(1)), so pT→∞ and T/b→0. This needs genuine old floor and no receiver radius after conditioning. For arbitrarily ancient ρ/m with unbounded exponent β/s, income b can be below 1/p, making opposite-cross error vacuous; not solved.
+
+## Boundary
+Native arc problem solved on this explicit endogenous source-pair distribution (old stable packet), for actual source A in measured-income window. It does NOT upgrade R231's particular Λ, an arbitrary prescribed physical pair law, or force witnesses in separately fixed narrow banks. Both private wings occur simultaneously but no common positive third wing or donor-donor bit. Complement mirror cannot blindly use sparse cross error for blue sign, as original sparsity is red; it needs the corresponding sparse sign or other argument. CP35 expanded failed stocks may obstruct first-edge routes of this law, but its source pair and witness banks must match original tagged request. First unpaid bridge is align this native source-pair law with the preassigned exact history/fixed marker banks. Sources original R35, R90 CP04/06, R89 CP11. Independent audit requested.
