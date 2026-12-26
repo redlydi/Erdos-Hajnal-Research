@@ -1,0 +1,20 @@
+# R88 CP05 — Improved hereditary rank floor on diffuse actual shelves, independent global sP
+
+PROVEN in the stabilized finite-age setup (CP14/16; both oriented unliftable types, verified R88 CP01), using original R35 only. Improves original (3) in the hard regime even where CP16's global descent cannot start. No unconditional cyclic conclusion.
+
+Let P=log p, K=e^(−ξ−ξP), λ=s/ξ→0, ξ→0, s→0. Fix D sufficiently large for the uniform R35 sample-replay argument with relative degree exponent 2 and the fixed two omission exponents; depend only on stabilized class/types. Choose κ=1/(4D) and Q=exp(κ log(1/s)/s). For ANY real U with conditional maximum atom max_{x∈U}m_x/m(U)≤Q^(−1/s), we prove
+ **R(U)=α_u(U)ω_v(U)/m(U)^s > K Q^ξ.**
+Equivalently any stock with ratio ≤K s^(−κ ξ/s) must concentrate at least one label at relative mass >Q^(−1/s). No ordinary mass lower bound or global sP bound is assumed.
+
+Proof. Suppose R(U)≤K Q^ξ. Define intrinsic q_B=e p R(B)^(1/ξ) on actual B. Then q_U≤Q. By CP01, every actual T⊂B obeys y_T≥q_B^−1(m(T)/m(B))^λ. Start at B=U. At every descent root B with R(B)≤starting ratio, q_B≤Q. Run one CP16 block of L=floor(1/s) failed-lift stages with weighted Rödl sparse sign chosen anew on each true nested stock, fixed constant width factor. Total intermediate relative mass loss at most exp(−C/s), for fixed C. Apply R35 copy replay with sample size Q^a and residual cutoff further relative Q^−3a, fixed a enough for both certified omission exponents. The above original radius lower implies relative max degree in BOTH signs at least
+ Q^−1 exp(−C/ξ) Q^−3aλ = Q^−1−o(1)
+since λ→0 and ξ log Q→∞. Atom negligibility verified below. Hence record <Q² tested labels, final residual copy probability bound by same R35 §4 union argument; sample homogeneous numbers <2Q³, certified omission forces the corresponding T. Actual conditional copy mass ≥Q^−D (increase D once to absorb all fixed factors and disjoint cofiber rounding). The same CP14 physical missing-arm selection gives saved B_j of width ≥m(B) Q^−D exp(−C/s), pairwise uniform cross signs for their nested stage order. Stable/clique rank addition as CP16 therefore gives one saved B′ with
+ R(B′)<r R(B), r=8 e^C s Q^(Ds)=8e^C s^(1−Dκ)→0.
+The width cost per such descent ≤D logQ+C/s, including its whole transient block.
+
+After N=ceil((ξ logQ+1)/log(1/r)) blocks we force R<K, impossible by actual R35 (3). Every call is legal: total relative log-width cost from U, divided by logQ/s, is ≤
+ s N(D logQ+C/s)/logQ
+ ≤ [ξ(Ds logQ+C)/log(1/r)]+o(1) = O(ξ)+o(1).
+Here Ds logQ=Dκ log(1/s), log(1/r)=(1−Dκ)log(1/s)−O(1), ceiling contribution o(1). Thus all intermediate conditional atoms are at most Q^(−(1−o(1))/s), including after residual cutoff Q^−3a, and sample repetitions negligible. Weighted Rödl real stock rounding also valid (atom negligible) in every call. Fixed sign T_σ and external finite-age inputs picked before optimizer. No new normalized rank or unverified conditional overlap. Contradiction proves strict floor.
+
+This improves CP01's conditional starting criterion by discharging the entire subsequent width debt at its own relative atom scale. It works even when p is much larger than Q. For V in original hard owner, if p≥Q then atom hypothesis holds asymptotically away from borderline; floor gives a stronger necessary K relation, but it does not contradict R(V)=1 once P≫log Q. The missing global step is to force an actual U with BOTH low R and stated conditional diffuseness. Singleton stationarity gives low R at many individual labels, but they fail the diffuse hypothesis; no aggregation without rank cost. This is the exact remaining high-ratio plateau/age wall. Independent R88 audit lane derived this theorem; root checked radius formula, width/atom invoice and all actual sign witnesses. Astra CP31 and Dot3 R229 still do not supply a low-ratio diffuse stock.
