@@ -1,0 +1,14 @@
+# R88 CP15 — Atom-power histories have uniformly cheap finite positive guards
+
+**PARTIAL, original R35 LOG only.** Fix ε>0 and fixed A,g≥0. Write m for original reference, K=e^(−ξ)p^(−ξ) for the hereditary original product-rank lower factor, M=max m, and assume original hard regime s→0, ξ→0, p→∞, u≤2/p, M≤p^(−(1−o(1))/s). The latter old atom/rank estimates are R35/R87 inputs, not LOGCARD. Let ρ be any physical probability satisfying ρ_x≤p^A m_x^(1−gs). Then for some c_ε>0, uniformly in ρ and late parameters,
+  ρ{v_x≥(1+ε)s} ≤ p^(−c_ε/s).
+
+Proof. Put B={v≥(1+ε)s}, r=floor(1/((1+ε)s))+1. No r-clique in B by original feasible v. Let z=uv, N(t)=|{x∈B:z_x≥t}|. As v≤1, stable cardinality in this set is at most floor(1/t). The elementary Ramsey bound R(r,k)≤binom(r+k−2,r−1)≤k^(r−1) implies N(t)≤(1+1/t)^(r−1). Uniformly for 0<t≤2/p this is at most t^(−(1+o(1))r). Take b=(1+ε/3)r (if necessary replace ε by min(ε,1) throughout). Integrate b t^(b−1) N(t) from 0 to 2/p; since b−(1+o(1))r≥εr/4, the integral is at most (b/(εr/4))(2/p)^(εr/4)≤1 late. Thus Σ_B z^b≤1. Old singleton floor z≥K m^s gives
+  ρ(B)≤p^A K^(−b) M^(1−(b+g)s) Σ_B z^b.
+Here bs≤(1+ε/3)/(1+ε)+o(1)<1 and b ξ=o(1/s), so the claimed exponent follows. Constants may depend on fixed ε,A,g; no restriction on s log p, and no counting bound dependent on the age of an individual atom.
+
+Consequently on any fixed finite history law with each one-label face bounded by p^A m^(1−gs), with probability at least 1−k p^(−c_ε/s) all k selected vertices have v≤(1+ε)s. For a finite actual clique of guards J in one history, the original rank budget v(J) is O(ks), and the corresponding Gibbs scaling penalty (1−v(J))^(−1/s) is at most exp((1+2ε)k) late. For a finite independent guard set the symmetric u charge is ≤2k/p. These are simultaneous old price charges, not independent samples. This result bounds the cost of recording true guards; does NOT establish large residual rank or a required physical edge after recording.
+
+Further hard-regime warning: a normalized donor prior ρ on a proper stock cannot be assumed to obey ρ≤L τ u^k with k≥1 and polynomial L of arbitrarily small exponent merely from atom-power caps. Here τ=(uv)^(1/s), proper R35 gives τ(stock)≤1 by CP10, and u≤2/p. Normalization forces L≥(p/2)^k. In CP10's sufficient Gibbs gate, the guaranteed packet coefficient (1−s)(d/L)^s, d≤1, then tends to zero if s log p→∞. This proves a limitation of worst-case cap prepayment, not of actual conditional transport. Distribution-specific conditional rebates are needed.
+
+R88 ancient lane proved; root checked Ramsey counting, integration and signs. Compare R88 CP10 (2f7fbae), CP12 (54f704f), and R87 CP10. Source synchronization Dot1 R106 CP04 94e3962, Dot3 R229 2fa5536, Astra CP31 3118cc2, Grok 02608ab. Next: use cheap actual guards with same-history receiver and true residual ranks; no inference from marginal price tails to joint feasibility.
