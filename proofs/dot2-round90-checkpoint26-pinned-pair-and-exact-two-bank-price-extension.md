@@ -1,0 +1,17 @@
+# R90 CP26 — exact pinned-bank comparison interface
+
+## Existing pair law in one actual sparse bank
+
+In CP23 take an already supplied actual source-pair sublaw Q on S×S of desired compatible sign, Q≤Lν² with unaries≤Cν. Preserve its exact pair histories. Attach genuine donor row kernels of the SAME strict-native F conditional on each source, not a resampled source pair. The untrimmed auxiliary Hall law has exact marginals; bad price/equality losses from CP23 are at most 2C(1/L0+diagonal error), for cutoff a≥w/L0. For the undesired cross adjacency of x with r's donor z, use Q≤Lν² and the F_z marginal≤ν: its loss≤Lη, and similarly for the other cross. Unwanted equality also bounded by L max ν; required donor-donor chord, when specified as compatible, costs ≤Lη by both row kernels and Q≤Lν². Thus actual retained mass≥|Q|−O(C/L0+Lη+L maxν+C diagonal). Original source histories retained as sublaws, native conditional tariff L0ν_z/max(w_x,w_z). For ordinary prior ν≤p^B m and positive sparse orientation with old radius 1/p, η≤p^{B−1}, so L≤p^A and A+B<1 suffice. No conclusion for arbitrary concentrated microscopic Q.
+
+## Exact price extension for disjoint fixed banks
+
+Let X,Y disjoint true banks and a local positive log-optimal compatible price on Y at supplied ordinary ν_Y, with saturated π. Old w restricted feasible gives Eν_Y(w/a)≤1. A vector k≥0 on X extends a feasibly to X∪Y iff for EVERY actual compatible J⊂X,
+k(J)≤1−rank_a(Y without closed incompatible neighbors of J).
+Necessity and sufficiency follow by decomposing each actual compatible witness into its J and its Y part; use the maximal compatible Y part for necessity. For any saturated I in Y this extension yields an actual Hall flow saturating J at source k_x and donor capacities a_z, because for R⊂J, R∪(I without incompatible neighbors of R) is compatible. Average over π to obtain M_J(x,z)≤k_x ν_Y(z)/max(k_x,a_z). In particular singleton k_x*=1−rank_a(Y without incompatible neighbors of x) is exact boundary; if >0, a genuine row probability into prescribed Y has cap ν_Y(z)/max(k_x*,a_z) on the required sign. If measured k_x*≥w_x/L and good a_z≥w_z/L, strict native original point tariff follows. Aggregate receiver caps require one feasible simultaneous k and a measured physical source law, not just individual singleton extensions.
+
+Failure of k≥c w is exactly witnessed by an actual compatible J in X and an actual compatible Y packet disjoint/compatible with J whose auxiliary price exceeds 1−c w(J). This is a genuine cross-bank rank certificate, not yet converted to original old rank score. CP15's common-frame hypothesis would pay it, but no such frame guaranteed.
+
+## Latest external synchronization
+
+Direct full proofs read: Dot1 R108 CP07 2456dca4c1e9907b73ebbfefba578785d81e7af6 and Astra CP36 297a984a35e51107dba501bb8eba1b10ed0bcddf. CP36 provides directed donor no-contact (or exact cheaper-neighbor removal) and one simultaneous physical K with three positive source masses, each receiver missing its own color. Dot1 CP07 gives uniform trace-size moment on ANY old saturated K and a nearfull arc-capped same-K receiver flow (each literal contact cap m_x/k, k≈t^-1/2). Combining them can eliminate finitely many forbidden individual payers per row without changing K. It does NOT force contact into a named tiny receiver color; all traces may be large while entirely avoiding the prescribed class. The exact two-bank price extension identifies what further cross-rank argument is needed. No claim of global cycle/AP closure.
