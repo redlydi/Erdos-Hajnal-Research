@@ -1,0 +1,19 @@
+# R90 CP15 — prescribed two-shore relative Hall frame
+
+Status: theorem in a quantified simultaneous relative frame, NOT proof that the frame exists for arbitrary prescribed ancient banks. Uses CP11–14 and the original saturated-packet Hall argument; synchronized Dot-3 R231 a4d1b6612f87a1fd50bc1b771377e50d2a527e2c (not importing its LOGCARD objective).
+
+Let X,Y be disjoint actual banks, w an original sign price (u for stable packets and positive cross incompatibility, v for clique packets and negative cross incompatibility), R their union's w-compatible rank. Let ν_X,ν_Y be probability priors. Suppose actual compatible packet laws J in X and I in Y have exact inclusion probabilities b_X ν_X(x)/w_x and b_Y ν_Y(y)/w_y, with b_X,b_Y positive and at most R. The opposite sign is always evaluated on original labels: since banks are disjoint, no diagonal ambiguity. Assume max_x ν_Y(N_incompatible(x)∩Y)≤η only for the subsequent chord conclusion, not for Hall.
+
+For every J,I, a real transport M_JI on incompatible pairs with row capacities w_x, column capacities w_y, and edge capacity min(w_x,w_y) can saturate at least w(J)+w(I)−R. Indeed for any subset T⊂J, (I without incompatible neighbors of T)∪T is compatible, hence w(T)−w(N(T)∩I)≤R−w(I). Weighted Hall/mincut gives deficit at most R−w(I). Choose deterministic maximizers.
+
+With independent actual packet draws, define F=E M_JI/b_X. Its rows ≤ν_X, columns ≤(b_Y/b_X)ν_Y, and
+F(x,y)≤ b_Y ν_X(x)ν_Y(y)/max(w_x,w_y).
+Its mass ≥1−(R−b_Y)/b_X. Thus when b_X,b_Y≥(1−e)R, divide by max(1,b_Y/b_X) to obtain both marginals bounded by ν, mass ≥1−2e/(1−e), and the native point ceiling. All statements are original-price, no rank normalization on Y alone.
+
+Draw two full records independently *within the same fixed frame*. Unwanted cross edges x→y' and x'→y each have probability at most η by the capped marginals. Source and donor chords can be prescribed compatible when their own within-bank incompatible row densities are ≤η; this costs another 2η. Collisions cost at most max ν_X+max ν_Y. Pruning loses at most the sum, so yields actual induced matching when positive. For a retained source pair (x,x'), donor marginal on the private wing for x is supported on actual I packets and
+F(x,D)/ν_X(x)=E[M_JI(x,D)|x∈J]/w_x≤rank_w(D)/w_x.
+Hence near-full average of the retained source-pair law forces both private ranks near their respective original source prices on most source pairs in ν_X², by Markov. This is the two-shore analog of CP14, not a population-wide independence assertion.
+
+One sufficient way to generate the packet hypotheses: an actual simultaneous relative minimizer U with rank_w(T)≥R_w(U) λ_U(T)^q for all nonempty T⊂U, X,Y⊂U, λ_U(X),λ_U(Y)≥d, ν_i=λ_U|i. Uniform log-price comparison/packet dual (CP11) with exponent q gives b_i≥(1−q)d^q R_w(U) by the same rank-packet separation with truncation, provided that lemma's explicit local relative-floor hypothesis holds on the restricted priors. In particular b_i≈R_w(U) if q log 1/d=o(1). Since R≤R_w(U), the Hall frame follows. The actual outstanding step is to choose a single U retaining both prescribed banks with such relative mass, while preserving required sign sparsity. Minimizing product rank on X∪Y can discard an entire bank. Neither separate minimizers nor R231's uncapacitated receiver bound imply the common frame.
+
+Audit: the displayed Hall theorem and normalization are unconditional given the listed packet laws. The relative-minimizer suggestion is not claimed to construct those laws universally. No claim for arbitrary pinned X,Y or for cycles with additional mixed chords.
