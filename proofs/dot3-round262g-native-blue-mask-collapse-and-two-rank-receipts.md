@@ -1,0 +1,39 @@
+# R262g — exact native BLUE face obstruction: broad stable-rank collapse and actual old-rank matched receipts
+
+Parent c51970227044ed0cb5f2530ba5c096c4db9c85d3. **PROVED unconditional structural obstruction for upgrading R262c to true native γ on ALL donor states.** If the desired fixed-apex broad-bank simultaneous law with all ten free pair faces ≤γ is too small, then on one actual broad donor stock a tiny old native-cost mask of real nonedges collapses the compatible old stable rank by a polynomial factor after EDIT. Original stable packets supply an ordinary-paid matching on those costly nonedges. A second-rank receipt or specific excluded-type witness follows under the stated global smaller-owner comparison. This is an exact target for the remaining original-rank contradiction, not that contradiction. Independent actual GPT-6.2 MAX r262_exterior_motif_audit derived price-ordered collapse. Coordinator verified both tariff and same-carrier logic. Original R35 LOG only. General EH OPEN. No Lean.
+
+## 1. Dichotomy at fixed physical apex and real broad bank
+
+Use R261b/R262c exact hypotheses: fixed x, broad actual C⊂N(x) width b≥p^-B, nearwhole actual source stocks X1,X2⊂V\\N[x]; exact original old m,u,v and γ(i,j)=m_i m_j/max(u_i,u_j). Put d0=p^-min(c,1)/4, epsilon=p^-1/8, lambda=p^-1/2, delta=p^-3, k=p^-min(c,1)/16. Thus all source errors o(k). Choose ζ deep fixed p-power as usual. Either:
+(A) genuine legal fixed-apex panel sublaw mass≥ζ with FIVE unary old m, ALL TEN pair faces on free labels capped by true γ for both actual signs (seven marker incidence and three donor faces);
+or
+(B) actual real D*⊂C of inverse-polynomial old width d* and actual set M_B of real BLUE/nonedge donor pairs within D*, old cost ∑_{M_B}γ≤15ζ (up to union orientation convention), such that
+    α_u(G[D*])≥K (d*)^s=p^-o(1),
+    α_u(G[D*]+M_B)<k.                                    (262g.1)
+
+The graph in second line is *explicitly edited*, adding these physical nonedges as edges solely for this rank comparison. It is not automatically induced in old G or in hereditary class. First line ranks old physical actual stock. No graph edit applied to original owner. 
+
+Proof. If (A) fails obtain actual packing LP marks at threshold 1/15, total costs≤15ζ, every valid panel hits a mark. Use R262c initial source pair trim, donor B0≥b/2, price-ordered prefixes r=b/(100N), N=ceil(p), tested S with all donor marks absent, residual B_cur≥b/3, and robust classifier class D⊂current high-price prefix P with d=m(D) fixed inverse polynomial. Only change is insist both donor sign tariffs true γ, not co-inclusion κ. Use deterministic trimming rather than expected future rejection: for each i∈D let
+    ℓ(i)=m({q∈B_cur\\P: (i,q) marked donor pair}).
+Price order gives
+    Σ_{i∈D} (m_i/u_i)ℓ(i)
+       = Σ_{i∈D,q outside P,marked} γ(i,q) ≤15ζ
+(all q outside P have u_q≤u_i). Remove actual D_bad={i:ℓ(i)>r u_i}; m(D_bad)≤15ζ/r, negligible versus d. Put D*=D\\D_bad.
+For ANY actual stable T' in G[D*] avoiding internal blue marks, future marked-neighbor mass ≤r u(T')≤r. It also avoids red marks internally automatically; S ties clean by invariant. If α_u(G[D*]+M_B[D*])≥k, choose such a true old stable T' of rank≥k. All source activation inequalities R261b apply in same actual classifier class, with rank≥k≫d0+epsilon+lambda+5delta; each new activation ≥u(T')/2. Remove whole prefix P and marked neighbors costing ≤2r+M, preserve broad bank. Each activation disjoint within each of two original source packets, total old rank ≤2. If every stage has such packet, N stages each ≥k give cumulative≫4, contradiction. Thus one actual stage fails, giving (262g.1) exactly on its D*. Original α lower from actual hereditary floor. No claim there is an edited counterexample to EH, and no implication that all mask pairs legal panel pair witnesses.
+
+This dichotomy remains valid after R262's independent conditional atom-list constraints: first color q low-price stock to avoid the new q-y,z lists, obtain actual broad B, apply same all-γ native mask argument inside B. Constants then depend on fixed polynomial K0 and desired eta.
+
+## 2. Matched actual OLD blue edge-debt from genuine stable packets
+
+On blocking D*, sample original compatible packets by R262c.2. For every outcome T, u(T)≥ρ:=K(d*/2)^s=p^-o, inclusion ≤2m_i/(d* u_i). Treat actual blue marked pairs inside T as a finite graph (real original nonedges). Greedily fractionally match its pairs using vertex budgets u_i: each step take a real marked pair of two positive residual endpoints and consume min residual at both, saturating at least one endpoint. Finite, stopping residual support is independent in mark graph and stable in original G, so its OLD u-rank <k by (262g.1). Consequently total actual pair-matching mass ≥(u(T)−k)/2 ≥(ρ−k)/2. Each endpoint budget ≤u_i, each individual pair coefficient ≤min(u_i,u_j). Average over actual sampled original stable packets. The resulting genuine old nonedge matching law B has mass≥(ρ−k)/2, endpoint incidence summed across roles ≤2m_i/d*, and pair cap
+    B(i,j) ≤ (2/d*) min(u_i,u_j) min(m_i/u_i,m_j/u_j)
+            = (2/d*) κ(i,j).                              (262g.2)
+Every selected pair in tiny-γ mask M_B on one real broad D*. No independence of co-inclusion. This is an actual large old stable-rank defect carried by compatible packets, not merely large abstract dual cost. It explains precisely what would need to be paid to remove the weak BLUE tariff in R262c. It does NOT turn co-inclusion into native factor: κ/γ=1/max(m_i/u_i,m_j/u_j) can exceed every p-power at ancient ages. Could distribute multiple pair labels to different roles by ordered convention; actual endpoint budget bound covers both incidences.
+
+## 3. Second-rank or excluded-type alternative (explicit admissibility prerequisite)
+
+Let G'=G[D*]+M_B actual edit. If G' belongs to the SAME selected hereditary class used for least-order score, AND original minimal-order owner is taken across ALL admissible graphs (not merely induced subsets of original graph), then proper-order comparison for G' with original conditional prior m_D*, old prices rescaled by its edited α',ω', and y_{G'}≤1 gives
+    α'ω'≥K (d*)^s.
+This is substitution of exact own Euler identity into the **admissible edited graph** score (same weights/m on D*, feasible rescaling under its actual constraints), dropping favorable terms; not an application of original hereditary inequality to a silently altered graph. We have α'<k, so ω'≥K(d*)^s/k=p^{min(c,1)/16-o(1)}. A real clique of EDITED graph achieving ω' consists of original actual red edges and added M_B nonedges. Fractionally match its marked nonedges with old clique-price budgets v_i analogously. Residual without any added pair is a true original clique, v-sum≤1, hence obtain actual marked blue pair matching mass≥(ω'−1)/2 in SAME D*. This is a second-rank receipt, potentially much larger than old original rank one, with real original v prices, not an available true clique gain. The two matchings need not use the same pairs or have compatible measures; DO NOT add their ranks as one score gain.
+
+If G' is not admissible, the actual selected class is defined by a finite list of forbidden induced types (H and class stabilization list). There is a genuine induced excluded-type witness in G' with ≥1 real added marked blue pair, otherwise it would already occur in the unedited graph G. All other actual signs are checked on that witness, but the missing edits are not original edges. No H-copy claimed. If least-order assumption restricted to induced subsets, only §1–2 hold without extra comparison. Both branches expose exact remaining work: force a strict original gain from rank-collapse blue mask on broad actual D*, or repair an excluded-type witness using actual original graph signs. No proof yet. General EH, general cyclic consistency, arbitrary prescribed NRW and pinned strict overlap OPEN.
