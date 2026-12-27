@@ -1,0 +1,30 @@
+# R129 CP01 — actual mixed-price complete tripartite replay using the original u*v product floor
+
+**PARTIAL.** Parent fc4b3322145facb693a0a72795eee5119579aa56. Foreign lane derives full mixed-sign weighted moment and root-preserving greedy fill; coordinator independently checks row subprobability, complete bipartite moment, actual label collisions, dyadic bound and precise scope. Uses original R35 (1), old u and v, not LOGCARD; compatible with R128 CP07 low-income cold partition's potential native BLUE mismatch; new Dot3 R276d 0c29702727d1327d4f156326ab51b1f66739fab0 marked one-interface replay and Dot2 R111 CP06 45968906ed385e023b4969062b6457a32cd8df34 read. Astra6 e7a58c99517c7f5d06181473365b00bdf96aafee. Both source mismatches/positive rooted red arrows must be true before applying.
+
+## 1. Mixed-price path archive and cap cancellation
+
+On disjoint actual banks A,Z,X let Λ(a,z) be a true BLUE nonedge law and F(z,x) a true RED edge law. Suppose their z marginals ≤an actual probability σ(z)≤p^C m_z. Let τ(a)≤p^C m_a actual probability. Assume Λ≤C1 τ(a)σ(z)/max(v_a,v_z), F≤C2 σ(z)m_x/max(u_z,u_x), C1,C2 fixed polynomial. Form true conditional product
+    P(a,z,x)=σ(z) α_z(a) β_z(x), 
+    α_z=Λ(a,z)/σ_z, β_z=F(z,x)/σ_z.
+Both factors substochastic. Require P has polynomial mass β>0 (overlap NOT automatic). Every entry true az−,zx+. Each conditional endpoint atom ≤poly m_endpoint^(1−s) by old floor. Crucially using both ORIGINAL prices at the central z,
+    α_z(a)β_z(x) ≤ C1 C2 τ(a)m_x/(u_z v_z)
+                  ≤ (C1C2/K) τ(a)m_x m_z^(-s).              (129.1)
+This is a **single atom-power** bound on central label, despite two native steps of opposite sign. It is NOT the original scalar J native y-inverse, not an ordinary conditional marker–x cap, no a-x bit asserted.
+
+## 2. Arbitrary residual with polynomial mass contains literal full mixed tripartite block
+
+For each fixed positive integer r (p large, s<1/(2r)), consider any actual subrelation E of these triplets with P(E)≥p^-D. Put E_z={(a,x):(a,z,x)∈E}. Prune z for which α_z⊗β_z(E_z)<ε with ε=p^-D/2, losing ≤ε. At each retained z draw r independent A labels from α_z and r independent X labels from β_z (complete subprobabilities by cemetery). For all r² endpoint pairs to belong to E_z, probability ≥ε^{r²}, by two successive Jensen inequalities (weighted K_{r,r} moment). More explicitly condition r A draws, integrate X common-neighborhood mass raised to r; Jensen reduces to expected common-neighborhood mass, whose expectation is ∫β_z(x)(α_z(E_z^x))^r≥ε^r. Thus full rectangle prob≥ε^{r²}, no graph regularity or interval independence assumption. Collisions within A or X cost ≤binom(r,2) max conditional atom =p^-ω, so at least half the lower bound is retained by distinct physical endpoints (banks disjoint).
+
+If E has no complete mixed tripartite r×r×r TRUE path block (all r³ triplets in E), then every such fixed pair of r-tuples of physically distinct A and X endpoints admits at most r−1 actual z labels for which every r² paired path belongs to E. Partition z into actual dyadic age bands w/2<m_z≤w, w≤2M. Their total σ weight for each tuple is ≤poly(r)w. By (129.1), at each z in band,
+    ∏_{i=1}^r α_z(a_i) β_z(x_i)
+       ≤poly w^(-rs) ∏τ(a_i)m_{x_i}.
+Integrate over the distinct endpoint tuples; factor product probability sums≤1; summing σ_z times complete-rectangle event over its band's retained z gives ≤poly w^(1−rs). The lower event probability ≥ε^{r²}/2 per retained z shows their total σ per band ≤poly ε^-r² w^(1−rs). Sum geometric over all actual bands down to arbitrary ancient scales, ≤poly ε^-r² M^(1−rs)=p^-ω. This contradicts retained residual mass≥p^-D/2. Thus ANY polynomial-mass residual contains a genuine full mixed tripartite block: all a_i z_j nonedges, all z_j x_l edges, and all r³ COLUMNS of actual paths contained in the tested E. No asserted a_i-x_l bit or internal shore chord signs.
+
+## 3. Rooted true block filling
+
+At each actual root triple slot use capacity P; at every other one of r³−1 marked triple slots use L P with L fixed power of p. Greedily increase mass of an actual full mixed block of E until any used slot saturates. Total root used ≤β. At exhaustion remove from root slack relation every path saturated in another slot, P mass≤(r³−1)β/L. Any remaining relation of polynomial mass would contain a full actual block using only slack slots, contradiction. Thus remaining P mass p^-ω, uniformly fixed r,L,D. The resulting block measure has root marginal dominated by actual P, all marked triple marginals≤L P, mass ≥β−(r³−1)β/L−p^-ω. All physical labels distinct, blue-red signs exact, actual original history attached to the original root if supplied before the two independent conditional kernels; no arbitrary added conditional label cap inferred from the projection. For r=1 trivial.
+
+## 4. Scope / attempted closure
+
+In R128 low-income cold partition, (128.12) can force both source clique entropy-dual incidence masses large, giving a real BLUE wrong law U↔marker despite almost-complete ORDINARY red purity (wrong matching weights v). On a true rectangle with ordinary wrong area≤deep epsilon the mixed wrong mass must be ancient in both v endpoints: max(v_a,v_z)≥p^-D part has mass ≤poly p^D epsilon. To compose that actual law with original red q→x must first obtain polynomial overlap of z marginals. If so, theorem upgrades the simultaneous blue/red mixed path to a complete physical tripartite replay, without reconstructing the currently missing scalar J. It excludes mere cardinality/atom-age barrier on this specific mixed interface. However none of: original a-x negative guard, original common q0 seeing all required markers, both private donor receipts, required mixed a-x cross chords or an ordinary conditional a|x cap follows from (129.1). Uniform red/blue adjacency of the mixed middle to whole endpoint banks does not force an arbitrary prime forbidden H: colored H-v across A and X with prescribed mixed signs is unpaid. Need use actual original score or a genuine mixed-chord embedding to close. Strict Overlap and EH OPEN.
