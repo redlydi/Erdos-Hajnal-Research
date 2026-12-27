@@ -65,3 +65,38 @@ $$
  C=\sum_{z,z'}h_zh_{z'}W_A(z,z') W_X(z,z').
 $$
 Thus the same two choices of kernels have both the LOG estimates (1)–(2) and the joined obstruction (4). A bound $C/f^2=p^{o(1)}$ for some positive overlap would contradict any fixed $r>0$, even for small $f$. Neither that bound nor positivity of $f$ follows here. The conditional entropy in (2) concerns disclosure of an input tag at the receiving column. It does not bound disclosure of the other endpoint after reversing its kernel. A physical control of the two repeated-column matrices, or an alternative without that reversal, is still needed.
+
+## 3. A single cut certifying insufficient overlap against all reroutings
+
+In (2) we can instead use the following canonical column laws. Retain the unit edge cap of (1) and the allowed contacts. Minimize $D(r\Vert c_w)$ over all row-stochastic kernels with that cap for source $d_j$, without the second constraint of (1). The feasible set is compact and nonempty by §1. The column vector is unique by strict convexity. These laws still obey (2) by comparison to §1. The second constraint of (1) is only needed for the comparison kernel. The formulae and support tests of §2 hold verbatim for the new kernels.
+
+Write $c=c_w$, $\lambda(z)=r(z)/c(z)$ and
+$$
+ k_y(C)=\sum_{z\in C\text{ allowed at } y}
+         w_z/\max(w_y,w_z).
+$$
+For any lower level set $C=\{\lambda\le h\}$,
+$$
+ r(C)=\sum_y d_j(y)\min(1,k_y(C)).                              \tag{5}
+$$
+In fact every single positive row fills this side as much as possible. Otherwise one can move some of it from a positive entry outside to an unsaturated allowed entry inside. The entropy objective decreases strictly by the density order (right derivative minus infinity at zero). The same proof works with strict lower levels. Thus for **any subplan** with row ceilings $d_j$ and the same edge ceilings, its receipt in $C$ is at most $r(C)$, even if it is allowed to discard other rows. A multiplier $L\ge1$ on the caps costs at most a factor $L$.
+
+There is also a uniform upper density bound for this minimizer. If $d_j\le Dm$, put $b=(1-t)e^{-\xi}D^{-t}$. The R35 floor on every subset and layer-cake separation as in [the exact marginals note](astra62-exact-marginals-and-reachable-markers.md) give an actual packet of weighted inclusion $b d_j$. Specifically for $g\ge0$ and $R=\max_S\sum_{y\in S}w_y g_y$ over compatible packets, $d_j(g\ge a)\le\min(1,D(e^\xi R/a)^{1/t})$. Integration gives $b E_{d_j}g\le R$, the separating inequalities. Match this packet to the same $I_w$ by Hall as in §1 and divide the averaged plan by $b$. The resulting unit-cap kernel has receipt at most $c/b$. Since (5) minimizes the canonical receipt on the complementary upper levels among full plans, the set $\{\lambda>1/b\}$ must be empty.
+
+Apply this construction to the two §2 priors on the fixed $I$. Let $B=\max_i 1/b_i=p^{o(1)}$, and $f$ their canonical overlap on $I\cap T$. For **any** joint path subplan on this exterior with projected row masses at most $Ld_i$, each projected edge bounded by $L d_i(y) k_y(\{z\})$, and joint column bounded by $L c(z)$, its mass $g$ satisfies
+$$
+                   g\le L(2h+f/h)\qquad(h>0).                  \tag{6}
+$$
+Indeed on $C_A=\{\lambda_A\le h\}$ all reroutings from $A$ together have the individual upper bound $Lh$ by (5), and likewise on $C_X$. On the rest of the exterior each column has minimum density greater than $h$, so their total original rank is at most $f/h$. For $f=0$ let $h$ tend to zero.
+
+Conversely the canonical overlap itself has both edge ceilings with $L=1$ and column at most $Bc$. Dividing it by $B$ gives a feasible unit subplan. If $g_*$ is the maximum mass with unit row, edge and column ceilings, then
+$$
+                f/B\le g_*\le 2\sqrt{2 f}.                       \tag{7}
+$$
+Thus any $p^{-o(1)}$ overlap possible with $p^{o(1)}$ multipliers can be realized at the same asymptotic scale by the **two LOG-bounded plans**, without guessing their normalizations. This does not claim existence of such overlap.
+
+More precisely, if $f\le p^{-a}$ for fixed $a>0$, set $h=p^{-a/2}$. Off discarded rank $p^{-a/2}+u(I\setminus T)$, partition $I$ into a side contained in $C_A$ and a side contained in $C_X$ (break ties arbitrarily). For each source $i$ remove rows of total $d_i$-mass at most $\sqrt h$ using (5). Every remaining row has *unclipped* native capacity at most $\sqrt h$ into its own forbidden side. In particular any stable packet $S$ of these remaining rows pays at most $\sqrt h\,u(S)$ there in any old Hall matching. Matching into $I$ shows that the two remaining source stocks have sum of stable ranks at most
+$$
+     (1+p^{-a/2}+u(I\setminus T))/(1-\sqrt h).
+$$
+The exceptional rank is charged twice, once in each separate matching. This is a fixed-witness necessary condition on actual trimmed sources. It neither contradicts their small allowed incomes nor controls the second moment (4) when overlap is substantial.
