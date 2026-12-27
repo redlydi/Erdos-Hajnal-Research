@@ -207,3 +207,30 @@ One rank may be left untested by using cost identically one. This is a joint obs
 Convexity of the positive part gives $F^w(x)\ge(1-k_x)_+$. With $h^{\bar w}=1$, on the event both $k_x,k_y\le1-d_*$, (17)–(18) give the sharper $m(Z)\ge2d_* q^{2/r}e^{-\epsilon_n h/2}$ since only two factors of $D$ were reduced. Thus for **any** $Z$ with $m(Z)\le g^c$ for fixed $c>0$ the two rows cannot both be deficient on more than $g^{\omega(1)}$ record mass at a fixed positive deficiency. The quantified bound is uniform per choice of $Z$ and does not permit a different $Z$ for each record.
 
 The test is necessary for the cold cut. Its open case allows both rows to send to large exterior stocks. Neither such a delivery nor a path through a shared receiver is a direct legal pair on $X,Y$.
+
+## 7. A two-sided information test for witnesses forcing the actual sign
+
+This test concerns an arbitrary explanation of the requested sign, possibly different for every record. It is useful when one tries to make an original sign deletion and pay for a failure by a common exterior witness. It rules out a cheap explanation even to **one** of the two ends. It does not assert that a graph edit is an admissible R35 comparison.
+
+Further restrict $S_i$ at cost $g^{\omega(1)}$ in $\rho_i$. There is an integer $\ell\to\infty$ with $\ell s=o(1)$ such that for each remaining sender $z$ on axis $i$,
+\[
+ \sum_{\substack{z'\in S_j:\\zz'\ {\rm legal}}}
+                m_{z'}^{1-\ell s}\le g^\ell,\qquad j\ne i.           \tag{20}
+\]
+Indeed start with fixed $\ell$. Average the left side in $\rho_i$ on the previous $S_i$, using (4) and the good marginal bound in §3. For any fixed $N$ the average is at most
+$2p^C g^N\sum_{\rm legal\ surviving}(m_xm_y)^{1-(B+3+\ell+N)s}$, by $m_z^s\le g$. Use (2), Markov, then diagonalize slowly in $\ell$ and $N$. The conclusions of §§5–6 persist on subsets by the same arguments.
+
+Let $W$ be any law of actual legal records in these sets. Let $J$ be a finite extra observation, possibly randomized conditionally on the record. Suppose that for each value $j$ its conditional support has the following property. There is a vertex of $S_Y$ incident in the requested sign with **all** its $X$-labels, and a vertex of $S_X$ incident in that sign with **all** its $Y$-labels. These two witnesses need not be sampled independently, or at all. Then on **each** axis
+\[
+ I_W(z_i;J)+D(W_i\Vert m)
+      \ \ge\ \ell\big(h+sE_W A_{z_i}\big).                          \tag{21}
+\]
+In fact the conditional support on that axis has total reference $m^{1-\ell s}$ at most $g^\ell$ by (20) for the opposite witness. Apply log-sum to the conditional probability against this unnormalized reference and average. Expanding the conditional divergence against $m$ proves (21). In particular when $W_i\le g^{-C'} m^{1-B's}$ for fixed $B',C'$, each mutual information is at least $(\ell-\max(B',C'))(h+sE_W A_{z_i})$. This applies to every further conditioning of the good record law of probability at least a fixed power of $g$. Equivalently a random list of $k$ such explanations from which an explanation can always be selected loses at most $\log k$ in this lower bound, by revealing the selected index. There is no assumption that a label is determined by the explanation.
+
+Here are three applications with actual certificates. In each, $J$ names the type and the indicated data, without separately specifying the endpoint roles by label.
+
+* A compatible set for the other rank containing the ends. Their respective intersections with that set form a legal rectangle.
+* A compatible core $O$ in the cold rank, excluding the ends, witnessing $w(O)+w_x+w_y>1$, with $x,y$ both compatible with $O$. In a fixed fiber of $J$, take a largest-$w$ label among its $Y$-labels. For every $X$-label the same strict inequality holds with this maximizer, so the pair must conflict by original feasibility. Reverse the axes to obtain the other witness. The conditional support need not itself be a rectangle. In particular this covers a rank violation on erasing **one** conflict at fixed prices.
+* An ordered core with two designated vacant roles in an actually forbidden induced graph, for which flipping just the sign on $xy$ would complete the forbidden graph. Include the graph and role designations in the data. Every conditional endpoint satisfies the specified words on that same core, and disjointness of the banks prevents collisions. Thus all cross pairs in the fiber have the required original sign by omission. This argument works for any specified family of forbidden induced graphs, including the full list of obstructions to hereditary membership. It requires no assumption that a particular defect motif is certified.
+
+All three imply (21), even for an arbitrary mixture of the types. In the first case the set itself can contain the endpoint labels, and its identity can be expensive. In the last two cases nothing here requires that **every** pair be essential to the original graph. The estimate only applies when certificates actually exist. To finish by this route one needs a way to control the information of an actual certificate, or to exploit the high information forced by (21) in a legal original comparison.

@@ -1,4 +1,4 @@
-# Astra 6.3 NRW · CP01 · PARTIAL
+# Astra 6.3 NRW · CP04 · PARTIAL
 
 Source 3e101fdc0ed861179b51e811fae1ea9db22dea47. Branch research/astra63-persistent-narrow-role-width.
 See [current proof](../proofs/astra63-persistent-nrw-current-proof.md) for precise target, hypotheses, dependencies and derivations.
@@ -18,3 +18,9 @@ Next test (14) at random saturated exteriors and localized changes of the origin
 See §6. The sum of the two sender norms for any price on an original saturated receiving packet is bounded by the cost of **one** packet in (16). Hölder at the same records gives (17), and (18) pays the original prices uniformly in both ages. A common budget of size g^c cannot be indispensable to both senders on g^O(1) mass for fixed c>0. This does not exclude external payments of size g^o(1) or larger.
 
 New verified inputs read at d90eb7c (Dot-1 R149 CP01, effective radius descent) and 74ba00d (Astra63 CP02, canonical receiving loads). Their unresolved activation hypotheses have not been used. Next address the exterior case by forcing or bounding actual simultaneous cofibers with both signs fixed.
+
+## CP04 · PARTIAL
+
+On a failed cut, the trimmed vertexwise AP row estimate (20) gives a separate, age-sensitive information lower bound (21) on each axis for sign certificates. These include an opposite compatible packet, a fixed-price single-conflict rank blocker (two threshold maxima suffice), and a forbidden ordered core even for a general proper hereditary class. They can be mixed or supplied by lists with a log-cardinality debit. All hypotheses and the proof are in §7.
+
+The missing upper bound concerns the cost of generating these witnesses. It cannot be inferred merely from their existence. Next test how a high-information choice of exterior witness can be used when deleting or merging original labels, without assuming that arbitrary edits preserve class membership.
