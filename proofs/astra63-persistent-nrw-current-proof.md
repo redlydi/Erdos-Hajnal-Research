@@ -234,3 +234,74 @@ Here are three applications with actual certificates. In each, $J$ names the typ
 * An ordered core with two designated vacant roles in an actually forbidden induced graph, for which flipping just the sign on $xy$ would complete the forbidden graph. Include the graph and role designations in the data. Every conditional endpoint satisfies the specified words on that same core, and disjointness of the banks prevents collisions. Thus all cross pairs in the fiber have the required original sign by omission. This argument works for any specified family of forbidden induced graphs, including the full list of obstructions to hereditary membership. It requires no assumption that a particular defect motif is certified.
 
 All three imply (21), even for an arbitrary mixture of the types. In the first case the set itself can contain the endpoint labels, and its identity can be expensive. In the last two cases nothing here requires that **every** pair be essential to the original graph. The estimate only applies when certificates actually exist. To finish by this route one needs a way to control the information of an actual certificate, or to exploit the high information forced by (21) in a legal original comparison.
+
+## 8. Simultaneous original price tests around a common perturbed prior
+
+We give a full-score comparison for the **entire weak law**, including stars and arbitrary degrees in its support. In contrast with [Dot-3 R282 CP07](https://github.com/redlydi/Erdos-Hajnal-Research/tree/508736290b0e4d3bd9f9784bdfdfb7af86f0accb/proofs), this will need neither a large disjoint matching of comparable atoms nor a VC bound nor certification of a vertex-deleted graph. The key is to remove exceptional *row vertices*, at a cost charged by their total old mass, and use convexity to pass from single-coordinate tests to joint ones. Every test uses the same original graph.
+
+In a retained cell take $W$ equal to $Q$ conditioned on $S_X\times S_Y$, and $\nu=W_X+W_Y$ (mass two). The following proof also works for $P_0$ without conditioning. On this support let $a=\max m_z$ and $R=\max(\nu_z/m_z)$. By (3), (4) and §3,
+\[
+ a\le e^{-h/s},\qquad \log R=O(\log p+h+sU_{\max})=o(h/s).
+\]
+Choose $L\ge2$ with $s\log L=o(1)$, for example $L=\exp(s^{-1/2})$. Put $\beta=1/(4LR)$ and $t_z=\beta\nu_z/m_z\le1/(4L)$. Independently at each vertex form an unnormalized full prior $q_z=m_z B_z$ with
+\[
+ \Pr(B_z=L)=t_z/(2L-1),\qquad
+ \Pr(B_z=1/2)=t_z(2L-2)/(2L-1),\qquad
+ \Pr(B_z=1)=1-t_z.
+\]
+Thus $E q=m$. For any positive vector $b$ define
+\[
+ G_w(b)=\max_{w'\ {\rm feasible}}\sum_z b_z\log(w'_z/w_z),
+ \qquad w'(b)=\text{its unique optimizing price}.
+\]
+The two signs are tested separately. The functions are convex, nonnegative, homogeneous, and their gradients are $\log(w'(b)/w)$, by the unique maximizer (or use these vectors as subgradients throughout).
+
+**Proposition 2.** On the same graph with no orientation change required,
+\[
+ E[G_u(q)+G_v(q)]\le 2s\beta\log L+o(s\beta).                         \tag{22}
+\]
+Also, for the scalar $\phi(r)=r-1-\log r$,
+\[
+ E\sum_z q_z\sum_{w=u,v}\phi(w_z/w'_z(q))
+            \le 2s\beta\log L+o(s\beta).                             \tag{23}
+\]
+
+**Proof.** Write $J=\sum q_z$, $\delta=e^{-h/(8s)}$. For each original sparse open row the unnormalized change is a sum of independent centered variables bounded in absolute value by $La$. Its variance is at most $2La\beta$, since $E(B_z-1)^2\le Lt_z$. Delete the vertex of each row increasing by more than $\delta\beta$, obtaining $T$, and write $d=m(V\setminus T)$. Bernstein's inequality for each individual row gives
+\[
+ E d\le \exp(-\delta^2\beta/(6La))=:\zeta.
+\]
+There is no union bound over the graph. Every atom is below $1/p$ for large indices even after multiplication by $L$. All row sums on $T$ are at most $1/p+\delta\beta$ before normalization. Let $J_T=q(T)$. For any two feasible prices on $V$ put $f_z=\log(u'_zv'_z/(u_zv_z))$. Apply the full or proper comparison to $q|_T/J_T$ with those restricted prices. Use the original active-row mixture $\theta$ in R35 (1), dropping any favorable proper gap. This gives
+\[
+ \sum_T q_z f_z
+ \le s\sum_T q_z\log B_z -(s+\xi)J_T\log J_T
+      +\xi J_T\log(1+p\delta\beta)
+      +\xi\big(J_T-p\sum_T q_z\theta_z\big).                        \tag{24}
+\]
+When $J_T=0$ both sides are zero. Since $EJ=1$, $E\sum q_z\theta_z=1/p$ and $J-J_T\le Ld$, the expected last term is at most $\xi p L\zeta$. Use $-r\log r\le1-r$ for the second term. The expected first sum before the factor $s$ is at most $2\beta\log L+L\zeta\log2$, since $E B_z\log B_z\le t_z\log L$.
+
+It is important that the chosen prices can be the full optimizers **before deletion**. For either such price the original optimum implies $\sum m_z w'_z/w_z\le1$ by a one-sided derivative. Since $\log_+ r\le 2\sqrt r$, the omitted positive contribution satisfies $\sum_{V\setminus T}q_z(f_z)_+\le4L\sqrt d$. This avoids any upper bound on the ages outside the banks. Combining these estimates in (24) proves (22), since $\log(Lp/\beta)=o(h/s)$, $\log(1/s)=o(h/s)$ and $\zeta$ is doubly exponentially small in $h/s$. For (23) use the reverse derivative at $w'(q)$ to obtain $\sum q_z w_z/w'_z(q)\le J$ in each sign. $\square$
+
+**Corollary 3 (two physical coordinates at once).** There is one common positive background $q$ such that, outside $o(1)$ mass of the actual $W$ records, $q_x=m_x,\ q_y=m_y$ (here take $L\to\infty$). On every such good record the following conclusions hold simultaneously in both ranks. Put $b_*=\min(m_x,m_y)$ and let $e_z$ denote a coordinate vector.
+
+1. For **every** $d$ supported on $x,y$ with $\|d\|_1\le b_*/4$,
+\[
+ \max_{z=x,y} |\log(w'_z(q+d)/w_z)|=o(1).                            \tag{25}
+\]
+This includes transfer in either direction between the two matched ends.
+2. For $D=(L-1)b_*/4$ the same conclusion holds for **every** simultaneous increase $D\le d_x,d_y\le 2D$ and no change elsewhere. For each such choice with $c=w'(q)$ and $c'=w'(q+d)$ the whole price response satisfies
+\[
+ \sum_z(q+d)_z\phi(c_z/c'_z)\le o(1)(d_x+d_y).                       \tag{26}
+\]
+Only the common *absolute increment* uses the smaller atom. No ratio of ages or masses is bounded.
+
+**Proof.** For $z$ with $\nu_z>0$ force $B_z$ to any one of $1/2,1,L$ leaving all other variables unchanged. Its probability in the initial experiment times its multiplier is at least $t_z/3$ for each of the three choices. Hence by (23) the sum over forced choices, integrated in $z$ against $\nu$ and in the remaining background, of the two $\phi$ terms at $z$ is $O(s\log L)=o(1)$. Also the expected $W$-mass with either background multiplier changed is at most $1/(2L)$. By averaging and Markov take a single background so that except on $o(1)$ record mass the two multipliers are unchanged and at each of the three tests of each coordinate the corresponding log ratios have absolute value at most a common $\varepsilon=o(1)$. Here $\phi$ tending to zero forces its argument to tend to one.
+
+For a fixed such pair and sign write $G=G_w$. For each axial displacement $a e_z$, $-m_z/2\le a\le (L-1)m_z$, the two boundary subgradients give $G(q+a e_z)-G(q)\le\varepsilon |a|$. On the convex hull of these four axial extremes, interpolation of the appropriate two extremes with the origin gives
+\[
+ -\varepsilon\|d\|_1\le G(q+d)-G(q)\le\varepsilon\|d\|_1.              \tag{27}
+\]
+The lower bound uses the subgradient at the origin. For $\|d\|_1\le b_*/4$ one may move a further $\pm b_*/4$ along either axis in this hull. The two difference quotients in (27) bound the corresponding log ratios by $3\varepsilon$, proving (25). For the larger positive increments the hull still contains $d$ since $\sum_i d_i/((L-1)m_i)\le1$. The derivative towards $c$ at $c'$ gives the left side of (26) at most
+$G(q+d)-G(q)-d\cdot\log(c/w)\le2\varepsilon(d_x+d_y)$.
+Each tested coordinate has mass at least $D$ and $d_x+d_y\le4D$, so $\phi(c_z/c'_z)=o(1)$ there. This yields the second conclusion. $\square$
+
+The new input is a uniform response for both coordinates of the **same weak record** at a common background, including very large multiplicative increases on the smaller atom. The background differs from $m$ only on a random sparse selection of the original labels. The varying optima in (25)–(26) still need not use the same distributions of saturated packets. Controlling the change in *which whole exterior sets* can support the two labels remains necessary if one wants to infer a conflict across the cold cut from this response.

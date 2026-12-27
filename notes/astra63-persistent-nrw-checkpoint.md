@@ -1,4 +1,4 @@
-# Astra 6.3 NRW · CP04 · PARTIAL
+# Astra 6.3 NRW · CP05 · PARTIAL
 
 Source 3e101fdc0ed861179b51e811fae1ea9db22dea47. Branch research/astra63-persistent-narrow-role-width.
 See [current proof](../proofs/astra63-persistent-nrw-current-proof.md) for precise target, hypotheses, dependencies and derivations.
@@ -24,3 +24,9 @@ New verified inputs read at d90eb7c (Dot-1 R149 CP01, effective radius descent) 
 On a failed cut, the trimmed vertexwise AP row estimate (20) gives a separate, age-sensitive information lower bound (21) on each axis for sign certificates. These include an opposite compatible packet, a fixed-price single-conflict rank blocker (two threshold maxima suffice), and a forbidden ordered core even for a general proper hereditary class. They can be mixed or supplied by lists with a log-cardinality debit. All hypotheses and the proof are in §7.
 
 The missing upper bound concerns the cost of generating these witnesses. It cannot be inferred merely from their existence. Next test how a high-information choice of exterior witness can be used when deleting or merging original labels, without assuming that arbitrary edits preserve class membership.
+
+## CP05 · PARTIAL
+
+Section 8 proves a simultaneous two-coordinate response at a common perturbed prior for almost every true weak record. The original maximum funds (22)–(24). Remove exceptional radius rows by their expected old mass and control their price gain by the old first derivative. This avoids all exterior age, VC, and disjoint matching restrictions. Both original prices remain within a factor exp(o(1)) on the two actual labels throughout the paired perturbations (25)–(26), which include a large positive amplification of the smaller atom. The derivation uses convex interpolation of the exact fixed-prior optima on the original graph. The three-point mask probabilities and variance were also checked symbolically.
+
+The trial prices can still be supported by different exterior packet distributions. Next exploit (26) at the actual saturated set level to test how those distributions can change when a matched endpoint is amplified. New Dot-1 2984431 and Dot-3 4dc9692 provide, respectively, two-hop communication and a relative star deficit. Neither supplies the missing direct sign.
