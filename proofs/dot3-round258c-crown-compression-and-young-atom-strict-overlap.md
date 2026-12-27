@@ -149,3 +149,16 @@ contradicting its inverse-polynomial mass. This proves native cross LP width on 
 The new moderate-age theorem is genuine unpinned strict overlap, with both marker–external-apex negative guards, original literal shared q-root positives and both private wings, and all nine cross vertices capped at original u-native tariff simultaneously. It does NOT identify a preassigned marker-pair distribution or original q-root law, nor give enough face/conditional caps to plug into original Dot1 J on arbitrary histories. It forces a polynomial band of young-atom success, and shows that failure moves essentially all available bank mass to the ultraancient regime m_q<p^{-Theta(1/s²)}. That regime remains open; use of arbitrary powers of p alone will not remove it. Exact remaining missing implication: force paid SO on original **ultraancient or externally pinned** banks/roots (including J and the other original projections) OR strict full-score violation in that regime. Other general barriers and EH likewise OPEN.
 
 Independent MAX worker audit PASS on the stable packet rank proof, actual age cutoff, robust cross-mask laminar argument and selector/cap analysis. No Lean.
+
+## 7. Strongest moderate regime is a PRICE threshold, not an atom threshold
+
+Independent final audit observation. The selector bounds before replacing u_q by K m_q^s were actually
+
+    Gamma(q,g) <= C m_q/u_q^2 · lambda(g),
+    sum_g lambda(g)<=3,                                     (258c.10)
+
+in both stable-I §3 and robust cross-mask §5 (constants fixed). Therefore multiply each row by u_q² BEFORE summing. On any retained good donor substock D the class bound directly gives
+
+    sum_{q∈D} m_q u_q² <= C p^{-(a0-o(1))/s},               (258c.11)
+
+with 7/8 success factor in §3 and full success in robust §5. Crucially this is for the actual original u-prices; no m_q exponent approximation needed. The same derivation for unmasked exact crown §2 using ONLY the u-native density also gives its version of (258c.11) with a=min(c,1). In the stable-I SO theorem one can thus take Y to be ANY actual broad donor stock on which u_q>=p^{-A/s}, for fixed 0<A<a0/2, EVEN IF m_q is arbitrarily ancient. All remaining arguments, including choosing the old CP04 I relative to that Y, the constant-cost cross mark trimming and the representative choice min-u on the retained real D, are unchanged. Lower bound m(D)p^{-2A/s} for the left side contradicts (258c.11). This proves Theorem 258c.2 at its strongest stated price-scale: polynomial legal unpinned SO native all-cross width >=10^-9 m(Y) whenever that measured old price stock has inverse-polynomial mass. The young-ATOM criterion comes from u_q>=K m_q^s, with an arbitrarily small fixed slack in exponent A. Inverse price implication is stronger than the atom implication; it still leaves original stable prices u_q<p^{-Theta(1/s)} on almost all mass. Do not silently use moderate v instead of moderate u in the sparse-red bias. The exact J/history and general outside-sign injection remain OPEN.
