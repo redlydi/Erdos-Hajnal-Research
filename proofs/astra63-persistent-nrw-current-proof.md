@@ -150,3 +150,60 @@ Take any two individual laws from the claim. For any **fixed** compatible packet
 Only actual conflicts are summed. The symmetric bound holds for every fixed opposite packet. In the bipartite graph of compatible packet pairs, any nonempty family on one side with probability at most $3/4$ has neighbors of probability at least $3/4$. A family of probability greater than $3/4$ reaches every positive-probability packet on the other side. These are all weighted Hall inequalities. Couple with both exact packet marginals and take the union. This proves (13). Finally choose the norming nonnegative $b_i$ separately for each restricted function in (14) (zero for a zero norm). Both packets then lie in $T_i(O)$ almost surely. Adjoin the same $O$ to the union and average its price. This proves (14). $\square$
 
 The exact coupling is on **compatible sets**. Its purpose is to test how original price and exterior slack can pay for a failed cut. It does not give a requested conflict. For $O=\varnothing$, (14) forces a loss on at least one shore relative to its optimizing price. The next issue is whether the entire family (14) can coexist with the original optimum when the exterior distinguishes the two shores.
+
+## 6. A two-rank obstruction on the same paid records, with a single receiver budget
+
+We now feed (13) back into original saturation. This section tests one arbitrary receiver cost in each sign, including costs depending on the whole actual receiving packet. The factor 2 below is due to the two **simultaneous** sender demands in the cold rank.
+
+Let $w$ be as in §5 and $\bar w$ the other original price. For $l=w,\bar w$ let $c_i^l$ be the corresponding price on bank $i$ in (5), and $\lambda_i^l=l/c_i^l$. Fix in each rank an arbitrary distribution of original $l$-saturated compatible sets $I$ (even one specified set). Give each possible $I$ any costs $h^l_I(z)\ge0$ on $z\in I$, with
+\[
+ b_l= E_I\sum_{z\in I} l_z h^l_I(z).
+\]
+For a real sender $x$ let $F^l_I(x)$ be the minimum cost of distributing one unit on $I$ by equality or actual $l$-conflicts, with individual caps $l_z/\max(l_x,l_z)$. Write $F^l(x)=E_I F^l_I(x)$. The minima exist by matching the singleton to the saturated set. Row minima only make the following necessary test more permissive.
+
+On the §5 sets $S_i$,
+\[
+ \sum_{i=X,Y}\|{\bf1}_{S_i}\lambda_i^w F^w\|_{L^r(\rho_i)}\le b_w,
+ \qquad
+ \max_{i=X,Y}\|{\bf1}_{S_i}\lambda_i^{\bar w} F^{\bar w}\|_{L^r(\rho_i)}
+ \le b_{\bar w}.                                                    \tag{16}
+\]
+To see this choose the norming $b_i$ of (13) for the first two functions. For every realized source packet $A$ send the **whole original price** $w|_A$ into $I$. Indeed for every $D\subseteq A$, the vertices of $I$ outside its closed conflicts can be adjoined to $D$, so the available receiving weight is at least $w(D)$. Weighted Hall gives the simultaneous matching with each individual transfer at most the smaller endpoint weight. Division by the sender price yields precisely the allowed row cap. Thus $\sum_{x\in A}w_x F_I^w(x)\le\sum_{z\in I}w_z h_I^w(z)$. Average using (13) independently of $I$. For the other rank take the individual packet construction from §5 separately on each axis. This proves (16). For indicator prices on a subset of $I$, the row minimum is exactly the positive part of one minus the total permitted capacity outside that subset. For general costs it is the integral of the corresponding deficits for upper level sets, by filling the cheapest allowed slots first.
+
+Write $S=S_X\times S_Y$. On actual records put
+\[
+ L(x,y)=\prod_{i=X,Y}\lambda_i^w(z_i)\lambda_i^{\bar w}(z_i),\qquad
+ D(x,y)=\prod_{i=X,Y} F^w(z_i) F^{\bar w}(z_i).
+\]
+Then
+\[
+ \big(E_Q {\bf1}_{S}(L D)^{r/4}\big)^{4/r}
+                 \le (b_w b_{\bar w}/2)^2.                           \tag{17}
+\]
+Indeed Hölder on the **same** record law gives the product of the four marginal norms in (16), and the first two have product at most $(b_w/2)^2$. No independence between ends is asserted.
+
+The original price ratio term has a lower bound uniform at the younger grade scale. From (9) exactly,
+\[
+ L=e^\Delta(P_0/Q)^\kappa
+      \prod_i \frac{u_{z_i}v_{z_i}}{\rho_i(z_i)^s}.
+\]
+On $S$ discard the exceptional records of (10) at $\alpha=1$. Then $\rho_i/m\le2p^C g^{-3}m^{-Bs}$, so
+\[
+ L\ \ge\ \exp[-\kappa h-2\xi(1+\log p)
+         -2s(\log 2+C\log p+3h)-2Bs^2 U_{\max}]
+       =: e^{-\epsilon_n h},\qquad \epsilon_n=o(1).                   \tag{18}
+\]
+Use (3) and (6). In particular if a subset of the good records of mass $q>0$ has $F^w(x),F^w(y),F^{\bar w}(x),F^{\bar w}(y)\ge d_*>0$, then
+\[
+ b_w b_{\bar w}\ge 2d_*^2 q^{2/r}e^{-\epsilon_n h/2}.                 \tag{19}
+\]
+One rank may be left untested by using cost identically one. This is a joint obstruction even for real conditional demands on a tiny part of the record law. For $q\ge g^C$ and constant $d_*$, the cost is at least $g^{o(1)}$, which can tend to zero. A contradiction at arbitrarily old grades cannot be obtained by treating this last bound as a constant.
+
+**An application to removal of common physical receivers.** Use the genuine original matched distribution of $I$ in the $w$ sign. Let $Z$ be an arbitrary set, possibly including both banks, and take $h_I={\bf1}_Z$ so $b_w=m(Z)$. For an actual contact outside $Z$ put
+\[
+ k_x=\sum_{\substack{z\notin Z:\\z=x\ \mathrm{or}\ xz\ \mathrm{conflict}}}
+                  m_z/\max(w_x,w_z).
+\]
+Convexity of the positive part gives $F^w(x)\ge(1-k_x)_+$. With $h^{\bar w}=1$, on the event both $k_x,k_y\le1-d_*$, (17)–(18) give the sharper $m(Z)\ge2d_* q^{2/r}e^{-\epsilon_n h/2}$ since only two factors of $D$ were reduced. Thus for **any** $Z$ with $m(Z)\le g^c$ for fixed $c>0$ the two rows cannot both be deficient on more than $g^{\omega(1)}$ record mass at a fixed positive deficiency. The quantified bound is uniform per choice of $Z$ and does not permit a different $Z$ for each record.
+
+The test is necessary for the cold cut. Its open case allows both rows to send to large exterior stocks. Neither such a delivery nor a path through a shared receiver is a direct legal pair on $X,Y$.

@@ -12,3 +12,9 @@ See [current proof](../proofs/astra63-persistent-nrw-current-proof.md) for preci
 See §5 of the [current proof](../proofs/astra63-persistent-nrw-current-proof.md). On a failed cut (2), after a loss smaller than every fixed power of the younger grade, every pair of dual power-ball tilts has exact joint compatible packet inclusion (13). The same actual exterior set is charged once in the additive bound (14), valid for all feasible prices and all exterior profiles. The proof uses (8), contact area at a larger fixed exponent, and weighted Hall on real packet laws. No fixed-H recurrence is needed here.
 
 Next test (14) at random saturated exteriors and localized changes of the original prices. The remaining gap is the cost of exterior profiles that admit only one bank at a time. Dot-3 b602cc9 uses a different cardinal penalty and was not transferred to R35.
+
+## CP03 · PARTIAL
+
+See §6. The sum of the two sender norms for any price on an original saturated receiving packet is bounded by the cost of **one** packet in (16). Hölder at the same records gives (17), and (18) pays the original prices uniformly in both ages. A common budget of size g^c cannot be indispensable to both senders on g^O(1) mass for fixed c>0. This does not exclude external payments of size g^o(1) or larger.
+
+New verified inputs read at d90eb7c (Dot-1 R149 CP01, effective radius descent) and 74ba00d (Astra63 CP02, canonical receiving loads). Their unresolved activation hypotheses have not been used. Next address the exterior case by forcing or bounding actual simultaneous cofibers with both signs fixed.
