@@ -3,7 +3,7 @@
 Parent d5af2c8cc65754795efa317a6799b0b3ab28025a (R272 handoff). **PROVED conditional alternative at a shared receiver; no-J now forces a literal P4 with two vertices on the original narrow rooted bank and all four conditional replay interfaces.** Independent actual GPT-6.2 MAX worker r273_native_endpoint checked the contraction, all masks, collision and (250c.1). Original R35 weights and fixed physical b shield, no local owner change. This does not exclude the resulting P4 for general forbidden H.
 
 ## 1. Exact input
-Use R272d §7 selected actual A0 (normalized original marker prior τ), B*=B (original width b, r=m_B), E_b actual nearwhole shield, and constants κ,δ,h. A0 and B disjoint. Thus τ×r ordinary red density ≤6κ, true paid induced P3 a-y-x through E_b has mass ≤4δ L_AX + h C_T (allow conditioning A0 factor≤2), and native direct red maxflow A0→B, rows ≤τ, columns ≤r, cap C_end τ_a r_z/max(u_a,u_z) has mass at most β(C_end), with β smaller than any selected fixed inverse power by the prior R272d choice (not every precision simultaneously on a single bank).
+Use R272d §7 selected actual A0 (normalized original marker prior τ), B*=B (original width b, r=m_B), E_b actual nearwhole shield, and constants κ,δ,h. A0 and B disjoint. Thus τ×r ordinary red density ≤12κ, true paid induced P3 a-y-x through E_b has mass ≤4δ L_AX + h C_T (allow conditioning A0 factor≤2), and native direct red maxflow A0→B, rows ≤τ, columns ≤r, cap C_end τ_a r_z/max(u_a,u_z) has mass at most β(C_end), with β smaller than any selected fixed inverse power by the prior R272d choice (not every precision simultaneously on a single bank).
 
 Let F(a,y),G(z,y) be two genuine red-edge sublaws into a common actual Y⊂E_b, original old cap
     F≤C_A τ_a m_y/max(u_a,u_y),   G≤C_B r_z m_y/max(u_z,u_y),
@@ -17,8 +17,8 @@ The zero-column term is zero. Its genuine marginals on (a,y) and (z,y) equal f,g
 ## 2. Open-cap replay and all genuine signs
 Take actual symmetric ordinary red K(z,x) within SAME B as R272b §3, rows,cols≤r, mass≥1−η,
     K≤L r_z r_x, L=ep/[b^λ(η/2)^(2+λ)], λ=s/ξ.
-Compose U=T K/r_z; mass≥g−ε−η. It is actual a-y-z-x positive walk. Roles a,z,x distinct (disjoint shores, genuine last edge). y distinct from a,z by actual edges. Remove collision y=x at cost ≤L M/b by ordinary K (M=max m_i). Remove a-z+ at cost β(C_end), and a-x+ at cost ≤6κ L (U_ax≤L τ_a r_x). Projection U_ayx≤L f(a,y) r_x ≤C_A L τ_a r_x m_y/u_y, additionally U_ax≤Lτr. Hence the triangle-yx chord on a-x− has true induced P3 cost ≤4δ L+h C_A L from R272b. No repeated inverse endpoint tariff. Surviving U' is one actual induced P4, with both z and x in original B and all intermediates y,z,x negative to b. Total lower bound
-    |U'|≥g−ε−η−β(C_end)−(6κ+4δ+h C_A)L−L M/b.            (273.1)
+Compose U=T K/r_z; mass≥g−ε−η. It is actual a-y-z-x positive walk. Roles a,z,x distinct (disjoint shores, genuine last edge). y distinct from a,z by actual edges. Remove collision y=x at cost ≤L M/b by ordinary K (M=max m_i). Remove a-z+ at cost β(C_end), and a-x+ at cost ≤12κ L (U_ax≤L τ_a r_x). Projection U_ayx≤L f(a,y) r_x ≤C_A L τ_a r_x m_y/u_y, additionally U_ax≤Lτr. Hence the triangle-yx chord on a-x− has true induced P3 cost ≤4δ L+h C_A L from R272b. No repeated inverse endpoint tariff. Surviving U' is one actual induced P4, with both z and x in original B and all intermediates y,z,x negative to b. Total lower bound
+    |U'|≥g−ε−η−β(C_end)−(12κ+4δ+h C_A)L−L M/b.            (273.1)
 If g≥p^-k, choose ε,η≤g/20 (or fixed p^-k/20), C_end fixed polynomial. Choose κ,δ,h deep in R272d *before* selecting B, relative to k and flow cap exponents, and native β deep vs k (no circular choice dependent on unbounded ages). L=p^{1+2k+o} and hard M superpoly small make losses <g/4 eventually. In particular |U'|≥g/2. If the measured g lower fails, this conditional theorem does not force g from optimization.
 
 For triple (a,y,z), define exact available tail
@@ -35,9 +35,9 @@ In each case just apply indicated native bound and w≥εm, or K ordinary cap. A
 
 ## 4. Broad dark receiver stocks from full old native flows (no shared receiver assumption)
 For ANY legal F as §1, let V(a,y,x)=F(a,y)r_x 1_{yx+}. Its ax projection ≤τ_a r_x, full ≤C_A τ_a r_x m_y/u_y. No-J plus actual A0-B red density gives
-    Σ_y F_Y(y) r(N(y)∩B) ≤6κ+4δ+h C_A.
+    Σ_y F_Y(y) r(N(y)∩B) ≤12κ+4δ+h C_A.
 Likewise for ANY G(z,y), independent τ_a and a-y+ mask gives
-    Σ_y G_Y(y) τ(N(y)∩A0) ≤6κ+4δ+h C_B.
+    Σ_y G_Y(y) τ(N(y)∩A0) ≤12κ+4δ+h C_B.
 Consequently any original source native law from A (resp B) can retain all but error/θ on targets whose ordinary visibility to B (resp A) ≤θ. On an exactly shared trimmed receiver w, both inequalities hold simultaneously since w≤F_Y,G_Y; remove both exceptional sets and get a common real receiver stock dark to both original sources. If w_y≥εm_y, then on this stock
     u_y≤min(C_A τ(N(y)),C_B r(N(y)))/ε ≤max(C_A,C_B)θ/ε.
 Thus small ordinary trace forces ancient RECEIVER price, not absence of native contacts. Further actual mass losses for edges incident to source u_a≥d or u_z≥d on dark shared stock are ≤(C_A+C_B)θ/d (sum m_y≤1), since use native cap with u_a or u_z denominator. Any fixed depth achievable by R272d prior precision; no assertion that one fixed stock works at all depths.
