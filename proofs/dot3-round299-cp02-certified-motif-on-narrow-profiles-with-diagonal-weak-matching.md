@@ -1,0 +1,37 @@
+# R299 CP02 — UNCONDITIONAL certified F motif across distinct narrow trace classes, with original weak diagonal and paid foreign bits
+
+**PROVED rank/motif extraction for original R35, PARTIAL arbitrary H.** Parent b67380402b441267bae9cf7ccad89e4a2bd3052a. Strengthens CP01 internal boundary EDGE to an arbitrary fixed EH-CERTIFIED induced motif on the very SAME narrow profile bank. Attach actual weak partners independently conditionally on the SAME motif labels: every foreign cross bit is paid, so on cold required cut the true cross pattern is diagonal matching of requested sign and opposite off diagonal. This is not an abstract index grid. It gives a direct conditional contradiction for targets with one isolated/pending attachment relative to certified motif; arbitrary H need not have this structure.
+
+## 1. Weighted budget on actual F-free subsets
+
+Let F fixed on f>=2 labels and EH-certified: each nonempty induced-F-free graph on N labels has hom maximum >=c N^delta_F with fixed c,delta_F>0. For original u,v feasible, put t_x=u_x v_x<=1. There is fixed integer r=r(F) such that on EVERY actual F-free subset U,
+  **sum_{x in U} t_x^r <=1.**                 (299.4)
+Proof: for t_x>=z, both u_x,v_x>=z, so hom cardinal <=1/z by actual old budgets; count N(z)<=c^(-1/delta_F) z^(-1/delta_F). If max t<=1/2, integrate tail to get sum t^r <=C r/(r-1/delta_F) (1/2)^(r-1/delta_F)<=1 for sufficiently large fixed r. If max b>1/2 at label x0, all other t_x<=1-b: pair xy is red or blue, so corresponding v or u sum<=1, and both prices at x0>=b. Integrating others at upper cutoff 1-b bounds their sum<=C r/(r-1/delta_F)(1-b)^(r-1/delta_F)<=1-b for r large, while b^r<=b. Covers all cases. This is the ordinary certified-subgraph weighted-norm argument, no EH for actual forbidden H.
+Set w_x=(u_xv_x)^r>=K^r m_x^(rs), w_x<=1. We now use w as an old deterministic sampling price (not new optimizer and not separate stable/clique rank). Any F-free actual set w-weight<=1 by (299.4).
+
+## 2. Narrow real profile-motif packing
+
+As CP01 use true W required-sign e on actual X,Y, mass g, original upper AP unaries alpha,beta W's actual marginals, <=D m^(1-Bs). Trace classes A_j in X by complete actual Y signs, b_j=alpha(A_j). Let S={x:b_j<epsilon w_x}, a=alpha(S). The same exact profile resampling of CP01 yields legal AP mass>=g-a with original unaries, point cap D²/(epsilon K^r) (m_x m_y)^(1-(B+r)s).
+If lack of this delivery forces a>=a0>0, take T=4/a0, epsilon=1/(4T). Independently sample actual x in S with p_x=T alpha_x/w_x, zero elsewhere. Legal probabilities by T D K^-r M^(1-(B+r)s)<=1 (hard late). Delete every sampled label sharing its actual class with another sampled label. As CP01, conditional duplicate probability<=T epsilon since sum_{x in S cap A_j}alpha_x/w_x<=epsilon. Remaining actual stock A has all DISTINCT trace classes and expected w-weight>=T a(1-T epsilon)>=3.
+
+Hypergraph of literal induced F copies on A (each actual label set, deterministic isomorphism to F roles). Any vertex-transversal of weight w must remove >=[w(A)-1]_+ by (299.4), because remaining actual graph is F-free. Round fractional cover at 1/f; dual actual motif packing lambda of mass >=[w(A)-1]_+/f and total label incidence<=w_x. Average packet law over independent original sample and actual duplicate trim, then divide by T. Obtain true law L on ordered actual F-tuples, mass >=2/(fT)=a0/(2f), each unary <=alpha jointly summed across F roles (single label budget); old price budget not transferred. For ANY nonempty face J and chosen i0 in it,
+  **L_J(x_J)<=T^(|J|-1) prod_{i in J}alpha_xi / prod_{i in J\{i0}} w_xi.**  (299.5)
+Indeed per-outcome total face load<=min_{i in J}w_xi (subset of incident records) and zero unless all its labels independently raw-sampled. Multiply inclusion probs and divide T. Cancel w_i0; no independence after trim needed. This gives every full/proper face at AP exponent B+r, fixed if F fixed, and D,T polynomial. Actual mass<=g/f by summed incidence after scaling. This is stronger than CP01 edge extraction, not based on a high-chromatic quotient or a nominal motif. All F signs are actual on same bank X.
+
+## 3. Attach weak partner to EACH leaf, retain all foreign cross signs
+
+For actual motif under L, independently draw each y_i by true old conditional W(y_i|x_i)=W(x_i,y_i)/alpha_xi. Zero-probability root never used by L. Law mass unchanged; every diagonal x_i y_i actual required sign e. Each x_i unary<=alpha and each y_i unary<=beta. Preserve L's induced F. For foreign i!=j, use actual pair of (299.5) with cancellation of w_xj, then integrate conditional partner:
+  **P(x_i=a,y_j=b)<=T alpha_a beta_b /w_a.** (299.6)
+Thus each foreign X,Y face is actual fully AP with same original upper unaries, on EXACT fixed banks. Also each own pair projection <=W (weak old root, not claimed AP). No full product cap claimed for all 2f roles, particularly same paired block. If some foreign pair has requested sign e with polynomial mass at this cap, that IS a genuine required-X,Y AP sublaw, solved for this instance. Otherwise trim all foreign desired signs, total loss at most f(f-1) times actual cap optimum. Under superpoly coldness lose negligible fraction of polynomial a0. ALL foreign cross pairs then opposite sign. Distinct x_i already fixed; y_i=y_j would make foreign x_i y_j actual own e, so impossible after trim (if f>=2). Banks disjoint. Conclude real 2f-label configuration:
+  - X labels induce F;
+  - x_i y_i=e, x_i y_j=1-e for i!=j;
+  - all actual Y-Y signs unrestricted.
+This is a genuine weak matching extension of an arbitrary **specified** certified motif, same old hosts and unaries, every foreign X,Y face paid. No H-free claim about edited signs or use of virtual vertices.
+
+## 4. A concrete closing scope and exact residual
+
+If actual fixed forbidden H has vertex v such that F=H-v is EH-certified and exactly ONE adjacency bit e from v into F, then our configuration on x_1,...,x_f,y_i (choose the role i requiring e) induces H, contrary to absence. This covers degree-one role for e=red, co-degree-one role for e=blue. Consequently arbitrary preassigned weak pair with polynomial mass and AP unaries on that required sign cannot be superpoly cold in that fixed-H setting. This is a true scoped width theorem without broad source assumption, but does NOT prove general EH for such H via this gate alone, nor the other sign if inappropriate. No assertion about novelty of leaf-EH classes.
+
+For general fixed H there may be no role with exactly one minority bit. Need upgrade diagonal attachment to a genuine shared partner with arbitrary prescribed mixed incidence to F, or use many matching motifs to force a rank/decomposition contradiction. Independent weak partner draws do not give same y seeing multiple prescribed roles; when X-Y cold they deliberately have ONLY diagonal sign e. Graph H may have no matching cut. Do NOT infer H from arbitrary matching extension, or use certified F itself as forbidden H. This is the explicit next higher-order obstruction, not just another uncontrolled mismatch. Could try actual multi-record motifs with shared real root, but must establish their initial width, not assume joint weak star.
+
+Same argument applies in separate cograph owner replacing u v by q: homogeneous sets feasible for q, pair q_x+q_y<=1 since two vertices cograph, hence (299.4) for certified F also with w=q^r. No transfer to original R35 necessary for sections 1–3. General NRW OPEN.
