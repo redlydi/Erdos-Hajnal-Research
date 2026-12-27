@@ -1,0 +1,33 @@
+# R116 CP04 — all three native wing tariffs on the same apex; actual J integral at measured scale
+
+**PROVED, partial; independent audit PASS.** Parent cc4cb9ede898c2f7c9335eb62e6612446752c767. Uses CP02 7b86bc8, actual global SAT law R35 §1 and R115 CP03 1bf89e4. Same original LOG, no independence of several I-labels. True marker-apex triple, negative marker/apex edges, donor-donor negatives from one actual stable packet, marker pair bit still free.
+
+## 1. Both exclusive wings, quantitative native tariff
+
+In CP02 §1 replace mere incomparability by min of the two actual native difference masses. For physical t put n_t^I(B)=Σ_{d∈B∩I} u_d/max(u_t,u_d). For true BLUE companions y_i of t let R_i=S_t∩S_yi. If every pair has min(n_t^I(R_i\R_j),n_t^I(R_j\R_i))<τ=1/(8n) for the actual sample size n of CP02, choose R_* of maximal n_t^I mass. For every i, n_t^I(R_i\R_*)≤n_t^I(R_*\R_i), so outside R_* total covered rank tariff≤nτ≤1/8. By the same low-degree stock argument and Markov (uncovered threshold now 1/4) good centers have uncovered tariff≤1/4. Hence outside the one literal sampled trace mask K=S_y* tariff≤3/8, contradicting original small-mask ledger CP01 on nearly all measured samples unless true probability of a pair of BLUE companions with BOTH opposite difference tariffs≥τ is Ω(n^-2). Formally union bound over n² true pairs as in CP02, no assumption about y_i-y_j sign. Thus on the SAME apex t, both private donor wings have tariff ≥a^A and the actual q common edge persists. The bounds hold uniformly in the measured u_y≥a^B chart, any fixed B, σ≤a^-C m. Selecting an actual donor from each of these disjoint wing stocks with probability proportional to u_d/max(u_d,u_t) gives point cap τ^-1 times that native weight; no hidden independent marginal gluing.
+
+## 2. Original stationary q-root average pays common native wing
+
+Use literal global SAT I from original stationary law, original root chart of R115 CP03: F_I(q,y)=m_y u_q/a_y, a_y=u(S_y), a_y≤p^-1/2, r_q=Σ_y F_I, discard q-rows r_q<δu_q, δ=p^-1/16. Original normalized σ_q(y)=F_I(q,y)/r_q. Fix trace band a/2<a_y≤a≤p^-1/2. For each actual I,q choose actual substock of σ_q width≥a^J within this band and u_y≥a^B, fixed J,B; denote its true normalized law ν_q. Ignore charts without such measured stock. Assume their aggregate old root mass E_I Σ_good q r_q ≥a^K0 (or fix I and same condition without expectation). This is an explicit measured regime, not all ancient histories.
+
+Conditional on actual I, for any fixed physical triple (y,z,t), the product chart law has bound
+ r_q ν_q(y)ν_q(z)ν_q(t)
+ ≤8 δ^-2 a^(-3J-3) m_y m_z m_t u_q,
+because r_q≥δu_q and every a_i>a/2. Only q with q∈S_t∩S_y∩S_z participate. Section 1 gives total weighted actual success≥a^(K0+A) for fixed A, both exclusive wing tariffs≥a^A and t negative to both markers y,z.
+
+For fixed I and triple let W11=S_y∩S_z (within actual I), W10=S_y\S_z, W01=S_z\S_y. If n_t^I(W11∩S_t)<ε<1, every common donor has u_d<u_t, and their total old rank <ε u_t≤ε a. Sum the displayed conditional-I product bound over all eligible q in this true common cell. The entire mass of bad common tariff under Σ r_q ν_q^3, averaged over actual I, is at most 8δ^-2 ε a^(-3J-2). Choose fixed deep ε=a^D so this is <half the measured private-success mass, using a≤p^-1/2. Therefore measured success ≥(1/2)a^(K0+A) with ALL THREE actual native tariffs on the SAME actual I, t,y,z ≥min(ε,a^A). Correct markers and all donor signs are literal. Can choose one donor from each of three disjoint wings with native conditional point caps. No simultaneous I inclusion AP assertion.
+
+## 3. Actual numerical J without multiplying dependent I marginals
+
+Put α0=min(ε,a^A). For physical triple (y,z,t), let π(y,z,t) be original probability of actual SAT I such that on this SAME packet all three tariffs are ≥α0, t,y,z distinct, t blue to y,z, and u_t≥a^B. As above, summing product chart cap over q gives ≤8δ^-2 a^(-3J-3)m_y m_z m_t for each I, hence E_{m^3}π≥a^fixed from measured success. For each ℓ∈{11,10,01}, use actual ORIGINAL full wing F_ℓ(y,z) inside the specified donor domain (all I chart donor labels must belong to it; otherwise take domain V). Then
+ E_I n_t^I(F_ℓ∩N(t)) = Σ_{d∈F_ℓ∩N(t)} m_d/max(u_d,u_t) ≤ Σ m_d/u_d = n(t,F_ℓ).
+So each min(1,n(t,F_ℓ))≥α0 π, by actual simultaneous event probability. Their product≥α0³ π³, not because I donors independent but because each separate expectation lower bounds SAME event probability. Jensen yields
+ E_{m^3}[1_{t blue y,z} ∏_ℓ min(1,n(t,F_ℓ))] ≥ α0³ (E_{m^3}π)^3 ≥a^fixed.
+In particular for a≥p^-fixed genuine polynomial original numerical integral (FREE original marker product). For superancient a, the bound is trace-age power. All actual distinctness on event, empty wings impossible. This is stronger than CP02 mere literal q contact, and no artificial all-donor-face requirement for numeric J.
+
+Conditional planted interface only: if the selected real marker roles lie in ACTUAL prescribed A,B and the actual planting R has lower bound R(y,z)≥p^-C m_y m_z μ(F_11(y,z)∩D′) on the support, with common-wing event restricted to that literal D′, then E_I u(F_11∩D′∩N(t)∩I)=m(F_11∩D′∩N(t))≥α0 a^B π (since native n_t^I≥α0 implies u mass≥α0 u_t). Thus E_R J≥p^-C α0^4 a^B Eπ^4≥a^fixed (for a polynomial p regime). We DO NOT claim CP02 enforces A/B roles or D′ ownership, or a particular y-z sign. This is a sufficient measured interface only, not a proof of arbitrary fixed-bank noSO.
+
+## 4. Sync and explicit gap
+Late updated HEADs verified: Dot1 R134 CP03 028f2d39ab14f02d35aacd87f751d4422b1cedf3, Dot3 R281d/e abe3cd2b67eed963ce230b252ad84aabb902baef. Read actual proof files. Dot1 (134.7) exact full original relative partition entropy debt may force common cell IF sKL+radius debt small; not proved on arbitrary ancient conditional histories. Dot1 actual guarded clip (134.8) uses true original marker posterior overlap, no independence surrogate. Dot3 R281e now forces polynomial actual 4-label wrong-sign record with all AP faces when xi≥p^-fixed, by actual capped deletions and residual absorption; not a prescribed required wing. These are promising inputs to pay CP02 frozen-core complexity or obtain measured chart, but neither proves the missing same-history A/B allocation. All five heads read and no modification outside Dot2.
+
+Remaining: superancient source u_y≪a^B for every fixed B, arbitrary separately prescribed marker banks and common physical history. Exact frozen-core dominance (CP02) and exact normalized recipient (CP03) survive those ages but do not force the needed joint event. General cyclic closure/EH remains OPEN.
