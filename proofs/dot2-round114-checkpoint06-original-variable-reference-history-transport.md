@@ -29,7 +29,7 @@ In particular zero joint mass forces the precise threshold log(k/(k-1)). A budge
 
 ## Better power-moment bound for CP04
 Since (3) also gives w-rank(B)>=K m(B)^s, the CP04 tail proof with s in place of t and K^-1 in place of e^xi gives any r>s, C_r=K^-1(1-s/r)^(-r). At r=2s the old weighted column moment for rho_y<=L m_y^(1-Bs) is
-sum_y m_y^(2 B s^2) F(y,q) <= (2^s/K) L^(2s) w_q.
+sum_y m_y^(2 B s^2) F(y,q) <= (2^(2s)/K) L^(2s) w_q.
 Thus age exponent loss O(s^2) for native-compatible arbitrary-prior return, on the same actual source. The direct cold-source column tariff uses gamma=max{(1-s)K d^s,(1-t)e^-xi d^t}.
 
 ## Boundary
