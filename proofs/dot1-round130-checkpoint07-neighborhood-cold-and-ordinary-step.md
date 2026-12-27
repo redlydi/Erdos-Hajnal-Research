@@ -1,0 +1,24 @@
+# R130 CP07 — genuine neighborhood-cold cut in 00 and integration of EVERY native→ordinary second step
+
+PARTIAL. Parent 742de768c0843986f7297cb65ad9267b057b1f68. Bypass lane obtains per-x true cold neighborhood and exact integrated ordinary replay obstruction; coordinator verifies direct original scalar projection and mincut relative to actual h, two kinds of dependence. Original R35 LOG, measured R124 rectangle, R128 CP06/CP07, R130 CP05/06. Dot3 R277 3665130c111ae2cd63a4e998b8909043ef8cabbb; Dot2 R111 CP08 c75a573300121d4d8685c4163584e799328a09e8. No local optimizer.
+
+## 1. Whole physical neighborhood, not just original center, must be cold to one actual source
+
+Let F(q,x) be genuine original marker-blind root transport on actual rectangle, with true original cap and τ_Aτ_B independently tested as usual. On Z0 an actual donor stock of *both* deeply ordinary-dark rates d_A(y),d_B(y)≤p^-E, take x∈Z0 from original F_X and put actual Y_x=N(x)∩Z0 (exclude any demanded distinct labels if necessary). At each actual x consider both finite native maxflows τ_i(marker)→m|Y_x, actual red arc cap C τ_i(a)m_y/max(u_a,u_y), arbitrary fixed C≥1, i=A,B. If each maxflow mass≥p^-G (fixed G), separately normalize those actual laws given THE SAME x. Each marker row ≤p^G τ_i; each joint kernel ≤Cp^G τ_i(marker)m_y/u_y. Compose conditional donors independently given x, and attach ORIGINAL q from F(q|x). This retains actual positive own-marker and apex edges, no q replacement. All of x,y,z in Z0, hence marker-to-foreign donor and marker-to-x positive errors cost ≤poly·p^-E by the genuine conditional marker caps and independence of the two arms. Original q misses to markers cost ≤poly times measured rectangle purity since q from actual old F. Choose E and purity deep after C,G and desired tested mass exponent. On good event actual private words 10/01 and q common. Scalar J exactly paid by H_abx common clip (sum q and original marker product bound) and both actual native conditional caps; thus if root mass of these x polynomial, original j polynomial. Under noSO, except arbitrary chosen deep fixed-power F_X mass, some one maxflow ≤p^-G (G chosen first fixed).
+
+For each such x choose one deficient source i deterministically and ACTUAL mincut. It supplies retained marker set S_i(x)⊂source, retained physical T_x⊂Y_x with
+    τ_i(source\S_i(x))+m(Y_x\T_x)
+     + C ∑_{a∈S_i(x),y∈T_x,ay+} τ_i(a)m_y/max(u_a,u_y) ≤p^-G. (130.9)
+All cuts and trims genuinely can depend on physical x; do not identify their intersection as a broad original source. This is a true whole-neighborhood cold certificate for doubly ordinary-dark rooted centers, stronger than direct phase cold row x. It doesn't assert native hot on Y_x for the other source.
+
+## 2. Integrate such x-dependent neighborhood cuts through EVERY ordinary second step
+
+Start any real old-native source flow Γ_i(a,y) into Z0 with row≤τ_i, col≤L m, native arc≤C1 τ_i(a)m_y/max(u_a,u_y), all actual ay+; choose any actual ordinary-capped red second subtransport T(y,x) with pair ≤K0 m_y m_x (and row/col m if wanted). Form actual P(a,y,x)=Γ_i(a,y)T(y,x)/m_y. The x belongs to actual rooted phase assigned i by (130.9) for this paragraph; restrict the actual sublaw only to those x with the genuine cut, and test actual Y_x. No conditional independence of selected cuts from x is assumed. The composed cap P≤C1 K0 τ_i(a)m_x m_y/max(u_a,u_y), P_ax≤K0τ_i(a)m_x, P_yx≤K0 L m_y m_x. Therefore for each x:
+- removed source a∉S_i(x): mass ≤K0 p^-G m_x;
+- discarded target y∈Y_x\T_x: mass ≤K0 L p^-G m_x;
+- retained actual allowed first red arcs: mass ≤C1 K0 (p^-G/C) m_x.
+Integrate over x; all factors fixed polynomial, G chosen sufficiently deep for tested P. Any unassigned exceptional x loses at most actual measured x projection times its ordinary density relative original F_X (do not assume if input arbitrary); can restrict to density-good original q-root chart and measured good cuts. Thus on the physical neighborhood-cold phase, source-native→ordinary-red-second-step transport is forbidden at polynomial mass, not merely direct native contact. This is genuine paid elimination of x-dependent trim issue for **ordinary second step**.
+
+In particular for any actual native-reachable donor stock Y_i⊂Z0 with Γ_Z(y)≥p^-D m_y, choose ordinary subtransport T(y,x)=m_y m_x 1_{yx+} (true rows/cols≤m). From (130.9) integrating as above, ORDINARY red cut area between Y_i and the assigned i rooted zone is arbitrarily deep inverse power, with parameters chosen before the source and retained chart. No conclusion that old native cross area is small: if both endpoint prices ultrasmall the ratio is unbounded, and replacing second ordinary T by native T reintroduces the intermediate inverse price. This is precise remaining interphase problem even with whole-neighborhood cuts. Three-arm low-income original LOG still unclosed.
+
+Strict Overlap and EH OPEN.
