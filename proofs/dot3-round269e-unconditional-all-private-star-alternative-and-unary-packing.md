@@ -1,0 +1,35 @@
+# R269e — unconditional full one-private-word alternative of every fixed order on the exact E/F seam
+
+Parent 9b4545ef1c0b8e8c835a83ca842f91c86b8b743a. **PROVED:** an actual common hub with arbitrary fixed many simultaneously private one-hot words exists on ONE of the two exact failure target shores; robust against genuine vertex deletion, and has a positive subpower-mass unary-capped packing. This is stronger than the R269d matching/co-matching/halfgraph trichotomy at the level of literal one-hot existence (but weaker than its full atom-power record control). Actual independent GPT-6.2 MAX worker r269_cold_partition found the metric packing argument; coordinator verified it and added the robust unary fractional packing. No Lean. GENERAL EH OPEN.
+
+## 1. Literal all-private star statement
+
+Consider the actual red bipartite graph B between the fixed genuine F and E of R269, ignoring (NOT changing) the true within-shore graph bits. For every fixed k≥2, there exist one hub z, k distinct neighbors h_1,...,h_k on the opposite shore, and k distinct donors w_1,...,w_k on z's own shore, all different from z, such that
+    zh_i+,  w_i h_i+,  w_i h_j− for every j≠i.
+Thus all k fully private positive-one word cells and the common all-positive cell are realized simultaneously on actual labels. All cross-shore signs in these roles are fixed. Within-shore bits remain unprescribed, and the theorem does not assert which shore contains z. No assumption of ordinary width or bounded row-type complexity.
+
+## 2. Metric covering contradiction on a single actual bipartite graph
+
+Suppose no such all-private star anywhere in B, on E OR F. For any actual vertex z, its two-hop union
+    N_2(z)=∪_{h∈N_B(z)}N_B(h)
+has an inclusion-minimal cover by neighborhoods of ≤k−1 actual neighbors of z. Indeed take any inclusion-minimal subfamily covering the finite union. Each member has a distinct genuine private witness in its neighborhood absent from all other cover members. If ≥k members, choose k, their private testers and the common hub z (z belongs to every nonempty member, so cannot be a private tester when ≥2). These are literally the forbidden star, contradiction. Empty union has empty cover.
+
+Take a maximal collection P of actual F centers with nonempty pairwise DISJOINT E neighborhoods. Every nonisolated x∈F shares some actual E neighbor with at least one p∈P, by maximality. Assign it to one such p; isolated x use separate dummy labels. Every actual source tag cell F_p lies in N_2(p), covered by ≤k−1 actual F-neighborhoods of E vertices. Each has ORIGINAL width≤1/p_parameter, by original sparse-degree cap, so m(F_p)≤(k−1)/p_parameter. Dummies have hard tiny atom width. Thus the R269 source tag footprint condition holds at fixed c=1/2 for all late p_parameter.
+
+For each actual y∈E, the centers p whose assigned cell contains any actual red neighbor of y are contained in the three-hop union N_3(y): y−x−e−p is an actual length-three walk. Cover N_2(y) by ≤k−1 E-neighborhoods N_B(h_i) of actual F neighbors h_i of y. Then
+    N_3(y)⊆∪_{i≤k−1}N_2(h_i),
+and each N_2(h_i) is covered by ≤k−1 F-neighborhoods of actual E labels. Each such F-neighborhood contains at most ONE packed center, since two centers sharing that E label violate pairwise disjointness of their actual E neighborhoods. Thus at most (k−1)^2 source tag labels are visible to y. Give y exactly this forbidden label list. Isolated F dummy vertices have no red edges and do not need target tags.
+
+Theorem269.1 now supplies genuine nearfull actual red native flow on F→E avoiding every shared source/target tag, with EXACT original arc tariff. But by the definition of target tags every real red arc shares its source's tag! Impossible. This contradicts the assumed absence of star, so §1 follows. We never replace a walk of length three by a direct edge: walks are used only to count the tag lists, and actual selected star signs are direct graph bits.
+
+## 3. Robust genuine vertex-trim and subpower unary packing
+
+The same proof survives removal of ANY actual D⊂E∪F with total original m(D)≤f/10, where f=m(F)=p^−o. Indeed retain F'=F\D, E'=E\D, f'≥.9f, z'≥z−f/10≥constant, 1−z'≤1−z+f/10≤4f' (enlarge the fixed constant 3 of R269), f'=p^−o. Reapply the proof of Theorem269.1 with the SAME original m,u,v,p,s,xi, not a local optimization: its actual proper-stock comparison bound uses 1−m(T')≤C f', flat income uses f', and all tag footprints are bounded by unchanged 1/p_parameter. Only absolute constants change, the uniform o bounds still hold. Thus at least one actual star of §1 survives every such genuine vertex deletion. It is important that deleting vertices cannot create a false nonedge; arbitrary red edge deletion is NOT covered.
+
+Let Ω be the finite set of actual labeled star records of §1 (both hub orientations). Each has r=2k+1 distinct actual vertices. Fractionally pack these real records with one shared old unary resource per vertex:
+    maximize Σ_{R∈Ω} θ_R,  θ_R≥0,  Σ_{R∋x}θ_R≤m_x.
+This is finite exact LP. The dual minimizes Σ_x m_x c_x, c_x≥0, subject to Σ_{x∈R}c_x≥1 for every actual record. For any feasible dual, D={x:c_x≥1/r} hits every record (otherwise its sum<1). Robustness implies m(D)>f/10 (for all sufficiently late original parameters). Thus Σ m_x c_x≥m(D)/r> f/(10r). Strong LP duality gives a genuine sublaw of star records of mass ≥f/(10(2k+1))=p^−o, with total use of EVERY original physical vertex across ALL roles ≤m_x. Split by hub orientation, keep the larger mass (≥f/(20(2k+1))) if fixed shore is desired; which shore remains an outcome, not a required input. All required positive and negative cross signs remain literal. This is a true simultaneous old-unary law rather than existence separately for the private words. No claim of pair/full atom-power caps; vertex LP cannot imply them, as prior diagonal/matching parity countermodels show.
+
+## 4. Immediate connection and exact limitation
+
+Combining R269e with R269d: on the exact original *failure target* partition one now has (a) nearfull fully atom-power paid actual arbitrary fixed number of mutually separated roots, with canonical full-profile widths, and (b) polynomial-submass actual ALL private one-hot words at one common hub, with genuine shared old unary budgets, even without choosing a canonical profile option in advance. The gap between (a) and (b) remains important: forcing ONE specified orientation, all additional within-shore signs, and full native/ordinary history caps for the one-hot pattern is not proved by the unary LP. Nor does an arbitrary fixed one-hot pattern by itself realize every finite H. In particular these banks are not the original external A,B,Q, and numerical R35 J needs its exact ordinary projection budgets. No universal induced composition or pinned width theorem is claimed. Next precise subproblem: upgrade the metric cover contradiction to masks on paid pair/full faces without permitting artificial nonedges; or connect the exact full-profile gate to the prescribed original A,B,Q source histories using a physically paid receipt. General EH OPEN.
