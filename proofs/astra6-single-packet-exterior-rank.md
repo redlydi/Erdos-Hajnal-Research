@@ -57,3 +57,84 @@ An individual exterior packet can also be chosen with its exact probabilistic co
 ## Scope of the conclusion
 
 The argument pays the exterior charge for one common packet that was missing from [the pair estimate](astra5-exterior-pairs-on-one-saturated-stable-set.md). It uses separate stable $A_c$ for distinct $c$. Their union need not be stable or lie in one saturated reference set. The shared column bound alone cannot be used as if it were the incidence of such a set. Every member of $C_0$ is still common to both markers and every $T_c$ still misses both. The argument does not assert a private donor or a lower bound for $J$.
+
+## Application to the original scalar integral and the private donors
+
+The following implication uses the complete order of [R127 CP01 §1](https://github.com/redlydi/Erdos-Hajnal-Research/commit/c400126c55e288503d887fb9cdd28a1b79c0a72a) and the original-history construction of [R271b §§1–3](https://github.com/redlydi/Erdos-Hajnal-Research/commit/7341c82de56b1c3567867c23c8514c23569dbe14). It gives an absence of edges between two entire stable sets containing the originally sampled vertices if the numerical integral is too small. Both sets can be retained together with the preceding exterior assignments. It does not use a copy hypothesis on the hereditary class.
+
+Let $\Pi(q,a,b)$ be the R35 planting, with pair marginal $R$. Write $j=\mathbb E_R J$, $[d]=\min(1,d)$ for $d\ge0$. Use a root measure $H$ as above with, in addition,
+$$
+ H_{abq}\le\Pi,\qquad
+ H_{abx}\le D_0 R(a,b)m_x .
+ \tag{2}
+$$
+We may take $|H|=1-o(1)$ and $D_0=p^{O(1)}$. Indeed take the ordered triple from $\Pi$ and apply the one-role construction of R271b to $q$ with guards $a,b$. The individual reference for $q$ is $m_A m_B$ with multiplier $p^{\beta+2h}$. Here $m_A,m_B$ are the original **conditional** probabilities. The construction caps the column at fixed good markers by $p^{o(1)}m_x$ under the conditional law. The edge cap before averaging is $\Pi(q,a,b)m_x/\max(u_q,u_x)$. Drop pairs with $R(a,b)<p^{-1}m_A(a)m_B(b)$ at cost at most $1/p$, giving (1). For the target take $D$ minus the named labels and marker neighborhoods, allowing $q$ to lie in $D$ before the extension. In the conditional packet cut one must account for equality of a source and target. Here one can instead remove $D'$ **only when small**. In fact
+$$
+ m(D')p^{-h}\le\sum_{q\in D'}m_q m_A(N(q))\le1/p
+$$
+need not give that smallness. The general correction is to put equality among the conflicts in the cut proof, then delete the diagonal from the averaged law. The potential mass lost is at most $\max_q m_q/u_q\le K^{-1}M^{1-s}$ by (1) of R35. In the cut proof the cost of deleting one of two equal copies is exactly $u_q$, covered by the same cheaper-endpoint bound. No claim that $D'$ is disjoint from all possible centers is required.
+
+Independently of $(q,x)$ **given the original pair**, attach the two private donors $y_A,y_B$ by the product version of R271b applied to $R$ with roots $a,b$ and exterior $D$. There is an ordinary one-coordinate reference for either marker by (4) of R35 and the bank masses. Denote the two substochastic kernels by $k_i(y\mid a,b)$ for $i=A,B$, with marker $a_i=a,b$ respectively. Each is supported on the literal private word of its marker, with
+$$
+ k_i(y\mid a,b)\le m_y/\max(u_{a_i},u_y).
+ \tag{3}
+$$
+Write $e_i=\int(1-|k_i|)\,dR=o(1)$. The private labels cannot equal $q$ or $x$ because their words differ. No sign to $q$ is imposed. These kernels refer to the unaltered pair law. In particular no positive rectangle or independently replanted markers enter the argument.
+
+### Keeping the private label and controlling the entire set used with it
+
+Fix $L\ge1$, for instance an arbitrary fixed power of $p$. At fixed $a,b,i$ apply the one-coordinate packing above to (3) in the bands $w/2<\max(u_{a_i},u_y)\le w$. Residual mass is at most $8\epsilon U$. In a packet $S$ of incidence $\lambda u\,{\bf1}_S$, the input label has conditional distribution $u/u(S)$. Realize it by a uniform point on a circle of circumference $u(S)$ partitioned into arcs of lengths $u_y$. This is an attachment to the **old** $y$ by conditioning on its arc. Starting at the point, travel a distance $\min(u(S),Lw)$ and let $T_i$ be the set of labels visited. Then
+$$
+ y_i\in T_i,\qquad u(T_i)\ge \min(B_w,Lw),\qquad
+ \Pr(z\in T_i\mid a,b)\le 2(L+1)m_z/u_z .                  \tag{4}
+$$
+The probability denotes mass before normalizing the successful records. In a given packet the mass of hitting the arc of $z$ is at most $\lambda (Lw+u_z)$. Sum over that label's packets using $\sum\lambda\le k_i(z\mid a,b)/u_z$ and $w<2\max(u_{a_i},u_z)$. The set is stable and all its members have the same private word. In particular one may take $L=p^d$ for any $0<d<1$ and get rank at least $p^d\max(u_{a_i},u_{y_i})$ eventually. The inclusion charge in (4) has no inverse marker price.
+
+### The numerical alternative
+
+For $x\in X_{ab}$ use the full two traces in $D\cap N(x)$, ordered by the R35 tariff $m_z/u_z$, breaking ties deterministically. Let $i=i(a,b,x)$ be the smaller side. Write $c=n(x,Q_{ab})$ and $d_i$ for the native mass of the private word of this side at $x$. Subtracting the common term gives $d_i\le d_{j'}$ for the other side $j'$. In particular
+$$
+ \int [c][d_i]^2\,dR\,dm_x\le j .
+$$
+No part of this ordering uses $q$. By (1) and (2) we have $H_{abx}\le D_0R(a,b)m_x[c]$. Let $P$ denote the actual law after attaching both private sets, before checking their edges to $x$. With $B=2(L+1)$, (4) gives
+$$
+ \begin{split}
+ P\{N(x)\cap T_i\ne\varnothing\}
+ &\le D_0\int [c]\min(1,B d_i)\,dR\,dm_x\\
+ &\le D_0 B^{2/3}j^{1/3}.
+ \end{split}                                                     \tag{5}
+$$
+Indeed $\min(1,Bd)\le B^{2/3}[d]^{2/3}$ and $[c]\le[c]^{1/3}$. Integrate by concavity, extending by zero on the ineligible rows. Thus even a contact with a member of the **whole selected set**, on mass $v$, proves $j\ge v^3/(D_0^3 B^2)$. In particular the cost is not multiplied by the number of labels in the set.
+
+Here is the simultaneous conclusion on the complementary event. Write
+$$
+ G=K\epsilon^s,\qquad
+ \mathcal L=e_A+e_B+16\epsilon U+D_0B^{2/3}j^{1/3}
+                +8D_0(16\epsilon U+2\epsilon).
+$$
+A submeasure of mass at least $|H|-\mathcal L$ retains all six labels and both $T_i$'s. At every retained record, in addition to the two incidence decompositions above with the extra labels fixed, there are actual stable sets $X^*,Q^*$ satisfying
+$$
+ \begin{gathered}
+ x\in X^*\subseteq X_{ab},\qquad q\in Q^*\subseteq D'\cap Q_{ab},
+ \qquad u(X^*),u(Q^*)\ge G/16,\\
+ E(X^*,T_i)=\varnothing,\qquad
+ i(a,b,x')=i\quad(x'\in X^*).
+ \end{gathered}                                                    \tag{6}
+$$
+Every member of each set occurs in that role on the same retained measure with $a,b,y_A,y_B,T_A,T_B,i$ fixed. The sets $X^*,Q^*$ are marginal witnesses. Cross incidence between every member of $Q^*$ and every member of $X^*$ is not claimed.
+
+To prove this, first delete the event in (5) and record the selected side. Use the fixed environment $(a,b,y_A,y_B,T_A,T_B,i)$ with reference $\Lambda$ given by $R$ times the two attached private sublaws times counting measure on the two sides. Its mass is at most two. The remaining records are bounded by $D_0\Lambda\,m_qm_x/\max(u_q,u_x)$, and each individual endpoint by $D_0\Lambda\,m$ using (2) and the good-pair restriction. Increase $D_0$ to include the latter restriction if necessary. The ordering test only removed records.
+
+Form the two conditional packet lists as before, and two more lists at each environment by packing the projected $x$ and $q$ masses separately without price bands at threshold $G$. On either extra list the residual support has mass below $\epsilon$ by the hereditary floor. Assign the extra packet names by disintegrating their projected masses at the actual endpoint. Null-name deletion over the four lists costs at most $2D_0(16\epsilon U+2\epsilon)$. In the removal procedure use threshold $1/8$ for all four lists, so the final deletion is at most twice the initial one. Round each surviving packet as before. In the conditional lists the final weight is at least $B_w/8-w\ge B_w/16$, and in the marginal lists at least $G/8-U\ge G/16$. For the conditional lists use $L_w=B_w/16$ in the exterior assignment formulas, giving total assignment at least $B_w/128$. These are the only changes to the earlier constants. The slack in $\mathcal L$ covers the total removal. No discarded-edge denominator is used to restore mass. Every possible $x'$ in this environment misses the entire fixed $T_i$, proving (6).
+
+### Remaining rank comparison
+
+In particular $X^*\cup T_i$ is one genuine stable set. More strongly, let $Z$ be the whole projected support of $x$ at this retained environment, and $b_i=\min(B_{w_i},Lw_i)$ with $w_i$ the private edge band. Then $\alpha(Z)\le1-b_i$ since **all** of $Z$ misses the same $T_i$. For every probability $\rho$ on every nonempty $S\subseteq Z$, R35 (2) therefore gives
+$$
+ -\log(1-b_i)+G_v(S,\rho)
+ \ \le\ sD(\rho\Vert m)+\xi\log(p y_S(\rho))
+       +\xi(1-p\mathbb E_\rho\theta)-\eta.                       \tag{7}
+$$
+Here $G_v$ is the optimum expected log ratio over the true clique budget on $S$. Use the old stable prices divided by $1-b_i$ for the trial. All these supports are proper since the markers are absent. One may use $u(T_i)$ in place of $b_i$.
+
+On superpolynomial numerical failure one can choose any fixed power $L$ and then $\epsilon$ sufficiently small at a fixed power. The mass in (6) is then $1-o(1)$ for the near-full construction. It also retains actual exterior assignments at every surviving edge. The obstruction is precise. The rank $G/16$ is an absolute subpower lower bound, but it can be well below one, and $Lw_i$ can still be below every fixed inverse power. The right side in (7) has not been shown too small in this regime. Moreover a vertex in $T_i$ is private but has the **wrong** sign to the center on (6). Nothing here changes that sign.
