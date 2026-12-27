@@ -1,0 +1,27 @@
+# R138 CP02 — actual conditional directional tariff and protected-history gate
+
+**PARTIAL.** The full proof attempt remains unresolved. Source CP138.1 40d9fa003563843ff5bdc8e5b1690845ba1b68a9 and new Dot3 R284c c44d79f4e642c00461d958c5846647c5178f19e4 / R284d cf4cdbdbdcd4cd4d3f55a3cd4993bf4801675c75; Dot2 R120 664d80f44aa838afcce5e1e002bb4b7c9663a001. No independent audit lane.
+
+## Conditional bound on SAME directional history
+
+In CP138.1 retain fixed T=16. Let source star root r (larger ordinary atom), leaf l, direction t→s (old compatible price w_t≥w_s). For any actual splitter d in a different cell, refine history charge to
+[
+\Lambda(h,r,l,d)≤\frac{C_2}{D}P(h,r,l)\frac{m_d}{m_r}\frac{w_s}{\max(w_t,w_d)}.       (138.2)
+]
+Here w=u for BLUE marked pair, v for RED. All old labels actual. To verify, condition on assignment, all reps, actual quotient witness and clipping. The changed label t added to actual local packet occurs with probability at most w_s/w_t times β, where β=m_l/(2m_r) if root rep and β=1 if leaf rep. For splitter which is actual lift label d in other cell, use conditional local sampling independence and only its actual quotient KKT inclusion (drop source-cell quotient membership as upper bound). Fractional edge load≤min(w_t,w_d), hence compared to old d endpoint load the factor (w_s/w_t)min(w_t,w_d)/w_d=w_s/max(w_t,w_d). For splitter which is other cell's representative after movement, bound incident matching by min(actual local rank,2w_t); that cell has at most two labels, expected rank R_j≥w_d, so ratio bound ≤min(1,2w_t/w_d). Same factor with constant2. Sample other-cell rep independently, old endpoint/representative weight expected ≤C m_d conditional assignment by actual packet construction. Averaging source rep gives factor ≤m_l/W_i (W_i≥m_r). Actual assignment probability ≤P(record)/(D m_l) cancels smaller atom. Actual retained mass factor z from CP01 cancels quotient normalization. Fixed T absorbed into C2. No pairwise quotient incidence product presumed.
+
+After residual amplification each exact row remains dominated by original P and conditional upper bound (138.2) multiplied by O(D ln1/ε), with same orientation determined on original pair. For favorable old splitters satisfying
+ w_s w_d/max(w_t,w_d)≤poly(p) m_r,
+this pays native conditional m_d/w_d. For stable-sign target w=u this is the true original donor denominator, not merely AP. It is not automatically fulfilled at comparable ancient prices. Dot3 R284c inverse younger-root conditional cap and R284d Euler cross-age surplus cover other measured age regimes; no force of those regimes from full R35.
+
+## Use R120 on broad same-history physical cofibers
+
+R120 pooled fine grades constructs actual pairs in cofiber E_h of mass γ=p^-o and posterior P(h|x,y)≤B R(h) with B=O(γ^-3). Its proof uses actual same-grade reference pair m_x m_y/m(G_j), not arbitrary marginal gluing. CP138.1 can use these same constructed pairs at fixed compatible-price orientation (one measured sign, no arbitrary prescribed direction). Run splitter on physical pair first then attach original h by its SAME pair conditional. Each required negative guard or equality fails with total mass at most C B D ln(1/ε) k(M+1/p) after nearfull amplification, o(1) if D,B=p^o and ε fixed inverse power. A fixed external mask of mass p^-c costs o(1) similarly. Hence nearfull actual directed splitter on those constructed histories with negative guard protection. This is stronger row retention than the original logarithmic receipt, but **positive pins cannot be paid by this bound**.
+
+For desired Strict Overlap, choose E_h actual q-hot 00 cofiber with other private side hot (measured broad). Actual splitters can now be forced blue to old negative guards, but to be a missing private donor they must SEE the original positive marker a_i and actual same apex. If the splitter is selected in ordinary 00, negative guard theorem cannot force the positive bit to a_i. If one instead uses original pair (a,b), the directional splitter is a true P/R donor with literal marker signs, but its positive contact to same original x is missing. Both constructions keep real histories; their two splitter laws cannot be intersected without proving paid overlap.
+
+## Old-age return and exact gap
+
+In literal no-overlap on actual SAT I, variable-epsilon near twins force any genuine I splitter d to obey u_d≤poly max(m_x/v_x,m_y/v_y). Original u_d≥K m_d^s therefore forces much older d on sufficiently comparable ancient pair whose grade is deep (ln1/m_d^s roughly at least ln1/m_root minus price/log factors). If that produces (138.2) native/AP eligibility and returns to same source stock, select an oldest good grade or iterate a genuine strict age descent on the finite physical labels. But R119/R284/R138 receipts are not constrained to I, near-twin law is on free literal no-overlap, and even I splitter is blue to the common q in I whereas old source markers see q. No same-chart return. This is why a finite age contradiction cannot yet be asserted.
+
+R138 complete-proof approaches (directional fixed-cutoff transport, nearfull original private/guard flows, ancient shields and exact full-score contraction) do not force the original numerical J. The FIRST gap is now a **positive pinned-history placement** or an original global rank contradiction paying its exterior escape, not merely obtaining an unspecified splitter or negative guards. No closure.
