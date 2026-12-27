@@ -1,0 +1,24 @@
+# R128 CP02 — no panel-cell count / ancient index cutoff in physical rank stage
+
+**PARTIAL.** Parent 438a77b21d31463c308f0bd8d0f89674b17aaf1f. Actual OLD R35 weights, no LOGCARD. Independent audit and bypass lanes separately derived count-free activation; audit lane random diagonal blocks for rook-sector. Coordinator checked independence, variance and native cheapest deletion. R127 CP07/08 and R128 CP01; Dot2 23765fb5a7fe8cd11364e4965eec524a3af16c40, Dot3 60b169e920eaccb0b3ee4b600f1d217b9dadd36a, Astra6 e7a58c99517c7f5d06181473365b00bdf96aafee.
+
+## 1. Count-free pure-live rank estimate
+
+Let L be any actual generalized live set partitioned into its first-index cells (or any actual physical partition into disjoint nonempty cells C_i). Assume m(C_i)=w_i<=h, 0<h<=1, and every red crossing conflict between different cells is flagged in at least one of the true deleted rows E_x. Put ε_E=∑_{x∈L}m_x n(x,E_x). There is **no** upper bound on the number of cells, nor lower width/age cutoff. Let c=(1−t)e^-xi, B=c h^(t−1). True original (3) and tail integration give old flat stable packet law in C_i with weighted incidence EXACT γ_i m_x/w_i, γ_i=c w_i^t (allowed down-thinning if larger gain derived). Independently activate this cell with probability λ_i=(w_i/h)^(1−t)≤1 and, if active, choose its actual stable packet. Then marginal expected weighted inclusion for each x∈C_i is EXACT B m_x. Different cells physically disjoint and independent. Expected total rank B m(L). Every actual crossing red edge costs at most min(u_x,u_y) if selected; deleting cheaper endpoints at all conflicts costs in expectation at most B² ε_E. Thus
+    B m(L) <=1+B² ε_E.                                      (128.2)
+If per-row n(x,E_x)≤θ, then ε_E≤θ m(L) gives m(L)≤1/[B(1−Bθ)] whenever Bθ<1. At h=1/p it is O(p^-1+t), with no discarded small-index cells and no dependence on cardinality. This is the actual rank step alone: arbitrary huge panels still require actual genuinely small ε_E, which is not established by CP07's per-pair superpolynomial j union when the number of pairs is enormous.
+
+## 2. Count-free rook-sector rank by random diagonal index blocks
+
+Let a true set V' be partitioned into arbitrary many actual index cells C_ij, with each row total and each column total ordinary width <=1/p. Assume any red crossing with different rows AND different columns is flagged in some endpoint's actual E. Let w=m(V') and ε_E=∑_{x∈V'}m_x n(x,E_x). Fix any ε>0 and suppose w>=p^(-1+ε). Take k=floor(p^(ε/4)), independently give each row and each column a uniform color in {1,...,k}. Form diagonal physical blocks W_l={x:row-color=col-color=l}, l=1,...,k. Different blocks share neither row nor column indices, so all actual crossing red conflicts between them are flagged. For each fixed l, E m(W_l)=w/k². In variance expansion only cells sharing a row/column can correlate (and identical cell terms); weights w_ij, row sums r_i, col sums c_j:
+    Var(m(W_l)) <= k^-3(∑r_i²+∑c_j²)+k^-2∑w_ij²
+                <= 3w/(p k²).
+Thus relative variance <=3k²/(p w)=o(1), and expected number of blocks with width >=w/(2k²) is (1−o(1))k by Chebyshev and linearity. On each good actual block choose independent old flat stable packet conditional on the colors, using (3). Its rank >=(1−t)e^-xi (w/(2k²))^t=p^-o; weighted inclusions <=2k² m_x/w (since total rank<=1). Delete actual crossing cheaper endpoints, conditional expectation cost <=(2k²/w)² ε_E. Total stable budget 1 implies
+    (1−o(1))k(1−t)e^-xi (w/(2k²))^t <=1+(2k²/w)² ε_E,     (128.3)
+which is impossible for w>=p^-1+ε and ε_E sufficiently deep fixed inverse power. The left grows by a fixed power of p and coefficient on actual errors is polynomial. So the arbitrary-size physical rook sector with small native dirty area has w<=p^-1+o(1) (in the fixed-exponent sense). No index matching claim, no cell cutoff, no ordinary independence of physical vertices within block inferred from index colors.
+
+Applied to CP08 equal-cardinality bins after removing generalized bad x, this replaces its finite polynomial cell count by this count-free random diagonal grouping. For arbitrary counts of the cardinality bins themselves still need either bounded count or an additional grouping. For exact-one sectors (including CP09) there is one bin and no such issue.
+
+## 3. What remains
+
+Both rank-stage count-size bottlenecks are gone as soon as actual dirty native rows are controlled. In superdark ordinary regimes one could sample huge panels to get exact-one hits, but (only) the transfer of original measured j to a sufficiently small actual dirty union is still unpaid; j=p^-omega is not necessarily tiny relative to an arbitrary huge panel. No proof restricting merely those crossing errors to a measured native small invoice is claimed. Exact degeneracy j=0 would make all panel errors zero, but excluding exact zero is insufficient for the polynomial target. Strict Overlap and EH OPEN.
