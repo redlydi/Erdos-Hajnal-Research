@@ -1,0 +1,1 @@
+R136 update: CP03 now gives an actual one-rank-only contraction of the joint red matching regardless of which shore is older, retaining ≥ρu(S)/8 old rank and exact strict score test (136.3). This supersedes the two-rank-only route for the remaining direct merge attack, not the common paid W target. Strict Overlap OPEN.
