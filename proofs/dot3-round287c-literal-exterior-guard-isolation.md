@@ -23,7 +23,7 @@ since D<=ln(L/b)+B ln(1/g). This is an actual graded AP-relative measure floor, 
    <= L [d/(K g^{Bs})]^{1/s}.                            (287.8)
 No comparison between source age and target age.
 
-Now let P be a true weak probability on exactly this physical matching, with actual source alpha=P_X <= L_X m_x^(1-B_X s), target tau=P_Y <= L_Y m_y^(1-B_Y s); allow restrict tau to a target grade T (subprobability), not renormalize it. Exact matching means tau_y=alpha_x on matched xy before restriction. Conditional on T, still tau_y<=alpha_x. Let M_X=max_{x in X}m_x. Then
+Now let P be a true weak probability on exactly this physical matching, with actual source alpha=P_X <= L_X m_x^(1-B_X s), target tau=P_Y <= L_Y m_y^(1-B_Y s); allow restrict tau to a target grade T (subprobability), not renormalize it. Exact matching means tau_y=alpha_x on matched xy before restriction. Conditional on T, still tau_y<=alpha_x. Assume (B_X+1)s<=1, as holds eventually for fixed B_X in the hard regime. Let M_X=max_{x in X}m_x. Then
  E_{I_A} tau(M(S) intersect T)
    <= (L_X/K) M_X^{1-(B_X+1)s} E u(S)
    <= (L_X/K) M_X^{1-(B_X+1)s}.                         (287.9)
