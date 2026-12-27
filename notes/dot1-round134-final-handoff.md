@@ -1,0 +1,2 @@
+# R134 handoff — PARTIAL
+Four checkpoints CP01–04. Six actual workers completed; independent scope audit rejects free or separate charts as pinned numerical J. Full Strict Overlap and EH remain open. See CP04 for (134.9), updated branch SHAs and precise first gap. Next round attack same-deficient-word absolute-rank matching with exact common native column; avoid repeating separate packet construction.
