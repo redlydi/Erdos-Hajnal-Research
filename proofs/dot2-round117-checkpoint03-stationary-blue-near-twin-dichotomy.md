@@ -1,0 +1,45 @@
+# R117 CP03 — exact common-submarginal near-twins from failure of funded overlap, at ALL ages
+
+**PROVED, PARTIAL.** Independent Astra 6.2 MAX joint and adversarial lanes both PASS. Original R35 LOG only. Parent 2e5c2b664a51b8151f314325aee70616ce3a7ffc. Base inputs R116 CP01–05, same source SHAs as R117 CP01. New synchronized Dot1 R135 CP03 b65c4fc6e67f32e6669b909fde79768b398b3a5f and Dot3 R282 CP06 3fb2de8fab10e2abd79ea7bf2ec8607061cc5429 read and compared. The main advance is an exactly STATIONARY physical relation under the absence assumption, not just directed low-cost successor existence. No exact retention of every original source row (R282 obstruction).
+
+## 1. General actual weighted donor relation
+Fix actual distinct common marker q, a physical marker stock Y disjoint from q, all y see q in red, σ a probability on Y, σ≤a^-C m for fixed C, a≤p^-1/2, u_y≤a. Fix a physical donor stock D (may overlap Y, see caveat below), and nonnegative donor weights c_d with Σ_D c_d≤1. Let S_x=N_red(x)∩D. Assume c(S_x)≥u_x/2 on every retained root. This holds for the actual SAT chart with c_d=u_d on I and for D=V,c_d=m_d by original matched stable insertion u_x≤m(N[x]) and max m_x/u_x=o(1). The latter is a GLOBAL neighborhood conclusion only when D=V, not a way to silently replace prescribed D by V. Donor internal chords are tested only if already known (e.g. actual stable I).
+
+Fix arbitrary constants E>0, A≥0, D0>0. Put d=a^-D0, ε_x=a^(2E+2)m_x^(As), Ω_x=m_x^(1−Bs) with B sufficiently large fixed (choose below). For each x and distinct donors z,w∈S_x, the two true private BLUE companion stocks are
+ U_z^x={y∈Y:xy BLUE, yz RED},  U_w^x similarly,
+ and their two exclusive subsets. Either there is σ-mass ≥a^E of roots having a pair z,w for which both exclusive Ω-masses≥d, or there is an actual symmetric BLUE sublaw Q on Y×Y of mass ≥1−O(a^E), with EXACT equal two submarginals ≤σ, supported on same dyadic m^s and u grades, and
+ c(S_x\S_y), c(S_y\S_x) ≤ a^E · (min(u_x,u_y)) · (min(m_x^s,m_y^s))^A
+ for all retained pairs (adjust harmless fixed factor by using a^(2E+3) initially). The pair cap is Q(x,y)≤a^-C' (m_xm_y)^(1−Bs), fixed C'. In the first alternative sample actual opposite private markers from those two disjoint stocks with conditional caps ≤2 a^{D0} m_y^(1−Bs) after finite identity bans. Both are BLUE to the SAME root x; they give the actual 110/011 incidence words with q common. Neither donor can equal q (its column is universal) or either marker (because donors see x whereas selected markers are blue to x). A pair of donors is truly distinct. The marker-to-marker and donor-to-donor chord beyond those asserted are still free. No AP for deterministic donor choice or novel arbitrary marker guards is claimed.
+
+## 2. Exact circulation in the second alternative
+Remove the successful roots if their mass<a^E; call the remaining physical stock Y0, retain σ without normalization. Restriction cannot create a pair of BLUE-private stocks of Ω-mass≥d. Split actual labels into grades g/2<m_x^s≤g, g=(a/K)2^-j, and b/2<u_x≤b, b=a2^-i. Since K m_x^s≤u_x≤a, each g has O(j+1) occupied u bins. K=a^o(1); max m_x^s≤a/K. Let β_x=m_x^(1−B1s). Choose fixed B1 sufficiently large compared to C,A,E; then B sufficiently large compared to B1,A,E,D0. All exponents B,B1 remain fixed as s→0.
+
+Allow a directed arc x→y only within the SAME two grades, literal BLUE, x≠y, and c(S_x\S_y)≤4ε_x u_x. True arc cap
+  L_xy=(4/d) σ_x ε_x u_x Ω_y.
+Maximize total nonnegative circulation Θ on this finite graph with exact in=out at each physical label, common vertex flow q_x≤σ_x, and arc caps L. Maximum exists (bounded finite LP). Among vertices with q_x<σ_x, the directed graph of arcs with positive residual cap is acyclic: a directed cycle would admit positive augmentation simultaneously respecting all vertex and arc constraints.
+
+Peel sinks in the acyclic residual graph. At removal of x, call a donor z∈S_x cold if the raw Ω mass of actual BLUE companion labels seeing z in the still-unpeeled same-grade stock is <d/(ε_x u_x). Since c(S_x)≥u_x/2, if cold donor c-mass≤ε_x u_x, at least one large stock exists. Among large stocks take one of smallest Ω-mass. No funded overlap means for every other large stock this smallest stock loses <d outside it (ordering by actual mass; the root sees both columns). Sample y from the smallest stock. The expected c-mass of missed large donors is ≤(d/[d/(ε_xu_x)])Σ_D c_d≤ε_xu_x, and cold donors cost at most ε_xu_x. Thus at least half the sampled mass has c(S_x\S_y)≤4ε_xu_x. Its actual Ω mass≥d/(2ε_xu_x), so total allowed outgoing arc capacity to the still-unpeeled vertices is at least 2σ_x. A sink has no unsaturated such arc, contradicting its vertex cap. Therefore every peeled x has cold donor c-mass>ε_xu_x.
+
+## 3. Pooled cold-peeling cost via ONE actual clique witness per donor/grade
+Fix a literal donor z and a grade pair (g,b). Consider only peeled vertices x seeing z for which z was cold at x's removal. Orient every actual BLUE pair of these vertices from earlier to later peel time. Each x has outgoing raw Ω mass <d/(ε_xu_x); this is in the actual remaining same-grade stock. Independently include each x with probability β_x/v_x≤1 (use v_x≥K m_x^s and hard tiny atoms). Delete the cheaper old v endpoint of every actual BLUE conflict, counting total deletion at most the sum of those tariffs. Remaining actual RED clique has rank≤1. Expected original selected v-rank is Σβ_x. Expected cost of outgoing conflicts from x is at most
+  (β_x/v_x) g^(B−B1) d/(ε_xu_x)
+  ≤ β_x d a^(-2E−2) K^-1 2^(A+1) g^(B−B1−A−1),
+using the JOINT original product u_x v_x≥K m_x^s. With B−B1−A−1>D0+2E+5 fixed, this factor is <1/2 for all grades. Consequently Σ β_x≤2 in this whole donor-grade cold set. The result uses one actual sampled clique, not a sum of independent per-edge rank budgets.
+
+For this same set
+ Σ σ_x/(ε_xu_x)
+ ≤ a^(-C−2E−2) K^-1 g^(B1−A−1) Σ β_x
+ ≤2 a^(-C−2E−2) K^-1 g^(B1−A−1).
+Sum over g and at most O(j+1) price bins for each g. With B1−A−1 sufficiently large fixed the total per donor is ≤a^(E+2), uniformly independent of minimum atom/grade count. Integrate with the ONE original donor weights c_z (sum≤1). Since every peeled x had cold c-mass>ε_xu_x, the total original σ mass of ALL nonsaturated vertices is ≤a^(E+2). Thus Θ has mass≥σ(Y0)−a^(E+2), with exactly matched submarginals. This also handles arbitrarily ancient tiny price bins.
+
+## 4. Bilateral loss, common marginals retained
+Within each grade pair exact conservation gives
+ Σ Θ_xy c(S_x\S_y)=Σ Θ_xy c(S_y\S_x)
+ by cancellation of c(S_x)−c(S_y). The former is bounded by 4 a^(2E+2) g^A b times grade flow mass. Markov at a^E g^A b times a suitable fixed grade-comparability constant loses O(a^E) total mass across all grades (really O(a^(E+2))). Symmetrize Θ by its transpose, then retain only the SYMMETRIC event of both stated discrepancies. This gives Q=Q^T with exactly equal upper-capped submarginals. It is not a new independent draw of a common vertex. Forward and transposed arc caps imply the displayed product AP bound because σ≤a^-C m, ε_x,u_x≤1, Ω=m^(1−Bs). If a relative row-conditional AP cap with respect to original σ rather than m is wanted, first delete σ_x<a^F m_x (mass≤a^F, F deep); then within same m^s grade Ω_x/σ_x≤O(a^-F g^-B), so transpose preserves a fixed polynomial coefficient times m_y^(1−Bs). No claim that asymmetric history-specific deletions preserve exact stationarity.
+
+## 5. Original price relevance and exact barrier
+For D=V,c=m the result is an actual GLOBAL two-way ordinary neighborhood discrepancy, not just fixed-I trace alignment. But this cannot be used to replace an original required donor stock D, and the absence hypothesis is correspondingly stronger. Indeed free global motif absence may be ruled out via omission-certified fixed-H motifs without solving pinned placement. On prescribed D the result only controls differences on D.
+
+Even with global differences, applying Dot1 133.6 approximate-module merge requires controlling local packet-weighted two-sign debits, active mass of deleted labels, and radius inflation, not just a pair discrepancy. A naive ball tariff is insufficient: B1>A+1+O(C,E), B>B1+A+1+O(D0,E). In a same-grade ball, cap controls width only around d·g^(B−A)/u_x (additional fixed a factors), while tolerance ~g^A u_x. Increasing A shrinks both. The cold-peeling ledger pays TWO A factors, not one; cancellation of A in the conditional cap is therefore invalid. Need a genuine joint packet/price repair or strengthened cold budget. Dot3 R282 CP06 explicitly demonstrates all-cut conductance/one-bank motif supplies do not by themselves imply pinned native flow, and Dot1 R135 CP03 rules out a small aggregate old-rank core dictionary but does not force such a dictionary.
+
+**Audit PASS** on original joint product, β sampling, distinct physical endpoints, sink augmentation, true cold incidence within each grade, grade summation, and symmetric trimming. This avoids the prior one-way/no-circulation problem but does not settle canonical joint apex, arbitrary additional chords, or universal cyclic closure.
