@@ -1,0 +1,30 @@
+# R149 CP02 — actual fixed-witness broad-cut communication and robust separator
+
+**PROVED unconditional physical two-hop result, not a three-wing closure.** Parent d90eb7c7a20d77de740597a9a4fbbcb51a940df9. Original R35. Astra63 persistent b87be1c0429f4bfb245ba7dca2aaf7ef54f25b97 (fixed witness Hall-LOG (1)–(2)), integration and bypass lanes. Other heads CP01.
+
+## 1. Every broad cut has a paid actual two-hop communication through ANY one old saturated I
+
+Fix an actual old saturated stable set I, target c(z)=u_z on I, and actual T with u(I\T)<=p^-c0, c0>0 fixed. For any original physical cut S,S^c with a=min(m(S),m(S^c))>=p^-B, take binary tag J under ORIGINAL m, and conditional original priors. Astra63 (1) constructs full-source, unit native kernels K_j into this SAME I (real edge or equality), with column probabilities r_j. Its exact old LOG (2) and actual partition give
+  I(J;Z)+D(r||c)<=Σ_j q_j G_j^u<=t h(a)−η,
+  Σ_j q_j D(r_j||c)<= t h(a)−η.
+Here q=(a,1−a); other rank gain nonnegative. No local current price replacement.
+
+Let F=Σ_z min(a r_0(z),(1−a)r_1(z)). This is the actual Bayes misclassification probability of binary tag given z; H(J|Z)<=h(F) by conditional binary entropy concavity. Thus h(F)>=(1−t)h(a). Uniformly for a<=1/2, h(a/10)<= (a/10)(ln(10/a)+1) < .58 h(a), since h(a)>=a ln(1/a), so for late t small F>=a/10. The minority conditional r_0 satisfies D(r_0||c)<=t h(a)/a<=t(ln(1/a)+1); binary KL grouping yields r_0(I\T)<= [t(ln(1/a)+1)+ln2]/[c0 ln p]=o(1), uniform fixed B. The common min column loses at most a r_0(I\T). Glue the actual posterior source laws at each remaining column, with weight the minimum. This generates real two-hop paths y,z,x through I∩T with endpoints on opposite SIDES of S, mass>=a/20, endpoint unaries<=m and edge faces bounded by
+  m_y u_z/max(u_y,u_z), m_x u_z/max(u_x,u_z)
+respectively. Equality loops at middle can be discarded: m(I)<=K^-1 M^(1−s)=p^-ω, so at most 2m(I)=o(a) loss. Thus literal red-red paths with distinct labels. Mirror for clique witness and blue-blue paths; all old budgets correct. This is stronger than unspecified red-cut native flow for the topology of one fixed witness, but the composition is TWO-HOP, not asserted a direct edge or full native cap on endpoint pair.
+
+## 2. Adaptive stationary mixing on actual labels via that SAME witness
+
+For any ordinary-funded density f=ν/m<=D0 polynomial, TV(ν,m)>=ε inverse polynomial. Positive excess implies m{f>=1+ε/2}>=ε/(2D0), negative excess implies m{f<1}>=ε, so every threshold t0 between 1+ε/4 and 1+ε/2 has broad cut masses. Apply §1 with a>=β=min(ε/(2D0),ε), δ=β/40 after equality trim. Pick threshold with band |f−t0|<g=εδ/64 of m-mass<=δ/8 by average width in threshold interval. Remove band endpoints (actual unaries<=m). Remaining offside paths have mass>=7δ/8 and |f_y−f_x|>=2g. Symmetrize endpoint submeasure, fill diagonal with missing actual m row (cut endpoints disjoint so row cap m), form Q stationary reversible, and use half-lazy P=(Id+Q)/2 (PSD). Each offdiagonal transition uses one actual red-red path recorded on same I∩T; reverse it for transpose. L²(m) density drop >=E_P(f,f)>=δ g²; since P²<=P, initial norm²<=D0, density bound preserved, after O(D0/(δ g²)) adaptive steps TV<ε. Every step can retain full actual earlier label history but does NOT give direct old-native cap for the multi-hop endpoint. If restricting to a nearwhole actual guard stock, removing path endpoints outside it costs their measured m mass once, so works when this is o(β); use actual normalized m|guard in the resulting stationary fill. Not unconditional for all arbitrary ancient source conditionals.
+
+## 3. Robust actual mask separator at the same old SAT
+
+Independent global structural proof (integration lane). Delete actual outside labels E, and actual I core Z of old rank z=u(Z). Define outside components via intersection of literal masks in I\Z (two outside labels linked iff their masks intersect). Adjoin to each component all its original neighbor union in I\Z; leftover I labels singleton blocks. Distinct blocks have disjoint assigned I portions. Cross outside edges may exist; NO anticomplete assertion about those edges needed.
+
+Let D=E∪Z have m mass e, and group residual blocks into two true unions A,B, assigned I portions I_A,I_B. Every actual stable subset of A extends by I\(I_A∪Z), hence α(A)<=u(I_A)+z, similarly B, sum<=1+z. With a=m(A)/(1−e), logsum gives weighted old rank gain ≥(1−e)[h(a)−ln(1+z)] on A,B (other ranks and D gain nonnegative). Actual full original partition comparison bounds gain above by t[h(e)+(1−e)h(a)]−η. Thus
+  (1−e)(1−t)h(a) <= (1−e)ln(1+z)+t h(e)−η.
+If RHS/(1−e) tends to zero, every grouping overwhelmingly unbalanced. Quantitatively the complement of the largest actual block is at most O(b/log(1/b)) in normalized width, with b=ln(1+z)+t h(e)/(1−e), using h(a) inversion and grouping small blocks until roughly balanced (if no block >1/2, group between 1/4 and 3/4). If E=Z=∅, no two nonempty groups possible: genuine connectivity of old mask block graph. This is true after deleting polynomial-small ordinary outside mass and old rank core, not necessarily tiny age atoms. Astra reachable A/X stocks with widths bigger than the bound are in SAME large original physical component. Still not a direct common mediator.
+
+## 4. Gap
+
+NoSO's fixed exterior bounds only TWO-hop paths A→I∩T→X on rare original marker bank and Qhot endpoint priors, not paths through intermediate ordinary labels. §1–2 guarantees communication across broad partitions at one I and removes an exponential-age mixing cost, but does not propagate private marker positivity along these physical paths. §3 excludes robust disconnected/bottleneck model but doesn't preclude sparse high-information incidence in a single large component. Astra63 tag KL is about disclosure at receiving column; cannot equate it with endpoint information after reversal. Need same-history transfer or a strict original score bound on repeated-column moment. Full SO OPEN.
