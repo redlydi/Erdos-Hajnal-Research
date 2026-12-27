@@ -56,7 +56,7 @@ An individual exterior packet can also be chosen with its exact probabilistic co
 
 ## Scope of the conclusion
 
-The argument pays the exterior charge for one common packet that was missing from [the pair estimate](astra5-exterior-pairs-on-one-saturated-stable-set.md). It uses separate stable $A_c$ for distinct $c$. Their union need not be stable or lie in one saturated reference set. The shared column bound alone cannot be used as if it were the incidence of such a set. Every member of $C_0$ is still common to both markers and every $T_c$ still misses both. The argument does not assert a private donor or a lower bound for $J$.
+The assignment above pays for exterior vertices on individual stable sets. For comparison see [the pair estimate](astra5-exterior-pairs-on-one-saturated-stable-set.md). It uses separate stable $A_c$ for distinct $c$. Their union need not be stable or lie in one saturated reference set. The shared column bound alone cannot be used as if it were the incidence of such a set. Every member of $C_0$ is still common to both markers and every $T_c$ still misses both. The argument does not assert a private donor or a lower bound for $J$.
 
 ## Application to the original scalar integral and the private donors
 
@@ -68,11 +68,7 @@ $$
  H_{abx}\le D_0 R(a,b)m_x .
  \tag{2}
 $$
-We may take $|H|=1-o(1)$ and $D_0=p^{O(1)}$. Indeed take the ordered triple from $\Pi$ and apply the one-role construction of R271b to $q$ with guards $a,b$. The individual reference for $q$ is $m_A m_B$ with multiplier $p^{\beta+2h}$. Here $m_A,m_B$ are the original **conditional** probabilities. The construction caps the column at fixed good markers by $p^{o(1)}m_x$ under the conditional law. The edge cap before averaging is $\Pi(q,a,b)m_x/\max(u_q,u_x)$. Drop pairs with $R(a,b)<p^{-1}m_A(a)m_B(b)$ at cost at most $1/p$, giving (1). For the target take $D$ minus the named labels and marker neighborhoods, allowing $q$ to lie in $D$ before the extension. In the conditional packet cut one must account for equality of a source and target. Here one can instead remove $D'$ **only when small**. In fact
-$$
- m(D')p^{-h}\le\sum_{q\in D'}m_q m_A(N(q))\le1/p
-$$
-need not give that smallness. The general correction is to put equality among the conflicts in the cut proof, then delete the diagonal from the averaged law. The potential mass lost is at most $\max_q m_q/u_q\le K^{-1}M^{1-s}$ by (1) of R35. In the cut proof the cost of deleting one of two equal copies is exactly $u_q$, covered by the same cheaper-endpoint bound. No claim that $D'$ is disjoint from all possible centers is required.
+We may take $|H|=1-o(1)$ and $D_0=p^{O(1)}$. Indeed take the ordered triple from $\Pi$ and apply the one-role construction of R271b to $q$ with guards $a,b$. The individual reference for $q$ is $m_A m_B$ with multiplier $p^{\beta+2h}$. Here $m_A,m_B$ are the original **conditional** probabilities. The construction caps the column at fixed good markers by $p^{o(1)}m_x$ under the conditional law. The edge cap before averaging is $\Pi(q,a,b)m_x/\max(u_q,u_x)$. Drop pairs with $R(a,b)<p^{-1}m_A(a)m_B(b)$ at cost at most $1/p$, giving (1). Take the target $D$ minus the marker neighborhoods. At fixed markers the conditional source lies in both neighborhoods, so equality of source and target is impossible. No deletion of $D'$ is necessary. More generally, if equality is allowed in a packet cut, include equality among the conflicts and delete the diagonal from the averaged law. The potential mass lost in that variant is at most $\max_q m_q/u_q\le K^{-1}M^{1-s}$ by (1) of R35. The cost of deleting one of two equal copies is exactly $u_q$, covered by the same cheaper-endpoint bound.
 
 Independently of $(q,x)$ **given the original pair**, attach the two private donors $y_A,y_B$ by the product version of R271b applied to $R$ with roots $a,b$ and exterior $D$. There is an ordinary one-coordinate reference for either marker by (4) of R35 and the bank masses. Denote the two substochastic kernels by $k_i(y\mid a,b)$ for $i=A,B$, with marker $a_i=a,b$ respectively. Each is supported on the literal private word of its marker, with
 $$
@@ -138,3 +134,52 @@ $$
 Here $G_v$ is the optimum expected log ratio over the true clique budget on $S$. Use the old stable prices divided by $1-b_i$ for the trial. All these supports are proper since the markers are absent. One may use $u(T_i)$ in place of $b_i$.
 
 On superpolynomial numerical failure one can choose any fixed power $L$ and then $\epsilon$ sufficiently small at a fixed power. The mass in (6) is then $1-o(1)$ for the near-full construction. It also retains actual exterior assignments at every surviving edge. The obstruction is precise. The rank $G/16$ is an absolute subpower lower bound, but it can be well below one, and $Lw_i$ can still be below every fixed inverse power. The right side in (7) has not been shown too small in this regime. Moreover a vertex in $T_i$ is private but has the **wrong** sign to the center on (6). Nothing here changes that sign.
+
+## A single protected stock on the original saturated reference set
+
+This section combines the two exact incidence decompositions with the [same-word matching](https://github.com/redlydi/Erdos-Hajnal-Research/blob/03f6b209427cb4ed378a327e2719de6164824a18/proofs/astra6-same-deficient-word-matching-and-numerical-bound.md). The point of the combination is that every recipient of one matching misses **every** member of one chosen stable private set, with the original private donor still present. The whole set of possible recipients, with the reference set allowed to vary, pays the same LOG inequality. An estimate just for one random recipient would not imply this.
+
+Take the output in §§1–4 of that note with its parameters $e,g,\tau,\Delta$ and write $L_0=p^e$, $B_0=d+\beta+2h$ in its notation. Use $D_0\ge L_0p^{B_0}$, keeping $L$ for (4) above. The initial measure on $(a,b,I,x,C,q,z)$ has mass at least
+$$
+ 1-\Delta-p^{-\omega(1)}-D_0j/\tau^2 .
+$$
+Here $I$ is one original saturated stable set, $C$ is an actual stable common packet at $x$ with $u(C)\ge p^g u_x$, the conditional donor law is $u|_C/u(C)$, and each donor $c\in C$ sends $u_c/8$ to the possible $z$ in $I$ under one matching of column capacities $u_z$. The two centers have the same smaller side $i$ and both smaller private tariffs are below $\tau$. The two projections $(q,x)$ and $(q,z)$ satisfy (1) and (2) after averaging $I$, using the respective displayed bounds of the matching. Denote the matching matrix by $F(c,z)$.
+
+There is a thinning, after attachment of the two private sets as above, of total surviving mass at least
+$$
+ 1-\Delta-p^{-\omega(1)}-D_0j/\tau^2-e_A-e_B-16\epsilon U
+       -4\big(2B\tau+2D_0\epsilon(32U+3)\big),
+ \qquad B=2(L+1).
+ \tag{8}
+$$
+In the regime $j=p^{-\omega(1)}$ choose $\tau$ sufficiently small at a fixed power after $L$, and $\epsilon$ sufficiently small after $D_0$. Then (8) tends to one. The following hold on this **same** measure.
+
+1. With $a,b,y_A,y_B,T_A,T_B,i$ fixed, let $Z$ be the union of the two projected center supports. Every label of $Z$ misses the same $T_i$. In particular (7) holds on this entire union. There are stable packets of weight at least $G/64$ through each of the three individual roles $q,x,z$ in its respective projected support. Also both edge projections $(q,x)$ and $(q,z)$ admit both incidence decompositions at their own scales, with weight at least $B_w/64$.
+2. On each surviving matched record there is a stable $C'\subseteq C$ through the retained $q$, of weight at least $p^g u_x/2$. Every $c\in C'$ sends $u_c/256$ into $I\cap Z\setminus\{x\}$ on actual positive edges with common column capacities $u$. Each used recipient has price at most $u_x$, so at least $p^g/512$ different recipients occur on this one stable set. Every recipient misses **the same entire** $T_i$ as $x$. One can take its row distribution to be the actual post-thinning distribution of $z$ conditional on the matched record and $q=c$.
+3. In particular, if $A'$ is the union of the positive columns of this last matching and $\{x\}$, then $A'\cup T_i$ is a literal stable set of weight at least
+$$
+ u_x+p^g u_x/512+\min(B_{w_i},Lw_i).
+$$
+The individual incidence bounds on both edges and the original pair-of-centers bound are still valid for the submeasure. The separately obtained larger packets of weight $B_w/64$ are not identified with $C'$.
+
+**Joint deletion argument.** Attach the private kernels before testing either center, independently of the entire matched record given the markers. Delete incidences on which $x$ or $z$ sees $T_i$. Their total mass is at most $2B\tau$ by (4) applied to each fixed matched history. For the other deletions prepare seven lists on the pre-deletion incidence measure. At each environment as in item 1 use two conditional lists for each of the two edges and three marginal lists. The reference $\Lambda$ has mass at most two as before. Consequently the sum of all null-name losses is at most $2D_0\epsilon(32U+3)$. Assign names conditionally at their respective projections and retain the original record index. This operation only splits records and leaves their total masses unchanged.
+
+There are also two nested families of groups. A group $P$ fixes the original matched packet record, including $F,I,x$ and the private environment, before revealing $q,z$. A row $P_c$ within it fixes the donor $c$. Before any deletions,
+$$
+ |P_c|/|P|=u_c/u(C),\qquad
+ \Pr(z\mid P_c)=8 F(c,z)/u_c .
+$$
+Delete the contacts and null names specified above. Repeatedly perform any applicable deletion until none remains.
+
+* Delete all remaining entries of a name in any of the seven lists, or a row $P_c$, if less than $1/32$ of its initial mass remains.
+* Delete an entire $P$ if its nonempty rows have less than half the initial $u$-weight of $C$.
+
+Zero groups need no action. The procedure is finite. If the total loss in this procedure including its starting deletions is $r$, each of the seven lists and the row family costs at most $r/32$ in further deletions. Indeed the full initial mass of every deleted name or row belongs to the final loss. For whole groups $P$ the cost is at most $r/2$ by the initial row formula, and such groups are disjoint. Hence
+$$
+ r\le 2B\tau+2D_0\epsilon(32U+3)+(8/32+1/2)r .
+$$
+This gives (8). Round the seven remaining lists as in the two-list argument, now subtracting at most $w$ from $B_w/32$, or $U$ from $G/32$. The rounding is a representation of each projection and does not change $r$ or alter the joint records.
+
+At any surviving $P$, take $C'$ to be exactly its nonempty rows. Each retains at least $1/32$ of its original mass. Thus its actual conditional law $k_c(z)$ is bounded by $256 F(c,z)/u_c$. The flow $u_c k_c(z)/256$ is bounded entrywise by $F$, and only surviving incidences occur. The lower bound on $u(C')$ follows from the second deletion rule. This proves all three assertions. The post-deletion donor distribution need not be exactly proportional to $u$ on $C'$; its ratio to the normalized $u$ law is between $1/32$ and $32$. No such change of density is charged to the original projected submeasure.
+
+The matching is now on one original saturated set and the forbidden contacts are excluded simultaneously on the actual private set. This still gives no contradiction if $Z$ has enough stable deficit to accommodate $T_i$. The total weight of $I\setminus Z$ has no proved upper bound smaller than $u(T_i)$. A strictly positive lower bound for $j$ at a fixed inverse power remains unproved.
