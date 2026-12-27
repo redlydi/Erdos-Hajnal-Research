@@ -1,6 +1,6 @@
 # A numerical alternative with returns in the same deficient private word
 
-**PARTIAL.** This is a test of the original integral. If the integral is too small, almost the whole planting admits a stable packet with an external matching in one and the same deficient word. Every member, including the planted donor, sends a prescribed fraction of its own old price. Both centers have paid projections, and the bound on their pair uses the smaller price. No copy extraction or comparison of unrelated apex distributions is needed.
+**PARTIAL.** This is a test of the original integral. If the integral is too small, almost the whole planting admits a stable packet with an external matching in one and the same deficient word. Every member, including the planted donor, sends a prescribed fraction of its own old price. Both centers have paid projections, and the bound on their pair uses the smaller price. No copy extraction or comparison of unrelated apex distributions is needed. Section 8 strengthens this to simultaneous absolute rank across many first centers and tests all recipients against a common private set.
 
 Inputs are [R35 §1](astra-round35-strict-overlap-full-optimization.md), the [original exterior pair bounds](astra5-exterior-pairs-on-one-saturated-stable-set.md), and the [single-packet argument](astra6-matched-exterior-rank-through-the-planted-donor.md). The order is the full order of [R127 CP01](https://github.com/redlydi/Erdos-Hajnal-Research/commit/c400126c55e288503d887fb9cdd28a1b79c0a72a), here with the actual coefficients of R35 (5).
 
@@ -105,6 +105,77 @@ The following finite check is independent of the asymptotic estimates. In a stab
 
 In particular it would be incorrect to pick the color of $q$ from a largest original neighborhood and then charge every row of that color to it. Color is assigned from the surviving matching **after** the two bins have been charged, whereas both candidate centers were chosen **before** the matching.
 
-## 7. What remains
+## 7. Limitation of the single-center bound
 
 The argument excludes failure explained solely by sending each common packet's exterior matching into the opposite deficient word, or by having only a few paid centers of its own word. It still allows nearly unit $M_\tau$. The two centers can both lack the very same private word while every matched donor is common. Equation (4) controls the part left over after such returns are allowed. It gives no upper bound below one on the mass of those returns themselves. Consequently (1) is not an unconditional positive lower bound for $j$.
+
+## 8. Absolute rank in one matching on the original reference set
+
+There is a stronger alternative to (1). In §3 we used just one group of rows having the same first center. Instead keep many of those groups **together**, inside one stable set, with one common capacity constraint on all second centers. This gives $p^{-o(1)}$ total matched old rank regardless of the prices of all the individual labels. The improvement is for the collective matching. The bound at one first center is still relative to its price.
+
+### Data and choice of thresholds
+
+Given the markers attach private data $T_P,T_R$ by a subprobability kernel independent of $(q,I)$ **conditional on the markers**, with integrated loss $\epsilon_0$. Each $T_i$ is an actual stable subset of its private word with
+$$
+ \Pr_{\rm sub}(y\in T_i\mid a,b)\le A_0 m_y/u_y .
+$$
+Empty sets give $A_0=\epsilon_0=0$. For actual private labels, [the construction through the original private donors](https://github.com/redlydi/Erdos-Hajnal-Research/blob/d041d12bdc177fe937ef8762a6cb088afa3410cb/proofs/astra6-single-packet-exterior-rank.md) gives $A_0=2(L'+1)$ and $\epsilon_0=o(1)$ for any fixed power $L'=p^{d'}$, $0<d'<1$. Its $T_i$ contains the selected private donor $y_i$ and has rank at least $p^{d'}\max(u_{a_i},u_{y_i})$ eventually. Use those private kernels before testing either center. Singletons from [R271b](https://github.com/redlydi/Erdos-Hajnal-Research/commit/7341c82de56b1c3567867c23c8514c23569dbe14) work as well.
+
+Fix $g<f<1$, $D_1>B+2f+1$, $0<h_1<\min(e,\nu,f)/2$ and $0<\sigma\le1$. Write
+$$
+ \gamma=Kp^{-D_1s},\qquad \rho=(1-p^{-h_1})/2 .
+$$
+In particular $\gamma=p^{-o(1)}$ and $\rho\ge1/4$ eventually.
+
+### Stronger numerical alternative
+
+There is a submeasure of mass at least
+$$
+ 1-\Delta-\epsilon_0-O(p^{B+2f-D_1})
+       -Lp^B\big(\sigma+2A_0\tau+j/\tau^2\big)                    \tag{5}
+$$
+with the simultaneous properties below. Its $(a,b,q,I,T_P,T_R)$ projection is dominated by the input measure, including any labels attached to the private sets.
+
+* Each record before revealing its planted donor specifies **one** color $i$ and **one** stable $S\subseteq D'\cap Q_{ab}$ of weight $u(S)\ge\gamma/4$. Every $r\in S$ has positive $\kappa_r$ and a designated first center $x_r\in J_I\cap N(r)$. The set $X_0$ of first centers has weight at most $2p^{-f}$. Each nonempty fiber $S_x=\{r\in S:x_r=x\}$ has $u(S_x)\ge p^g u_x$. Distinct fibers are mutually anticomplete.
+* A **single** flow $F$ from $S$ on actual edges into $Z_0\subseteq J_I\setminus X_0$ has row sums $\rho u_r$, column sums at most $u_z$, and $u_z\le u_{x_r}$ on every used edge $rz$. Use for $Z_0$ only positive columns.
+* Every $t\in X_0\cup Z_0$ satisfies $c_t\ge\sigma$, $i(t)=i$, $d_t<\tau$ and $N(t)\cap T_i=\varnothing$. Consequently the following union is one actual stable set:
+$$
+ X_0\cup Z_0\cup T_i,\qquad
+ u(X_0\cup Z_0\cup T_i)\ge u(X_0)+\rho\gamma/4+u(T_i).             \tag{6}
+$$
+  At each first center its own fiber sends at least $\rho p^g u_x$ and uses at least $\rho p^g$ distinct second centers. Shared recipients are charged by the joint column capacities.
+* Conditional on this record the actual planted donor has law $u_r/u(S)$. Take $x=x_q$ and the conditional row $F(q,z)/(\rho u_q)$. All projection inequalities (3) hold, with $1/\rho$ in place of 8.
+
+Thus the matched recipients on this **one** original saturated set have rank at least $\gamma/16$. This does not follow from the ranks of separate marginal packets.
+
+### Proof
+
+Fix the private data in addition to the good history $a,b,I$. Use the slots of §2. Allow single-edge outputs for any positive input edge to a center failing at least one of
+$$
+ c_t\ge\sigma,\qquad d_t<\tau,\qquad N(t)\cap T_{i(t)}=\varnothing .
+$$
+For all other outputs require exactly the joint records above. Charge their projected probabilities. For a joint record of unit mass, the entry at $x,z$ is at most $u_z/(\rho u(S))$ by the column bound, while its first-center mass at $x$ is $u(S_x)/u(S)$. Use $u(S_x)\ge p^g u_x$, the first-center slot and $u_z\le u_x$ to obtain the pair bound.
+
+Run the finite slot-filling procedure. For the final slack donors use the two maximum-price choices and the two bin indices of §3. Every available neighbor passes all three tests. If any one group has $m$-mass at least $p^{-D_1}$, the original floor gives a stable $A$ in that group with $u(A)\ge\gamma$.
+
+Take the whole matching in §3 and perform exactly its exclusions. Delete rows that lost more than a fraction $p^{-h_1}$. Their combined weight is at most
+$$
+ p^{h_1}\big(D+2u(A)/L\big)=o(u(A)),
+$$
+since $D=p^{-\nu}+2/L+4p^{-f}$ and $u(A)\ge\gamma$. Each remaining row can send at least $\rho u_r$ to its better color. Keep the color of larger total **assigned donor weight**. Its rows have weight at least $(1-o(1))u(A)/2$. Group them by exact first center in its one chosen bin. Discard all fibers of weight below $p^g u_x$, losing at most $2p^{g-f}=o(u(A))$ in total.
+
+The union of the remaining fibers is a stable subset $S$ of the original $A$ of weight at least $\gamma/4$. Retain the matching on these rows and their chosen color and reduce each row to exactly $\rho u_r$. All columns are outside both bins and available for their own rows. There is no collision charge across different first centers since their flows are restrictions of **one** Hall matching. The resulting joint output has all slots slack, a contradiction. Each group therefore has mass below $p^{-D_1}$, giving total residual input $O(p^{B+2f-D_1})$. No summation over price levels occurs.
+
+At fixed private data the averaged first-center density of the single-edge outputs is at most $Lp^B[c_x]$ against $m_x$. Low common tariff thus costs at most $Lp^B\sigma$. Large smaller-private tariff costs at most $Lp^Bj/\tau^2$ after averaging the private data and the markers, as in §4. On the remaining rows the probability under the **input** private kernels of any contact with the indicated $T_i$ is at most $A_0d_x<A_0\tau$ by summing their individual inclusion bounds. The projected envelope is uniform in these data. Integrate it before dropping the contact indicator, at cost at most $2Lp^BA_0\tau$ even if both colors are counted separately. This proves (5). It does not assume independence of the selected first center from the private sets after optimization.
+
+### Numerical scope and audit
+
+Let $M_{\rm joint}$ be the maximum total mass of joint records alone, subject to the given input marginals, slots and requirements above. Rearranging (5) gives
+$$
+ j\ge \frac{\tau^2}{Lp^B}
+ \left(1-M_{\rm joint}-\Delta-\epsilon_0-O(p^{B+2f-D_1})
+                 -Lp^B(\sigma+2A_0\tau)\right).                     \tag{7}
+$$
+All parameters can be chosen at fixed powers so the explicit losses tend to zero. On superpolynomial failure, (5) forces such records on mass $1-o(1)$ with **absolute** old rank on both the common sources and their matched recipients. The conditional ranks of §5 may also be attached through an individual actual edge, without identifying that separate large set with $S_x$.
+
+There is still no proved upper bound separating $M_{\rm joint}$ from one. The term $\rho\gamma/4$ in (6) need not approach one, the rank of $T_i$ can be very small, and $S$ itself cannot be added to (6) since its members have actual edges to both sets of centers. Thus even the simultaneous rank estimate has not produced a violation of the original LOG comparison or a positive private word on the same center.
