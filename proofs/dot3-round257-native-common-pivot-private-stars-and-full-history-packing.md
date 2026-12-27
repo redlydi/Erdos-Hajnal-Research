@@ -30,7 +30,7 @@ all 2h+1 distinct, z,x_i in X, q_i in named bank; actual bits zq_i+, x_i q_i+, x
 
 Thus the last bound implies R250c.1 with coefficient K^-1 and exponent d_i=1 on EACH private role on one and the same law. It is not inferred from its projection bounds. All finite coefficients are in old weights and old physical labels, including arbitrary ancient ages.
 
-For h=2 this pays a literal alternating cross P5 with six actual cross bits (four red, two blue) plus all free internal pairs, and by projection the three-red-one-blue cross rectangle (4 labels, ALL nonempty AP faces, both original internal bits free). General h supplies 1^h and every unit word at once. Append a fresh ordinary label missing all currently named labels (possible with conditional old mass >=1-(2h+1)(1/p+M)) to also realize 0^h, paying the new constraints by a constant overall scale. The positive words of intermediate weight >=2 and <h, and the original external apex, are not supplied.
+For h=2 this pays a literal alternating cross P5 with six actual cross bits (four red, two blue) plus all free internal pairs, and by projection the three-red-one-blue cross rectangle (4 labels, ALL nonempty AP faces, both original internal bits free). General h supplies 1^h and every unit word at once. Append a fresh ordinary label missing all currently named labels (possible in V with available old mass >=1-(2h+1)(1/p+M), or in X with available mass >=m(X)-(2h+1)(1/p+M)) to also realize 0^h, paying the new constraints by a constant overall scale. The positive words of intermediate weight >=2 and <h, and the original external apex, are not supplied.
 
 ## 2. Capacity LP and actual mask pruning
 
@@ -51,7 +51,7 @@ Define the real expanded source mask
     T_q=S_q union {x in X0: cross pair xq marked AND u_x<=u_q}.
     m(T_q)<=s_q+epsilon u_q <=2s_q <=2/p.                  (257.4)
 
-This includes red and blue marked states; use it ONLY to remove actual source labels when making a comparison. For any donor r and any other donor q, the native d_q cost of marked cross qr's source endpoints outside T_r is <=epsilon: a marked xr outside T_r has u_x>u_r, so 1/max(u_x,u_q)<=1/u_x=1/max(u_x,u_r). This age-independent enlarged-mask step is essential. For an x outside T_r whose xr pair is unmarked, the actual sign xr is BLUE (otherwise x in S_r). Same-shore marked pairs at each surviving source x have d_q cost <=epsilon for ANY q since 1/max(u_x',u_q)<=1/min(u_x',u_x).
+This includes red and blue marked states; use it ONLY to remove actual source labels when making a comparison. For any donor r and any other donor q, the native d_q cost of source endpoints of marked cross pairs with r outside T_r is <=epsilon: a marked xr outside T_r has u_x>u_r, so 1/max(u_x,u_q)<=1/u_x=1/max(u_x,u_r). This age-independent enlarged-mask step is essential. For an x outside T_r whose xr pair is unmarked, the actual sign xr is BLUE (otherwise x in S_r). Same-shore marked pairs at each surviving source x have d_q cost <=epsilon for ANY q since 1/max(u_x',u_q)<=1/min(u_x',u_x).
 
 ## 3. Shared physical tester on named donor banks
 
