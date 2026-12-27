@@ -1,0 +1,3 @@
+# R137 direct proof handoff
+
+PARTIAL. All six actual agents pursued full proof without a separate audit lane. Two direct-score checkpoints: CP01 5af2387a351f58f05b6143b0e1252c3da0b414ff collective one-choice clique price and unbiased representative radius; CP02 exact activation entropy cancellation, literal variable-eps near twins, ancient genuine exterior shield and precise remaining step. No full proof. Next round attack actual same-history all-age shield-to-paid-private-spoke or actual exterior mismatch bound on original matched centers; do not reiterate conditional exact-column or unproved age amplifier. User wants full closure only, no dedicated audits. Keep branch-only and 30-minute automation.
