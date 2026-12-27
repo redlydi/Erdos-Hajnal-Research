@@ -1,0 +1,30 @@
+# R151 CP01 — cold-cut edit masks are eraseable at compensated cost; original-prior gain stability automatic
+
+**PROVED obstruction to a method, not EH counterexample.** Parent 06f0c6fd6c49122a2a8f9184fc23aa3d78eee218. Foreign/stationary lanes, root extension. Dot3 R297 CP01 e71dbbdc772a9db5fdd05f79a8f2fd1392265461 (actual full proof read), Dot2 525a3c4e28bb4f3ab82fbf4f625e2a852a7f54ee, Astra63 SO 74ba00d65f28580781cb6f44b5d39b88fbf8c099 NRW 8aee4b3454f5ea0ae5fc99d4a0eb642fa50858fa, Astra main 5fc24a5cfca968db4c0cf05554d88ad79b26578a; other Astra heads unchanged; Grok 02608ab3b22116892de8d1c510f055d47477b3f9. Six real full-proof directions.
+
+## 1. Opposite witness stability at m is automatic with rare physical masks
+
+In R297 CP01 edit actual desired-sign X–T edges, T subset Y. Old opposite SAT packets remain compatible after deleting ALL T, with exact weighted incidence m 1_(V\T). Thus d_T=dist_1(m,P_T)<=m(T), so E d_T²<=E m(T)<=L M^(1-Bs)=p^-omega when physical mask inclusion q_y<=L m_y^(1-Bs). This does not require full original score, H-free allowedness of edited graph, or even coldness. Any opposite feasible price b on edited graph (unbounded ratios allowed), restrict original opposite SATs outside T: Σ_{i outside T}m_i b_i/z_i<=1. Jensen then
+ g_T=Σ m_i ln(b_i/z_i) <= (1−m(T))ln[1/(1−m(T))]+Σ_{y in T} m_y ln(1/z_y).
+Old singleton floor implies ln1/z_y<=ln1/K+s ln1/m_y; absorb the log by fixed old atom inverse, E g_T=p^-omega. Thus full-m bounded price stability under rare vertex masks cannot be used to force POLYNOMIAL opposite gain, even if ratio bound removed.
+
+More generally for any randomized actual edge mask E⊂legal X×Y, weighted vertex cover of ALL edited pairs with c_i=m_i(1+ln1/z_i)<=poly m_i^(1-s) gives pointwise g_E<=c(D_min), d_E<=m(D_min). Weighted bipartite vertex cover dual is actual legal edge packing with source/target unary <=c_i and per-pair averaged cap <=min(c_x,c_y) Pr(xy edited). If latter is full fixed AP after raising exponent for age logs, coldness forces E c(D_min)=p^-omega. Covers arbitrary edge masks touching both banks broadly, not just rare subsets T. There is no gain in repeating full-m mask stability under these conditions.
+
+## 2. Stronger actual COMPENSATED all-edited-edge cover
+
+In R296f–h type compensated experiment, original actual X,Y disjoint, T subset Y retained with probabilities q_y<=L m_y^(1-Bs). Edit arbitrary subset of legal X–T edges, possibly adaptively. Actual prior d_i nonnegative on actual support U_T, W=sum d_i<=W_max fixed constant, outside T d_x<=poly m_x, inside T d_y<=poly m_y/q_y, both before averaging. If needed restrict to actual proper support or compare η on full-order trial. Let c_i(T) be any nonnegative vertex deletion cost with
+ c_x<=poly m_x^(1-Ds), c_y<=poly m_y^(1-Ds)/q_y on X and T respectively.
+Take minimum weighted vertex cover C_T of the bipartite graph of ALL EDITED edges (not just actual H witnesses). Exact finite weighted cover dual packs true edited X–T edges with mass c(C_T), unary costs as above. Averaged source/target unary <=poly m_i^(1-Ds), and pair <=poly m_x^(1-Ds) q_y <=poly (m_x m_y)^(1-(B+D)s). Thus AP coldness gives
+ **E c(C_T)=p^-omega**, with arbitrary fixed polynomial precision by choosing AP cap exponent sufficiently large. On U_T\C_T the edited graph is IDENTICALLY the original actual induced graph. All trial prices feasible there by restriction. No hereditary forbidden-witness proof needed for this particular comparison, because all edits have been erased at tiny compensated deletion cost.
+
+## 3. Exact score-loss bound for actual cover removal, including old age
+
+Take any genuine feasible price pair a,b on edited support U_T, prior d/W. Use unnormalized radius upper cap h>= actual min-sign regularized unnormalized radius and h>=1/p (the exact R296h ledger uses this cap). Also cap h<=max(W,1/p) if feasible; if W>2, choose fixed W_max bound. Define unnormalized trial score LOWER bound
+ L_T=Σ d_i[s ln(1/d_i)+ln(a_i b_i)]+(s+ξ) W ln W−ξ W ln h.
+Original actual induced graph on U_T\C_T has conditional normalized radius <=h/W' (both sign rows can only shrink under vertex deletion). If W'=0 its unnormalized score is zero. Since singleton feasibility gives a_i,b_i<=1, removal of each positive term in first sum costs at most s d_i ln_+(1/d_i). For W,W'<=W_max, decreasing W loses at most O(W_max+1) times deleted mass in W ln W (for W<=1/e it actually improves). Radius term removal cost <=ξ ln p times deleted mass, as h>=1/p. Therefore unnormalized original-support trial score >=L_T−Σ_{i∈C_T}[s d_i ln_+(1/d_i)+C(p)d_i], C(p) fixed-poly including normalization, ξ ln p, η if comparing full vs proper.
+
+These deletion costs satisfy the hypothesis of §2: for d_i>=m_i, s ln_+(1/d_i)<=s ln1/m_i absorbed by one fixed inverse power; for d_i<m_i, d_i ln(m_i/d_i)<=m_i/e. Thus actual eraseable cover pays them under q as above. This applies to the actual compensated stationary mask score ledger of R296h (which includes capped h_T). If desired actual radius gain below 1/p is essential, need additionally pay ξ d_i ln1/d_i (since radius≥each deleted atom), check the extra coefficient ξ/s under actual parameter regime; no such gain assumed here.
+
+Consequently any polynomial strictly positive original-score ledger on this class of AP-paid rare edits could be reproduced, up to superpoly loss, on an ORIGINAL induced support without any altered adjacency. Its true allowedness would be automatic. This is NOT a proof of score gain; rather the hard forcing issue is already present in reference compression / feasible price trials after tiny deletion. Repeated mask schemes expecting a polynomial net gain merely by freeing rare AP-cold conflicts, without new reference/price mechanism, cannot solve the barrier. No invalid inference that all conceivable edits are safely eraseable; exact caps on deletion cost and inclusion essential.
+
+**Remaining:** force a genuine full original score violation at a compensated nontrivial reference, or use a different physical route. Full pinned SO/NRW/EH OPEN.
