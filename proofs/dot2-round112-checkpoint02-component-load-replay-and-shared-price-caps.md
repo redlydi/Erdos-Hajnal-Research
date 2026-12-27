@@ -1,0 +1,38 @@
+# R112 CP02 — actual component load replay at arbitrary age
+
+**PROVED, PARTIAL.** Parent cd3d56c20b7d2563e76ff4767cc28fb319f26d4a. Original R35 LOG only. Inputs R111 CP08, actual R277a at 3665130c111ae2cd63a4e998b8909043ef8cabbb; audit and entropy lanes. The premise here is **total absence** of the selected signed mixed rectangle on the actual banks, not absence at just the chosen root.
+
+## 1. Literal components, weighted Kraft bounds
+
+Fix disjoint physical Q,X and requested within-shore signs sigma,tau. On actual red pairs (q,x), allow rook moves (q,x)->(q',x) if qq' has sign sigma, and (q,x)->(q,x') if xx' has sign tau. Assume no actual 3+/1− cross square with those internal signs. Adjacent turns commute: the three existing red entries force the fourth to be red, or the prohibited square exists. Reorder any finite path to put q moves before x moves or conversely. Each connected component is thus a true Cartesian rectangle A_c×B_c, with one unique c for each red pair. For example starting at (q0,x0), a path to any q in A_c can be reordered to move q at x0; a path to x in B_c can similarly move x at q0. Commuting the two resulting paths proves (q,x) belongs to same component. For fixed q, distinct incident components have disjoint B_c with every cross-pair opposite tau; analog for fixed x and A_c. By the actual compatible rank union and (3),
+    Σ_{c:q∈A_c} m(B_c)^s ≤ K^-1,
+    Σ_{c:x∈B_c} m(A_c)^s ≤ K^-1.
+If X nearwhole, tau blue, and sigma blue, each A_c has equal trace on X\N[x] for any x∈B_c, by commuting along a sigma-path at x (all anchors bad). Its stable rank is <=b from CP01, so the second sum strengthens to b/K by actual clique union. No claim that all A_c or all B_c are globally disjoint.
+
+For any probability root P on red pairs let C be its unique component and a_c=m(A_c), b_c=m(B_c). Conditional log-sum against the Kraft weights gives
+ H(C|q) <= ln(1/K)+s E ln(1/b_C), and symmetrically H(C|x) <= ln(1/K)+s E ln(1/a_C).
+When both marginals <=L_Q m,L_X m, a_c>=P(C=c)/L_Q and b_c>=P(C=c)/L_X. The identity I(q;x)=H(C)-H(C|q)-H(C|x)+I(q;x|C) holds since C is a function of (q,x), hence
+ I(q;x) >= (1−2s)H(C)−s ln(L_Q L_X)−2 ln(1/K).
+These are actual common-tag entropy constraints. No polynomial upper bound on H(C) is implied.
+
+## 2. Dyadic load/old-price replay preserving the actual input root
+
+Let F(q,x) be any subprobability on true red pairs with F_Q<=sigma_0, F_X<=tau_0, and
+ F(q,x) <= D sigma_0(q) tau_0(x)/max(u_q,u_x),
+where both reference measures are subprobabilities and <=L m, D,L fixed polynomial. Fix a component c. Define r_c(q)=F(q,B_c)/sigma_0(q), z_c(x)=F(A_c,x)/tau_0(x) at positive denominators; these are <=1. On A_c bin by both old price u_q∈[w,2w) (dyadic w) and load r_c(q) in a dyadic interval; on B_c use u_x∈[v,2v) and z_c. Only positive loads matter. Denote physical bins A_ci,B_cj. For original input edge in (c,i,j) keep q and x, and resample q' from λ_ci=F_Qc|A_ci normalized and independently x' from κ_cj=F_Xc|B_cj normalized, where F_Qc(q)=F(q,B_c), etc. All four crosses are red in literal A_c×B_c. Conditional resampling may use independent draws because the whole physical Cartesian component has been proved; no independence of original roots assumed.
+
+We may discard p^-A of original mass for any fixed A to make σ_0(A_ci)>=w^B, τ_0(B_cj)>=v^B with B sufficiently large fixed (depending on A,D,L, not ages). First drop load r_c(q)<w^B. By F cap and Kraft,
+ Σ_{c:q∈A_c} r_c(q)^s <= (DL/u_q)^s/K,
+so discarded mass <=K^-1(DL)^s (2/p+2M)^(B(1-s)-s); same on x. For each price grade w, at most O(B log(1/w)+1) positive retained load grades. At a fixed x and a fixed (w,load) grade, sum over c incident to x has Σ σ_0(A_ci)^s<=L^s/K. Thus mass into bins with σ_0(A_ci)<w^B is at most
+ D τ_0(x) w^-1 (L^s/K) w^(B(1-s)).
+Sum over x and all dyadic w<=1/p+M, multiplying by O(B log(1/w)+1). Geometric summation bounds loss by p^-A for large fixed B, mirror on other shore. Trimming here is a restriction of the original root F, not a renormalization. All references λ,κ remain defined using the original untrimmed F. For retained grade, λ_ci(q')<=2σ_0(q')/σ_0(A_ci)<=2L (2/K)^B m_q'^(1-Bs), by u_q'>=K m_q'^s, w>=u_q'/2. Mirror on x'. This yields true per-new-label conditional AP cap, valid at arbitrarily ancient ages. A fixed number of independent extra slots may be added with product of these conditional bounds. Collisions with finitely many old or newly sampled labels cost p^-omega.
+
+All cross pair projections retain polynomial old-native tariffs. For instance F(q,B_cj)≤D σ_0(q)τ_0(B_cj)/max(w,v), and κ_cj(x')≤2τ_0(x')/τ_0(B_cj); product ≤4D σ_0(q)τ_0(x')/max(u_q,u_x'). For q',x' both new, total F(A_ci,B_cj)≤D σ_0(A_ci)τ_0(B_cj)/max(w,v), hence ≤8D σ_0(q')τ_0(x')/max(u_q',u_x'). A resulting cross pair determines unique component and its own grades, so no sum over duplicate histories/overlapping bins in this computation. Root pair retains its original sublaw. If F is specified conditional on measured external history h with true bank and reference measures, do the entire construction at that h against its actual history factor; if only aggregate caps are known and h-dependent guards are imposed, do NOT use this conditional extension without measuring the conditional references.
+
+## 3. Certified interiors with retained root slots
+
+For fixed omission-certified induced types F_Q,F_X on the two shores, suppose the usual weighted omission norm Σ(uv)^k<=C holds for each respective F-free stock in the stabilized hereditary class. Under the bin AP reference above every F-free bin subset has λ-mass p^-omega, since uv>=K m^s and max atom M<=p^{-(1-o(1))/s}. Use real greedy rooted packing of copies with root cap λ and each foreign-slot cap L'λ (L'=p^e): repeatedly put actual F-tuples into unfilled root/foreign slots with maximal common slack. At termination labels filled in any foreign slot cost at most (|F|-1)/L' in λ; if a root remains slack outside these labels, there can be no actual F copy all of whose vertices belong to the remaining root set, because assigning any vertex to the designated root position is not required: the copy's actual designated role, whichever it is, belongs to that set. Thus remaining root set is F-free; root loss <=(|F|-1)/L'+p^-omega. Apply independently on both sides. Draw actual tuple from this subkernel given original root q (resp. x). Global root loss summed over all bins is bounded using F_Qc|A_ci and F_Xc|B_cj; no assumption on conditional root distribution given the opposite bin. As λ_ci is between (1/2)σ_0|A_ci and 2σ_0|A_ci after normalization, each replacement kernel K_Q satisfies Σ_{q∈A_ci}σ_0(q)K_Q(q,q')<=4L' σ_0(q'), similarly K_X. Rooted motif selection on each side therefore preserves every old/new cross native cap via the F cap and true product of the two constructed conditional kernels; both-new loss factor at most 32(L')²D. The within-shore tuple has correct certified induced signs. Its foreign slot marginals under λ are paid; a full within-shore product-face or conditional AP claim for this greedy motif law has NOT been proved.
+
+## 4. Boundary
+
+This is simultaneous two-ended exact component replay, including the same original q,x, and true arbitrary certified interiors on both sides. It does NOT supply any missing negative cross edge. A complete red join of two actual blocks with fixed external marker bits is a substitution, so a prime forbidden graph spanning them with more than one vertex in a block is not forced (R277a). Need prove that the *all-options* bad component decomposition has incompatible original-score price, or use genuine transitions across distinct overlapping components while retaining mixed chords. No general EH claim.
