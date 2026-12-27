@@ -1,0 +1,25 @@
+# R280e — uniform factor partition test for arbitrary skeleton; one-lap cycle replay
+
+**PROVED conditional completion criterion**, independent Astra 6.2 MAX worker r277_cold_partition and coordinator. Extends R280c tree input to arbitrary cyclic factors when the actual return and deletion-normalizer ratios are measured. Original weights/prices, actual signs. No assertion that pair marginals force return.
+
+## 1. Factor partition criterion, any finite fixed signed graph
+
+For each actual external h with probability τ(h), fixed k role stocks and normalized actual AP priors μ_i^h≤L m^(1−Cs), choose an arbitrary finite fixed graph E of required pair factors (can be all pairs; each prescribed sign). On each edge ij a real nonnegative factor g_ij(h,x_i,x_j) supported only on actual required sign, satisfying
+ g_ij≤L/max(w^{ij}_{x_i}, w^{ij}_{x_j})
+with old appropriate native price u or v; in particular this is true for pair-law density P_ij/(μ_i μ_j) against its true refs if that native cap holds. Define actual unnormalized Gibbs-factor record mass
+   Λ_h(vec x)=∏_i μ_i(x_i) ∏_{ij∈E}g_ij(h,x_i,x_j),
+   Z_h(S)=Σ_{vec x_S} ∏_{i∈S}μ_i(x_i) ∏_{ij∈E[S]}g_ij,
+Z_h(∅)=1. Let Z=∫τ Z_h(full)>0 finite. Normalize whole actual law by Z. Assumptions of the test: on a retained set of external histories h, Z_h(full)>0 and EVERY proper-subgraph ratio
+   Z_h(S)/Z_h(full) ≤p^D
+for fixed D, including empty S; weight of retained histories measured under normalized actual factor law (can treat one h). This hypothesis can be replaced by corresponding integrated reference domination / moment, but no automatic assertion. Reweight τ to the true normalized h marginal τ*(h)=τ(h)Z_h(full)/Z.
+
+Then every nonempty role face of normalized law satisfies AP relative τ* at fixed polynomial and original atom exponents. Indeed when retaining a subset A, charge every factor incident to A to one actual retained endpoint (w≥K m^s; fixed graph degree and L), sum omitted coordinates using their TRUE partition function Z_h(A^c). The result is ≤τ* times fixed polynomial ×∏_{retained}m_x^(1-C' s) by the ratio bound. No summing unnormalized single-atom upper powers. For each original role i define its actual local normalizer
+ Z_i(h,x_{-i})=Σ_z μ_i(z)∏_{j:ij∈E}g_ij(z,x_j).
+Its rest marginal conditional h = [∏_{j≠i}μ_j ∏_{edges nonincident}g] Z_i/Z_h(full). Thus the mass of low Z_i<ε per h ≤ε Z_h(full\{i})/Z_h(full)≤ε p^D. On survivors actual role posterior relative ORIGINAL rest law is bounded by L^deg μ_i(x_i)∏max(w_i,w_j)^-1 /ε ≤poly m_xi^(1−(C+deg)s). Trim all k events; choose ε deep. This gives EXACT (280.5) on original projected rest references, and all old faces AP, so R280c full signed skeleton typed substitution applies. Any extra actual signed edges / physical distinctness imposed by filtering require measured polynomial positive retained mass; no assumption. This treats arbitrary finite graphs IF ratios and seed measured. It does NOT prove lower Z, dominance of proper-subgraph partition functions, or availability of all actual pair kernels on original fixed role banks.
+
+## 2. Important cycle specialization: arbitrary sign sequence, even ONE blue or all red, if actual one-lap return mass measured
+
+For a fixed physical cycle, exact common normalized unaries μ_i and real native signed pair laws P_ij with these refs. g=P_ij/(μ_i μ_j), original source/target banks fixed. Each proper induced subgraph of the cycle is a forest. Its true partition function equals 1 by integrating branches, because exact common marginals make every edge kernel a probability conditionally on either endpoint. Thus if genuine actual one-lap cycle product mass Z_full≥p^-D, then §1 ratio condition automatic. Full conditional AP and arbitrary fixed certified motif thickening follow for ANY cycle sign sequence, including all-red even return from R276d when actual trace return and distinctness paid, or one-blue closure IF its actual one-lap mass verified. No fake path endpoint identified as direct edge. If exact common unaries measured on a trimmed support only, use those actual refs; low-density original refs can be trimmed and products carefully rechecked as in R280c. Distinct slots may repeat actual physical bank; original collisions must be removed at measured total loss prior to replay. All induced chords beyond cycle require actual verification. This supplements R280c median ≥2-blue construction, where actual seed law was obtained by independent red path components rather than product cycle.
+
+## 3. Exact gap and possible next test
+A native two-sign marginal law alone need not give positive Z_full for a specified cycle (token parity); even if pair flows nonzero, true product could have zero mass. For general H, proper subgraph Z ratios can blow up in extreme ancient regimes. We need an original full-score/fixed-H argument excluding these actual factor deficits, or a valid replacement seed. The proof reduces AFTER paid seed to conditional AP with true partition function inequalities, does not claim existence of seed. Independent worker audited R280c/d and derived cycle specialization. No overall EH closure. No Lean.
