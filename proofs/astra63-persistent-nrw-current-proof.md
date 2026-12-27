@@ -97,3 +97,56 @@ For clarity, take any split of either marginal support into halves of masses $1/
 ## 4. Gap
 
 For a paid internal move on either shore keep the exact other endpoint by disintegration of $Q$. The new cross projection has a full AP cap by the conditional bound just proved, after deleting the bad partner labels as well. If the requested sign has positive fixed mass there, (2) fails. Otherwise almost every such move has the opposite sign. The implications (7)–(12) hold on separate bank graphs, so they do not imply (12) on their union. In particular (8) does not bound the cost of switching banks. The next step is a joint physical comparison on the cut, or a contradiction to (2) from the dependence of the two rank systems on the same records.
+
+## 5. Exact joint packet feasibility with both power balls and every exterior set
+
+Here is a consequence of failure on the *whole physical relation*. It strengthens separate high normalized ranks to an exact simultaneous feasibility assertion. In particular there is no rank error term on rare exterior profiles.
+
+Write $w$ for the price consumed by the requested sign ($u$ for red conflicts, $v$ for blue), and $c_i$ for the corresponding optimizing price from (5). A compatible set contains no conflict of this sign. In a retained cell there exist sets $S_X,S_Y$ inside the actual positive marginal supports and exponents $r\to\infty$ such that
+\[
+ Q\{(x,y)\notin S_X\times S_Y\}=g^{\omega(1)}\quad\text{or smaller}.
+\]
+For every pair of nonnegative functions $b_i$ supported in $S_i$ with $\|b_i\|_{L^{r'}(\rho_i)}\le1$, $r'=r/(r-1)$, **one real compatible set law** on the union has inclusions
+\[
+ \Pr(z\in I)=\rho_i(z)b_i(z)/c_i(z),\qquad z\in S_i.                  \tag{13}
+\]
+In fact any two individual laws on these sets with these inclusions can be coupled, preserving each entire law, with no cross conflict. Neither a restriction on the number of atoms in a packet nor any factor depending on the smallest old price is needed in (13).
+
+Consequently for any actual compatible exterior $O$ disjoint from $S_X\cup S_Y$, let $T_i(O)$ consist of labels in $S_i$ compatible with every member of $O$. For every nonnegative price $w'$ feasible in this sign on the induced union with $O$,
+\[
+ w'(O)+
+ \left\|{\bf1}_{T_X(O)}\,w'/c_X\right\|_{L^r(\rho_X)}
+ +\left\|{\bf1}_{T_Y(O)}\,w'/c_Y\right\|_{L^r(\rho_Y)}
+ \le1.                                                             \tag{14}
+\]
+In particular this holds simultaneously for the actual original price $w$ and all $O$, with norms measured against the unrenormalized $\rho_i$. The two norms can choose different amplifying subsets.
+
+**Proof.** Fix first any integer $r\ge2$ and take $n$ sufficiently late that $r\le1/t_0$. For any feasible price $f$ in the given rank on bank $i$, (8) gives $\|f/c_i\|_{L^r(\rho_i)}\le1$. Zero entries follow by mixing with $c_i$ and taking the limit. Hölder gives $\sum f_z \rho_i(z)b_i(z)/c_i(z)\le1$. This proves that the indicated vector is in the convex hull of indicators of compatible sets. Indeed that hull is downward closed, so a separating linear functional could be taken nonnegative and scaled by its positive maximum over actual compatible sets, contradicting this inequality. No independence of labels within a packet is used.
+
+For the simultaneous part start with $S_i^0$ the good labels in §3 at $\alpha=1$. There
+\[
+ \rho_i(z)\le 2p^C m_z^{1-(B+3)s},\qquad
+ c_i(z)\ge K m_z^{2s},
+\]
+using $m_z^s\le g$. For $z$ on axis $i$ and opposite axis $j$, let
+\[
+ d_i(z)=\sum_{z'\in S_j^0:\,zz'\ \mathrm{conflict}}\rho_j(z')c_j(z')^{-r}.
+\]
+For every fixed integer $N>0$,
+\[
+ \sum_{z\in S_i^0} \rho_i(z)c_i(z)^{-r}d_i(z)
+ \le 4p^{2C}K^{-2r} g^N
+       \sum_{\mathrm{legal\ surviving}\ xy}(m_xm_y)^{1-(B+3+2r+N)s}.
+ \tag{15}
+\]
+Indeed the extra factor $(m_xm_y)^{Ns}$ is at most $g^N$ on the tested labels, even if the two tested labels do not come from one original record. The legality here is exactly the required bit across the two fixed physical banks. By (2) the right side is $o(g^N)$ for every fixed $r,N$, uniformly in the chosen cell. Remove from each $S_i^0$ the labels with $d_i(z)>(c_i(z)/4)^r$. This deletes at most $4^r$ times (15) in marginal probability. We can choose one sequence $r\to\infty$ sufficiently slowly for both losses to be $o(g^N)$ for every fixed $N$, by imposing the bounds for the first finitely many $N$ at each stage. The previous good-label deletions have the same tail property.
+
+Take any two individual laws from the claim. For any **fixed** compatible packet $I_i$ in $S_i$, the opposite packet conflicts with it with probability at most
+\[
+ \sum_{z\in I_i}\sum_{z'\sim z}\rho_j(z') b_j(z')/c_j(z')
+ \le\sum_{z\in I_i}d_i(z)^{1/r}
+ \le\tfrac14\sum_{z\in I_i}c_i(z)\le\tfrac14.
+\]
+Only actual conflicts are summed. The symmetric bound holds for every fixed opposite packet. In the bipartite graph of compatible packet pairs, any nonempty family on one side with probability at most $3/4$ has neighbors of probability at least $3/4$. A family of probability greater than $3/4$ reaches every positive-probability packet on the other side. These are all weighted Hall inequalities. Couple with both exact packet marginals and take the union. This proves (13). Finally choose the norming nonnegative $b_i$ separately for each restricted function in (14) (zero for a zero norm). Both packets then lie in $T_i(O)$ almost surely. Adjoin the same $O$ to the union and average its price. This proves (14). $\square$
+
+The exact coupling is on **compatible sets**. Its purpose is to test how original price and exterior slack can pay for a failed cut. It does not give a requested conflict. For $O=\varnothing$, (14) forces a loss on at least one shore relative to its optimizing price. The next issue is whether the entire family (14) can coexist with the original optimum when the exterior distinguishes the two shores.
