@@ -1,0 +1,35 @@
+# R298 CP03 — Exact two-core P4 witness matching for single critical cograph-price flip
+
+**PROVED alternative cograph owner structural lemma; not same-bank width.** Parent 96052a26ea639ce9f3b9b6d495758e845ece44a6. In old stable/clique rank R216 single-edge overrank core can have unbounded arity. In the new cograph-price owner there is an exact weighted matching of literal two-label P4 certificates for every such excess, independent of graph size. This does not turn a P4 in G into the arbitrary forbidden H.
+
+## 1. Elementary P4 characterization, for use of edit covers
+
+Recursive cographs (union/join) are induced-P4-free: an induced P4 and its complement are connected, so cannot straddle a nontrivial union/join. Conversely any connected P4-free graph on at least two labels has disconnected complement. Fix v. Every vertex at distance at least three would yield induced P4 along shortest path. Let B=N(v), A=other nonneighbors. If A empty, v universal. Each connected component A_i of G[A] has nonempty neighbor set B_i in B by connectedness. Every b in B is complete or anticomplete to each A_i, since a boundary adjacent a / nonadjacent a' along a path would give v-b-a-a' induced P4. Every b in B_i is adjacent to every b' in B\B_i, else a-b-v-b' is induced P4 for a in A_i. The B_i are nested: if incomparable choose b in B_i\B_j, b' in B_j\B_i, adjacent by the previous fact, and a,a' in distinct A components; a-b-b'-a' induced P4. Their minimal nonempty B_* is complete to all A_i (nested), to B\B_* (previous fact) and v. True join between B_* and remaining nonempty graph. Induct on size with disconnected graph case (union), proving characterization.
+
+## 2. Cograph-rank critical single-edge comparison
+
+Use global cograph owner CP01 with sparse red edge count minimum among maxima. For any actual old red pair xy, either deleting xy creates a forbidden witness of chosen hereditary class, or there is an actual cograph C in edited graph G-xy with old q(C)=1+gamma>1. (If allowed and old q feasible, old prior and price do not decrease score; tie-break contradiction.) Every overrank C contains x,y, and removal of either leaves actual old cograph, so gamma<=min(q_x,q_y). The same certificate lemma below holds for either sign of flip whenever old q feasibility is violated, irrespective of how a blue addition is forced; no extra tie-break for additions assumed.
+
+Fix such a literal C. Let G0=G[C]-xy be edited cograph, G1=G[C] old. Every old induced P4 on C contains x,y (only changed sign). Form graph J over the actual C\{x,y}, with edge zt iff the *actual* {x,y,z,t} induces P4 in G1. We claim J bipartite, with explicit cotree bipartition.
+
+Use a true recursive cotree of G0 (exists by cograph definition). LCA of x,y is union node since xy absent in G0. Let A,B be its distinct child pieces containing x,y. All other children at that node are anticomplete to A union B; every label outside that node has a uniform sign to the ENTIRE node. No induced P4 containing OLD edge xy can contain a label outside the node: a label complete to node gives triangle with x,y; an anticomplete label cannot attach via x or y, nor via another label inside the node; if both candidate exterior labels anticomplete to node, graph disconnected, if either complete, triangle. No other child of the LCA can be used either (disconnected from A union B in G1). Thus all actual core labels lie in A union B, whose only cross edge in G1 is xy.
+
+Write A1=N_{G0}(x) in A, A0=A\({x} union A1); B1,B0 analog. An induced P4 with xy middle selects one a in A1 and one b in B1, and all such pairs work. If xy endpoint of the path, the remaining two vertices lie in the same child as the NONterminal endpoint of xy: e.g. y-x-z-t where z in A1,t in A0 and zt an actual edge. Mirror for B. These are all possibilities. Therefore the core graph J has only
+  complete A1--B1,
+  actual red edges A1--A0,
+  actual red edges B1--B0,
+and bipartition (A1 union B0) versus (B1 union A0) (exterior isolated vertices irrelevant). For old blue pair flipped to red, complement whole C, use P4 self-complementarity and same proof; core vertex sets are actual, not abstract colors.
+
+Any vertex cover Z of J removes all old P4s from C since every one uses xy and a pair in J. Hence old G[C\Z] is ACTUAL cograph by section 1. Original q feasibility yields q(Z)>=gamma. Weighted BIPARTITE cover/matching equality now gives
+  **a fractional matching on literal two-core P4 certificates (z,t) of mass gamma, with endpoint incident load<=q_z, and each true P4 contains the given same xy.** (298.8)
+Thin to exact gamma. No factor 2 loss, no large unstructured stable core. This is true even if gamma extremely small; no polynomial lower bound on it asserted.
+
+## 3. Simultaneous multi-edit rank witnesses reduce to literal bounded cores
+
+For ANY edited edge mask, if actual edited induced cograph C has original price excess gamma>0, all ORIGINAL P4 witnesses in G[C] contain at least one changed pair (otherwise still P4 in edited graph). Their actual 4-uniform hypergraph on C has integral vertex-transversal q-cost>=gamma, because deletion of a transversal leaves original P4-free graph. Fractional cover rounded at threshold 1/4 gives factor 4; dual yields actual P4 packing mass>=gamma/4 under q incident caps. Select for each P4 one literal old changed pair plus its two other original labels. This gives bounded-arity physical receipt for the ORIGINAL rank-overweight event, not just H-forbidden events. It may be used alongside R296 linear repair bipartite pair extraction, which can be stronger for raw pair mass.
+
+When averaged using actual linear repair dual lambda_C (q capacities old, or use repaired a for nominal graph), each certificate's four-label marginal load is bounded by the chosen actual objective weight d_i, since q_i sum_{C:i}lambda_C<=d_i. Real changed-pair AP after rare masks holds exactly as CP02; full four-label AP is NOT inferred. The P4 certificate law has extra true original distinct core vertices with all six old P4 signs checked.
+
+## 4. Scope of the new certificate
+
+Every rank-blocking single edge on this alternate owner admits a genuine two-label P4 witness matching, with cotree-certified sides and original price. Unlike a forbidden H witness, P4 is NOT forbidden in general, so selecting such a two-core does not imply the required old sign on an arbitrary candidate pair with the same core words. The entire (possibly huge) overweight cograph matters for that inference; also gamma can be arbitrarily tiny. Thus one cannot apply Astra's fixed forbidden-core information bound to only these two labels without additional proof. What is removed is unbounded certificate ARITY for actual rank-paid defects; still need show a cheap genuine rank pay or forbidden H from these actual bounded witnesses. Separate cograph objective, no transfer of q to R35. NRW/EH OPEN.
