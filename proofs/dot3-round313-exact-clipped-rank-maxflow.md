@@ -11,7 +11,7 @@ For a bank T and nonnegative vector f on its actual labels define
     R_T=conv{ (c_x 1_{x in I})_{x in T}: I actual c-homogeneous in T }.
 Every r is a real expected old rank-charge vector of a distribution over actual homogeneous sets, each weight <=1. Given r attaining the maximum, retain each label x in a drawn actual I with probability min(r_x,f_x)/r_x (zero if r_x=0). This yields an ACTUAL homogeneous packet distribution with expected real old vertex charge w_x=min(r_x,f_x), hence w_x<=f_x and total expected weight C_T(f). Conversely any real homogeneous packet whose expected charge obeys f gives such a vector, so C_T is the exact capped maximum.
 
-There is also a finite exact physical LP/minimax formula
+The capped-packet LP and its physical discounted-rank dual originate in Astra Round 35 §3, formula (14) (there for a stable receiver test); the new steps below are the two-sided true mincut bound, entropy clipping and half-exponent native scaling. In this general notation the same finite exact physical LP/minimax formula is
     C_T(f)=min_{0<=g_x<=1} [ Rank_{c g}(T) + sum_x f_x(1-g_x) ].        (313.1)
 Indeed min(r_x,f_x)=min_{g_x in [0,1]}[g_x r_x+(1-g_x)f_x]; apply finite bilinear minimax on the convex compact packet polytope and cube. The resulting Rank_{c g}(T) is the true maximum original-discounted weight of an ACTUAL homogeneous set. No symbolic or idealized support introduced.
 
