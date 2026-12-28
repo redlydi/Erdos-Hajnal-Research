@@ -1,0 +1,66 @@
+# R315b — repetition-sensitive physical isolation and the lower-agreement obstruction
+
+**PROVEN.** A stronger same-owner structural reduction: the external random sample can be chosen with a simultaneous hereditary coordinate repetition bound. On a suitable true selected old grade, one can retain AP-large physical matched records with *all* foreign sparse edges of strictly smaller agreement and complete between the two corresponding real matched pairs. In the actual minimum-agreement stage this gives a genuine full-legal cold cut, conditional on that stage carrying polynomial mass. Also a rigorous sparse-clique merge reduction avoids repeated coordinate-color losses. The missing unrestricted minimum-stage/terminal same-key condition is not established.
+
+## 1. Simultaneous repetition bound on the same external sampled host
+
+Keep external source parameters d=200 a^8, m_ext=2^(40 a^92), n_ext=m_ext^a, ambient word stock V of size >=m_ext^(d−1). As in R308c choose one uniformly random n_ext-subset of V. For any actual subset U of k words define its coordinate repetition budget
+    R(U)=sum_j (k−#{x_j:x in U}).
+For a coordinate equality partition of the k labeled positions there are at most m_ext^(#classes) letter assignments; at most k^k partitions per coordinate. Hence for k specified sampled positions, the probability of R(U)>R0 is at most
+    2^k k^(d k) m_ext^(k−R0).
+Indeed the denominator for ordered distinct labels is (|V|)_k>=(|V|/2)^k, as n_ext<<|V|, and the coordinate assignment count is at most k^(dk) m_ext^(dk−R0); counting in the full ambient alphabet only enlarges the numerator. The union over <=n_ext^k ordered positions bounds the probability of a violation at size k by
+    2^k k^(d k) m_ext^((a+1)k−R0).
+Set R0=k(a+2+d log(k)/log(m_ext)). This bound is <=(2/m_ext)^k. Sum over all k>=2; with probability 1−o(1) EVERY actual subset of this sampled host satisfies
+    R(U)<= |U| [a+2+d log|U|/log(m_ext)].                   (315b.1)
+The k=1 statement is trivial. The same sample can simultaneously retain the earlier external clique bound and original sparse max-degree bound, since R308c verified both with probability 1−o(1). No independence between sample-success events is needed.
+
+For x∈U let J_x(U) be the actual coordinates of x which repeat a litteral value of another label in U. In one coordinate class of size l>=2, the number of such labels l<=2(l−1); hence
+    sum_{x∈U}|J_x(U)|<=2R(U).                               (315b.2)
+Thus a future isolate only needs to color these truly repeated coordinate-value tokens, not all d coordinates. This is a hereditary property of the sample, so it remains on the true actual selected R35 owner. The auxiliary sample alphabet m_ext is never identified with old atom mass or original p.
+
+## 2. AP-large actual stock in one descending matching stage, followed by one physical coloring
+
+Use an R308/R309 selected full R35 owner from this successful host with s between 14/a and 28/a, xi≈sqrt(s), actual log age max O(a^93), and log p>=c a^(1/4) as previously proved. Thus number of ordinary age grades is p^o(1). By the established weak-EH age bound R307e, original mass on ages below gamma_H/s² is p^−omega(1). Choose a genuine dyadic grade with upper original atom h and age A=log(1/h)>=gamma_H/(2s²), carrying polynomial original mass. The matching of R315 within that grade covers 1−p^−omega(1) of its mass (up to the global negligible unmatched mass). There is one descending stage k in {9,...,3a+9} carrying polynomial original mass of matched endpoints, since there are 3a+1 stages.
+
+At that stage select ONE actual matching record for each distinct exact agreement-value type (S,b). By R315 (315.2) any such remaining fiber has at most K^−1(h/2)^−s labels. Thus if L was the number of actual stage edges, the number L0 retained is at least L K(h/2)^s (a conservative count bound). For some fixed C,
+    L0 >= p^−C h^(−1+s)                                   (315b.3)
+absorbing K and factors of two into fixed powers of original p. The selected records remain disjoint, with original atom h/2<m_x<=h on each end.
+
+Let U be their true 2L0 endpoints, and use (315b.1)–(315b.2). Since |U|<=2/h, at least half the pairs have
+    |J_x(U)|+|J_y(U)| <= 8[a+2+d log(2/h)/log(m_ext)].
+The last bound is O_H(s A): indeed a=Theta(1/s), A>=gamma_H/(2s²), and d/log(m_ext)=O(a^−84)=o(s). Importantly this uses the actual endpoint support U and does not assume the selected owner p comparable to m_ext.
+
+Assign independently to each actual repeating coordinate-value token one of three colors 0,1,N. Retain a pair (x,y) with own exact S iff shared S tokens all receive N, repeated tokens of x outside S receive 0, and repeated tokens of y outside S receive 1. These token demands are consistent on its own record, since outside S the word values differ. Its survival probability is >=exp[−O_H(s A)] for the retained bounded-repetition pairs, and linearity gives an actual coloring retaining that fraction of records. Thus for some fixed B0,C0 the remaining matching has size
+    L1 >= p^−C0 h^(−1+B0 s).                               (315b.4)
+The original A and B role banks now consist ONLY of the actual chosen source and target labels. The uniform weak probability on their literal matching has both unary caps <=D m_x^(1−B0 s) for fixed polynomial D (adjust fixed constants and exponent if necessary). No ambient/virtual token is an extra graph vertex; the coloring just chooses real labels.
+
+For a foreign actual Special pair x_i,y_j from different retained records, any shared coordinate belongs to BOTH S_i and S_j: otherwise the same repeating token would have two incompatible required colors. Thus its actual agreement T is contained in S_i∩S_j. All own sets have equal cardinal k. If |T|=k, then T=S_i=S_j and both records have the same exact coordinate value vector, impossible because we chose one per type. Hence T is a STRICT subset of both own sets. In that case the Special lower-map clauses in their own edges imply f_T(x_i)=f_T(y_i), f_T(x_j)=f_T(y_j), and likewise all proper R⊂T, |R|>=9 within each pair. The nonzero common translation of the actual foreign pair therefore proves that ALL FOUR cross-record pairs have exact agreement T and are Special: they agree on T, and differ outside T because the corresponding f_T coordinates differ. This is true on all four actual labels, not just on a quotient.
+
+It follows that the entire actual sparse sign across the chosen banks is the real matching together with symmetric foreign connections of strictly lower agreement, each such connection witnessing a genuine complete join of the two physical pairs. If k=9, none of those foreign edges can exist. In that case the cut is literally ONLY the actual matching, with NO extra eligibility mask. Every fixed raw AP pair cap p^C (m_xm_y)^(1−Bs) has total legal area <= p^C L1 h^(2−2Bs)<=O(p^C) h^(1−2Bs)=p^−omega(1). Thus a polynomial-mass minimum-stage stock in the actual selected full owner would be a genuine two-bank NRW counterexample at every fixed full cap, not just a failure of a sufficient entropy test. We have NOT proved that the minimum stage carries such mass; it may be depleted by higher-agreement matches.
+
+## 3. Uncolored whole-clique merging before the final isolation
+
+One can partly remove the finite-height expense from the lower-agreement recursion. Consider any disjoint family of genuine sparse cliques (initially matched pairs) within one actual dyadic grade. For each clique C of size at least two choose a pair of minimum agreement cardinality. The exact CondOne/Ordered criterion of the pinned Special source implies its agreement S_C is common to all labels of C: for every third clique vertex the three pairwise agreement sets have two equal sets contained in the third, and minimality identifies the smallest set with S_C. Thus choose genuine representatives in C with agreement precisely S_C. Moreover all f_R, proper R⊂S_C with |R|>=9, are constant across its actual clique, by the Special clauses for every pair. No fictitious cluster adjacency is assumed.
+
+If a real Special pair between C and D has agreement T strictly contained in BOTH S_C,S_D, all f_T and proper-lower f_R are constant within each old clique. The one actual Special edge then proves EVERY cross pair between the cliques Special of exact agreement T, by the same nonzero-translation argument in §2. Merge the two whole actual cliques into one real larger clique, with common agreement T. Also if two cliques have identical S-value fiber/key and their actual base-label sets are disjoint, all their cross pairs are exact-S Special, so a real clique merge is valid. Repeatedly perform ANY available such genuine merge BEFORE choosing the final coordinate colors. It must terminate; no repeated random coloring or repeated old μ loss is required. Each resulting true clique contains at most K^−1(h/2)^−s actual grade labels by the original opposite stable/clique unit price (the price feasible on sparse cliques is >=K m^s). Thus this whole merging process retains a partition into genuine cliques whose number is at least (#retained physical labels) K(h/2)^s. Even a very long series of merges costs at most this ONE additional AP exponent in cluster count, not a factor per depth.
+
+At terminal state choose a common agreement cardinality among surviving cliques (only O(a) values) then genuine two representatives per clique. One final actual active-coordinate coloring as §2 eliminates any foreign agreement not contained in both own sets. Strict-lower cross joins would have been merged, so remaining foreign exact-agreement edges are confined to same S-value/key with overlapping actual base-label sets. This is the precise obstruction to converting the cluster result to a true literal cross matching. Those terminal fibers need not be cographs: after descending whole-clique merging, the old greedy 'no larger agreements' condition used in R315 (315.2) no longer holds. Treating every such key as if its base parts were independent would be false. Cannot simply choose one cluster per type without proving a new AP mass bound.
+
+## 4. A separate exact geometric rank bound for deeper fibers
+
+Inside any common S-value fiber with |S|>=9, put r=3a+9−|S|. For every induced U in that fiber,
+    |U|<= (r+1)d^r [alpha(U) omega(U)]^(r+1).              (315b.5)
+Here alpha,omega are unweighted homogeneous cardinalities in the real sparse graph. When r=0, it is the real disjoint-union complete-multipartite case. At r>0 decompose by exact keys and base parts as R314: the quotient is disjoint union of complete joins, and each actual part P has only larger-agreement sparse internal edges. For any x∈P its sparse neighbors in P lie in the union of <=d fibers of the form S∪{j}, j outside S, with that actual j-value. Induction bounds each such fiber cardinal by r d^(r−1) [alpha(P)omega(P)]^r. Thus greedy stable-set extraction bounds |P|<=alpha(P)(1+r d^r [alpha(P)omega(P)]^r)<= (r+1)d^r [alpha(P)omega(P)]^(r+1). The product-power estimate with exponent>=1 survives disjoint unions/complete joins because at each union or join the actual rank product dominates the sum of child rank products. This proves induction.
+
+For a threshold t_x>=z of ORIGINAL feasible prices, split the u_x values into dyadic classes between z and 1. On a class u_x∈(h/2,h], alpha<=2/h, omega<=h/z, hence alpha omega<=2/z. Thus the original tail in this fiber is at most
+    (r+1)d^r (2/z)^(r+1)(1+log_2(1/z)+1).
+Integrating z^(q−1) times q for any q>r+1 gives the true old matching moment bound
+    sum t_x^q <= (r+1)d^r 2^(r+1) q
+                      [2/(q−r−1)+1/(ln 2 (q−r−1)^2)].
+In particular no fixed bounded-depth near-maximal agreement fiber can carry polynomial AP unary mass in a hard true owner. More generally on the genuine ancient stock of R307e one may take q=r+2 with (B+r+2)s<=1−epsilon: log of the prefactor is O(r log d) which is o(1/s²) for selected s=Theta(1/a), and log K^-q=o(log 1/m_max) from hard atom scale and xi→0. Thus its AP mass (sum m_x^(1−Bs) times any polynomial multiplier) is superpolynomially small. Complementary younger stock is already negligible by R307e. This is a rank bound on one actual fiber, not on all its many disjoint value fibers as if they were globally stable.
+
+## 5. Status / audit
+
+Retained actual Astra 6.2 MAX lane independently verified the R315 stage-type obstruction, the repeated-token isolation idea, the mixed-type clique merge and the rank induction. Coordinator derived the simultaneous random-sample bound, actual grade/exponent and representative stock calculation, equal-cardinality foreign-edge argument, whole-cluster size cap and threshold-tail integration. No new Lean build asserted.
+
+R315 refutes universal forcing of the R314 geometric type test. R315b makes a possible full-legal cold-cut mechanism concrete, without assuming p equals the ambient alphabet. The remaining unknown is whether a true selected owner yields enough minimum-stage (or terminal key-separated) AP stock, or whether the lower/same-key connections necessarily supply a genuinely polynomial actual native flow. No true full-owner counterexample to the isolated full legal gate is claimed. Universal NRW remains OPEN.
