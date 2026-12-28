@@ -18,6 +18,10 @@ For the explicit external C7 construction, choose the original host order N_*=m^
 
 on the actual selected original R35 owner of ACTUAL order n, not the size N_* of its sole admissible exterior host. Its score is genuinely globally optimized on that support, and all actual proper supports have nonpositive original LOG.
 
+A further constant improvement is possible on the same explicit external host. Take
+    f(n)=c/[n S log(n+1) log(1/S)]
+with small fixed c>0 depending on H. The finite sum is O(c/S), since log log N_*=O(log(1/S)). The uniform inverse slope is O_H(S^2), so for sufficiently small c the total bad length is < S/2. This selects eta>=c/[n S log(n+1) log(1/S)], still on the same true original optimizer. The simple weaker (308b.1) is enough for all conclusions below; no comparison with 1/n is reversed.
+
 ## 2. Every original selected atom has age at most log n+O(log log n)
 
 Apply the exact original age-score invoice (307b.2), with A_i=log(1/m_i):
