@@ -25,7 +25,16 @@ Recorded SHA256:
 - independent-check.log fd565e55518c8cc68d83582ff024be310d57a999e4c9f75b40031c216eabe6ef
 - eh-kernel-replay.log b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead.
 
-Separate C6 fresh build + axiom check passed; separate exported-root replay currently running. This does not affect the decisive GENERAL negation already independently replayed.
+Separate C6 fresh build + axiom check passed. Separate exported-root replay ALSO PASSED; see below.
 
 ## Conclusion
 The general EH conjecture is FALSE (external proof, independently Lean-verified here). This is an unconditional mathematical result for C7 as fixed omitted H; C6 is independently built/audited as well. A valid affirmative full-general proof is impossible. Preserve prior true conditional lemmas. R153 actual hard-owner argument and actual broad-pairwise gluing counterexample show a specific proposed universal implication fails; bare SO scalar may or may not hold and has not been disproved merely by this result. Do not spend subsequent autonomous rounds seeking a positive general proof. A possible future user-directed goal is rigorous classification of valid restricted gates and counterexample families.
+
+## Separate C6 independent export replay (00:14 UTC)
+Ran `lake env leanexport SixCycle -- SixCycle.conjecture_fails` and independently inspected the actual JSONL:
+- 5299 definitions, 15063 theorems, 17 opaque declarations, 3 axioms.
+- Exact root theorem SixCycle.conjecture_fails; only propext, Quot.sound, Classical.choice; no unsafe declarations.
+- Export SHA256 4ad310f928640861c2dbf92030d5bd9548c29a9c7ce766fafb179b4603e62119.
+- `LEAN_ABORT_ON_PANIC=1 lake env leanchecker --from-export c6-root.jsonl` EXIT 0; "Lean default kernel accepts the solution".
+- c6-kernel-replay.log SHA256 b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead.
+Thus BOTH the universal negative theorem and the separate C6 negative theorem have independently passed fresh original-source Lean compilation, full local axiom audit, and independent exported proof kernel replay. They remain external authors' results and the preprint has not yet been peer-reviewed.
