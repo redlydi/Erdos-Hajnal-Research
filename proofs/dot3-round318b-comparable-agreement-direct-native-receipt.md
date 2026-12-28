@@ -43,6 +43,6 @@ This inheritance does NOT assert the quotient is induced on one chosen set of re
 
 ## 4. Status / audit
 
-Coordinator independently checked all three agreement cases, actual capped law and true physical parity return. A separate retained real Astra audit of the comparable-agreement receipt is recorded in the accompanying checkpoint if returned; no new Lean build asserted.
+Coordinator independently checked all three agreement cases, actual capped law and true physical parity return. The retained actual independent Astra 6.2 MAX lane returned PASS on all strict-comparison swaps, incomparable-sign exclusion, equal-key base distinction, exact Γ caps and the bit-parity physical rotation lift (including inverse rotation by reversed slide path). No corrections or additional assumptions; no new Lean build asserted.
 
 Narrow-Role Width remains OPEN. The exact direct missing implication is now also expressible as a lower bound on R_A or R_B, or a different paid native law in the incompatible-agreement case, or a rigorous full-legal cold cut. No such universal bound is inferred from full original optimization. The R318 age restriction and balanced-key cut are independent contributions and cannot substitute their freshly selected physical banks for the prescribed ones.
