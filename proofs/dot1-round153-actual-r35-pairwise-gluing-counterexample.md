@@ -25,3 +25,8 @@ Complete each desired-sign subcoupling to an exact pair coupling using its own r
 
 ## Relation to named barriers
 This is an actual asymptotic counterexample to any claimed theorem using only the preceding all-pair/forest hypotheses, in the true original R35 optimizer with fixed H. It is not automatically a counterexample to a stronger named Cyclic Consistency statement demanding additional paid conditional/pinned specific history, or to scalar SO. Need to check its exact remaining additional premises before claiming that. It explains why previous pairwise transport upgrades could not finish the general proof. In particular broad marginals and both signs separately are not sufficient missing ingredients.
+
+## All-face atom-power on the actual common forest
+For any nonempty recorded subset S of the tree, re-root the same exact-coupling Markov tree at some i0 in S (joint law independent of choice of root). Discard all flags and use true edge conditional kernel bound <=sigma_child/w_child<=14e K^-1 m_child^(1-s). Bound each incoming edge into a recorded nonroot role by this pointwise bound; then integrate all unrecorded components using sub-Markov row sums <=1. Each component root is a recorded role. The root prior <=14e m. Thus every actual retained face on S obeys
+    P_S <= (14e)^|S| K^(-(|S|-1)) product_{i in S} m_i^(1-s).
+All fixed exponents original and polynomial, genuine common physical forest mass 1-o(1), together with simultaneous isolated pair couplings at the same fixed reference marginals. Full induced F joint capacity is exactly ZERO. This further rules out unrestricted gluing even with all-face forest AP caps. No claim about stronger specific pinned history premises beyond this list.

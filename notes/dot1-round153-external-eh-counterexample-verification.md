@@ -26,3 +26,6 @@ Independent public source clone verified exact HEAD, installed official Lean 4.3
 
 ## Implication for R35
 If main theorem is valid, fix H=C7 and the actual uniform-prior trial with constant feasible prices 1/alpha and 1/omega. For every fixed s>0, original score >=s ln n-ln(alpha omega)>0 for n sufficiently large. Thus the intended positive-score contradiction cannot exist for all fixed H; at least one general closure/reduction is false or has an unforced hypothesis. It is not valid to infer WHICH of Strict Overlap, Cyclic Consistency, NRW or downstream composition fails solely from the external disproof. The rotation invariant is a concrete obstruction to unrestricted cyclic-token composition. The SO small motif's unrestricted chords do not by themselves imply a rotation or an induced C6. Preserve prior scoped valid results.
+
+## Final update
+Independent fresh build, axiom audit and general exported kernel replay all passed. See `dot1-round153-independent-lean-verification.md`. General negation independently verified.
