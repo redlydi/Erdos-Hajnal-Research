@@ -8,7 +8,7 @@ External input: the independently kernel-rechecked fixed-C7 EH counterexamples (
 
 Let Q_n be such graphs on n vertices. Form S_n from two physical copies X,Y of Q_n and the actual diagonal edges x_i y_i (no other cross edges). This is F-free: a spanning induced F would induce a forbidden matching cut of F, and neither individual copy contains F. F is connected, because a disconnected F has an empty nontrivial matching cut.
 
-Put k=ceil(exp((ln n)^{3/4})), and G_n equal to the disjoint union of k copies of S_n, on N=2nk vertices. This is still F-free. Every vertex of S has exactly one cross neighbor, so Delta=Delta(S)=Delta(Q_n)+1. Greedy independent sets give n/alpha(Q_n)<=Delta<=n. The complement of G_n has open row mass at least (N-2n)/N; for large n the red (edge) orientation is genuinely sparser. On the uniform original probability m=1/N, the R35 radius is y=Delta/N, including the maximum atom (Delta>=1). Hence
+Put k=ceil(exp(max{(ln n)^{3/4}, log(alpha(Q_n)), log(omega(Q_n))})), and G_n equal to the disjoint union of k copies of S_n, on N=2nk vertices. This is still F-free. Every vertex of S has exactly one cross neighbor, so Delta=Delta(S)=Delta(Q_n)+1. Greedy independent sets give n/alpha(Q_n)<=Delta<=n. The complement of G_n has open row mass at least (N-2n)/N; for large n the red (edge) orientation is genuinely sparser. On the uniform original probability m=1/N, the R35 radius is y=Delta/N, including the maximum atom (Delta>=1). Hence
 
     p := 1/y = N/Delta,
     2k <= p <= 2k alpha(Q_n) = n^{o(1)}, log p >= (log n)^{3/4}.
@@ -59,7 +59,7 @@ The actual proper support S already has strictly positive objective. With unifor
 
 Consequently the minimum-order comparison for full R35 is explicitly violated. Moreover the old inherited rank product on S is P(S)=1/k (one stable-rank share, entire clique rank) and m(S)=1/k. Its required weaker floor K m(S)^s tends to be exponentially larger than 1/k: taking the log of their ratio gives
     (1-s)log k - xi(1+log p).
-This tends to +infinity because log p<=log(2k)+log alpha(Q_n) does not by itself ensure xi log p=o(log k) for arbitrary subpolynomial Q_n. To avoid any unsupported rate claim, use instead the precise independent positive proper-score violation above, which holds with no further asymptotic assumption. In particular we make no unconditional claim about this weaker floor for every sequence.
+This tends to +infinity since our choice of k gives log p<=log(2k)+log alpha(Q_n)<=2 log k+log 2 and s,xi->0. Thus the weaker inherited floor fails too, explicitly.
 
 **Exact consequence:** global EH is externally false; nevertheless this does NOT refute the stand-alone NRW gate subject to *all* original R35 global optimality and proper-support comparisons. It excludes a stronger list of weakened premises (including positive actual LOG and hard scales) and shows that merely checking original rank normalization, hard numerical scale, positive score, actual sparse radius, and actual weak law cannot be a valid route to a universal AP bound. Any successful proof must materially use an original optimality/proper-score inequality not present in the fixture. The remaining exact task is to extract that inequality on the specified cut, not to reinstate affirmative general EH.
 
